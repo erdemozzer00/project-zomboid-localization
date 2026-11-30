@@ -1,0 +1,653 @@
+# SNAY · Genel NPC sohbetleri · 20/47 · 358 replik
+# Çıktıyı SNAY_20.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 6809–7166 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s8_crime_north_rows_family_261 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,3650|mood=angry
+6809 | K1 | I once found a tent pitched between my bean rows
+6810 | K2 | Raiders?
+6811 | K3 | Family.. man woman two little ones they were eating the beans
+6812 | K1 | I kept saying they were my beans
+6813 | K2 | And I kept saying those were somebody's kids
+6814 | K1 | I told them pick the east rows.. north weren't ripe. Took me too long to say it
+
+##### s8_crime_october_wedding_271 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=warm
+6815 | K1 | Couple in Riverside's getting married Saturday, want two quarts
+6816 | K2 | Getting married, now
+6817 | K1 | Said they were waiting on October, said October ain't promised
+6818 | K2 | Give 'em three, on the house
+
+##### s8_crime_opal_back_door_203 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6819 | K1 | Forty years this county voted dry, forty years Aunt Opal sold beer out her back door on Sundays
+6820 | K2 | Law never shut her down
+6821 | K1 | Sheriff was her best customer, pint of peach every Friday
+6822 | K2 | Who's buying now?
+6823 | K1 | Same folks, they pay in eggs and bandages
+
+##### s8_crime_opal_back_door_mutter_295 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=sad|world=door
+6824 | K1 | Pint of peach for Leroy, I'll set it by the back step, just in case
+6825 | K1 | Sheriff's pint on Friday, Deacon's jar, for his poor wife's memory
+6826 | K1 | Back door's always open, it was always open, it's the county that closed
+
+##### s8_crime_open_sign_mutter_280 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|day=10,3650|mood=sad|world=door
+6827 | K1 | Open at nine, close at six, sign stays flipped to open, Merle's rule
+6828 | K1 | Nobody's come through that door in a week that wasn't dead or desperate
+6829 | K1 | Sign stays on open, he'd skin me alive if it didn't
+
+##### s8_crime_papaw_rules_213 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=calm
+6830 | K1 | Papaw had three rules, don't sell to children, don't water the jar, and don't talk to a revenue man
+6831 | K2 | Ain't no revenue men left
+6832 | K3 | Ain't no children buying, neither
+6833 | K1 | Then that's one rule left, and I aim to keep it
+
+##### s8_crime_pawn_fort_207 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|mood=calm|world=door,window
+6834 | K1 | Bars on the windows, steel on the door, sixty guns behind the counter
+6835 | K2 | Every pawn shop's a fort, Merle always said it'd come in handy one day
+6836 | K3 | Merle said that about the cash register too
+6837 | K1 | So Merle was half right
+
+##### s8_crime_pocket_watch_214 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=2,3650|hour=16,22|mood=sad|world=door,road
+6838 | K1 | That Friday afternoon we had a line out the door, rings, rifles, a set of golf clubs
+6839 | K2 | Everybody wanted gas money to get out
+6840 | K1 | Paid a man fifty dollars for his daddy's pocket watch, he cried at the counter
+6841 | K2 | Did he get clear of the county?
+6842 | K1 | His car's still in the lot across the street, they shut the roads at sundown
+
+##### s8_crime_pole_beans_216 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,3650|mood=funny
+6843 | K1 | Pulled up half the plants and put in pole beans
+6844 | K2 | You cried, didn't you?
+6845 | K1 | I did not cry, got pollen in my eye
+6846 | K2 | Pole beans
+6847 | K1 | Don't say it like that, they're good beans
+
+##### s8_crime_porch_row_245 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=30,3650|hour=4,11|mood=funny|world=building
+6848 | K1 | First rule of growing, never on your own land, they'll take the farm
+6849 | K2 | Who's taking it now?
+6850 | K1 | That's what I said, planted a row right up against the front porch this morning
+6851 | K2 | Right against the porch?
+6852 | K1 | Where I can see it from the rocker, I earned a rocker
+
+##### s8_crime_price_board_217 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=10,3650|mood=funny
+6853 | K1 | New price board, box of nine millimeter, three cans of meat
+6854 | K2 | What's a diamond tennis bracelet go for?
+6855 | K1 | Half a can of meat
+6856 | K2 | Half?
+6857 | K1 | And I'm being generous, I want the whole can
+
+##### s8_crime_rain_barn_265 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,120|mood=warm|world=building
+6858 | K1 | Hear that on the barn roof?
+6859 | K2 | Finally, three weeks of nothing but sun
+6860 | K1 | Beans'll come back, Corn'll come back
+6861 | K2 | Something in this county gets to come back that ain't hungry for us
+
+##### s8_crime_raise_peaches_267 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=10,3650|mood=funny
+6862 | K1 | Tammy wants a raise
+6863 | K2 | She makes four twenty-five an hour
+6864 | K1 | She wants it in peaches
+6865 | K2 | How many peaches is four twenty-five?
+6866 | K1 | She says all of 'em
+
+##### s8_crime_revenue_man_253 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=calm
+6867 | K1 | A man once came to our gate saying he was a federal agent. Chased Papaw eleven years
+6868 | K2 | He ever catch him?
+6869 | K1 | Once, Papaw was out on bond by supper
+6870 | K3 | What was he after?
+6871 | K1 | A drink and somewhere to sleep, had a bad cough and a good pistol
+6872 | K2 | Papaw would've wanted him to taste how good the liquor got, I mostly wanted to know if he was telling the truth
+
+##### s8_crime_revolver_boy_back_277 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,3650|mood=warm
+6873 | K1 | That boy with his daddy's revolver came back
+6874 | K2 | Wanting soup again?
+6875 | K1 | Brought us two cans, said the revolver worked just like we showed him
+6876 | K2 | He alright?
+6877 | K1 | Got his little sister with him now, he's alright enough
+
+##### s8_crime_rifle_wall_228 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=2,30|mood=grim|world=building
+6878 | K1 | Sold every rifle on the wall by Saturday noon, tripled the price and they paid it
+6879 | K2 | Made a killing
+6880 | K3 | Don't you say that word
+6881 | K2 | Figure of speech
+6882 | K1 | Wasn't a figure of speech for all of 'em
+
+##### s8_crime_room_of_stuff_239 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=sad|world=vehicle
+6883 | K1 | I'm taking the truck to Brandenburg, Daddy, there's people there
+6884 | K2 | There's people here, there's the shop
+6885 | K1 | The shop's a room full of stuff nobody's ever gonna buy
+6886 | K2 | It's my room full of stuff
+6887 | K1 | Then you stay with it, I'll send word with the club boys when they come through
+
+##### s8_crime_see_through_time_257 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=10,3650|mood=funny
+6888 | K1 | Club president wanted a taste before he bought, took a big swallow
+6889 | K2 | Of the fuel batch?
+6890 | K1 | The very same
+· K2 | He alright?
+6891 | K1 | Says he can see through time now, bought four cases
+
+##### s8_crime_seed_jar_235 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=60,3650|mood=warm
+6892 | K1 | Save every seed off the best plant, jar 'em, write the year on the lid
+6893 | K2 | You planning on next year?
+6894 | K1 | Planning on next year's the only reason I get up
+6895 | K2 | Write it big, then
+
+##### s8_crime_sheriff_envelope_227 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=10,3650|mood=grim
+6896 | K1 | Twenty years I paid Sheriff Collins a hundred a month to look the other way
+· K2 | And now?
+6897 | K1 | Saw him on Main Street yesterday, looking every which way
+6898 | K2 | You still owe him for July?
+6899 | K1 | Left it in an envelope on his porch, first of the month, habit
+
+##### s8_crime_shine_fuel_201 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=funny|world=vehicle
+6900 | K1 | Hundred and ninety proof off the second doubling, that'll run a truck if you rejet the carburetor
+6901 | K2 | You're gonna pour Papaw's recipe in a gas tank?
+6902 | K1 | Papaw's recipe is the corn, I'm just leaving out the part that tastes like anything
+6903 | K3 | Club boys'll pay whatever we ask, they're pushing bikes up hills
+6904 | K2 | Papaw would roll over in his grave
+6905 | K1 | Papaw's grave is in the side yard, if he rolls, I'll see it
+
+##### s8_crime_sickle_mutter_266 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|hour=20,5|mood=fear
+6906 | K1 | Something's in the rows, something walking the rows
+6907 | K1 | Plants don't care, plants just stand there getting taller, must be nice
+6908 | K1 | Come on out, then, I got a sickle and I ain't got nowhere else to be
+
+##### s8_crime_sign_closed_284 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=sad|world=building,road
+6909 | K1 | Lost Merle, lost the Newsomes next door, lost my boy Wade on the Rosewood road
+6910 | K2 | Lord, all three
+6911 | K1 | If you get back there before me, tell the others I made it
+
+##### s8_crime_slippers_porch_256 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=grim|world=building
+6912 | K1 | Next house is the Whitlocks', he pawned his shotgun with us every hunting season
+6913 | K2 | So you know the house
+6914 | K1 | I know he keeps shells in the freezer, I know his wife makes him wear slippers inside
+· K3 | Anybody home?
+6915 | K1 | Both pair of slippers are on the porch, let's go
+
+##### s8_crime_sour_mash_apology_233 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=sad
+6916 | K1 | Last thing I told Daddy was his mash went sour and he was too proud to admit it
+6917 | K2 | Was it sour?
+6918 | K1 | Sour as a pickle, and he was too proud, both
+· K2 | Well
+6919 | K1 | I'd drink a jar of it right now, sour and all
+
+##### s8_crime_squirrel_grace_268 · 4 konuşmacı #####
+# Oyun koşulları reg=crime|hour=17,21|mood=warm
+6920 | K1 | Bow your heads, Lord, thank you for the squirrel, the beans, and the cornbread
+6921 | K2 | And the jar
+6922 | K1 | And the jar, and keep the Tacketts on their side of the ridge
+6923 | K3 | And Uncle Roy
+6924 | K1 | And Roy, wherever he got off to, amen
+6925 | K4 | Pass the squirrel
+
+##### s8_crime_squirrel_hunter_258 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=sad
+6926 | K1 | Carol never knew about the patch, twenty years, thought I went squirrel hunting a lot
+6927 | K2 | She believed that?
+6928 | K1 | She told me once I was the worst squirrel hunter in Kentucky, never brought a one home
+6929 | K2 | She knew
+6930 | K1 | Yeah, I figure she knew
+
+##### s8_crime_still_criminals_276 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=funny
+6931 | K1 | Are we still criminals if there ain't no law?
+6932 | K2 | Law's just a bunch of people agreeing on something
+6933 | K1 | Nobody's agreeing on nothing
+6934 | K2 | Then we're farmers, real proud farmers
+
+##### s8_crime_tackett_burying_281 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=sad
+6935 | K1 | Old man Tackett's dead, his boy walked over the ridge with his hat in his hands to tell us
+6936 | K2 | Fifty years that man shot at us
+6937 | K1 | Mostly missed
+6938 | K2 | Mostly
+6939 | K1 | I'm going to the burying, somebody's gotta make sure he stays down
+
+##### s8_crime_tackett_worm_219 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=angry
+6940 | K1 | Tackett boys come over the ridge and took our copper worm
+6941 | K2 | Tacketts, fifty years of this
+6942 | K3 | Their still blew up Tuesday, no copper, they got nothing to trade for food
+6943 | K1 | So they steal ours
+6944 | K2 | Go get it back, and take 'em a sack of corn, a starving Tackett's worse than a thieving one
+
+##### s8_crime_tarp_habit_278 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=funny
+6945 | K1 | You still dive under the tarp every time a helicopter comes over
+· K2 | Habit
+6946 | K1 | It's the Army, they don't care about the plants
+6947 | K2 | That's what they want you to think
+
+##### s8_crime_teach_fire_223 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=warm
+6948 | K1 | Your girl wants to learn the still
+6949 | K2 | She's fifteen
+6950 | K1 | I was eleven, you were ten
+6951 | K2 | And look at us
+6952 | K1 | Look at us, still here, teach her the fire first
+
+##### s8_crime_thumper_mutter_250 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|hour=19,5|mood=calm|world=water
+6953 | K1 | Low and slow, don't let her puke, hear that thumper? That's her heartbeat
+6954 | K1 | Daddy stood right here, his daddy stood right here, same rock, same creek
+6955 | K1 | Whole county died, and the creek's still cold, that's something, I reckon
+
+##### s8_crime_tickets_cage_282 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=angry
+6956 | K1 | City boys from the motel want the guns out of the shop
+6957 | K2 | Them guns are on tickets, they belong to people
+6958 | K3 | People who ain't coming
+6959 | K2 | Then they belong to me till the tickets run out
+6960 | K1 | When do the tickets run out?
+6961 | K2 | When I say, lock the cage
+
+##### s8_crime_title_paid_244 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=funny|world=vehicle
+6962 | K1 | Got the title to Bobby Ray's truck in the safe, he owes eight hundred
+6963 | K2 | So go get the truck
+6964 | K1 | It's in his barn, so's Bobby Ray
+6965 | K2 | Up and around?
+6966 | K1 | Up and around, real grabby, I'm calling it paid in full
+
+##### s8_crime_tobacco_barn_222 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=60,160|mood=fear|world=road
+6967 | K1 | I remember a crop hanging in an old tobacco barn. Smelled it from the road
+6968 | K2 | Half a mile off the Ekron turn, I remember
+6969 | K3 | We worried somebody else might smell it too
+6970 | K1 | Could never tell how much of our worrying was about the crop and how much was about people
+
+##### s8_crime_tomatoes_285 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=30,3650|mood=funny
+6971 | K1 | My niece asked what the tall plants are
+· K2 | And you said?
+6972 | K1 | Tomatoes
+6973 | K2 | She buy it?
+6974 | K1 | She asks every morning when the tomatoes come in, I say any day now, that was a month ago
+
+##### s8_crime_trim_party_251 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=60,160|hour=19,2|mood=warm
+6975 | K1 | Trim party, scissors, a bedsheet on the floor, and nobody talks above a whisper
+6976 | K2 | Used to have the radio going for these
+6977 | K3 | Hum, then, real low
+6978 | K1 | Nobody hums, your humming sounds like a hurt calf
+6979 | K3 | Then I'll hum in my head
+6980 | K2 | Somehow I can still hear it
+
+##### s8_crime_triple_beam_254 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=calm|world=building
+6981 | K1 | What's the triple beam scale doing in the kitchen?
+6982 | K2 | Weighing rice, eight ounces a person a day
+6983 | K1 | That scale's weighed a lot more trouble than rice
+6984 | K2 | Rice is trouble now, ask anybody who comes up short
+
+##### s8_crime_two_rubber_bands_226 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=10,3650|mood=funny
+6985 | K1 | We got two hundred jars and eleven lids
+6986 | K2 | Plastic wrap and a rubber band
+6987 | K1 | On liquor?
+6988 | K2 | On the good liquor, two rubber bands
+
+##### s8_crime_uncle_roy_porch_241 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|hour=18,2|mood=grim|world=building
+6989 | K1 | Uncle Roy's sat on the porch with the rifle since supper
+6990 | K2 | He do that in the war?
+6991 | K1 | Don't know, he never talked about the war, never talked about nothing
+6992 | K2 | Take him a jar
+6993 | K1 | Took him one, he poured it out on the steps and said not tonight
+
+##### s8_crime_wendell_rows_298 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=40,160|mood=grim
+6994 | K1 | Wendell's up in the north rows
+6995 | K2 | Wendell's been dead a week
+6996 | K1 | I know, he's still up there walking the rows
+6997 | K2 | Want me to take care of it?
+6998 | K1 | Give him till harvest, he always did want to see it come in
+
+##### s9_c06_back_room_at_nine_006 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|hour=20,23|mood=sad
+6999 | K1 | Nicky's wife used to call the club every night at nine, asking was he coming home
+7000 | K2 | What'd you tell her?
+7001 | K1 | He's in the back room, hon, every night for six years, he never once was
+· K2 | And now?
+7002 | K1 | Phone don't ring, I still say it at nine, he's in the back room, hon
+
+##### s9_c06_house_takes_aspirin_007 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=10,200|mood=funny
+7003 | K1 | Sal wants the card room open again, Friday nights, back of the laundromat
+7004 | K2 | Who's gonna play? Nobody's got money
+7005 | K1 | Anybody with something to bet, shotgun shells, antibiotics, gas by the quart
+7006 | K2 | And the house still takes a cut?
+7007 | K1 | House always takes a cut, house takes it in aspirin now
+
+##### s9_c06_lemonade_cut_009 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,120|mood=warm
+7008 | K1 | Sal says we still take a cut off every business in Muldraugh, principle of the thing
+7009 | K2 | What business? Everything's closed
+7010 | K1 | Lemonade stand on Pine Street, two little girls and a card table
+7011 | K2 | You took a cut off a lemonade stand?
+7012 | K1 | They gave me a free cup, we're square with the organization
+
+##### s9_c06_lorraine_ledger_011 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|mood=sad
+7013 | K1 | Lorraine did the books at the club twenty years, knew where every dollar went and who it went to
+7014 | K2 | She'd hate all this
+7015 | K1 | She'd have a ledger for it, gone, gone, gone, in that pretty handwriting of hers
+7016 | K2 | Ruled lines, too, she always ruled her lines
+
+##### s9_c06_mono_barber_slips_006 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=5,150|mood=sad
+7017 | K1 | Ran numbers out of the barber shop in Muldraugh fifteen years, barber cut the hair, I took the slips
+7018 | K1 | Barber's gone, slips still in the cigar box under the second chair
+7019 | K1 | Somebody played four-one-seven every day since seventy-nine, it would've hit today, nobody to pay
+
+##### s9_c06_mono_freezer_money_007 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|sex=m|day=5,150|mood=sad
+7020 | K1 | Joey, I did like you said, kept the money in the deep freeze, wrapped up like pork chops
+7021 | K1 | Freezer quit on the tenth, money's fine, money's always fine
+7022 | K1 | You'd laugh, you always said money outlives everybody, heh, you'd be real smug about it
+
+##### s9_c06_mono_honest_beans_008 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|mood=funny
+7023 | K1 | Always told the judge I'd go straight, every time, hand on the Bible
+7024 | K1 | Well, Your Honor, there's nothing left worth stealing but beans
+7025 | K1 | So I'm stealing beans, that's practically honest work
+
+##### s9_c06_mono_nineteen_owe_010 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=10,200|hour=20,1|mood=sad
+7026 | K1 | Loaned money in this county forty years, never once wrote a name down, kept it all in my head
+7027 | K1 | Lay here at night and go down the list, who owes, who I've seen walking since the ninth
+7028 | K1 | Eleven I ain't seen, wish I could find 'em and tell 'em it's forgiven, every dime
+
+##### s9_c06_mono_six_to_five_005 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|hour=6,10|mood=sad
+7029 | K1 | Book's open, Reds at six to five over the Cubs, if anybody's asking
+7030 | K1 | Nobody's betting, nobody's paying off, nobody's collecting
+7031 | K1 | I still write the line every morning in the book, a man needs a trade
+
+##### s9_c06_mono_thursday_game_011 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|hour=19,23|mood=sad
+7032 | K1 | Card game in the back of the laundromat, every Thursday for eleven years
+7033 | K1 | It's Thursday, dealt a hand at seven, same as always, five chairs, five hands
+7034 | K1 | Won every pot tonight, worst game I ever sat
+
+##### s9_c06_mono_uncle_quiet_012 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+7035 | K1 | Came to this country in eighty-one, my uncle said come to Kentucky, quiet, nobody bothers you
+7036 | K1 | Uncle was right about the quiet
+7037 | K1 | He was not right about the bothering
+
+##### s9_c06_mono_white_car_009 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=3,60|mood=fear|world=vehicle,door,trees
+7038 | K1 | Man we owe forty thousand is out there somewhere, saw his long white car at the rest stop
+7039 | K1 | Engine off, driver door open, blood all over that nice leather seat
+7040 | K1 | Part of me's relieved, the rest of me keeps checking the woods
+
+##### s9_c06_motel_lot_trunk_008 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=5,90|mood=grim|world=vehicle
+7041 | K1 | Fella from Elizabethtown that owed Sal, Sal had me put him in the trunk Thursday night, just to scare him
+· K2 | And?
+7042 | K1 | And then Friday happened, nobody went back for the car till Tuesday
+7043 | K2 | Jesus
+7044 | K1 | Car's still in the lot at the Muldraugh motel, I go the long way around that lot
+
+##### s9_c06_safe_aint_gone_012 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,120|mood=fear
+7045 | K1 | Sal wants somebody to go up to Louisville, for the safe in the office on Preston Street
+7046 | K2 | Louisville's gone
+7047 | K1 | Safe ain't gone, Safe's two thousand pounds of steel
+7048 | K2 | Then Sal can go sit in it
+
+##### s9_c06_vig_in_paper_005 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+7049 | K1 | Sal still wants his vig on the Thursday loans
+7050 | K2 | Vig on what? Money's paper now
+7051 | K1 | So he says he'll take it in paper, toilet paper
+7052 | K2 | Fair, toilet paper's worth more
+
+##### s9_c06_went_legit_010 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+7053 | K1 | We ran four thousand in twenties off the press Thursday, best batch we ever did
+· K2 | And now?
+7054 | K1 | Now the real ones are worth exactly what ours are worth
+7055 | K2 | So we finally went legit
+
+##### s9_c07_mono_who_shared_011 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=15,200|mood=warm
+7056 | K1 | Boss always said never write anything down, twenty years, I never did
+7057 | K1 | Now I write it all down, names, where they went, who was good to me
+7058 | K1 | If the law comes back and reads this book, they'll be real disappointed, it's mostly who shared their water
+
+##### s9_c07_real_estate_slow_025 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|tmp=seasoned|day=5,150|mood=warm
+7059 | K1 | Sal's mother still thinks he sells real estate
+7060 | K2 | She still alive?
+7061 | K1 | At her sister's place in Irvington, I walk out there every Sunday
+7062 | K2 | And tell her what?
+7063 | K1 | That the real estate market's real slow, but Sal's doing fine, she sends him back a pie
+
+##### s8_crimegang_batteries_word_287 · 2 konuşmacı #####
+# Oyun koşulları reg=crime,gang|day=7,3650|mood=calm
+7064 | K1 | Motel crew wants to trade a case of batteries for the deer rifle
+7065 | K2 | Batteries are good, what's their word worth?
+7066 | K1 | Their boss walked the batteries over himself, no gun on him
+7067 | K2 | Then his word's worth a rifle
+
+##### s12_mon_elite_procedure_042 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm
+7068 | K1 | We once thought somebody was using baby monitors to talk across a field
+7069 | K2 | How far could they reach?
+7070 | K1 | Didn't know.. somebody guessed they were chained across the county. Sounded too certain for what we'd heard
+
+##### s12_mut2_delta_note_031 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_delta|tmp=veteran|hour=0,5|mood=calm
+7071 | K1 | One set in, one set out, four hours apart by the dew
+7072 | K1 | Whoever it is keeps a schedule, we break the schedule, we find out who keeps it
+
+##### s12_tracks_elite_report_046 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=trees
+7073 | K1 | Sign at the tree line, one set in, one set out, bare feet, same size
+7074 | K2 | Time separation?
+7075 | K1 | Dew says four hours apart, whoever it is went in, waited, and came back out on a schedule
+
+##### s6_c01_acknowledged_012 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=4,999|mood=funny
+7076 | K1 | SATCOM's got a lock
+7077 | K2 | Send it
+7078 | K1 | Sent, they came back
+7079 | K2 | That's a first, what'd they say?
+· K1 | Acknowledged
+
+##### s6_c01_after_action_051 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=14,999|mood=grim
+7080 | K1 | Who's writing the after-action?
+· K2 | For who?
+7081 | K1 | For whoever finds the notebook
+
+##### s6_c01_answering_service_015 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=funny
+7082 | K1 | Got the client on the briefcase phone
+7083 | K2 | Somebody picked up?
+7084 | K1 | Answering service, nice lady, took a message
+7085 | K2 | They'll call back
+7086 | K1 | She said that too
+
+##### s6_c01_any_station_035 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=7,999|hour=0,4|mood=sad
+# Bağlam satırında {callsign} = askerî ya da telsiz için oluşturulan çağrı kodu.
+· K1 | Any station this net, this is {callsign}
+7087 | K1 | Any station
+7088 | K1 | Any station at all, over
+
+##### s6_c01_battery_math_053 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=10,999|hour=16,5|mood=calm|world=window
+7089 | K1 | We can run the radio or the goggles, not both
+7090 | K2 | Goggles, the radio doesn't keep anybody alive
+7091 | K3 | The radio's the only way anybody knows we're alive
+7092 | K1 | Goggles tonight, radio at the 0600 window, then we argue again
+
+##### s6_c01_bird_due_005 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=3,999|mood=funny
+7093 | K1 | Bird was due at the LZ at 0330
+· K2 | What time is it?
+7094 | K1 | Tuesday
+
+##### s6_c01_bluegrass_010 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim
+7095 | K1 | What's the codeword for mission complete?
+7096 | K2 | Bluegrass
+7097 | K1 | And for mission cancelled?
+7098 | K2 | Nobody gave us one
+
+##### s6_c01_boat_late_032 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|day=6,999|mood=grim
+7099 | K1 | Client promised a boat at the Brandenburg ramp on the tenth
+7100 | K2 | It's the fourteenth
+7101 | K1 | So either the boat's late or the promise was
+
+##### s6_c01_boxes_made_flight_045 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=grim
+7102 | K1 | Brief said escort two scientists and their boxes to the Louisville airport
+7103 | K2 | Where are the scientists?
+7104 | K1 | One's in the truck, one's in Louisville
+7105 | K2 | And the boxes?
+7106 | K1 | The boxes made the flight
+
+##### s6_c01_carrier_hiss_001 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=1,4|mood=grim|world=window
+7107 | K1 | Window opened at 0200, closed at 0215
+· K2 | And?
+7108 | K1 | And I listened to fifteen minutes of carrier hiss
+
+##### s6_c01_closing_log_055 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=21,1|mood=grim|world=window
+7109 | K1 | I remember writing no contact at nine
+7110 | K1 | No contact again at nine thirty
+7111 | K1 | Kept writing it neatly.. wanted somebody to read it someday
+
+##### s6_c01_compliant_039 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=8,999|mood=funny
+7112 | K1 | Message came through dated last Thursday
+7113 | K2 | Took a week?
+7114 | K1 | Relayed four times, says hold in place and await further instructions
+7115 | K2 | We've been doing that since Thursday
+7116 | K1 | Then we're compliant, somebody write that down
+
+##### s6_c01_describes_the_truck_024 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=vehicle,water,road
+7117 | K1 | Ham in Riverside says he saw soldiers on the river road, Describes our truck down to the dent
+7118 | K2 | Can we reach him?
+7119 | K1 | We can reach his house
+7120 | K2 | No, move the truck
+
+##### s6_c01_doesnt_fit_pad_042 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=17,20|mood=sad|world=window
+7121 | K1 | Window's at 1900, anything to send?
+7122 | K2 | Nothing tactical
+7123 | K1 | Something else?
+7124 | K2 | Karen's birthday is Tuesday, doesn't fit on a pad
+
+##### s6_c01_fill_expired_038 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=12,999|hour=20,5|mood=angry
+7125 | K1 | Crypto fill expired at midnight
+7126 | K2 | Meaning?
+7127 | K1 | Meaning our sets don't talk to anybody's sets until a man with a key drives one out from Bragg
+7128 | K2 | Plain voice, then
+7129 | K1 | Plain voice, like farmers
+
+##### s6_c01_freq_recital_047 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=22,5|mood=calm
+7130 | K1 | Thirty-four fifty, forty-one twenty-five, sixty-two ten
+7131 | K1 | Somebody is up on one of them
+7132 | K1 | Has to be somebody, thirty-four fifty
+
+##### s6_c01_grid_twice_008 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7133 | K1 | Picked up a Guard battalion net near West Point
+7134 | K2 | Anything useful?
+7135 | K1 | A captain asking three times for a grid he'd already been given
+7136 | K2 | So, a normal Tuesday for the Guard
+
+##### s6_c01_hazard_clause_016 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|day=10,999|mood=grim
+7137 | K1 | Contract says hazard pay starts after day ten
+7138 | K2 | Who's cutting the check?
+7139 | K1 | I'm keeping count anyway, a man needs something to keep count of
+
+##### s6_c01_heavy_lift_north_033 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim
+7140 | K1 | Rotors, north, heavy lift
+7141 | K2 | Inbound?
+7142 | K1 | Outbound, loaded, from the sound of it
+
+##### s6_c01_his_address_023 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=road
+7143 | K1 | Some fool on channel nineteen is reading out his address, street and house number
+7144 | K2 | Asking for help?
+7145 | K1 | Asking for company, he'll get some
+
+##### s6_c01_his_lunch_048 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7146 | K1 | Who keyed up and didn't talk?
+7147 | K2 | Sat on it
+7148 | K3 | Sat on it for forty seconds, we all heard about the peanut butter crackers
+7149 | K2 | They were good crackers
+
+##### s6_c01_humming_030 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=20,5|mood=funny|world=water
+7150 | K1 | Who's humming?
+· K2 | Nobody
+7151 | K3 | Nobody's been humming the same four notes since the creek
+7152 | K1 | Nobody stop
+
+##### s6_c01_in_the_clear_028 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_operator|tmp=veteran|day=7,999|mood=sad
+7153 | K1 | Captain wants to transmit in the clear
+7154 | K2 | Captain wants to go home
+7155 | K1 | Same request, the way he said it
+
+##### s6_c01_inside_cover_034 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=10,999|mood=sad
+7156 | K1 | Commo log's full, every page
+7157 | K2 | Use the inside cover
+7158 | K1 | Inside cover's got Doyle's handwriting on it
+7159 | K2 | Back cover, then
+
+##### s6_c01_keyed_released_043 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|hour=22,4|mood=grim
+7160 | K1 | Hotel Four's radio keyed twice last night, nobody talked
+7161 | K2 | Stuck mic?
+7162 | K1 | Keyed, released, keyed, released, like a hand that doesn't know what the button does
+7163 | K2 | Turn that channel off
+
+##### s6_c01_lieutenant_colonel_054 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=2,10|mood=angry
+7164 | K1 | Some lieutenant colonel on the cordon net demanded to know our unit
+7165 | K2 | You told him?
+7166 | K1 | Told him to call Bragg, he said the phones are down, I said I know

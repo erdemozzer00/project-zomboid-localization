@@ -1,0 +1,237 @@
+# SNE9Y · Yürüyüş sohbetleri ve anılar · Parça 2/3 · 108 replik
+# Çıktıyı SNE9Y_2.txt adıyla kaydet. 110–217 numaralarını sırayla ve birer kez kullan. Yalnızca N | Türkçe satırlarını yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Oyuncu yakındaki NPC'lerin ortam konuşmasına tanık olur.
+# Oyun koşullara uygun bir sahne seçer. Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC'leri gösterir. · ile başlayan replikler yalnızca bağlamdır.
+# walk yürüyüş sohbeti, story geçmişten anı anlatma, night_watch gece nöbeti, outpost_* karakol işleri, small_comforts küçük teselliler, crash_talk araç kazası sonrası, patrol_departure devriyeye çıkış.
+# reg uygun NPC profilleri, r1/r2/r3 K1/K2/K3 için uygun profiller, tmp deneyim, st tutum, mood ruh hali, day/hour gün ve saat aralığı, world çevre koşulları.
+# civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi, law kolluk, swat özel harekat, military asker, elite seçkin asker, outlaw kanun kaçağı. fresh acemi, seasoned tecrübeli, veteran kıdemli.
+# İlgili sabit karşılıklar: outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Replikteki gerçek ölçüleri konuşma dilinde metrik ver. Art arda aynı ölçüden bahsediliyorsa tutarlılığı, abartı varsa abartıyı koru. Yer adlarını ve yol numaralarını koru.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld6_walk_civ_1_0137 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=road
+110 | K1 | We're on the wrong side of the road
+111 | K2 | There's no traffic
+112 | K1 | You're supposed to face traffic
+113 | K3 | Habit, you mean, we're walking where we're walking
+
+##### fw_ld6_walk_civ_1_0138 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+114 | K1 | Duck, spiderweb
+115 | K2 | Too late, it's in my mouth
+116 | K3 | It's a good protein
+
+##### fw_ld6_walk_civ_1_0139 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+117 | K1 | Left or right at the oak?
+118 | K2 | Which oak
+· K1 | The big one
+119 | K3 | They're all big
+
+##### fw_ld6_walk_civ_1_0140 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=12,22|mood=sad
+120 | K1 | I'd give anything for a bed
+121 | K2 | You said that this morning
+122 | K1 | It's still true...
+
+##### fw_ld6_walk_civ_1_0141 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+123 | K1 | That field was corn last month
+124 | K2 | It's still corn
+125 | K1 | It's brown, they never picked it
+· K2 | Yeah...
+
+##### fw_ld6_walk_civ_1_0142 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=warm
+126 | K1 | You doing all right?
+· K2 | I'm walking
+· K1 | That's not what I asked
+127 | K2 | I'm okay, I'm just tired
+
+##### fw_ld6_walk_civ_1_0143 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+128 | K1 | Is that thunder?
+129 | K2 | It's far
+130 | K1 | It sounds closer
+131 | K3 | It sounds like a truck
+
+##### fw_ld6_walk_civ_1_0144 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+132 | K1 | Did you lock the door?
+133 | K2 | We're not home
+134 | K1 | I know, I just always check
+135 | K2 | It's not our door
+
+##### fw_ld6_walk_civ_1_0145 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=calm
+136 | K1 | I'd walk to the moon if there was a Dairy Queen at the end
+137 | K2 | There'd be a line
+138 | K1 | I'd stand in it
+139 | K3 | It's hot out there, you'd want a Blizzard
+
+##### fw_ld6_walk_civ_1_0146 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+140 | K1 | How many steps have we done?
+141 | K2 | Who counts that?
+142 | K1 | I count, I'm at about six thousand
+143 | K3 | That's a lie, you stopped at two thousand and started over
+
+##### fw_ld6_walk_civ_1_0147 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+144 | K1 | I'm so sunburned I'm glowing
+· K2 | It's the only light we've got
+145 | K1 | Walk behind me, I'll show you the way
+146 | K3 | I'll walk in front, I like my own light
+
+##### fw_ld6_walk_civ_1_0148 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+147 | K1 | I haven't seen a single person today
+148 | K2 | That's fine
+149 | K1 | I know, it's just, I keep waiting for a wave
+150 | K2 | Wave at the cows
+
+##### fw_ld6_walk_civ_1_0149 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+151 | K1 | It's quiet
+152 | K2 | It's always quiet
+153 | K1 | It's a different quiet, it's got a hum
+154 | K3 | That's the cicadas, those loud things
+
+##### fw_ld6_walk_civ_1_0150 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+155 | K1 | Anybody got a dollar for a Coke?
+156 | K2 | What Coke
+157 | K1 | The one that used to be in the machine at the gas station
+158 | K2 | I'd give you ten
+
+##### fw_ld6_walk_civ_1_0151 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+159 | K1 | I used to walk a lot more than this, in the summers, with my sister
+160 | K2 | Where'd you go?
+161 | K1 | To the creek, to the store, to nowhere
+162 | K3 | Sounds good, a lot of nowhere
+
+##### fw_ld6_walk_other_1_0117 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|r1=civilian,family,worker,rescue|r2=rescue|mood=sad
+163 | K1 | You doing okay?
+164 | K2 | I'm walking, and I'm trying not to think
+· K1 | About what
+165 | K2 | About whether I'm gonna go back for the others
+
+##### fw_ld6_walk_raw_1_0004 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+166 | K1 | Where are we going, where the hell are we going?
+167 | K2 | Away
+· K1 | From what?
+168 | K2 | From here
+
+##### fw_ld6_walk_raw_1_0005 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+169 | K1 | I can't, I can't keep going
+· K2 | You can
+· K1 | I can't
+170 | K3 | Take my arm, I've got you
+
+##### fw_ld6_walk_raw_1_0006 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+171 | K1 | Keep your eyes off it
+172 | K2 | I'm not looking
+173 | K1 | Then stop looking, I can see where your eyes are
+
+##### fw_ld6_walk_raw_1_0009 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+174 | K1 | I can't feel my face from the sun
+175 | K2 | It's still there
+176 | K1 | Is it? Check, tell me what's on it
+
+##### fw_ld6_walk_raw_1_0011 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=angry
+177 | K1 | You walk so damn slow I could write a letter while I wait
+178 | K2 | Write it
+179 | K1 | I would, I haven't got a pen
+180 | K3 | Use mine, you can mail it to the Army
+
+##### fw_ld6_walk_raw_1_0013 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+181 | K1 | Do you ever get sick of being brave?
+· K2 | I'm not brave
+· K1 | You're doing it
+182 | K3 | We're all doing it, nobody's brave, we're just walking
+
+##### fw_ld6_walk_raw_1_0015 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=angry
+183 | K1 | Don't tell me to hurry up, I'm going as fast as my legs will go
+184 | K2 | I didn't say anything
+185 | K1 | You thought it, I heard you think it
+
+##### fw_ld6_walk_raw_1_0018 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+186 | K1 | If I find a vending machine I'm shooting it open
+187 | K2 | It'll be empty
+188 | K1 | It won't be empty, there'll be one Snickers, I can feel it
+
+##### fw_ld6_walk_raw_1_0020 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=angry
+189 | K1 | Everybody stop talking, I need to think
+190 | K2 | We're just walking
+191 | K1 | I can't hear myself think over you breathing
+192 | K2 | Then think quieter
+
+##### fw_ld6_walk_raw_1_0021 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+193 | K1 | You're limping on the wrong foot
+· K2 | What?
+194 | K1 | The left one's the sore one, you're limping on the right
+195 | K3 | Compensating, it's a thing, you'll limp on both soon
+
+##### fw_ld6_walk_raw_1_0023 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+196 | K1 | I didn't even finish my coffee that morning, I left it on the table, half full, with the milk in it
+· K2 | I know
+197 | K1 | I keep thinking about it, going sour, a whole mug
+
+##### fw_ld6_walk_raw_1_0025 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+198 | K1 | Anybody got a plan?
+· K2 | Walk
+199 | K3 | Walk and don't die
+200 | K1 | That's a hell of a plan
+
+##### fw_ld6_walk_raw_1_0026 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+201 | K1 | I keep thinking someone's gonna jump out
+202 | K2 | Nobody's gonna jump out
+203 | K1 | I keep thinking it, it's like a song stuck in my head
+
+##### fw_ld6_walk_raw_1_0087 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+204 | K1 | Did you hear that? Wait-- stop-- shh
+· K2 | It's nothing
+205 | K1 | It was something, I heard it, it was a-- never mind
+
+##### fw_ld6_walk_raw_1_0089 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+206 | K1 | I can't do this, I can't take another step, I'm sorry
+207 | K2 | Yes you can
+208 | K1 | No, I mean it, I'm done, leave me, I'll catch up
+
+##### fw_ld6_walk_raw_1_0091 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+209 | K1 | My feet have gone to hell, I think they're gonna file a complaint
+210 | K2 | With who?
+211 | K1 | The Department of Feet, and they'll win
+
+##### fw_ld6_walk_raw_1_0093 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear|world=door,window
+212 | K1 | There's a house, big one, look, doors open, curtains moving
+· K2 | Don't
+213 | K1 | I'm just LOOKING
+214 | K2 | Keep walking, quick, quick, don't stop
+
+##### fw_ld6_walk_raw_1_0095 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad|world=road
+215 | K1 | This is the road we took to the lake, remember, with the radio on
+· K2 | Don't
+216 | K1 | I'm just saying, it's the same-- it looks the same
+217 | K3 | It's not the same, nothing's the same

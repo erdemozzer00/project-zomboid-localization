@@ -1,0 +1,688 @@
+# SNAY · Genel NPC sohbetleri · 11/47 · 360 replik
+# Çıktıyı SNAY_11.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 3588–3947 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### fw_ld4_misc_d_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3588 | K1 | I did laundry today
+· K2 | With what?
+3589 | K1 | A bucket and a bar of soap and a lot of hope
+3590 | K2 | Do I smell better?
+3591 | K1 | Marginally
+
+##### fw_ld4_misc_d_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3592 | K1 | What would you do with a million dollars?
+3593 | K2 | Buy a loaf of bread
+3594 | K1 | A loaf of bread?
+3595 | K2 | Fresh, warm, with real butter, and eat it in the middle of a field
+
+##### fw_ld4_misc_d_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3596 | K1 | I remember when my youngest was getting a tooth
+3597 | K2 | What was that like?
+3598 | K1 | Drooling, chewing on everything, crying
+3599 | K2 | My mother always suggested a cool clean rag
+3600 | K1 | How would you know?
+3601 | K2 | Raised three, I remember teething better than their first words
+
+##### fw_ld4_misc_d_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+3602 | K1 | I'm useless, aren't I?
+· K2 | No
+3603 | K1 | I can't shoot, can't fight, can't cook
+3604 | K2 | You can listen, and you can carry, and you can keep us laughing
+3605 | K1 | ...that's something, I guess
+
+##### fw_ld4_misc_d_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+3606 | K1 | I miss my dad
+· K2 | Me too
+3607 | K1 | Is yours alive?
+3608 | K2 | I don't know
+3609 | K1 | Mine neither, can we pretend they are?
+3610 | K2 | Yeah, let's pretend
+
+##### fw_ld4_mixed_b_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3611 | K1 | How's the leg?
+3612 | K2 | Hurts like hell, but it's not swelling
+3613 | K1 | Let me see
+3614 | K2 | It's fine, stop fussing
+3615 | K1 | You limp when you think I'm not looking
+3616 | K2 | ...okay, it hurts a lot
+
+##### fw_ld4_mixed_b_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3617 | K1 | Do you have any aspirin?
+3618 | K2 | Two left
+3619 | K1 | I've got a headache that could kill a horse
+3620 | K2 | Take one, save one
+· K1 | You're a saint
+3621 | K2 | I'm a hypocrite, I'm about to take the other one
+
+##### fw_ld4_mixed_b_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3622 | K1 | I found some bandages
+3623 | K2 | Clean?
+3624 | K1 | Mostly, there's a little brown on the corner
+3625 | K2 | Boil them first
+· K1 | With what?
+3626 | K2 | ...that's a good question
+
+##### fw_ld4_mixed_b_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3627 | K1 | Is he going to be okay?
+3628 | K2 | I don't know, I'm not a doctor
+3629 | K1 | But you were a nurse
+3630 | K2 | A dental assistant, there's a difference
+3631 | K1 | It's a bigger difference than I'd like
+
+##### fw_ld4_mixed_b_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3632 | K1 | Does it hurt when I press here?
+3633 | K2 | Ow, yes, yes it does
+3634 | K1 | Sorry, sorry
+3635 | K2 | You're a terrible doctor
+3636 | K1 | I know, hold still
+
+##### fw_ld4_mixed_b_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3637 | K1 | Did you hear a cough?
+· K2 | Where?
+3638 | K1 | From the back, someone's sick
+3639 | K2 | Oh no, oh God, who?
+3640 | K1 | I don't know, don't panic, just check everyone's forehead
+
+##### fw_ld4_mixed_b_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3641 | K1 | I think my fever's gone down
+3642 | K2 | Let me feel
+3643 | K1 | Cool hands
+3644 | K2 | Cold hands, warm heart, you're fine
+
+##### fw_ld4_mixed_b_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3645 | K1 | Why are you checking my arms?
+3646 | K2 | Because I check everyone's arms
+3647 | K1 | Every night?
+3648 | K2 | Every night, it's the only way I can sleep
+
+##### fw_ld4_mixed_b_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+3649 | K1 | Heard the news?
+3650 | K2 | Which news?
+3651 | K1 | Folks say there's a safe place up north
+3652 | K2 | Folks say a lot of things
+3653 | K1 | This time they said it with a straight face
+3654 | K2 | I'll believe it when I see it, and when I stop being afraid of seeing it
+
+##### fw_ld4_mixed_b_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+3655 | K1 | What's the rumor today?
+3656 | K2 | That the Army is coming back
+3657 | K1 | Same one as yesterday
+3658 | K2 | Rumors are like leftovers, they get better with age
+
+##### fw_ld4_mixed_b_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+3659 | K1 | I heard dogs last night
+3660 | K2 | Barking?
+3661 | K1 | Yeah, far off, a whole pack of them
+3662 | K2 | Good, maybe there's someone feeding them
+
+##### fw_ld4_mixed_b_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|world=vehicle
+3663 | K1 | Do you think the radio will ever come back?
+· K2 | Maybe
+3664 | K1 | I miss the weatherman
+3665 | K2 | I miss the commercials
+3666 | K1 | The car dealership ones, with the screaming guy?
+3667 | K2 | Yes, God, yes, I'd listen to him all day
+
+##### fw_ld4_mixed_b_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+3668 | K1 | I was supposed to start college in August
+3669 | K2 | What were you studying?
+3670 | K1 | Nursing
+3671 | K2 | You'd have been great
+3672 | K1 | I still can be, I'm learning every day, it's just the textbook is horrible
+
+##### fw_ld4_mixed_b_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=10,3650
+3673 | K1 | Anybody know what day it is?
+· K2 | Does it matter?
+3674 | K1 | Not really, I just like knowing
+3675 | K2 | It's the fourteenth, I think
+3676 | K1 | Of July?
+3677 | K2 | Of something
+
+##### fw_ld4_mixed_b_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=21,4
+3678 | K1 | Watch's quiet
+3679 | K2 | Good, that's how I like it
+3680 | K1 | I counted fifty-three stars
+· K2 | Why?
+3681 | K1 | Because counting is better than thinking
+
+##### fw_ld4_mixed_b_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=21,4
+3682 | K1 | Did you hear a gunshot?
+3683 | K2 | Far off, maybe two miles
+3684 | K1 | Who's shooting?
+3685 | K2 | Somebody who either got lucky or didn't
+3686 | K1 | Go back to sleep, I'll keep watch
+
+##### fw_ld4_party_a_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3687 | K1 | Who's got the can opener?
+3688 | K2 | Not me
+3689 | K1 | It was in your bag
+3690 | K2 | It was in MY bag? Since when do you put things in my bag?!
+3691 | K1 | Since you started carrying the heavy one, calm down
+3692 | K2 | Found it, it was under the socks, you're welcome
+
+##### fw_ld4_party_a_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3693 | K1 | I'm not saying you're wrong, I'm saying you could be nicer about it
+3694 | K2 | Nicer? We almost died because you didn't listen!
+3695 | K1 | I listened!
+3696 | K2 | You listened and then did the opposite, that's not listening, Pam
+3697 | K1 | ...fine, fine, I should've gone left
+
+##### fw_ld4_party_a_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3698 | K1 | You're quiet today
+3699 | K2 | Just thinking
+· K1 | About what?
+3700 | K2 | About whether I'd still be alive if I'd stayed with my sister
+3701 | K1 | You can't think like that
+3702 | K2 | I can't NOT think like that, that's the problem
+
+##### fw_ld4_party_a_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3703 | K1 | Why do you always sit facing the exit?
+3704 | K2 | Habit, I used to wait tables
+· K1 | And now?
+3705 | K2 | Now I wait for things to come through it, ha
+
+##### fw_ld4_party_a_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3706 | K1 | I made you something
+· K2 | What is it?
+3707 | K1 | It's a bracelet, out of shoelaces, and a bottle cap
+3708 | K2 | Aw, it's ugly, I love it
+3709 | K1 | Don't tell anyone, I have a reputation
+
+##### fw_ld4_party_a_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3710 | K1 | We're out of toilet paper
+· K2 | I know
+3711 | K1 | What do we use?
+3712 | K2 | Don't ask, just don't ask
+3713 | K1 | ...that bad, huh?
+
+##### fw_ld4_party_a_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3714 | K1 | Can I tell you something embarrassing?
+· K2 | Please
+3715 | K1 | I still sleep with the night-light on, the little one shaped like a turtle
+3716 | K2 | Where'd you even get power for that?
+3717 | K1 | It's battery, and it's my only vice, don't judge me
+
+##### fw_ld4_party_a_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3718 | K1 | Remember when we thought two weeks would be enough?
+3719 | K2 | Two weeks of what? Food?
+3720 | K1 | Two weeks until someone came, the Army, anybody
+3721 | K2 | Yeah, I remember, I also remember thinking it'd be cute to say 'I told you so' to my neighbor
+· K1 | Did you?
+3722 | K2 | He's dead, so no
+
+##### fw_ld4_party_a_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3723 | K1 | How do you stay so calm?
+3724 | K2 | I'm not calm, I'm numb
+· K1 | That's worse
+3725 | K2 | It's better than screaming, I tried screaming, it attracts attention
+
+##### fw_ld4_party_a_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3726 | K1 | If you could have one thing, anything, what would it be?
+3727 | K2 | A phone that works, so I could call my mother
+3728 | K1 | What would you say?
+3729 | K2 | 'I'm okay, Mama, don't worry,' even if it's a lie
+3730 | K1 | I'd say the same
+
+##### fw_ld4_party_a_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3731 | K1 | Who snores?
+· K2 | Not me
+3732 | K1 | It's definitely you
+3733 | K2 | It's the dog
+· K1 | We don't have a dog
+3734 | K2 | ...then who was that?
+
+##### fw_ld4_party_a_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3735 | K1 | Do you think they'll ever find us?
+· K2 | Who?
+3736 | K1 | Anyone, the Army, Red Cross, the National Guard
+3737 | K2 | I think they know where we are, they're just busy
+3738 | K1 | Busy doing what?
+3739 | K2 | Not finding us, evidently
+
+##### fw_ld4_party_a_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3740 | K1 | What did you want to be when you grew up?
+3741 | K2 | A veterinarian
+3742 | K1 | Why didn't you?
+3743 | K2 | Math, organic chemistry, and the price of school
+· K1 | You'd have been great
+3744 | K2 | Thanks, I would've, I'd have saved all the dogs
+
+##### fw_ld4_party_a_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3745 | K1 | Am I supposed to feel worse than this?
+3746 | K2 | What do you mean?
+3747 | K1 | My husband, my in-laws. Half the block, I say it and there's... nothing
+3748 | K2 | You may not feel it all at once, honey, it can catch up with you
+3749 | K1 | That's what I don't want, it catching up
+
+##### fw_ld4_party_a_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3750 | K1 | Let's play a game
+3751 | K2 | What kind of game?
+3752 | K1 | Name three things you're grateful for
+3753 | K2 | Okay, hot coffee, clean socks, you
+3754 | K1 | ...I was going to say bullets, but yours are better
+
+##### fw_ld4_party_a_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3755 | K1 | My knee is killing me
+3756 | K2 | Sit down, let me look
+3757 | K1 | It's just a bruise
+3758 | K2 | It's the size of a grapefruit, Marcy
+3759 | K1 | Fine, a big bruise, I'll walk it off
+3760 | K2 | You'll sit, and I'll find a rag and some cold water, no argument
+
+##### fw_ld4_party_a_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+· K1 | I can't stop shaking
+3761 | K2 | Me neither
+3762 | K1 | Is it normal?
+3763 | K2 | I think so, I think it means we're still human
+3764 | K1 | That is the strangest thing anyone's said to me all year
+
+##### fw_ld4_party_a_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+· K1 | Do you pray?
+3765 | K2 | Sometimes, mostly I just beg
+3766 | K1 | To who?
+3767 | K2 | Whoever's listening, God, Jesus, my Grandma, anyone
+· K1 | Any luck?
+3768 | K2 | I'm still here, aren't I?
+
+##### fw_ld4_quick_a_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | You okay?
+3769 | K2 | Define okay
+3770 | K1 | Not actively dying
+3771 | K2 | Then yes
+
+##### fw_ld4_quick_a_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | Did you sleep?
+3772 | K2 | In bursts
+3773 | K1 | Me too, like a hummingbird
+3774 | K2 | A very sad hummingbird
+
+##### fw_ld4_quick_a_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3775 | K1 | I need a hug
+3776 | K2 | Come here
+3777 | K1 | Not so hard
+3778 | K2 | Sorry, I forget my own strength
+
+##### fw_ld4_quick_a_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3779 | K1 | What's that smell?
+· K2 | Me
+· K1 | Oh
+3780 | K2 | Yeah, I'm sorry
+
+##### fw_ld4_quick_a_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3781 | K1 | Who's got my sock?
+3782 | K2 | Why would I have your sock?
+3783 | K1 | Because you have mine
+3784 | K2 | ...fine, here, they're both disgusting
+
+##### fw_ld4_quick_a_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3785 | K1 | How far to the next place?
+3786 | K2 | Twenty minutes
+3787 | K1 | Walking?
+3788 | K2 | Crawling, if you keep asking
+
+##### fw_ld4_quick_a_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3789 | K1 | I can't feel my feet
+3790 | K2 | Good, they smell
+3791 | K1 | That's not funny
+3792 | K2 | It's a little funny
+
+##### fw_ld4_quick_a_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3793 | K1 | Do you think they'll find us?
+3794 | K2 | The dead? Or the living?
+3795 | K1 | Either
+3796 | K2 | Let's hope the second first
+
+##### fw_ld4_quick_a_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3797 | K1 | What day is it?
+3798 | K2 | Tuesday, I think
+3799 | K1 | It felt like Thursday
+3800 | K2 | Everything feels like Thursday
+
+##### fw_ld4_quick_a_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3801 | K1 | Whose turn to carry the bag?
+· K2 | Yours
+3802 | K1 | I carried it yesterday
+3803 | K2 | You carried it yesterday and lied about it, so, yours
+
+##### fw_ld4_quick_a_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3804 | K1 | I miss showers
+3805 | K2 | I miss toilets
+3806 | K1 | I miss soap
+3807 | K2 | I miss pants that fit
+
+##### fw_ld4_quick_a_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3808 | K1 | Can I borrow your knife?
+· K2 | What for?
+3809 | K1 | To cut this
+3810 | K2 | That's a rope, not a roast, but sure
+
+##### fw_ld4_quick_a_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3811 | K1 | My stomach is growling
+3812 | K2 | Mine too
+3813 | K1 | It sounds like a bear
+3814 | K2 | Yours sounds like two bears fighting
+
+##### fw_ld4_quick_a_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3815 | K1 | Are we lost?
+3816 | K2 | Never
+3817 | K1 | Then where are we?
+3818 | K2 | Temporarily misplaced
+
+##### fw_ld4_quick_a_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3819 | K1 | I hear something
+3820 | K2 | It's your stomach
+3821 | K1 | It's not my stomach
+3822 | K2 | Then it's mine
+
+##### fw_ld4_quick_a_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3823 | K1 | Do you snore?
+· K2 | Never
+3824 | K1 | Liar
+3825 | K2 | Whatever, you talk in your sleep
+
+##### fw_ld4_quick_a_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3826 | K1 | What are you reading?
+3827 | K2 | A cereal box
+3828 | K1 | Any good?
+3829 | K2 | Shocking plot twist, it's about vitamins
+
+##### fw_ld4_quick_a_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3830 | K1 | You're quiet
+3831 | K2 | Thinking
+3832 | K1 | Dangerous
+· K2 | Always
+
+##### fw_ld4_quick_a_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3833 | K1 | Hm, it safe?
+3834 | K2 | Safe is a strong word
+3835 | K1 | Hm, it safer than before?
+3836 | K2 | Slightly, like a hair
+
+##### fw_ld4_quick_a_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3837 | K1 | I made you a bracelet
+3838 | K2 | Out of what?
+3839 | K1 | A shoelace
+3840 | K2 | Best present I've had in months
+
+##### fw_ld4_quick_a_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3841 | K1 | Let me see your hands
+· K2 | Why?
+3842 | K1 | You're shaking
+3843 | K2 | It's just cold
+3844 | K1 | It's ninety degrees
+
+##### fw_ld4_quick_a_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3845 | K1 | Anyone seen the can opener?
+3846 | K2 | In your hand
+3847 | K1 | ...so it is
+
+##### fw_ld4_quick_a_0023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3848 | K1 | Carry me
+· K2 | No
+· K1 | Please
+3849 | K2 | I'm not a horse
+3850 | K1 | Piggyback, five minutes
+3851 | K2 | Three, and you're buying dinner
+
+##### fw_ld4_quick_a_0024 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3852 | K1 | What would you do if you saw your ex?
+3853 | K2 | Run
+3854 | K1 | From her or them?
+3855 | K2 | Both, honestly
+
+##### fw_ld4_quick_a_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3856 | K1 | Close your eyes
+· K2 | Why?
+3857 | K1 | I have a surprise
+3858 | K2 | Is it a bullet?
+3859 | K1 | It's a cookie
+3860 | K2 | That's better
+
+##### fw_ld4_quick_a_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3861 | K1 | I hate this
+· K2 | I know
+3862 | K1 | Every second of it
+3863 | K2 | I know, I know
+
+##### fw_ld4_quick_a_0027 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3864 | K1 | You're braver than you think
+3865 | K2 | I'm really not
+3866 | K1 | You came back for me
+3867 | K2 | That wasn't brave, that was guilt
+
+##### fw_ld4_quick_a_0028 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3868 | K1 | Shhh, the baby's sleeping
+3869 | K2 | I'm whispering
+3870 | K1 | You're whispering loudly
+3871 | K2 | I have a loud whisper, sue me
+
+##### fw_ld4_quick_a_0029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3872 | K1 | I'm sorry I lost your hat
+· K2 | It's fine
+3873 | K1 | It was your lucky hat
+3874 | K2 | It wasn't that lucky, I'm still here, aren't I?
+
+##### fw_ld4_quick_a_0030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3875 | K1 | Wanna play a game?
+· K2 | What kind?
+3876 | K1 | I Spy
+3877 | K2 | I spy something that's trying to kill us
+3878 | K1 | That's every turn
+
+##### fw_ld4_quick_a_0031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3879 | K1 | How are we on water?
+3880 | K2 | Thin
+3881 | K1 | How thin?
+3882 | K2 | Spiderweb
+
+##### fw_ld4_quick_a_0032 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3883 | K1 | Tell me I'm not crazy
+3884 | K2 | You're not crazy
+· K1 | Thanks
+3885 | K2 | Well, no more than the rest of us
+
+##### fw_ld4_quick_a_0033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3886 | K1 | Anyone else hungry?
+· K2 | Yes
+3887 | K1 | Starving?
+3888 | K2 | Beyond starving, I'm in the next phase
+
+##### fw_ld4_quick_a_0034 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3889 | K1 | Give me your hand a minute
+· K2 | Why?
+3890 | K1 | Because I don't want to be scared by myself
+3891 | K2 | Alright. Squeeze too hard and I'll be the one screaming
+
+##### fw_ld4_quick_a_0035 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3892 | K1 | Do you like my haircut?
+3893 | K2 | You did it yourself
+3894 | K1 | With a pocketknife
+3895 | K2 | It's... bold
+
+##### fw_ld4_quick_a_0036 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | Don't look at me
+· K2 | Why?
+3896 | K1 | I'm a mess
+3897 | K2 | So am I, we match
+
+##### fw_ld4_quick_a_0037 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3898 | K1 | I'm cold
+· K2 | Come here
+3899 | K1 | You're cold too
+3900 | K2 | Then we'll be cold together
+
+##### fw_ld4_quick_a_0038 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3901 | K1 | Did you eat my peaches?
+3902 | K2 | What peaches?
+3903 | K1 | The can
+3904 | K2 | It was open, it was a sign
+
+##### fw_ld4_quick_a_0039 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3905 | K1 | Is this a good time?
+· K2 | For what?
+3906 | K1 | To tell you I love you
+3907 | K2 | It's the end of the world, it's the only time
+
+##### fw_ld4_quick_a_0040 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3908 | K1 | Why do you cry at night?
+3909 | K2 | I don't
+3910 | K1 | I hear you
+3911 | K2 | ...please don't tell anyone
+
+##### fw_ld4_quick_a_0041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3912 | K1 | I've been thinking
+3913 | K2 | Uh oh
+3914 | K1 | What if we just kept walking until we hit the ocean?
+3915 | K2 | Kentucky doesn't have an ocean
+3916 | K1 | Then until we hit Virginia
+
+##### fw_ld4_quick_a_0042 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3917 | K1 | What's your favorite word?
+· K2 | Breakfast
+3918 | K1 | Mine's biscuit
+3919 | K2 | We're both hungry
+
+##### fw_ld4_quick_a_0043 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3920 | K1 | Are you mad at me?
+· K2 | No
+3921 | K1 | You sound mad
+3922 | K2 | I'm tired, it sounds like mad
+
+##### fw_ld4_quick_a_0044 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3923 | K1 | You snore like a train
+3924 | K2 | You talk like a radio
+3925 | K1 | A radio with good taste
+3926 | K2 | A radio with a stuck dial
+
+##### fw_ld4_quick_a_0045 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3927 | K1 | Hey, what's wrong?
+· K2 | Nothing
+3928 | K1 | That's what people say when it's something
+3929 | K2 | ...it's something, but I'm not ready
+
+##### fw_ld4_quick_a_0046 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3930 | K1 | Come sit
+3931 | K2 | I'm fine standing
+3932 | K1 | You've been standing for four hours
+3933 | K2 | And my legs are grateful
+
+##### fw_ld4_quick_a_0047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3934 | K1 | Do you think about dying?
+· K2 | Sometimes
+· K1 | What do you think?
+3935 | K2 | That I'd like it to be quick, and I'd like it to be at home
+
+##### fw_ld4_quick_a_0048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3936 | K1 | Make a wish
+· K2 | On what?
+3937 | K1 | This candle stub
+3938 | K2 | I wish for a bigger candle
+3939 | K1 | You cheated, that's two wishes
+
+##### fw_ld4_quick_a_0049 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3940 | K1 | Will you remember me?
+· K2 | Of course
+3941 | K1 | Even if I'm gone?
+3942 | K2 | Especially then
+
+##### fw_ld4_quick_a_0050 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+3943 | K1 | How's your head?
+3944 | K2 | Spinning
+3945 | K1 | Sit down
+3946 | K2 | I am sitting
+3947 | K1 | Then lie down

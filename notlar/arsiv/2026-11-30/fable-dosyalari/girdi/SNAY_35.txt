@@ -1,0 +1,650 @@
+# SNAY · Genel NPC sohbetleri · 35/47 · 358 replik
+# Çıktıyı SNAY_35.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 12193–12550 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s5_c02_wedding_diet_007 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,40|mood=funny
+12193 | K1 | Twelve hundred calories a bag, it says on the side
+12194 | K2 | You're counting calories? Now?
+12195 | K1 | I was dieting before all this, lost eleven pounds for my cousin's wedding
+12196 | K2 | When's the wedding?
+12197 | K1 | Was the seventeenth, so I'm eating the brownie
+
+##### s5_c03_bird_low_017 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|hour=7,19|mood=fear|world=trees
+12198 | K1 | Down! Under the trees, helicopter coming in low
+12199 | K2 | Is it looking for us?
+12200 | K3 | Nobody's burning fuel to look for four privates
+12201 | K2 | Then why are we under the trees?
+12202 | K3 | Because I've been wrong before
+
+##### s5_c03_dog_tags_009 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=grim
+12203 | K1 | You still wearing your dog tags?
+· K2 | Every day
+12204 | K1 | What for? You're not in the Army anymore
+12205 | K2 | If I turn, whoever does it ought to know what name to write down
+
+##### s5_c03_expensive_shade_010 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|hour=11,18|mood=funny|world=vehicle
+12206 | K1 | We should've taken the Humvee
+12207 | K2 | A Humvee with Army bumper numbers rolling down 31W, real sneaky
+12208 | K1 | Beats walking in this heat
+12209 | K3 | It needs diesel and there isn't any, we'd be sitting in the most expensive shade in Kentucky
+
+##### s5_c03_going_back_006 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|hour=4,8|mood=fear
+12210 | K1 | I'm going back
+12211 | K2 | They'll shoot you walking up
+12212 | K1 | Not if I come up in daylight, hands on my head, hollering my name and unit
+12213 | K2 | That's what the civilians did
+12214 | K1 | I know what the civilians did, I was standing there
+
+##### s5_c03_guy_with_map_008 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=funny
+12215 | K1 | Why is Wills still giving orders? He walked off same as the rest of us
+12216 | K2 | Because he's the only one who can read a map
+12217 | K3 | I can hear you, I'm no sergeant anymore, just a guy with a map
+12218 | K1 | Alright, guy with a map, where are we?
+12219 | K3 | Lost, but I'm lost in the right direction
+
+##### s5_c03_hollis_arm_007 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=fear
+12220 | K1 | Why are you holding your arm like that?
+12221 | K2 | Slept on it wrong
+12222 | K3 | Roll up the sleeve
+12223 | K2 | It's a scratch off the concertina, two days ago, I'm fine
+12224 | K1 | Two days isn't enough to be fine or not fine
+12225 | K3 | Roll it up, please
+
+##### s5_c03_knobs_or_river_005 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=angry|world=water
+12226 | K1 | River's four miles, we find a boat, we're in Indiana by morning
+12227 | K2 | Every boat on that river gets a searchlight and a warning shot, then it gets no warning
+12228 | K3 | So we go south through the knobs, nobody's watching the knobs
+12229 | K2 | Because nobody's dumb enough to walk the knobs in July
+12230 | K1 | You got a better way? Say it, say it now, or quit shooting mine down
+
+##### s5_c03_last_formation_022 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=6,120|hour=5,8|mood=sad
+12231 | K1 | Six o'clock, we'd be in formation right now
+12232 | K2 | Nobody's calling a formation
+12233 | K1 | I know, I stood up anyway, just for a second, my feet did it by themselves
+
+##### s5_c03_left_work_early_011 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=funny
+12234 | K1 | What's the punishment for desertion? You sat through that class
+12235 | K2 | In wartime it can be death
+12236 | K1 | Is this wartime?
+12237 | K2 | Nobody declared a war, so technically we just left work early
+
+##### s5_c03_mp_armband_020 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=5,120|mood=fear
+12238 | K1 | You think the MPs are out hunting for us?
+12239 | K2 | MPs are hunting for their next hot meal, same as us
+12240 | K1 | Still, every time I see somebody with something on his arm I think MP brassard
+12241 | K2 | Out here, something tied around an arm means a bite, I'd be more scared of that
+
+##### s5_c03_name_tape_004 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=sad|world=building
+12242 | K1 | Cut your name tape off before we burn the blouses
+12243 | K2 | My mom sewed this name tape on, not the tailor shop, my mom, at the kitchen table
+12244 | K1 | Then keep it in your boot, just don't wear it
+12245 | K2 | Okay, in my boot
+
+##### s5_c03_nine_men_002 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=5,120|mood=grim
+12246 | K1 | Quit calling it deserting, Charlie Company was nine men and a radio that didn't talk back
+12247 | K2 | Nine men and Staff Sergeant Tackett telling us to hold
+12248 | K1 | Tackett told us hold, and then Tackett got bit, who were we holding for?
+12249 | K2 | I don't know, somebody, I just know what the word is for what we did
+
+##### s5_c03_ranger_talk_021 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=5,120|hour=19,23|mood=funny
+12250 | K1 | Gilley says he's Ranger qualified, that's how come he knows which berries are okay
+12251 | K2 | Gilley was a supply clerk
+12252 | K3 | I was Ranger qualified in spirit
+12253 | K1 | Are these berries okay, Ranger?
+12254 | K3 | Give 'em to Wills first
+
+##### s5_c03_rifles_or_not_001 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=angry|world=water
+12255 | K1 | We leave the rifles, walk out looking like civilians and nobody asks us anything
+12256 | K2 | Leave the rifles? With what's walking around out there?
+12257 | K3 | A rifle's what gets you shot at the next checkpoint, they see a rifle, they see a deserter
+12258 | K2 | They see no rifle, they see lunch
+12259 | K1 | Fine, the rifles come, but the uniforms go in the creek
+
+##### s5_c03_scratched_cap_015 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=angry
+12260 | K1 | That's my canteen
+12261 | K2 | It's got my initials scratched in the cap
+12262 | K1 | You scratched them in last night, I watched you do it with your knife
+12263 | K2 | Then it's been mine since last night
+
+##### s5_c03_size_six_003 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|hour=6,19|mood=funny
+12264 | K1 | Clothesline behind that farmhouse, jeans, work shirts, the works
+12265 | K2 | That's stealing
+12266 | K3 | You walked off a federal quarantine line with a government rifle, take the jeans
+12267 | K2 | They're a size six
+12268 | K3 | Suck in
+
+##### s5_c03_smokes_bet_018 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=5,120|mood=grim
+12269 | K1 | Pack of smokes says that line isn't standing a month from now
+12270 | K2 | The line, or the soldiers on it?
+12271 | K1 | Does it matter for the bet?
+12272 | K2 | Matters for the smokes, somebody's got to still be around to pay up
+
+##### s5_c03_strung_it_012 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=4,120|mood=sad
+12273 | K1 | My mom's in Radcliff, that's outside, twenty minutes, driving
+12274 | K2 | Twenty minutes through the wire
+12275 | K1 | I know where the wire is, I strung it
+12276 | K2 | Then you know there's no hole in it
+
+##### s5_c03_supper_offer_014 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=6,120|mood=calm|world=vehicle
+12277 | K1 | Militia up at Irvington's taking in soldiers, heard it on the CB in that pickup
+12278 | K2 | Taking in? Or taking our rifles and our boots?
+12279 | K3 | Either way, they feed you
+12280 | K2 | Either way, they know you ran
+12281 | K1 | Everybody in Kentucky knows we ran, only the militia's offering supper
+
+##### s5_c03_tomatoes_019 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=6,120|hour=16,5|mood=angry|world=road
+12282 | K1 | Farmhouse up the road has a garden and a family, we have rifles, they have tomatoes
+12283 | K2 | We are not doing that to a family
+12284 | K1 | We ask nice with rifles on our shoulders, that's still asking
+12285 | K3 | It isn't asking if they can't say no, we trade, two MREs for a sack of tomatoes
+12286 | K1 | Two whole MREs? For tomatoes?
+12287 | K3 | For getting to go to sleep tonight still being soldiers about it
+
+##### s5_c03_walking_home_016 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|tmp=fresh|day=4,60|hour=20,5|mood=fear
+12288 | K1 | Private First Class Terrence Mills, absent without leave, day four
+12289 | K1 | Day five, maybe, quit being sure after the barn
+12290 | K1 | Mama, if anybody asks, I was just walking home, that's all I was doing, walking home
+
+##### s5_c03_why_i_left_013 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=deserter|day=5,120|hour=20,4|mood=grim
+12291 | K1 | You don't have to say why you left
+12292 | K2 | I fired on the gate that night, I'm not asking anybody to forgive that part
+· K1 | I hear you
+12293 | K2 | I left because they said we'd do it again the next night, and I knew I would
+
+##### s5_camp_ambulance_alternator_046 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=6,90|mood=calm|world=vehicle
+12294 | K1 | Alternator on the second Humvee is shot
+12295 | K2 | Pull the one off the ambulance
+12296 | K1 | We're allowed to strip the ambulance?
+12297 | K2 | Ambulance doesn't have patients anymore, it's parts now
+
+##### s5_camp_black_flag_004 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|hour=11,17|mood=grim
+12298 | K1 | Flag's black, heat category five
+12299 | K2 | Black flag means no training
+12300 | K1 | Used to mean no training, now it means a canteen an hour and stay on the wire
+
+##### s5_camp_bug_juice_028 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=19,23|mood=funny
+12301 | K1 | This bug juice isn't doing a thing
+12302 | K2 | Army bug juice doesn't repel, it marinates
+12303 | K1 | I believe that, I can hear them saying grace
+
+##### s5_camp_campaign_hat_041 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,40|mood=calm
+12304 | K1 | Drill sergeant from the training brigade is on our stretch of line, still wearing the round brown hat
+12305 | K2 | Out on the wire in that hat?
+12306 | K1 | Says if his privates have to look at this, they're gonna see him standing in front of it with the hat on
+
+##### s5_camp_cant_cook_010 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,60|mood=sad|world=vehicle
+12307 | K1 | Mail truck hasn't come since before Friday, I'm still writing mine
+12308 | K2 | Who's gonna carry it?
+12309 | K1 | Don't care, the writing's for me
+12310 | K3 | Put in there you miss her cooking, they like that
+12311 | K1 | I do miss her cooking, and she can't cook, that's how you know it's bad
+
+##### s5_camp_car_dealer_ad_049 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=0,10|mood=sad|world=vehicle
+12312 | K1 | Last thing on the dayroom TV was that long Emergency Broadcast tone, then a car lot commercial out of Elizabethtown
+12313 | K2 | A car commercial?
+12314 | K1 | Guy in a cowboy hat yelling zero down, somebody forgot to pull the tape
+
+##### s5_camp_chaplain_names_045 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,40|mood=sad|world=vehicle
+12315 | K1 | Chaplain came through on the water truck, held a service in the motor pool
+12316 | K2 | Who went?
+12317 | K1 | Everybody off the wire, even Sikes, and Sikes don't believe in anything but diesel
+12318 | K3 | What did the chaplain say?
+12319 | K1 | Not much, read the names he had, asked us to say out loud the ones he didn't
+
+##### s5_camp_charms_trade_001 · 3 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12320 | K1 | Remember trying to trade away the omelet with ham?
+12321 | K2 | Nobody on God's green earth wants the omelet with ham
+12322 | K3 | I once offered my Charms with it
+12323 | K1 | Charms are bad luck and you know it
+12324 | K3 | And that's how I ended up keeping the omelet
+
+##### s5_camp_chemlight_candle_035 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=5,60|hour=19,23|mood=warm
+12325 | K1 | Today's Ohio's birthday
+· K2 | How old?
+12326 | K1 | Nineteen
+12327 | K3 | I got a candle, well, it's a green chemlight
+12328 | K2 | Crack it inside your blouse and sing quiet, real quiet
+
+##### s5_camp_cinnamon_chili_040 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,29|mood=funny
+12329 | K1 | Ohio says Cincinnati chili beats anything you can eat in Kentucky
+12330 | K2 | Chili on spaghetti, with cinnamon, that's a cry for help
+12331 | K3 | It's good! There's cheese on top!
+12332 | K2 | Private, we may all die in Kentucky, but not one of us is dying believing that
+
+##### s5_camp_cocoa_015 · 3 konuşmacı #####
+# Oyun koşulları reg=military|hour=4,7|mood=warm
+12333 | K1 | Who made cocoa?
+12334 | K2 | Sergeant, canteen cup on a heat tab for each of us, set 'em on the sandbags and never said a word
+12335 | K3 | Sergeant hates cocoa
+12336 | K2 | Sergeant didn't drink any
+
+##### s5_camp_coffee_shave_014 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,60|mood=funny
+12337 | K1 | Why are you shaving? Water's rationed
+12338 | K2 | Sergeant says the end of the world is no excuse to look like a mountain man
+12339 | K1 | Did Sergeant shave?
+12340 | K2 | Sergeant shaved with his coffee
+
+##### s5_camp_corn_prices_025 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=4,29|mood=warm
+12341 | K1 | Ohio got the Cincinnati station for a minute last night
+12342 | K2 | Anything on it?
+12343 | K1 | Farm report, corn futures, like nothing in the world was wrong
+12344 | K3 | He cry?
+12345 | K1 | He laughed, laughed till he had to sit down in the dirt, corn futures
+
+##### s5_camp_count_sandbags_021 · 3 konuşmacı #####
+# Oyun koşulları reg=military|hour=19,23|mood=calm
+12346 | K1 | Four on, four off, you sleep when it's your four, you don't lie there thinking
+12347 | K2 | How do you not think?
+12348 | K1 | Count the sandbags, the mags, keep counting 'til your head's empty
+12349 | K3 | Sergeant counts out loud, it's the worst sound in Kentucky
+
+##### s5_camp_dear_mom_036 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|day=2,29|hour=21,5|mood=sad|world=hot
+12350 | K1 | Dear Mom, I'm okay, it's hot, the food's not as bad as Dad said
+12351 | K1 | They say the phones will be back soon, so don't worry if I don't call
+12352 | K1 | Nobody said that, I just don't want her sitting by the phone
+
+##### s5_camp_drink_water_057 · 3 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12353 | K1 | Doc's answer to everything is drink water
+12354 | K2 | Broke a finger in basic, drink water
+12355 | K3 | Doc, the dead are coming over the wire
+12356 | K1 | Okay, but have you had any water?
+
+##### s5_camp_dry_letters_058 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=20,120|hour=18,23|mood=sad
+12357 | K1 | Burn barrel won't catch, somebody's feeding it letters
+· K2 | Whose?
+12358 | K1 | Mine, they were dry, that's about all they had going for them
+
+##### s5_camp_eighty_four_033 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=10,90|mood=grim
+12359 | K1 | Eighty-four MREs, twenty-six mouths
+12360 | K2 | Three days and change
+12361 | K1 | Two and a half if Lusk keeps eating crackers in the dark
+12362 | K2 | I'll talk to Lusk
+
+##### s5_camp_empty_canteen_054 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=10,18|mood=funny
+12363 | K1 | Sergeant makes me drink a canteen and show him it's empty every hour
+12364 | K2 | He wants me to pee in a bottle so he can check the color
+12365 | K1 | That's not true
+12366 | K2 | He's thinking about it, I can see it on his face
+
+##### s5_camp_engineer_wire_051 · 3 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12367 | K1 | Engineers want to know why the infantry keeps walking into their wire
+12368 | K2 | Because they string it right where we walk
+12369 | K3 | We string it where the enemy walks, take the hint
+
+##### s5_camp_flies_059 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=13,16|mood=funny
+12370 | K1 | Two hundred and twelve
+12371 | K2 | Two hundred and twelve what?
+12372 | K1 | Flies on the chow tent, lost count at the corner and started over
+12373 | K2 | What'd you get the first time?
+12374 | K1 | Two hundred and twelve, it's a real consistent tent
+
+##### s5_camp_foot_inspection_031 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,60|mood=calm
+12375 | K1 | Boots off, everybody, foot check
+12376 | K2 | Right now, Sergeant?
+12377 | K1 | Right now, I lose one man to jungle rot in a Kentucky summer, I'll lose what's left of my mind
+12378 | K3 | Have you lost a man to jungle rot?
+12379 | K1 | Not yet, that's why your boots are off
+
+##### s5_camp_greyhound_043 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,30|mood=sad|world=vehicle
+12380 | K1 | I had leave approved starting the twelfth, bus ticket to Tampa
+12381 | K2 | Still got the ticket?
+12382 | K1 | In my wallet, folded up with the leave form, both of 'em signed
+
+##### s5_camp_gulf_sky_030 · 2 konuşmacı #####
+# Oyun koşulları reg=military|mood=calm
+12383 | K1 | You were in the Gulf, right, Sergeant? Was it like this?
+12384 | K2 | Hotter, bigger sky, enemy stayed down when you put him down
+· K1 | That's it?
+12385 | K2 | And we knew when we were flying home, that's the big one
+
+##### s5_camp_helmet_band_065 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=veteran,seasoned|day=3,90|mood=grim
+12386 | K1 | Write your name on your helmet band, big letters
+12387 | K2 | Name tape's right here on my chest
+12388 | K1 | Chest gets dirty, helmet band's easier to read
+
+##### s5_camp_is_this_the_army_039 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=0,5|mood=fear
+12389 | K1 | Somebody came up on our freq around three, no callsign, just a man asking, hello, is this the Army
+12390 | K2 | You answer?
+12391 | K1 | Not supposed to, keeps the net clear
+12392 | K2 | Did you answer him?
+12393 | K1 | Said yes sir, this is the Army, he didn't say anything else after that
+
+##### s5_camp_kane_cardboard_027 · 3 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,fresh|day=8,90|mood=angry
+12394 | K1 | Specialist Kane is not in charge of this squad
+12395 | K2 | Kane's the senior man since Sergeant Boyd
+12396 | K3 | I'm not asking to be in charge, I'm asking you to take your turn on the wire
+12397 | K1 | See? Already giving orders
+12398 | K3 | That's a schedule, it's on a piece of cardboard, look
+
+##### s5_camp_kilo_six_silent_062 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,40|hour=2,6|mood=grim
+12399 | K1 | Kilo-Six hasn't checked in since 0200
+12400 | K2 | Their set's been bad all week
+12401 | K1 | Their set was fine at midnight, lieutenant Ames was on it himself
+12402 | K3 | Keep calling, every half hour, all night if that's what it takes
+
+##### s5_camp_last_battery_012 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=5,90|mood=calm
+12403 | K1 | Last radio battery in the box, after this the set's a paperweight
+12404 | K2 | Pull the one out of the dead Humvee
+12405 | K1 | Already did, this is that one
+
+##### s5_camp_liquid_air_061 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=6,10|mood=funny|world=rain
+12406 | K1 | Seven in the morning and I'm soaked to the knees
+12407 | K2 | That's dew
+12408 | K1 | That's the air, Kentucky air is a liquid you breathe
+
+##### s5_camp_lusk_barber_023 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=10,90|mood=funny
+12409 | K1 | Lusk is cutting hair behind the latrine, twenty cigarettes a head
+12410 | K2 | Lusk can't cut hair
+12411 | K3 | Nobody said he could, he's just the only one with scissors
+12412 | K1 | Look at Ortiz
+12413 | K2 | Oh no, oh, Ortiz
+
+##### s5_camp_meatloaf_009 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|hour=0,4|mood=fear
+· K1 | You awake?
+12414 | K2 | I'm on fireguard, I'm supposed to be awake
+12415 | K1 | Can you just keep talking? Don't matter about what
+12416 | K2 | My mom puts saltines in her meatloaf instead of bread, that's the family secret
+· K1 | Keep going
+
+##### s5_camp_menu_twelve_019 · 1 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|mood=funny
+12417 | K1 | Omelet with ham, again
+12418 | K1 | Some plant up north made eight million of these, and I've drawn every single one
+12419 | K1 | Somebody up there knows exactly what they did
+
+##### s5_camp_motor_pool_raccoon_029 · 3 konuşmacı #####
+# Oyun koşulları reg=military|hour=22,4|mood=fear
+12420 | K1 | Something's moving around in the motor pool
+12421 | K2 | Raccoon
+12422 | K1 | A raccoon don't drag its feet
+12423 | K3 | Both of you hush and listen
+12424 | K2 | Oh... oh no, that's no raccoon
+
+##### s5_camp_nineteen_050 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_nco|day=5,90|hour=22,4|mood=grim
+12425 | K1 | Twenty-six when we came out here, nineteen now
+12426 | K1 | Not asking for more than nineteen by morning, just the nineteen
+
+##### s5_camp_no_birds_037 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=2,30|mood=grim
+12427 | K1 | Sent up a medevac request for Sims at 1400, answer was no birds fly into the quarantine
+12428 | K2 | So what do we do with him?
+12429 | K1 | What Doc says, Doc says keep him cool and keep somebody sitting with him
+12430 | K2 | And if he turns?
+12431 | K1 | Then somebody's already sitting with him
+
+##### s5_camp_no_cadence_022 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,90|hour=5,8|mood=sad
+12432 | K1 | Used to be you'd hear three companies calling cadence at once every morning on post
+12433 | K2 | Nobody runs anymore
+12434 | K1 | I miss hating it
+
+##### s5_camp_no_glow_056 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=20,23|mood=calm
+12435 | K1 | No chemlights after dark, Sergeant says they see the glow
+12436 | K2 | They can see?
+12437 | K1 | Something brings 'em, I'm not testing which part
+
+##### s5_camp_oatmeal_gravel_064 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|mood=warm
+12438 | K1 | Package came the day before they shut the gate, from my mamaw in Paducah
+12439 | K2 | What's in it?
+12440 | K1 | Oatmeal cookies, Crumbled in the mail, it's a shoebox of oatmeal gravel
+12441 | K3 | Pass the gravel
+
+##### s5_camp_ohio_am_station_024 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green,soldier_nco,soldier|day=3,29|hour=20,23|mood=sad
+12442 | K1 | Could we try the big Cincinnati AM station tonight? It comes in after dark, my mom always has it on
+12443 | K2 | Batteries are for the net, Ohio
+12444 | K1 | Five minutes, just to hear if they're still talking up there
+12445 | K2 | Five minutes, and you don't tell a soul I said yes
+
+##### s5_camp_ohio_bunk_047 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=5,29|hour=0,5|mood=fear
+12446 | K1 | Ohio's bunk is empty
+12447 | K2 | Latrine?
+12448 | K1 | Checked it, his rifle's here, his boots aren't
+12449 | K3 | Go get the Sergeant, don't holler it, just walk over and get him
+
+##### s5_camp_ohio_fields_003 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green,soldier_nco|day=2,29|mood=fear|world=road
+12450 | K1 | Sergeant, Chillicothe's only four hours up the road, I could be home for supper
+12451 | K2 | The road's closed, Private
+12452 | K1 | I'd go around the road, through the fields, I'm real good at fields
+12453 | K2 | You're good at fields, sit down, drink this, and tell me about the fields
+
+##### s5_camp_ohio_rucksack_002 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,29|mood=sad|world=cars
+12454 | K1 | Ohio's been sitting on his rucksack with his boots laced up for an hour
+· K2 | Waiting on what?
+12455 | K1 | Says buses are coming to take the trainees home, somebody told him
+12456 | K3 | Who'd tell him a thing like that?
+12457 | K1 | Nobody, he told himself
+
+##### s5_camp_ohio_sunrise_048 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=6,29|hour=4,9|mood=warm|world=fence,trees
+12458 | K1 | Found Ohio at the north fence at dawn, sitting down, facing the woods
+12459 | K2 | He try to go over?
+12460 | K1 | Said he was just looking, said he could tell which way home was from where the sun came up
+12461 | K2 | Sergeant chew him out?
+12462 | K1 | Sergeant sat down next to him a while, then they both walked back to chow
+
+##### s5_camp_orange_sky_016 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|hour=21,3|mood=fear
+12463 | K1 | Sky up north is orange again
+· K2 | Louisville
+12464 | K1 | How much of a city has to be on fire before you see it from here?
+12465 | K2 | Don't do that math, watch your sector
+
+##### s5_camp_payday_042 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=20,40|mood=funny
+12466 | K1 | First of the month, payday
+12467 | K2 | Direct deposit into a bank in Radcliff with no lights on
+12468 | K3 | I'm rich somewhere, on paper, in the dark
+
+##### s5_camp_positive_attitude_038 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,40|mood=funny
+12469 | K1 | I remember battalion telling us to maintain a positive attitude
+12470 | K2 | They actually said those words?
+12471 | K1 | Maintain positive attitude.. conserve ammunition in that order
+12472 | K3 | Nice to know which one keeps them up at night
+
+##### s5_camp_pot_roast_063 · 1 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|hour=12,17|mood=funny
+12473 | K1 | Helmet's a slow cooker, Vest's a slow cooker, I'm the pot roast
+12474 | K1 | Three more hours on this line and somebody's gonna need a fork
+
+##### s5_camp_pound_cake_008 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=5,60|mood=funny
+12475 | K1 | Anybody got a dry pair of socks? I'll pay a whole pound cake
+12476 | K2 | A whole pound cake?
+12477 | K3 | Don't, he ate that pound cake Tuesday, he's selling you the memory of it
+12478 | K1 | The memory was excellent
+
+##### s5_camp_radio_check_006 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=6,10|mood=calm
+# Bağlam satırında {callsign} = askerî ya da telsiz için oluşturulan çağrı kodu.
+· K1 | {callsign}, this is Kilo-Two-Six, radio check, over
+12479 | K2 | Nothing, that's three times
+· K1 | {callsign}, Kilo-Two-Six, how copy, over
+12480 | K2 | They're not there, or they're there and they're not talking
+12481 | K1 | Log it, we try again at the top of the hour
+
+##### s5_camp_range_photo_020 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=5,90|hour=16,5|mood=sad
+12482 | K1 | Squad picture from the range back in May, everybody's squinting
+12483 | K2 | Tell me you're not doing this tonight
+12484 | K1 | Five of us in it, I'm just counting
+12485 | K2 | Put it in your ruck
+
+##### s5_camp_rodgers_cold_018 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=0,20|hour=12,18|mood=fear
+12486 | K1 | Rodgers is sitting in the shade saying he's cold
+12487 | K2 | Cold? It's ninety-six out
+12488 | K3 | That's heat stroke, blouse off, water on him, feet up
+12489 | K1 | What if it ain't heat?
+12490 | K3 | Then you'll know soon enough, water, now
+
+##### s5_camp_roll_call_013 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,90|hour=5,8|mood=sad
+12491 | K1 | Morning count, sound off, and don't mumble at me
+12492 | K2 | Here, Sergeant
+12493 | K1 | Garza?
+12494 | K2 | On post two
+12495 | K1 | Wheeler?
+· K3 | Sergeant
+12496 | K1 | I know, I know, habit, moving on
+
+##### s5_camp_shade_tent_005 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=0,14|hour=12,18|mood=fear
+12497 | K1 | Doc's got four IVs running in the shade tent
+12498 | K2 | Heat? Or the other thing?
+12499 | K3 | Heat, I checked every one of 'em myself, no bites, no scratches, just cooked
+12500 | K1 | Put them on the cots by the fan, and somebody watch them anyway
+
+##### s5_camp_side_b_skip_060 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=5,120|mood=warm
+12501 | K1 | Somebody's got a Walkman in the second tent, one tape
+· K2 | What is it?
+12502 | K1 | Don't matter, we've all heard it forty times, everybody knows where it skips
+12503 | K3 | Side B skips right before the good part
+12504 | K1 | The skip is the good part now
+
+##### s5_camp_sleeves_up_052 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=4,40|mood=calm
+12505 | K1 | MPs check everybody's arms in the chow line now, sleeves up to the shoulder
+12506 | K2 | Officers too?
+12507 | K1 | Only officer left this side of the wire is the major, and he eats in his tent
+· K2 | Huh
+
+##### s5_camp_spades_032 · 4 konuşmacı #####
+# Oyun koşulları reg=military|hour=13,17|mood=funny
+12508 | K1 | Spades, partners, Losers pull the next wire shift
+12509 | K2 | You cheat
+12510 | K3 | Everybody cheats at spades, come on
+12511 | K4 | I don't know how to play
+12512 | K1 | Perfect, you're with me
+
+##### s5_camp_tabasco_007 · 2 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny|world=building
+12513 | K1 | You put hot sauce on the peanut butter?
+12514 | K2 | I put it on everything, it's the only thing in the bag that tastes like it came out of a kitchen
+12515 | K1 | That's a sickness
+12516 | K2 | Everybody's got one now, mine's delicious
+
+##### s5_camp_vine_grove_055 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,30|mood=sad|world=fence,road
+12517 | K1 | You're Guard, right? From around here?
+12518 | K2 | Vine Grove, twenty minutes from this fence
+12519 | K1 | Your folks?
+12520 | K2 | Outside the line, the good side, they're fine
+12521 | K3 | Then why do you keep watching that road?
+12522 | K2 | Little sister was at a sleepover in Muldraugh that Friday
+
+##### s5_camp_wait_one_044 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=4,60|mood=funny
+12523 | K1 | Battalion asked what we need, Sims grabbed the handset
+12524 | K2 | What'd he ask for?
+12525 | K1 | Water, batteries, chow, and somebody up there with a sense of humor
+· K2 | And?
+12526 | K1 | They said wait one, that was Tuesday
+
+##### s5_camp_water_buffalo_026 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=8,16|mood=calm
+12527 | K1 | Water buffalo's down to a quarter, tastes like the tank
+12528 | K2 | Tastes like garden hose and hot plastic
+12529 | K1 | Drink it anyway, Rodgers didn't
+
+##### s5_camp_week_three_053 · 3 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|day=0,20|mood=fear
+12530 | K1 | I was in week three, week three, we hadn't even done the gas chamber
+12531 | K2 | I was week seven, did the gas chamber, didn't help a bit
+12532 | K3 | I was supposed to graduate on the sixteenth, my dad took off work
+12533 | K1 | He come down?
+12534 | K3 | Gate was closed
+
+##### s5_camp_white_tent_011 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,15|mood=fear
+12535 | K1 | Guys in the signal tent say the people in the white suits flew out yesterday
+12536 | K2 | Flew out to where?
+12537 | K1 | Out, that's the only word they used
+12538 | K3 | Then who's in the white tent now?
+12539 | K1 | Nobody's gone in or come out of it since
+
+##### s5_camp_whole_plan_034 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green,soldier_nco|day=1,29|hour=16,5|mood=fear
+12540 | K1 | Sergeant, what happens if they come over the wire tonight?
+12541 | K2 | Then you shoot the ones coming over, and you stay right next to me
+12542 | K1 | That's it? That's the plan?
+12543 | K2 | It's a good plan, it's got you and me in it
+
+##### s5_camp_wildcats_017 · 3 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12544 | K1 | Basketball season's gonna start without us
+12545 | K2 | There's not gonna be a basketball season, Mullins
+12546 | K1 | Then the Wildcats go undefeated, think about it
+12547 | K3 | He's not wrong, who's gonna beat 'em?
+
+##### s5_cordon_bicycle_boy_018 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,10|mood=sad
+12548 | K1 | Boy on a bicycle kept riding up to the line and turning around, up and back, all afternoon
+12549 | K2 | What did he want?
+12550 | K1 | Never said, just kept looking at us like we might change our minds if he did it enough

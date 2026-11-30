@@ -1,0 +1,222 @@
+# SNE10Y · Yürüyüş, anılar ve karakol sahneleri · Parça 2/3 · 109 replik
+# Çıktıyı SNE10Y_2.txt adıyla kaydet. 115–223 numaralarını sırayla ve birer kez kullan. Yalnızca N | Türkçe satırlarını yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Oyuncu yakındaki NPC'lerin ortam konuşmasına tanık olur.
+# Oyun koşullara uygun bir sahne seçer. Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC'leri gösterir. · ile başlayan replikler yalnızca bağlamdır.
+# walk yürüyüş sohbeti, story geçmişten anı anlatma, night_watch gece nöbeti, outpost_* karakol işleri, small_comforts küçük teselliler, crash_talk araç kazası sonrası, patrol_departure devriyeye çıkış.
+# reg uygun NPC profilleri, r1/r2/r3 K1/K2/K3 için uygun profiller, tmp deneyim, st tutum, mood ruh hali, day/hour gün ve saat aralığı, world çevre koşulları.
+# civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi, law kolluk, swat özel harekat, military asker, elite seçkin asker, outlaw kanun kaçağı. fresh acemi, seasoned tecrübeli, veteran kıdemli.
+# İlgili sabit karşılıklar: outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Replikteki gerçek ölçüleri konuşma dilinde metrik ver. Art arda aynı ölçüden bahsediliyorsa tutarlılığı, abartı varsa abartıyı koru. Yer adlarını ve yol numaralarını koru.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### p_story_civ_sunday_drive · story · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+115 | K1 | Sunday drives with Granddad, he'd narrate every barn like he'd built it
+116 | K2 | Every barn?
+117 | K3 | I remember that, he'd say "that one leans, but it leans with pride"
+118 | K1 | Always the same line
+119 | K2 | I never knew him, but I'd have liked to
+120 | K3 | You'd have gotten a lecture about barns, and a peppermint
+121 | K1 | He always had a peppermint, in his shirt pocket, wrapped in wax paper
+
+##### p_story_civ_threes_firstweek · story · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+122 | K1 | Where were you when the radio said stay inside?
+123 | K2 | At work, the lights flickered, the foreman went white
+124 | K3 | I was at my mother's, she said, "That doesn't sound like the weather"
+· K1 | Smart woman
+125 | K3 | She's the one who handed me the shotgun and told me to find my brothers
+· K2 | Did you?
+126 | K3 | One of them, I'm still looking for the other
+
+##### p_story_civ_threes_picnic · story · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+127 | K1 | Family reunion every Fourth of July at Otter Creek, hundred and fifty relatives
+128 | K2 | Hundred and fifty?
+129 | K3 | And one grill, uncle Roy at the grill, arguing about charcoal
+130 | K1 | He'd been using the same recipe since before I was born
+131 | K2 | Which was?
+132 | K3 | Burn it, then apologize
+133 | K1 | God, I would walk to Otter Creek for one burnt hot dog
+
+##### p_story_civ_tobacco_barn · story · 2 konuşmacı #####
+# Kentucky bağlamında yüz derece, yaklaşık 38 °C olan 100 °F sıcaklığa işaret ediyor.
+# Oyun koşulları reg=civilian,family,worker,rescue|world=fire,road
+134 | K1 | Fifteen summers hanging tobacco in my uncle's barn, hundred degrees, leaves sticking to your arms
+135 | K2 | I hated that smell
+136 | K1 | I thought so too, now I'd pay a lot of cans for one lungful of it
+137 | K2 | It smelled like money
+138 | K1 | It smelled like August, which is better
+139 | K2 | What happened to the barn?
+140 | K1 | Burned in the first week, I watched the smoke from the road and kept walking
+
+##### p_story_civ_town_council · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+141 | K1 | I sat on the Muldraugh town council, eleven of us arguing about a stoplight for two years
+142 | K2 | Did you get the light?
+143 | K1 | We got the light, the week before it all went wrong, it worked for five days
+144 | K2 | At least it worked
+145 | K1 | It's still blinking out there, red, red, red, a very patient light
+146 | K2 | Maybe it knows something we don't
+147 | K1 | It knows to keep waiting
+
+##### p_story_civ_volunteer_fire · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle,water
+148 | K1 | Volunteer fire department, West Point, twelve of us, one truck, a lot of coffee
+· K2 | Busy?
+149 | K1 | Mostly cats and chimneys, once a cow in a creek
+150 | K2 | A cow?
+151 | K1 | Four hours, three ropes, and a farmer who cried when we got her out, best call of my life
+152 | K2 | Better than the fires?
+153 | K1 | Better than the fires, nobody died on that one
+
+##### p_story_civ_wedding_dance · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=window,building
+154 | K1 | We danced at the VFW hall in March, the year before, cheap punch and a DJ with a broken speaker
+155 | K2 | Who was the lucky man?
+156 | K1 | Dale, he stepped on my foot four times and said sorry every time
+· K2 | Where's Dale?
+157 | K1 | He went out for firewood on the ninth day, I waited at the window
+· K2 | I'm so sorry
+158 | K1 | He'd want me to keep dancing, I do, in the kitchen, when nobody's watching
+
+##### p_story_civ_widow_ring · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+159 | K1 | I still wear his ring, on a chain, under the shirt
+· K2 | How long ago?
+160 | K1 | Before, a heart attack in the fall, so I thought I was one of the lucky ones, that I'd already done my losing
+161 | K2 | Does it get easier to carry?
+162 | K1 | It gets quieter, the weight never changes
+163 | K2 | I'm glad you told me
+164 | K1 | I wasn't sure I would, the fire helps
+
+##### p_story_civ_wild_dogs · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+165 | K1 | First week, I saw a pack of dogs go through the cornfield, twelve, maybe more, all running the same way
+166 | K2 | Away from town?
+167 | K1 | Away from town, I thought, if the dogs are leaving, I should be leaving
+168 | K2 | Did you listen to them?
+169 | K1 | Three days late, I think about those three days more than anything
+170 | K2 | You're here now
+171 | K1 | Because of the dogs, I owe them a steak, if I ever see a steak again
+
+##### fw_ld6_walk_other_1_0111 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|mood=sad
+172 | K1 | Officer, how far to the next place?
+173 | K2 | Mile and a half
+· K1 | That's what you said an hour ago
+174 | K2 | I know, I'm bad at miles
+
+##### fw_ld6_walk_other_1_0114 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,military,elite|r1=civilian,family,worker,rescue|r2=civilian,family,worker,rescue|r3=military,elite|mood=funny
+· K1 | Are we there yet?
+· K2 | Don't start
+175 | K3 | If your feet give out I'm not carrying you
+176 | K1 | Worth asking
+
+##### s10_fire_green_wood_smoke_016 · outpost_fire · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,outlaw,family|tmp=seasoned,veteran|day=10,300|mood=calm
+177 | K1 | I'd rather not build up a smoky fire if we don't need one
+178 | K2 | Even if it means eating cold again?
+179 | K1 | Then we eat cold beans and I have one less thing to worry about, I'll take that trade for now
+
+##### fw_ld6_walk_civ_1_0032 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker
+180 | K1 | I'm sweating through my own sweat
+· K2 | That's disgusting
+181 | K1 | It's accurate
+182 | K3 | It's accurate and disgusting, keep walking
+
+##### fw_ld6_walk_raw_1_0001 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+183 | K1 | My feet are fucking killing me!
+· K2 | Mine too
+184 | K1 | Shut up and walk, I'm talking to myself
+
+##### fw_ld6_walk_raw_1_0002 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+185 | K1 | If I hear one more 'almost there' I'm sitting down in the road
+186 | K2 | Almost there
+187 | K1 | I mean it!
+188 | K3 | Then sit, we'll walk around you
+
+##### fw_ld6_walk_raw_1_0003 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+189 | K1 | I think I pissed myself
+· K2 | It's sweat
+190 | K1 | It's sweat, it's sweat, it's definitely sweat
+
+##### fw_ld6_walk_raw_1_0007 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+191 | K1 | I'm so goddamn thirsty I could drink out of a ditch
+· K2 | Don't
+192 | K1 | I'm gonna, watch me, I'm gonna find a ditch
+
+##### fw_ld6_walk_raw_1_0008 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry|world=road
+193 | K1 | Quit stepping on the heels of my shoes!
+· K2 | I'm not
+194 | K1 | You are, you're gonna wear a hole in them
+195 | K3 | Nobody's stepping on anything, it's the road
+
+##### fw_ld6_walk_raw_1_0010 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=sad
+196 | K1 | I used to run five miles every morning and now I can't walk two
+197 | K2 | It's the pack
+198 | K1 | It's the bullshit is what it is, I'm out of shape
+
+##### fw_ld6_walk_raw_1_0012 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+199 | K1 | I'd sell my soul for a shower
+200 | K2 | The devil'd take one look and pass
+201 | K1 | I'd stand outside while he sniffed
+
+##### fw_ld6_walk_raw_1_0014 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny|world=fence
+202 | K1 | There's a Wal-Mart bag stuck in that fence, and it's the most beautiful thing I've seen all day
+203 | K2 | It's trash
+204 | K1 | It's trash that used to be a Wal-Mart, think about that
+
+##### fw_ld6_walk_raw_1_0016 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=grim
+205 | K1 | I don't want to go in that town
+· K2 | We have to
+206 | K1 | I know we have to, I'm saying I don't want to, I'm allowed to say it
+207 | K2 | Say it, then walk
+
+##### fw_ld6_walk_raw_1_0017 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+208 | K1 | Whose idea was this walk anyway?
+· K2 | Yours
+209 | K1 | It was not
+210 | K3 | It was Walt's, and Walt's not here, so shut up and carry your bag
+
+##### fw_ld6_walk_raw_1_0019 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=sad
+211 | K1 | My dog would've loved this walk, he'd have run ahead and come back with a stick
+212 | K2 | Where's your dog?
+213 | K1 | Home, I left a bag of food and the back door open, I don't know
+
+##### fw_ld6_walk_raw_1_0022 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+214 | K1 | That's the same fucking cow as before
+215 | K2 | It's a different cow
+216 | K1 | It's got the same stupid look
+
+##### fw_ld6_walk_raw_1_0024 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+217 | K1 | My backpack weighs a thousand pounds and I've got nothing in it
+· K2 | Nothing?
+218 | K1 | A can of peaches and a damn picture frame!
+
+##### fw_ld6_walk_raw_1_0027 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+219 | K1 | I'm so tired I'd lie down in a ditch full of wet newspaper
+· K2 | That's gross
+220 | K1 | I'd put a jacket on it first, I've got standards
+
+##### fw_ld6_walk_raw_1_0070 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+221 | K1 | If one more person says it's not far I'm gonna lose my shit
+222 | K2 | It's not far
+223 | K1 | I mean it, I'll sit down in the goddamn road!

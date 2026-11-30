@@ -1,0 +1,700 @@
+# SNAY · Genel NPC sohbetleri · 5/47 · 357 replik
+# Çıktıyı SNAY_5.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 1437–1793 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s12_mon_walkman_025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|hour=22,3|mood=fear
+1437 | K1 | Girl's got one of them little tape players with the headphones, batteries are dead
+1438 | K2 | Then it don't play
+1439 | K1 | She had it on her ears last night and she was nodding along, I took the batteries out in June
+
+##### s12_mon_wrong_station_019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=2,5|mood=grim
+1440 | K1 | There's a station down the FM dial at two in the morning reading names
+1441 | K2 | Obituaries, the one out of Muldraugh does that at night
+1442 | K1 | These ain't dead folks, I heard three names off that list walk past my fence this week
+
+##### s12_mut2_asked_after_my_dog_013 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=18,23|mood=fear
+1443 | K1 | Called Sadie by her name, right there at the gate, like he'd fed her
+1444 | K1 | I've been back through that whole talk four times, I never once said I had a dog
+
+##### s12_mut2_cat_at_stairs_003 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=20,2|mood=fear|world=door
+1445 | K1 | Get down from there, go on, get
+1446 | K1 | Nine nails I put in that door, nine, sit somewhere else, cat
+
+##### s12_mut2_four_cans_019 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=8,13|mood=grim
+1447 | K1 | Ripe ones gone, green ones left on the vine
+1448 | K1 | That ain't hunger, hunger takes the green ones too
+
+##### s12_mut2_half_second_011 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=20,2|mood=fear
+1449 | K1 | Half a second late, every answer, same gap
+1450 | K1 | Like there was somebody in between, I'll not have him at this fire again
+
+##### s12_mut2_hedge_then_commit_037 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=21,3|mood=fear
+1451 | K1 | Four of 'em, five
+1452 | K1 | Five, I'd say five, and I counted on my fingers like a child to be sure
+
+##### s12_mut2_i_ll_get_the_bible_039 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|hour=20,2|mood=fear
+1453 | K1 | I'll put my hand on a Bible about it, I'd do it tonight
+1454 | K1 | Nobody's asked me to, that's how I know they believe me and wish they didn't
+
+##### s12_mut2_i_still_got_the_sock_042 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=18,23|mood=fear|world=fence
+1455 | K1 | I still got the sock off the fence wire, it's in the coffee can
+1456 | K1 | Ain't been a child on this place since the Pruitts sold in eighty eight
+
+##### s12_mut2_return_address_046 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=19,1|mood=fear|world=building
+1457 | K1 | Right address, right zip, spelled right
+1458 | K1 | Somebody's mailing us from this house, that's what's on the corner of that envelope
+
+##### s12_mut2_six_oclock_woman_002 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,20|mood=fear|world=fence
+1459 | K1 | Six o'clock, there she goes
+1460 | K1 | Eleven evenings and she has never once turned her head at this fence
+
+##### s12_mut2_twelfth_monday_041 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=19,23|mood=grim
+1461 | K1 | This was the twelfth, Monday, day after the water quit
+1462 | K1 | I put the date in it so somebody can check me, somebody ought to be able to check me
+
+##### s12_mut2_warm_sandwich_050 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,22|mood=warm|world=vehicle
+1463 | K1 | Didn't say a word, just put the bigger half on my side of the tailgate
+1464 | K1 | And looked the other way, I about lost it right there over a sandwich
+
+##### s12_mut_bell_count_tally_041 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=23,5|mood=fear|world=door
+1465 | K1 | Twelve Sunday, thirteen Monday, fourteen last night
+1466 | K1 | I've got it all on the doorframe in pencil, fifteen tonight, if it holds
+
+##### s12_mut_check_the_latch_021 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|hour=23,4|mood=fear
+1467 | K1 | Latched, I latched it
+1468 | K1 | I'll go look one more time and then I'll sit down, one more time
+
+##### s12_mut_count_buried_033 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=19,23|mood=sad
+1469 | K1 | Four, I've put four in the ground since the sixth
+1470 | K1 | I'm saying it out loud so the number's somewhere besides my head
+
+##### s12_mut_count_field_001 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=19,23|mood=fear
+1471 | K1 | Twenty one, it was twenty yesterday
+1472 | K1 | Twenty one, and I know every one of their faces, that's the part
+
+##### s12_mut_dont_look_003 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|hour=22,3|mood=fear|world=window
+1473 | K1 | Don't look at the window, don't, just keep folding
+
+##### s12_mut_eyes_front_051 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,21|mood=grim
+1474 | K1 | Eyes front, don't look at the porches, eyes front
+
+##### s12_mut_flag_down_005 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=6,9|mood=grim
+1475 | K1 | Flag's down again, note's gone again
+1476 | K1 | Well, somebody's reading 'em, at least, somebody's reading 'em
+
+##### s12_mut_gentleman_054 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=20,2|mood=fear
+1477 | K1 | We called him the gentleman.. made it easier to say at the table
+1478 | K1 | Just a word.. so the kids could eat supper without hearing the other one
+
+##### s12_mut_i_am_going_at_noon_048 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=6,11|mood=calm
+1479 | K1 | Noon, I'll go at noon, with the light straight down and no shadow in that hall
+1480 | K1 | And I'll take Roscoe, and if Roscoe won't go in, then neither will I
+
+##### s12_mut_i_hollered_twice_038 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|hour=20,2|mood=fear
+1481 | K1 | I hollered twice
+1482 | K1 | Then I quit hollering, 'cause I got to thinking about what might answer
+
+##### s12_mut_not_going_back_007 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=19,1|mood=grim
+1483 | K1 | I ain't going back in that house, not for water, not for shells, not for nothing
+1484 | K1 | Somebody else can have whatever's in that pantry
+
+##### s12_mut_note_we_know_018 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=21,3|mood=fear
+1485 | K1 | Two words under mine, we know
+1486 | K1 | We, not I, that's the word that's got me up
+
+##### s12_mut_verna_left_hand_043 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,21|mood=fear
+1487 | K1 | Waving with the left
+1488 | K1 | That woman ain't had a left since seventy six, I ain't blind and I ain't crazy
+
+##### s12_mut_wind_dont_count_015 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=0,5|mood=fear|world=wind
+1489 | K1 | Wind, it's the wind in the steeple, that's all it is
+1490 | K1 | Wind don't count to six and quit, but alright, it's the wind
+
+##### s12_mut_wrong_season_031 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=21,2|mood=fear|world=building,summer
+1491 | K1 | Christmas lights on a porch out Echo Creek, blinking, in summer
+
+##### s12_tracks_cat_at_stairs_011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|hour=20,2|mood=fear|world=door,stairs
+1492 | K1 | Lurlene's cat sits at the bottom of them stairs and looks straight up
+1493 | K2 | Mice
+1494 | K1 | Them stairs go up to a room I nailed shut on the eleventh, I put nine nails in that door
+
+##### s12_tracks_flat_close_040 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=7,11|mood=calm
+1495 | K1 | So I raked the row out flat before dark so I'd know
+1496 | K2 | And this morning?
+1497 | K1 | Raked flat, just like I left it, nothing in it, and that was that
+
+##### s12_tracks_proof_object_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=fear|world=fence
+1498 | K1 | I still got the sock I found on the fence wire, you want to see it? I'll go get it
+1499 | K2 | Just tell me about it
+1500 | K1 | Child's sock, clean, and there ain't been a child on this place since the Pruitts sold in eighty eight
+
+##### s12_tracks_raked_then_new_041 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=6,10|mood=fear
+1501 | K1 | Second night I raked it flat there was one print in the middle of the row
+1502 | K2 | One
+1503 | K1 | One, nothing coming in and nothing going out, just the one, dead center
+1504 | K3 | That's somebody having fun with you
+1505 | K1 | That would be a relief and I'd take it, I would, I don't think that's what it is
+
+##### s12_tracks_refuse_name_035 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=20,2|mood=fear
+1506 | K1 | It wasn't one of them, I'll say that much and stand on it
+1507 | K2 | Then what was it?
+1508 | K1 | Something, I'm going to call it a fella and you're going to let me call it a fella
+
+##### s12_tracks_the_same_woman_024 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=18,21|mood=grim|world=fence
+1509 | K1 | Same woman goes past our fence about six every evening, dead as they come
+1510 | K2 | Then put her down and quit talking about her
+1511 | K1 | She never turns her head, not one time, not in eleven evenings
+1512 | K3 | They don't turn their heads
+1513 | K1 | They all turn their heads, every one of 'em turns their head at a fence with people behind it
+
+##### s12_tracks_two_dogs_048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=sad|world=vehicle
+1514 | K1 | Both dogs sit at the end of the drive at four thirty, every day
+1515 | K2 | Waiting on what?
+1516 | K1 | School bus, bus ain't run since the sixth, they still go out there and sit
+
+##### s12_wave_answer_other_q_050 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=20,2|mood=fear|world=door,building
+1517 | K1 | Did he follow you home, is what I'm asking you
+1518 | K2 | There was a smell off him, like a cellar, like turned dirt, right up close and then gone
+1519 | K1 | Not what I asked, and you know it
+1520 | K2 | I know it, go on and latch the back door and then ask me again
+
+##### s12_wave_asks_how_many_019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=grim
+1521 | K1 | They come by with seed corn and they ask how many rifles we've got
+1522 | K2 | Just conversation
+1523 | K1 | Every time, same question, different fella, nobody's asked how many of us there is
+
+##### s12_wave_asks_to_be_let_go_047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|hour=17,22|mood=sad
+1524 | K1 | He wouldn't come in, he said he'd sooner keep on to his sister's at Rosewood before dark
+1525 | K2 | You let him go?
+1526 | K1 | I give him water and I let him go his way, he said please, and then thank you, and then he said it again
+
+##### s12_wave_borrowed_grief_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=sad
+1527 | K1 | He told me he lost his wife and his girl, said it flat, then asked to be let on his way
+1528 | K2 | That's about the saddest thing a man can say
+1529 | K1 | Two days later a different fella at the bridge said it to me in the same words, same order, same okay at the end
+
+##### s12_wave_children_on_porch_016 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=16,20|mood=fear|world=building
+1530 | K1 | I once saw two figures on the Six porch steps.. thought they were kids
+1531 | K2 | Did you go see if they needed help?
+1532 | K1 | I hollered from the road
+· K3 | And?
+1533 | K1 | They turned their heads at the same time.. exactly together, I couldn't make myself go nearer
+
+##### s12_wave_flat_end_040 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=calm
+1534 | K1 | So he waved, and I drove on, and he was still stood there in the mirror till the curve
+1535 | K2 | And then?
+1536 | K1 | And then the curve, that's it, that's all there was
+
+##### s12_wave_half_second_005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=19,1|mood=fear
+1537 | K1 | You'd ask him a thing and he'd answer about a half second late
+1538 | K2 | Man's hard of hearing
+1539 | K1 | Every question, same gap, even the easy ones, even his own name
+
+##### s12_wave_knows_the_dog_007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=18,23|mood=fear
+1540 | K1 | He asked after my dog, by name
+1541 | K2 | You must have said it
+1542 | K1 | I never said one word about having a dog, I've thought back through the whole conversation four times
+
+##### s12_wave_neighbor_at_window_010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|hour=20,2|mood=fear|world=window
+1543 | K1 | Somebody's been stood in the Kelso front window every night about ten
+1544 | K2 | Doyle never left, maybe
+1545 | K1 | Doyle's a big man, that shape in the window is a little one and it don't move at all
+
+##### s12_wave_neighbor_real_032 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,20|mood=warm|world=vehicle,door
+1546 | K1 | Arlis waved me down and put a sack of squash in the truck and told me to shut the door
+1547 | K2 | He say anything else?
+1548 | K1 | He said tell your mama I asked after her, which is the first ordinary sentence I've heard in a week
+
+##### s12_wave_neighbor_writes_048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=8,12|mood=grim|world=window
+1549 | K1 | Somebody's been washing the Kelso windows, front three, from the outside
+1550 | K2 | Then somebody's proud of that house
+1551 | K1 | From the outside, Wanda, which means somebody stood out in that yard looking in at nothing for an hour
+
+##### s12_wave_refuse_to_name_036 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=21,3|mood=fear
+1552 | K1 | I ain't got a word for what waved at me, it wasn't one of them, they don't wave
+1553 | K2 | Then it was a person
+1554 | K1 | I'll say it was a neighbor, that's the word I'm going to use and I'd like to leave it there
+
+##### s12_wave_restart_034 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|hour=20,2|mood=fear|world=building
+1555 | K1 | So we come up the drive, and he's on the steps, no, back up, he was at the mailbox first
+1556 | K2 | Alright, the mailbox
+1557 | K1 | At the mailbox, and then he was on the steps, and I never saw him cover that ground
+
+##### s12_wave_returns_the_favor_031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=warm|world=fence
+1558 | K1 | Stranger hauled me over that fence by my belt and give me his own canteen
+1559 | K2 | He take anything?
+1560 | K1 | Wouldn't take my name, didn't want thanks, I never got his, and it's been eating at me since
+
+##### s12_wave_same_clothes_025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|mood=fear|world=fence
+1561 | K1 | That fella's come to the fence four times in three weeks in the exact same clothes
+1562 | K2 | So has everybody, ain't a washer running in this county
+1563 | K1 | Same clothes and the same dirt on 'em, same spot on the knee, same place on the collar, it don't move
+
+##### s12_wave_smiles_at_the_dark_014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=21,3|mood=fear
+1564 | K1 | He sat facing away from the fire the whole time, faced out at the dark and talked to us over his shoulder
+1565 | K2 | Man's careful, I'd call that good sense
+1566 | K1 | Then he'd smile at something out there, not at us, that's what run me off to bed
+
+##### s12_wave_too_late_001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,21|mood=fear
+1567 | K1 | Hobart waved at me from his porch this evening
+1568 | K2 | Well, good, I figured he was gone
+1569 | K1 | I was near past his drive before he done it, like it took a while to get to him
+
+##### s12_wave_wrong_hand_003 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|hour=17,20|mood=fear|world=road
+1570 | K1 | Verna's out at the clothesline waving with her left
+· K2 | And?
+1571 | K1 | Verna ain't got a left, lost it in a corn picker in seventy six, everybody on this road knows that
+1572 | K3 | You seen wrong
+1573 | K1 | I've been looking at that woman's sleeve pinned up since I was a boy, I did not see wrong
+
+##### s1_army_anchor_cried_036 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,5|mood=sad
+1574 | K1 | That lady anchor in Louisville cried on the air last night, the one with the big hair
+1575 | K2 | She did not
+1576 | K1 | She was reading the list of shelters and she just stopped and put her hand over her mouth
+1577 | K2 | Did she finish the list?
+1578 | K1 | Weatherman came and finished it for her
+
+##### s1_army_city_glow_041 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,12|hour=21,4|mood=fear|world=window
+1579 | K1 | Sky's orange up north and it's eleven at night, that ain't sunset
+· K2 | Louisville
+1580 | K3 | How much of Louisville does it take to light up the sky from here?
+1581 | K2 | Don't think about it, come away from the window
+
+##### s1_army_flag_hour_009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,5|mood=grim
+1582 | K1 | They said the President would come on at eight
+· K2 | And?
+1583 | K1 | They showed a flag, a flag waving, for an hour and ten minutes, then the colored bars
+
+##### s1_army_jets_boom_008 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,10|mood=fear|world=window,water
+1584 | K1 | Did you feel that? The windows shook
+1585 | K2 | Jets, sonic boom
+1586 | K3 | That wasn't a boom from up high, I felt it in the floor
+1587 | K1 | From which way?
+1588 | K3 | North, toward the river
+
+##### s1_army_kentucky_only_046 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,5|mood=calm
+1589 | K1 | Channel three said it's contained, said it's only here, only this county
+1590 | K2 | Contained, like a grease fire
+1591 | K3 | A grease fire, you put a lid on it
+1592 | K2 | Well, guess we're the pan
+
+##### s1_army_leaflets_023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,9|mood=funny
+1593 | K1 | Plane dropped papers all over the ball field, printed and everything
+1594 | K2 | What do they say?
+1595 | K1 | Remain in your homes, do not approach the checkpoints, have a nice day
+1596 | K2 | It doesn't say have a nice day
+1597 | K1 | It might as well
+
+##### s1_army_long_beep_001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,6|mood=grim
+1598 | K1 | TV did that long beep again
+1599 | K2 | Anything new?
+1600 | K1 | Same crawl across the bottom, remain in your homes, await instructions
+1601 | K2 | We've been awaiting since Sunday, I've about awaited myself to death
+
+##### s1_army_louisville_fell_049 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=6,14|mood=grim
+1602 | K1 | Still want to go to Louisville?
+1603 | K2 | I don't want to talk about Louisville
+1604 | K3 | He's just asking
+1605 | K2 | And I'm just not talking about it, I had a whole life in Louisville
+
+##### s1_army_mutter_green_050 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,14|mood=fear|world=cars,road
+1606 | K1 | Any day now, boys in green coming up the road in those big trucks
+1607 | K1 | Clipboards, blankets, somebody with a real doctor's bag
+1608 | K1 | Any day now, sure, any day at all
+
+##### s1_army_mutter_static_024 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=5,14|hour=19,3|mood=sad|world=vehicle
+1609 | K1 | Come on, somebody, anybody out there
+1610 | K1 | I'd take a car commercial, I'd take the farm report
+1611 | K1 | I'd listen to hog prices all night long, I swear I would
+
+##### s1_army_red_flares_017 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,12|hour=21,4|mood=fear
+1612 | K1 | Come look, red flares, out over toward the base
+1613 | K2 | That's a signal, somebody's signaling
+1614 | K3 | Signaling what?
+1615 | K2 | I don't know, I sold carpet, somebody who knows is signaling somebody else who knows
+
+##### s1_army_scanner_deputies_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=0,4|hour=18,4|mood=fear
+1616 | K1 | Turn up the scanner, that's a deputy
+1617 | K2 | He's asking for any units near Riverside, anybody at all
+1618 | K1 | Nobody's answering him
+1619 | K2 | He just said his unit number again, real quiet this time
+
+##### s1_army_sermon_loop_014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=4,14|hour=18,23|mood=calm|world=trees
+1620 | K1 | That preacher station's playing the same sermon again, third time today
+1621 | K2 | Somebody put it on a loop and left
+1622 | K1 | I've got the part about the fig tree memorized, I know when he coughs
+
+##### s1_army_station_dead_005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,8|mood=fear
+1623 | K1 | Louisville AM station just went off, middle of the fella talking
+1624 | K2 | Try the FM
+1625 | K1 | I've tried every number on the dial twice, there's one preacher and a lot of hiss
+1626 | K2 | Leave it on the preacher, then, low
+
+##### s1_army_trucks_north_002 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=0,3|hour=7,18|mood=fear|world=cars
+1627 | K1 | Army trucks going up 31W, must've been thirty of them, headlights on in broad daylight
+1628 | K2 | Did they stop in town?
+1629 | K1 | Didn't even slow down for the light at the Dairy Bar
+1630 | K3 | Then they're not coming for us, they're going somewhere worse
+
+##### s1_army_walked_back_021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,9|hour=4,11|mood=grim
+1631 | K1 | The Greers left for Louisville on Saturday, loaded up the boat and everything
+1632 | K2 | Good for them
+1633 | K1 | Ron Greer walked back into town this morning, by himself, no boat, no shoes
+1634 | K2 | What'd he say?
+1635 | K1 | Nothing, he sat down on his porch, he's still sitting
+
+##### s1_army_weatherman_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,5|mood=funny
+1636 | K1 | The weatherman came on channel eleven, still doing the weather
+1637 | K2 | What's he calling for?
+1638 | K1 | Hot and humid, chance of storms, then he took his tie off on the air and walked out of the shot
+
+##### s1_bite_answering_doc_026 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,6|mood=funny
+1639 | K1 | TV said if you get flu-like symptoms, stay home and call your physician
+1640 | K2 | Called mine, got his answering machine
+· K3 | What'd it say?
+1641 | K2 | Office closed for the Fourth, we'll reopen Tuesday, didn't say which one
+
+##### s1_bite_hospital_line_015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=0,4|mood=sad|world=vehicle
+1642 | K1 | They took Ed up to the hospital in Louisville in the ambulance, lights and everything
+1643 | K2 | You heard from him since?
+1644 | K1 | The number just rings, I counted forty rings last night before I hung up
+1645 | K2 | They're probably swamped up there
+1646 | K1 | Probably
+
+##### s1_bite_mutter_mirror_043 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|mood=fear
+1647 | K1 | Eyes look alright, little red, everybody's eyes are red, nobody's sleeping
+1648 | K1 | Tongue's pink, that's good, I think, is that good?
+1649 | K1 | Stop it, put the mirror down and go do something
+
+##### s1_bite_mutter_mostfolks_011 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|mood=fear
+1650 | K1 | Fourteen hours, fella on the scanner said most folks go inside a day
+1651 | K1 | Well, I never was most folks
+1652 | K1 | Heh, Mama used to say that like it was a bad thing
+
+##### s1_bite_mutter_nail_003 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=0,14|mood=fear|world=fence,inside
+1653 | K1 | It's a scratch, a nail sticking out of the fence, that's all that was
+1654 | K1 | Nail on the fence, rusty old nail on the fence
+1655 | K1 | Why is it so hot in here, though?
+
+##### s1_bite_tetanus_037 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|mood=funny
+1656 | K1 | When was your last tetanus shot?
+1657 | K2 | Nineteen seventy-nine, stepped on a rake at my brother-in-law's
+1658 | K1 | Well, there's one thing you won't be dying of
+
+##### s1_c01_raisin_potato_salad_051 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,14|mood=sad
+1659 | K1 | First Sunday of every month the church had the covered dish dinner, twelve kinds of potato salad
+1660 | K2 | Lucille Harper put raisins in hers
+1661 | K1 | Every month I said never again, I'd give a lot for one scoop of Lucille's raisin potato salad right now
+1662 | K2 | Lucille's in Florida at her sister's, she's fine, I've decided Lucille's fine
+
+##### s1_c01_salisbury_steak_043 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,10|mood=funny
+1663 | K1 | Salisbury steak TV dinner, room temperature, eaten straight out of the tray
+1664 | K2 | How is it?
+1665 | K1 | Every bit as good as it was hot
+1666 | K2 | So, bad
+1667 | K1 | So bad, I'll eat yours too, if you're not gonna
+
+##### s1_c01_vbs_marquee_029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,10|mood=funny
+1668 | K1 | Sign out front of First Baptist still says Vacation Bible School, July twelfth to sixteenth, all children welcome
+1669 | K2 | Somebody oughta go pull those letters down
+1670 | K1 | What for? School's out, nobody's working, and everybody's praying, they got it about right
+
+##### s1_c02_bridge_lights_hill_042 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,12|hour=20,2|mood=sad
+1671 | K1 | From the hill behind the church you can see the bridge lights, Louisville's still got power
+1672 | K2 | So they're alright up there
+1673 | K1 | Lights don't mean people, lights just mean the power plant hasn't heard yet
+
+##### s1_c02_haskins_ham_047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,10|mood=sad
+1674 | K1 | The Haskins are leaving for Louisville, they brought over everything out of their fridge
+1675 | K2 | Half a ham, a jar of pickles, and three Cokes
+1676 | K1 | Mary said they'll get it back when they come home, said it like a loan
+1677 | K2 | Then write it down on the pad, half a ham, owed to the Haskins
+
+##### s1_c02_mutter_four_knocks_038 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|hour=21,4|mood=fear
+1678 | K1 | Four knocks, wait, four knocks again
+1679 | K1 | Too even for a person, a person gets tired of knocking
+1680 | K1 | Four more, okay, I'm not getting up, I'm not
+
+##### s1_door_doorbell_010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|mood=fear|world=inside
+1681 | K1 | The doorbell's been going for ten minutes straight, ding-dong, ding-dong
+1682 | K2 | One of them's leaning on it, fell against it and just stayed
+1683 | K1 | Can we cut the wire?
+1684 | K2 | From in here? Be my guest, it's in the wall
+
+##### s1_door_glass_next_017 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|hour=21,4|mood=fear|world=building
+1685 | K1 | Was that glass? Next door?
+1686 | K2 | Their big front window
+1687 | K3 | Nobody's been living there since Saturday
+1688 | K1 | Then what's walking around in there?
+
+##### s1_door_headlights_041 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|hour=21,5|mood=fear
+1689 | K1 | Headlights, somebody's pulling in our driveway
+· K2 | Army?
+1690 | K3 | It's a station wagon with wood on the sides
+1691 | K1 | The Army's not coming in a station wagon, kill the lamp
+
+##### s1_door_mutter_three_am_018 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|hour=2,4|mood=fear
+1692 | K1 | Three-oh-six, clock on the VCR says three-oh-six
+1693 | K1 | Crickets stopped, why'd the crickets stop?
+1694 | K1 | Okay, there they go, good crickets, good boys
+
+##### s1_door_polite_knock_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,14|hour=20,4|mood=fear
+1695 | K1 | Somebody knocked, real polite, three times, then stopped
+1696 | K2 | Nobody polite is out walking at this hour
+1697 | K1 | I know, that's why I didn't answer it
+
+##### s1_door_roof_steps_027 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=1,14|hour=22,5|mood=fear|world=rooftop
+1698 | K1 | Somebody's on the roof
+1699 | K2 | It's the maple, branches on the shingles
+1700 | K1 | Branches don't walk heel-toe, heel-toe
+1701 | K2 | Get the flashlight, don't turn it on yet
+
+##### s1_door_sirens_stopped_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=3,9|mood=grim
+1702 | K1 | When did you last hear a siren?
+1703 | K2 | Night before last, out toward the Dixie Highway
+1704 | K1 | The first night I couldn't sleep for all the sirens, now I can't sleep for none
+
+##### s1_door_wind_chimes_044 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,14|mood=angry|world=building
+1705 | K1 | Those wind chimes on the Tolliver porch, I'm going to go rip them down
+1706 | K2 | There's six of them in the Tolliver yard
+1707 | K1 | I hated those chimes before any of this, now I got a real reason
+
+##### s2_c01_acorn_coffee_018 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=95,220|mood=funny|world=rain,hot
+1708 | K1 | Acorn coffee, shelled, soaked a week to leach the bitter out, roasted in the skillet
+1709 | K2 | It's brown and it's hot
+1710 | K3 | That's two of the three things coffee's supposed to be
+1711 | K1 | What's the third?
+· K3 | Coffee
+
+##### s2_c01_blackberry_wine_037 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=45,200|mood=funny
+1712 | K1 | Blackberry wine's been working in the crock three weeks, it's fizzing
+1713 | K2 | Is it supposed to fizz?
+1714 | K1 | The recipe don't say it's not
+1715 | K3 | Where'd you get a wine recipe?
+1716 | K1 | Back of the church cookbook, grandma Tuttle wrote it in pencil under her jam, real small
+1717 | K3 | In the Baptist cookbook, grandma Tuttle was a sly old thing
+
+##### s2_c01_breaking_ice_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=178,230|hour=6,9|mood=grim|world=building
+1718 | K1 | Ice on the barrel's two inches this morning, took the hatchet to it
+1719 | K2 | Bring the chunks in, melt 'em on the stove
+1720 | K1 | Stove's got the beans on
+1721 | K2 | Then set 'em next to the beans, everything in this house shares
+
+##### s2_c01_broody_hen_011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=250,340|hour=16,5|mood=funny|world=door
+1722 | K1 | Dot's gone broody, she's been sitting on two golf balls and a doorknob since Tuesday
+1723 | K2 | Put real eggs under her
+1724 | K1 | I tried, she pecked me bloody and rolled the doorknob back under
+1725 | K2 | Give her real ones tonight and leave the doorknob, it's hers now
+
+##### s2_c01_cellar_popcorn_031 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|hour=18,22|mood=funny|world=stairs,building
+1726 | K1 | Found a jar of popcorn kernels behind the flour, old, but they rattle right
+1727 | K2 | Popcorn pops, Popping is a noise
+1728 | K3 | Do it in the cellar with the lid on, and everybody sits on the stairs
+1729 | K1 | Every pop, I swear I'm gonna flinch
+1730 | K2 | Flinch and chew, we've gotten real good at that
+
+##### s2_c01_chicks_hatched_012 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=285,345|mood=warm
+1731 | K1 | Come look in the box, quiet
+1732 | K2 | Lord, how many?
+1733 | K1 | Six out of eight, the last one pecked its way out an hour ago
+1734 | K3 | That's the first thing born on this place since everything
+1735 | K2 | Nobody name them, you name them and then you can't eat them
+1736 | K3 | Too late, Carla already named the little yellow one Supper
+
+##### s2_c01_chiggers_polish_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,90|mood=funny|world=building
+1737 | K1 | Chiggers got me from the berry patch clear up to my belt line
+1738 | K2 | Clear nail polish on every bite, Smothers 'em
+1739 | K1 | Only polish in this house is Mandy's, the bottle says Flamingo Kiss
+1740 | K2 | Then you're a big pink polka-dot man for about a week, hold still
+
+##### s2_c01_dandelion_greens_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=255,290|mood=funny
+1741 | K1 | Dandelion greens, Wilted down in bacon grease
+1742 | K2 | Tastes like mowing the yard
+1743 | K1 | I used to pay a boy five dollars to mow that yard
+1744 | K2 | And now I'm eating it for free, moving up in the world
+
+##### s2_c01_derby_goats_044 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=299,305|hour=16,19|mood=warm|world=building
+1745 | K1 | First Saturday in May, Derby's today, if anybody was running it
+1746 | K2 | Daddy'd have the radio out on the porch and a bourbon he called his medicine
+1747 | K3 | Race the goats, then, Loser does dishes
+1748 | K1 | Goats won't run in a straight line
+1749 | K3 | Neither did any horse Daddy ever bet on
+
+##### s2_c01_dry_land_fish_006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=272,300|mood=warm|world=water
+1750 | K1 | Dry-land fish are up, under the dead elms by the creek, just like Daddy said
+1751 | K2 | You sure those are the good ones? Not the fake kind that'll put you in the ground?
+1752 | K1 | Cut one longways, Hollow all the way through, top to bottom, that's the good ones
+1753 | K2 | Then I'm getting out the lard, I been saving that lard since Christmas for exactly this
+
+##### s2_c01_flag_fourth_045 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=356,361|mood=calm|world=building,road
+1754 | K1 | Pop wants to fly the flag tomorrow, off the porch rail
+1755 | K2 | Flag can be seen from the road
+1756 | K1 | Anybody close enough to see that flag can already see the house
+1757 | K2 | Fly it, then, it's the only thing on this place that's been through worse
+
+##### s2_c01_frog_gigging_029 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=320,400|hour=21,1|mood=funny|world=water
+1758 | K1 | Frog gigging tonight, flashlight, gig, burlap sack
+1759 | K2 | A flashlight on the pond at night, might as well ring the church bell
+1760 | K3 | Tape red cellophane over the lens, coon hunters did it so the whole holler didn't see 'em
+1761 | K2 | The frogs don't care what color it is, I'm not worried about the frogs
+1762 | K1 | I'm going, legs rolled in cornmeal, anybody wants some carries the sack
+
+##### s2_c01_funeral_fans_021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,80|hour=12,18|mood=funny
+1763 | K1 | Took a box of paper fans out of the Baptist church, the kind on a popsicle stick
+1764 | K2 | Every one's got the funeral home printed on the back, serving families since 1948
+1765 | K1 | They'd have had a real good summer
+1766 | K2 | Don't, just fan
+
+##### s2_c01_garden_labels_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=250,330|mood=sad|world=fence
+1767 | K1 | Found Glenn's garden labels in the coffee can, popsicle sticks, in his writing
+1768 | K2 | What's on them?
+1769 | K1 | Silver Queen, Kentucky Wonder, rattlesnake beans, with a little snake drawn on it
+1770 | K2 | Plant it the way he had it, then
+1771 | K1 | Beans go by the fence, he always put the beans by the fence
+
+##### s2_c01_goat_seed_packets_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=200,300|mood=angry
+1772 | K1 | That goat ate the seed packets, every carrot and half the lettuce
+1773 | K2 | I told you she eats paper, she ate Earl's hat off his head
+1774 | K1 | Carrot seed, Rhonda! There's no feed store to go get more carrot seed!
+1775 | K2 | Then we watch where she goes for a couple days and see what comes up
+
+##### s2_c01_good_friday_potatoes_002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=256,272|hour=20,5|mood=calm|world=snow
+1776 | K1 | Papaw put his potatoes in the ground on Good Friday, every year, rain or shine
+1777 | K2 | Do we even know when Good Friday is?
+1778 | K1 | I counted from the last frost and the moon, and I say it's tomorrow
+1779 | K2 | You counted from the moon
+1780 | K1 | Cut the seed potatoes tonight, two eyes a piece, let 'em scab over skin-side down
+
+##### s2_c01_groundhog_043 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=206,210|mood=funny
+1781 | K1 | Groundhog Day, saw one come out from under the barn
+1782 | K2 | Did it see its shadow?
+1783 | K1 | Never got the chance, it's in the pot
+1784 | K2 | So that's six more weeks of stew
+
+##### s2_c01_hair_in_hose_004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=250,380|mood=funny|world=fence
+1785 | K1 | Deer got the bean rows down to stubs again
+1786 | K2 | Mamaw hung human hair in old pantyhose along the fence, deer smell people and stay off
+1787 | K1 | We did haircuts Sunday, there's a whole grocery sack of hair
+1788 | K2 | Well then, first time your hair's ever been useful to anybody
+
+##### s2_c01_hog_killing_010 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=125,175|mood=grim
+1789 | K1 | It's hog-killing weather, first real freeze, and that sow in the Crider pen is eating acorns we could be eating
+1790 | K2 | Anybody here actually done it? Not watched, done it
+1791 | K3 | I held the pan at my uncle's once, I was nine and I cried
+1792 | K1 | Then you're foreman, I got the extension office pamphlet with the drawings
+1793 | K2 | A crier and a pamphlet, that hog's got better odds than we do

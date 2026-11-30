@@ -1,0 +1,351 @@
+# Project A-Life · Project Zomboid Build 42 · Sandbox ayarları · SB559R_2.txt
+# Dünya oluşturma ekranında oyuncu veya sunucu yöneticisi A-Life modunun davranışını ayarlar. Metinler ekran etiketleri, açılır liste değerleri ve açıklamalardır.
+# Yalnızca numaralı İngilizce satırları çevir. Çıktı dosyası SB559R_2.txt; her satır N | Türkçe. Sırayı ve numaraları koru.
+# Sayfa adı ayar grubunun başlığıdır. Ayar adı kontrolün etiketidir; ipucu aynı ayarı açıklar; seçenek N listedeki konumu gösterir. Bölüm başlıkları ve # notları bağlamdır.
+# \n ekrandaki satır sonudur; çıktıda aynı konumda iki karakter olarak \n yaz. Sayıları, seçenek sırasını, birimleri ve varsayılanları kaynakta verildiği gibi aktar. Bu pakette dinamik yer tutucu yok.
+# Aynı ayarın adını ve seçeneklerini ipucunda da aynı Türkçeyle an. Yönetici eyleminde spawn = oluştur, dünyada kendiliğinden belirme = ortaya çıkma.
+# Terimler: [Expert] → [Uzman], NPC → NPC, squad → tim, faction → fraksiyon, reputation → itibar, tile → kare, raid → baskın, default → varsayılan, visitor → ziyaretçi, crew → ekip, traveller → yolcu, diagnostics → tanılama
+
+##### Recorder stops after not aiming (seconds) #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+140 | ayar adı | Recorder stops after not aiming (seconds)
+141 | ipucu | How long you can keep the weapon lowered before an aim-started recording ends. Recordings you start by key run until you stop them.\nDefault 4.
+
+##### Recorder samples per second #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+142 | ayar adı | Recorder samples per second
+143 | ipucu | How often the recorder writes your position and state. More is smoother and makes bigger files.\nDefault 10.
+
+##### Recorder file size limit (KB) #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+144 | ayar adı | Recorder file size limit (KB)
+145 | ipucu | A recording stops by itself when its file reaches this size.\nDefault 2048.
+
+##### Recorder files kept #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+146 | ayar adı | Recorder files kept
+147 | ipucu | How many recordings are kept. Older ones are emptied (the game cannot delete files); you can delete the folder by hand.\nDefault 40.
+
+##### Server diagnostics #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+148 | ayar adı | Server diagnostics
+149 | ipucu | Dedicated and hosted servers only. When on, the server runs the blackbox, combat trace, car dump and report history all the time and prints its full A-Life console log. When off, they stay quiet and chatty console lines are capped, and an admin who starts the recorder gets 30 minutes of them. Single player and clients are not affected.\nDefault off
+
+##### NPCs stand still while you talk #####
+# Sandbox sayfası: A-Life: EXPERT - Conversations and reputation · A-Life: UZMAN - Konuşmalar ve itibar
+150 | ayar adı | NPCs stand still while you talk
+151 | ipucu | An NPC you talk to stops walking, turns to face you and picks its old task back up when the talk ends. Hostile NPCs, fighters and drivers are never held.\nDefault on.
+
+##### NPC talking gestures #####
+# Sandbox sayfası: A-Life: EXPERT - Conversations and reputation · A-Life: UZMAN - Konuşmalar ve itibar
+152 | ayar adı | NPC talking gestures
+153 | ipucu | NPCs add small hand and body gestures while they speak to you, matched to the mood of the line. They never gesture while fighting or aiming.\nDefault on.
+
+##### Reputation bar on screen #####
+# Sandbox sayfası: A-Life: EXPERT - Conversations and reputation · A-Life: UZMAN - Konuşmalar ve itibar
+154 | ayar adı | Reputation bar on screen
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+155 | ipucu | Shows your reputation level and a progress bar at the top of the screen for a few seconds after it changes, and replaces the small green text with a change popup. Off keeps the small text.\nDefault on.
+
+##### Reputation bar position #####
+# Sandbox sayfası: A-Life: EXPERT - Conversations and reputation · A-Life: UZMAN - Konuşmalar ve itibar
+156 | ayar adı | Reputation bar position
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+157 | ipucu | Where the reputation bar and its change popup appear on the screen.\nDefault Top right (1).
+158 | seçenek 1 | Top right
+159 | seçenek 2 | Top centre
+160 | seçenek 3 | Left
+
+##### Reason in the reputation popup #####
+# Sandbox sayfası: A-Life: EXPERT - Conversations and reputation · A-Life: UZMAN - Konuşmalar ve itibar
+161 | ayar adı | Reason in the reputation popup
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+162 | ipucu | The popup names what changed your reputation, such as killed a hostile survivor. Off shows only the amount.\nDefault on.
+
+##### Reputation bar seconds #####
+# Sandbox sayfası: A-Life: EXPERT - Conversations and reputation · A-Life: UZMAN - Konuşmalar ve itibar
+163 | ayar adı | Reputation bar seconds
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+164 | ipucu | How many seconds the reputation bar stays on screen after a change.\nDefault 5.
+
+##### Hold-up start distance (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+165 | ayar adı | Hold-up start distance (tiles)
+166 | ipucu | How close a crew must be before it can hold you up. The crew walks up to you and one of them must see you. Backup, support and helicopter crews never rob.\nDefault 8.
+
+##### Slow down when an A-Life event starts #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+167 | ayar adı | Slow down when an A-Life event starts
+168 | ipucu | Returns fast-forward to normal speed when a visitor knocks, a raid or a crash starts, support arrives or an NPC asks you something. Single player only.\nDefault on.
+
+##### Starter survivors start thinning out (game day) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+169 | ayar adı | Starter survivors start thinning out (game day)
+170 | ipucu | Job-uniform crews, stranded commuters and lone nurses belong to the first days. From this day they spawn less and less. NPCs already in the world stay.\nDefault 10.
+
+##### Starter survivors stop appearing (game day) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+171 | ayar adı | Starter survivors stop appearing (game day)
+172 | ipucu | From this day starter survivors no longer spawn and part of their share goes to experienced survivors. Keep it after the thinning-out day.\nDefault 30.
+
+##### Experienced survivors start appearing (game day) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+173 | ayar adı | Experienced survivors start appearing (game day)
+174 | ipucu | Hardened survivors, preppers and old hands do not spawn before this day and phase in after it.\nDefault 10.
+
+##### Experienced survivors fully present (game day) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+175 | ayar adı | Experienced survivors fully present (game day)
+176 | ipucu | The day experienced survivors reach their full spawn weight. Keep it after the start day.\nDefault 30.
+
+##### First local gangs start declining (game day) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+177 | ayar adı | First local gangs start declining (game day)
+178 | ipucu | Early local gangs begin to lose ground to larger raiders from this day. They thin out but never vanish completely.\nDefault 150.
+
+##### First local gangs reach their low point (game day) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+179 | ayar adı | First local gangs reach their low point (game day)
+180 | ipucu | The day declining gangs reach their lowest spawn weight. Keep it after the start day.\nDefault 450.
+
+##### Handoff to experienced groups (percent of lost weight) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+181 | ayar adı | Handoff to experienced groups (percent of lost weight)
+182 | ipucu | How much of the spawn weight a fading faction loses is passed to its named successor. 0 means the weight is simply lost, 100 passes all of it. Needs the faction timeline option on.\nDefault 70.
+
+##### Day-0 police and military weight boost (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+183 | ayar adı | Day-0 police and military weight boost (percent)
+184 | ipucu | During day 0, adds selection weight for police and military. 50 means half again; 0 disables it. Other spawn limits still apply. Requires the faction timeline option.\nDefault 50.
+
+##### [Expert] Attack on sight at the worst reputation (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - Preset values (Difficulty and Population)
+185 | ayar adı | [Expert] Attack on sight at the worst reputation (percent)
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+186 | ipucu | Share of hostile crews that open fire with no warning on a player at the lowest reputation (The Villain). The share falls smoothly as reputation rises.\nDefault 90.
+
+##### [Expert] Attack on sight at neutral reputation (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - Preset values (Difficulty and Population)
+187 | ayar adı | [Expert] Attack on sight at neutral reputation (percent)
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+188 | ipucu | Share of hostile crews that open fire with no warning on a player with no reputation either way. Crews that do not attack at once try to make the player surrender.\nDefault 15.
+
+##### [Expert] Attack on sight at the best reputation (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - Preset values (Difficulty and Population)
+189 | ayar adı | [Expert] Attack on sight at the best reputation (percent)
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+190 | ipucu | Share of hostile crews that open fire with no warning on a player at the highest reputation (The Legend). Raids stay dangerous for everyone.\nDefault 4.
+
+##### Hostile drive-by cars give chase #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+191 | ayar adı | Hostile drive-by cars give chase
+192 | ipucu | A car whose hostile crew fires on you keeps after you once it has passed, instead of driving away, until it loses you or runs out of time.\nDefault on.
+
+##### Chasing cars ram #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+193 | ayar adı | Chasing cars ram
+194 | ipucu | A chasing car drives through you instead of stopping beside you to let the crew out.\nDefault off.
+
+##### Longest chase (seconds) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+195 | ayar adı | Longest chase (seconds)
+196 | ipucu | How long a car keeps chasing before it gives up and drives off.\nDefault 60.
+
+##### Drivers differ in skill #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+197 | ayar adı | Drivers differ in skill
+198 | ipucu | Each driver has a fixed skill: poor ones drive slower and take bends gently, and crews in a moving car aim worse the faster it goes. Off: all drivers are equally good.\nDefault on.
+
+##### Shot-up cars react #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+199 | ayar adı | Shot-up cars react
+200 | ipucu | A damaged car slows down, corners gently and swerves once when hit. With a dead engine or three flat tires the crew bails out: hostile crews fight, the rest flee.\nDefault on.
+
+##### Cars deal with blocked roads #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+201 | ayar adı | Cars deal with blocked roads
+202 | ipucu | A car that makes no progress for 12 seconds backs up and replans, rams a light obstacle if ramming is on, or stops and the crew goes on foot.\nDefault on.
+
+##### Longest wait at a blockade (seconds) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+203 | ayar adı | Longest wait at a blockade (seconds)
+204 | ipucu | How long a blocked car keeps backing up and replanning before it rams (if allowed) or the crew gets out.\nDefault 45.
+
+##### Crew covers behind the car body #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+205 | ayar adı | Crew covers behind the car body
+206 | ipucu | A crew that gets out of a stopped car takes cover on the side of the car away from you, behind the engine block first, then the doors, instead of just behind the car on your line.\nDefault on.
+
+##### Car drive-by passes #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+207 | ayar adı | Car drive-by passes
+# Ekran atfı: Arrive by car → Arabayla geliş
+208 | ipucu | Crews that arrive by car may drive past the player and shoot from the windows.\nDefault on.
+
+##### Drive-by swerve width (tiles) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+209 | ayar adı | Drive-by swerve width (tiles)
+210 | ipucu | How far a drive-by car swerves from side to side while it passes the player, kept on the road. 0 drives straight.\nDefault 2.
+
+##### Car pull-ups #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+211 | ayar adı | Car pull-ups
+# Ekran atfı: Arrive by car → Arabayla geliş
+212 | ipucu | Crews that arrive by car stop near the player, step out and take cover before they talk or fight.\nDefault on.
+
+##### Reinforcements by car #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+213 | ayar adı | Reinforcements by car
+214 | ipucu | Backup crews called into a fight may come in a car.\nDefault on.
+
+##### Crews leave by car #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+215 | ayar adı | Crews leave by car
+216 | ipucu | A crew that finishes its business may leave in the car it came in.\nDefault on.
+
+##### Right-click Drive here for NPC cars #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+217 | ayar adı | Right-click Drive here for NPC cars
+218 | ipucu | An admin can right-click the ground and send a crewed NPC car there. The car brakes and idles when the way is blocked or the spot cannot be reached.\nDefault on.
+
+##### Drive here: wait before giving up (seconds) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+219 | ayar adı | Drive here: wait before giving up (seconds)
+220 | ipucu | How long a car sent with Drive here waits without a route before it brakes and idles. With a route but no progress it waits twice as long.\nDefault 15.
+
+##### NPC cars: keep travelling when the crew or the car is far away #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+221 | ayar adı | NPC cars: keep travelling when the crew or the car is far away
+222 | ipucu | A commanded NPC car whose crew is not loaded continues as an offline trip along the roads and is recreated with its crew when a player comes close. Off refuses the order.\nDefault on.
+
+##### NPC squads use cars: take unoccupied cars, refuel, drive, park outside towns and bail out #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+223 | ayar adı | NPC squads use cars: take unoccupied cars, refuel, drive, park outside towns and bail out
+224 | ipucu | Squads that notice an abandoned car may break in or hot-wire it, check fuel, drive to a destination and leave it when the situation says so. Off: NPCs never take cars on their own.\nDefault off.
+
+##### NPC cars: chance to break into a locked car (percent) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+225 | ayar adı | NPC cars: chance to break into a locked car (percent)
+226 | ipucu | Base chance per attempt to force a door or smash a window. Skilled squad members raise it. Forcing is quiet and slow, smashing is loud and fast. 0 means locked cars stay locked.\nDefault 60.
+
+##### NPC cars: chance to hot-wire a car without keys (percent) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+227 | ayar adı | NPC cars: chance to hot-wire a car without keys (percent)
+228 | ipucu | Base chance per attempt, raised by mechanic, burglar and engineer squad members. A failed attempt can burn out the wiring. 0 means squads only take cars they have keys for.\nDefault 35.
+
+##### NPC cars: refuel from cans, pumps and other cars #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+229 | ayar adı | NPC cars: refuel from cans, pumps and other cars
+230 | ipucu | On: a squad whose car is low on fuel looks for a can, a powered pump or another unowned car to siphon. Off: it gives up on a car that is short of fuel.\nDefault on.
+
+##### Arrival cars: unlock doors once the crew is out #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+231 | ayar adı | Arrival cars: unlock doors once the crew is out
+232 | ipucu | Cars that A-Life crews arrive in stay locked while their crew is alive and nearby. On: the doors unlock once nobody sits in the car, so you can take it.\nDefault off.
+
+##### NPC cars: park outside towns and go on foot #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+233 | ayar adı | NPC cars: park outside towns and go on foot
+234 | ipucu | On: before a route enters a town the squad parks at the roadside, works the town on foot and returns to the car later. Off: it drives in.\nDefault on.
+
+##### NPC cars: how readily crews bail out (0 lenient, 1 normal, 2 strict) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+235 | ayar adı | NPC cars: how readily crews bail out (0 lenient, 1 normal, 2 strict)
+236 | ipucu | Scales the thresholds and chances of the exit rules (crash, fire, dead engine, gunfire, horde ahead). 0 keeps crews driving longer, 2 makes them leave sooner.\nDefault 1.
+
+##### NPC cars: shooting from a car (0 off, 1 slow cars, 2 also at speed) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+237 | ayar adı | NPC cars: shooting from a car (0 off, 1 slow cars, 2 also at speed)
+238 | ipucu | Passengers shoot from the car at hostile targets on their side. 1: only under 25 km/h. 2: also up to 60 km/h, less accurate; the driver may fire a pistol under 15 km/h. 0: never.\nDefault 2.
+
+##### NPC cars: speed of a hostile crew while it drives past you (km/h) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+239 | ayar adı | NPC cars: speed of a hostile crew while it drives past you (km/h)
+240 | ipucu | A hostile crew slows to this speed within 25 tiles of you so its passengers can shoot, then drives on. With shooting set to 1 the pass is at most 25.\nDefault 35.
+
+##### NPC cars: driving style (Careful, Normal, Fast, Reckless) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+241 | ayar adı | NPC cars: driving style (Careful, Normal, Fast, Reckless)
+242 | ipucu | Scales cruise speed, bend speed and braking distance of NPC cars. Hostile crews that chase or flee drive at least Fast, civilian travellers Careful.\nDefault Normal (2).
+243 | seçenek 1 | Careful
+244 | seçenek 2 | Normal
+245 | seçenek 3 | Fast
+246 | seçenek 4 | Reckless
+
+##### NPC cars: how often drive-bys and pull-ups are picked (percent) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+247 | ayar adı | NPC cars: how often drive-bys and pull-ups are picked (percent)
+# Ekran atfı: Drive-bys · bu ayar için seçtiğin Türkçe adı kullan.
+248 | ipucu | How often hostile drive-bys and road pull-ups come up: 100 is about one every two weeks of game time, 300 triples it, 0 turns both off. The car switches still apply.\nDefault 100.
+
+##### NPC cars: move by script when the wheels will not (0 off, 1 auto, 2 always) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+249 | ayar adı | NPC cars: move by script when the wheels will not (0 off, 1 auto, 2 always)
+250 | ipucu | A driven NPC car that has not moved after about 6 seconds is moved along its route in position steps. 0 never, 1 only when stuck, 2 always.\nDefault 1.
+
+##### NPC cars: cruise speed on roads (km/h) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+251 | ayar adı | NPC cars: cruise speed on roads (km/h)
+252 | ipucu | Top speed of NPC cars on roads (arrivals, drive here, patrol). Drive-by and chase speeds are not affected. Corners and obstacles still slow the car.\nDefault 60.
+
+##### NPC cars: acceleration boost (percent) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+253 | ayar adı | NPC cars: acceleration boost (percent)
+254 | ipucu | Multiplies the push the driver gives the car when it speeds up. Higher reaches cruise speed sooner.\nDefault 150.
+
+##### NPC cars: write the car dump file #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+255 | ayar adı | NPC cars: write the car dump file
+256 | ipucu | Writes one line per driven NPC car every few seconds to Lua/alife_cars_dump.txt and flags stalls and other problems as [ALIFE-CARS] ANOMALY lines in console.txt. Costs nothing while no car drives.\nDefault on.
+
+##### NPC cars: dump interval (seconds) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+257 | ayar adı | NPC cars: dump interval (seconds)
+258 | ipucu | How often each driven NPC car writes a dump line. State changes are written at once.\nDefault 2.
+
+##### Squads focus fire #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+259 | ayar adı | Squads focus fire
+260 | ipucu | Members of a squad lean toward the target a squadmate just called, so their fire lands on one enemy instead of spreading. Raises squad lethality.\nDefault off.
+
+##### Armed NPCs shoot zombies that are closing in #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+261 | ayar adı | Armed NPCs shoot zombies that are closing in
+262 | ipucu | An NPC with a loaded gun, standing, guarding or walking, shoots a zombie coming at it inside this range instead of waiting for melee. Gun discipline still applies.\nDefault on.
+
+##### [Expert] How close a gunman lets a person get before backing away (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+263 | ayar adı | [Expert] How close a gunman lets a person get before backing away (percent)
+264 | ipucu | A gunman who has fired steps back from a person nearer than this share of the usual keep-away distance. 100 = the old habit of backing away after every shot, lower = stands and shoots.\nDefault 55.
+
+##### Armed NPCs shoot zombies in view (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+265 | ayar adı | Armed NPCs shoot zombies in view (tiles)
+266 | ipucu | An NPC with a loaded gun opens fire on a zombie it sees within this many tiles instead of walking past it. Gun discipline still applies. 0 = only when cornered or on a mission.\nDefault 14.
+
+##### Retreat from large groups of zombies #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+267 | ayar adı | Retreat from large groups of zombies
+268 | ipucu | When on, NPCs pull back once enough zombies are close by, using the count and distance below. Healthy gun users keep firing instead of pulling back; NPCs unable to fight disengage.\nDefault off.
+
+##### Zombies before retreating #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+269 | ayar adı | Zombies before retreating
+270 | ipucu | How many zombies need to be within the distance below before an NPC retreats.\nDefault 8.
+
+##### Retreat counting distance (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+271 | ayar adı | Retreat counting distance (tiles)
+272 | ipucu | How far around an NPC zombies are counted. For example 8 zombies within 30 tiles, or 15 within 50.\nDefault 30.
+
+##### Who retreats #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+273 | ayar adı | Who retreats
+274 | ipucu | Which NPCs follow the retreat rule above.\nDefault Everyone except military (2).
+275 | seçenek 1 | Everyone
+276 | seçenek 2 | Everyone except military
+
+##### Escapable zombie bites (experimental) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+277 | ayar adı | Escapable zombie bites (experimental)
+278 | ipucu | NPC bites resolve after the full attack animation; an NPC can escape by moving a tile off or behind the zombie first. Off keeps the current timing.\nDefault off.

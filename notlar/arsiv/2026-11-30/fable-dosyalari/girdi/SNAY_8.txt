@@ -1,0 +1,631 @@
+# SNAY · Genel NPC sohbetleri · 8/47 · 359 replik
+# Çıktıyı SNAY_8.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 2510–2868 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s2_routine_katydids_019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=25,75|hour=21,2|mood=calm|world=road
+2510 | K1 | Hear that? Katydids
+2511 | K2 | Used to be you couldn't hear 'em over the highway
+2512 | K1 | Used to be a lot of things
+2513 | K2 | Don't start, just listen to the bugs
+
+##### s2_routine_keeping_date_041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=62,400
+# Bağlam satırında {date} = oyun takvimindeki ay ve gün.
+2514 | K1 | What's today?
+· K2 | {date}, or near it, I lost a day in August when I had the fever
+· K1 | So it's maybe {date}
+· K2 | It's {date} because I say so, somebody has to say so
+
+##### s2_routine_kerosene_lamp_064 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=18,23
+2515 | K1 | Trim the wick before you light that lamp, it's smoking the chimney black
+2516 | K2 | Since when do you know about lamps?
+2517 | K1 | Since Grandma's house had no power till 1961 and she made me clean every chimney
+2518 | K2 | Then you clean it
+
+##### s2_routine_lockup_044 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400|hour=20,23|world=door,window,building
+2519 | K1 | Back door
+2520 | K2 | Barred
+· K1 | Cellar door
+2521 | K2 | Chained, front's nailed, windows are boarded, same as last night
+2522 | K1 | Same as last night is the whole point
+
+##### s2_routine_lye_soap_036 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400
+2523 | K1 | Lye soap's done, it sat six weeks
+2524 | K2 | Smells like a burned hog
+2525 | K1 | It's clean, clean doesn't have to smell nice
+2526 | K3 | My mother would've fainted, us washing our hair with that
+2527 | K1 | Your mother would've made it better
+2528 | K3 | She would have
+
+##### s2_routine_mason_jars_010 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,140|world=building
+2529 | K1 | Found two cases of Mason jars in the church basement, lids and rings too, nobody took 'em
+2530 | K2 | Course nobody took 'em, everybody took the guns and the beer
+2531 | K3 | We got beans coming in and no pressure canner
+2532 | K1 | Water bath the tomatoes, pickle the beans, I'm not losing one jar to botulism
+2533 | K2 | Listen at this, home economics champion of Knox County
+
+##### s2_routine_melted_candy_042 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,120|mood=funny
+2534 | K1 | Found a candy bar melted flat under the seat of that station wagon
+2535 | K2 | Did you eat it?
+2536 | K1 | I licked it off the wrapper like a hound
+2537 | K2 | And you didn't bring any back
+2538 | K1 | Nothing to bring back, that's the story, start to finish
+
+##### s2_routine_mint_neck_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,90|hour=17,22|world=water
+2539 | K1 | Mosquitoes down by the creek are big enough to show up on a scanner
+2540 | K2 | Rub the mint on your neck, it grows by the downspout
+2541 | K1 | I smell like a stick of gum and they're still biting
+2542 | K2 | Then they like you, and somebody should
+
+##### s2_routine_mystery_cans_028 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|world=building,water
+2543 | K1 | Tallied the pantry, seventy-one cans, nine with no labels
+2544 | K2 | Mystery cans, best part of my week
+2545 | K1 | Two are dented bad, those get opened first
+2546 | K3 | Swollen ones go in the creek, don't taste 'em to check
+2547 | K2 | I tasted one to check, one time
+2548 | K3 | I know, I held the bucket all night
+
+##### s2_routine_outhouse_dig_065 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=25,400
+2549 | K1 | Time to dig a new hole for the outhouse
+2550 | K2 | I dug the last one
+2551 | K3 | I dug the one before that
+2552 | K1 | Then it's my turn, nobody say a word about it being my turn
+2553 | K2 | Wasn't gonna, I was gonna say thank you
+
+##### s2_routine_parsonage_bees_023 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,120|world=building,road
+2554 | K1 | Bees built in the wall of the old Baptist parsonage, you can hear 'em humming from the sidewalk
+2555 | K2 | You're not getting stung over honey
+2556 | K1 | I got stung for a lot less before all this, six-fifty an hour at the lumberyard
+2557 | K3 | Smoke 'em first, burlap in a coffee can, my uncle kept hives
+
+##### s2_routine_pawpaws_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,90|world=water
+2558 | K1 | Pawpaws in the creek bottom are dropping
+2559 | K2 | Tastes like a banana that went off to college
+2560 | K1 | They won't keep, two days and they're mush
+2561 | K2 | Then we eat 'em all today and feel sick together
+
+##### s2_routine_pepper_seed_061 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,130
+2562 | K1 | Save seed off the best pepper plant, not the biggest pepper, there's a difference
+2563 | K2 | What's the difference?
+2564 | K1 | Biggest pepper might be on a sick plant, best plant gives good peppers next year
+2565 | K2 | Next year, you say that like it's a sure thing
+2566 | K1 | I say it like I'm planting peppers
+
+##### s2_routine_phone_book_024 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,400|mood=funny
+2567 | K1 | We're down to the phone book in the outhouse
+2568 | K2 | Which part?
+2569 | K1 | Halfway through the S's, goodbye to all the Smiths
+2570 | K2 | Leave the plumbers alone, out of respect
+
+##### s2_routine_poker_chores_063 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|hour=18,23|mood=funny
+2571 | K1 | I'll see your latrine duty and raise you a week of dishes
+2572 | K2 | Fold
+2573 | K3 | Call
+2574 | K4 | All in, every chore I got
+2575 | K1 | You got no chores, you're on watch
+2576 | K4 | Then I'm all in on watch, somebody take it off me
+
+##### s2_routine_porch_thermometer_005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,75|hour=11,17|world=window,building
+2577 | K1 | Ninety-four on the porch thermometer, and that's in the shade
+2578 | K2 | Don't say numbers, numbers make it hotter
+2579 | K1 | Remember the window unit at the discount store? I'd stand in front of it every payday
+2580 | K2 | I said don't
+
+##### s2_routine_propane_slosh_038 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400
+2581 | K1 | Last propane tank's got that sloshing sound
+2582 | K2 | Cook the beans on the woodstove
+2583 | K1 | Beans take four hours on the woodstove
+2584 | K2 | Good thing hours are the one thing we got plenty of
+
+##### s2_routine_quit_shaving_053 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|sex=m|day=40,400
+2585 | K1 | Quit shaving, water's too dear for it
+2586 | K2 | You look like the fella that used to sleep behind the feed mill
+2587 | K1 | Fella behind the feed mill had it all figured out, turns out
+
+##### s2_routine_rain_barrel_001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,130
+2588 | K1 | Barrel by the carport's full again, that storm last night did us a favor
+2589 | K2 | Did you put the screen back on it? I pulled two drowned mice out of there last week
+2590 | K1 | It's on, mostly on
+2591 | K2 | Then we're boiling it twice
+
+##### s2_routine_rooster_011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|hour=4,9
+2592 | K1 | I remember that rooster starting at four-fifteen
+2593 | K2 | I know, I was there
+2594 | K1 | Felt like everything between us and Ekron would hear it
+2595 | K2 | And you wanted me to tell the kids Reverend was supper.. no thank you
+
+##### s2_routine_salt_block_043 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400
+2596 | K1 | We're low on salt, that's a real problem, not me griping
+2597 | K2 | Feed store at the Ekron crossroads had mineral blocks for cattle
+2598 | K1 | You want me to lick a cow block?
+2599 | K2 | Scrape it, nobody said lick
+
+##### s2_routine_skillet_cornbread_050 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|mood=warm
+2600 | K1 | Cornbread in the skillet, real cornbread
+2601 | K2 | With what eggs?
+2602 | K1 | Miss Henrietta gave up two, don't ask how I got 'em out from under her
+2603 | K3 | Your wrist is bleeding
+2604 | K1 | That's how
+
+##### s2_routine_smokehouse_040 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=110,250
+2605 | K1 | Smokehouse at the Abner farm still draws, hung the venison in there Thursday
+2606 | K2 | You board up the vent? Smoke carries
+2607 | K1 | Smell carries farther than smoke, and I can't board a smell
+2608 | K2 | Then take the rifle every time you go check it
+
+##### s2_routine_split_rail_018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=90,180|world=fence
+2609 | K1 | We need four cords before Christmas and we got maybe one
+2610 | K2 | There's split-rail fence around the horse farm off Rosewood Road, dry, and already cut to length
+2611 | K1 | Burning a man's fence feels like quitting
+2612 | K2 | Freezing to death feels like quitting worse
+
+##### s2_routine_spotted_dog_051 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400
+2613 | K1 | That spotted dog's back at the edge of the yard
+2614 | K2 | Don't feed it
+2615 | K1 | I didn't feed it
+2616 | K2 | Then why's it looking at you like you did?
+2617 | K1 | Half a biscuit, maybe
+
+##### s2_routine_squash_bugs_009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,110
+2618 | K1 | Squash bugs got the zucchini, every leaf looks like a doily
+2619 | K2 | Pick 'em off into a can of soapy water, mamaw did that forty years
+2620 | K1 | Did it work for Mamaw?
+2621 | K2 | No, but it gave her something to do with her hands
+
+##### s2_routine_squirrel_dumplings_057 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,400
+2622 | K1 | Squirrel and dumplings
+2623 | K2 | Squirrel and flour paste
+2624 | K1 | You want to cook? Pot's right there
+2625 | K2 | No, no, it's real good, squirrel and dumplings
+
+##### s2_routine_sticky_sheets_046 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,60|hour=22,3
+2626 | K1 | Can't sleep, sheets keep sticking to me
+2627 | K2 | Sleep on the floor, floor's cooler
+2628 | K1 | Floor's got spiders
+2629 | K2 | Spiders are cooler too
+
+##### s2_routine_stovepipe_054 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,125|world=window,building,winter
+2630 | K1 | Winter's coming, ready or not, I want the back room sealed and the woodstove in the living room
+2631 | K2 | Pipe out through the window?
+2632 | K1 | Through the window, sheet metal around it, Carol at the hardware showed me how once
+2633 | K3 | Does Carol's hardware still have sheet metal?
+2634 | K1 | One way to find out
+
+##### s2_routine_tap_quit_003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=15,60
+2635 | K1 | Tap quit on a Thursday, I circled it on the feed store calendar, right under the power
+2636 | K2 | Why would you write that down?
+2637 | K1 | Somebody's gotta keep the minutes
+2638 | K2 | Then write down that I said this is the worst club I ever joined
+
+##### s2_routine_ten_speed_055 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|world=vehicle
+2639 | K1 | Fixed the chain on that ten-speed, quieter than the truck, and it don't drink
+2640 | K2 | It's also slower than every zombie in Riverside
+2641 | K1 | Not downhill it ain't
+
+##### s2_routine_tin_roof_037 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400|mood=calm|world=building,rain
+2642 | K1 | Rain on a tin roof, best sound in the county
+2643 | K2 | I catch myself listening to it instead of what's outside
+2644 | K1 | Why'd you have to go and say that?
+2645 | K2 | Because I'm on watch in an hour
+
+##### s2_routine_tobacco_uncut_031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=45,85
+2646 | K1 | Burley's still standing in the Merritt field, nobody cut it
+2647 | K2 | First year in a hundred that field's not hanging in the barn by now
+2648 | K1 | Smell of that barn in September, you remember it?
+2649 | K2 | I remember hating it
+
+##### s2_routine_two_candles_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=19,23
+2650 | K1 | Two candles, not three, we're down to half a shoebox
+2651 | K2 | I can't read by two
+2652 | K1 | Then don't read, talk to us
+2653 | K2 | That's why I was reading
+
+##### s2_routine_walnut_hulls_034 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=90,125|world=vehicle
+2654 | K1 | Black walnuts all over the yard, hands stained for a week
+2655 | K2 | Lay 'em in the drive and run the truck over, knocks the hulls right off
+2656 | K1 | Truck's on a quarter tank
+2657 | K2 | Then stomp 'em, wear the old boots
+
+##### s2_routine_watch_swap_014 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400|hour=19,23
+2658 | K1 | Who's got two to four?
+2659 | K2 | Not me, I had it Tuesday and Thursday both
+2660 | K3 | I'll take it if somebody does my dishes
+2661 | K1 | Deal, wake Wade up at four and don't let him roll back over
+2662 | K3 | He sleeps like the dead, sorry, he sleeps real heavy
+
+##### s2_routine_weevils_016 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,400
+2663 | K1 | Flour's got weevils
+2664 | K2 | Sift 'em out
+2665 | K1 | I sifted, it's more weevil than flour now
+2666 | K3 | Protein, bake it and don't tell anybody what's in it
+2667 | K2 | You just told everybody
+
+##### s2_routine_wool_sock_021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=100,260|mood=funny
+2668 | K1 | Anybody seen my other wool sock?
+2669 | K2 | Dog had one
+2670 | K1 | We don't have a dog
+2671 | K2 | Then something had one, and I'm not going out there to ask it
+
+##### s9_c01_azaleas_001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=2,40|mood=sad|world=road
+2672 | K1 | You remember the Haddix boy? Delivered the paper on that bike with the bent fender?
+2673 | K2 | Threw it in my azaleas every morning for two years, every single morning, like he was aiming
+2674 | K1 | Found his canvas bag on the Rosewood road, still full, Friday's papers
+2675 | K2 | I'd give anything to go dig one out of the azaleas
+
+##### s9_c01_mono_owl_dog_other_018 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|hour=23,4|mood=fear
+2676 | K1 | That's an owl, Owls are fine
+2677 | K1 | That's a dog, way off, dogs are mostly fine
+2678 | K1 | That one I don't know, I'm gonna go right on not knowing it
+
+##### s9_c01_mono_ugly_tomatoes_003 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|sex=f|day=3,30|hour=20,2|mood=sad|world=rain
+2679 | K1 | Lord, I quit asking about the Army on Tuesday, I figure You heard enough about the Army
+2680 | K1 | This one's smaller, keep the rain off till I get the tarp over the woodpile, you can do that one
+2681 | K1 | And Donna, if You've got Donna, tell her I watered her tomatoes like I promised, even the ugly ones, amen
+
+##### s9_c01_population_sign_005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=10,150|mood=funny
+2682 | K1 | City limit sign coming into Muldraugh, somebody took a can of paint to the population
+2683 | K2 | What's it say now?
+2684 | K1 | Crossed the number out and wrote ask again later
+2685 | K2 | Most honest sign in Kentucky
+
+##### s9_c01_smell_news_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=6,90|mood=funny|world=vehicle
+2686 | K1 | Whole room smells like a gym bag somebody left in a hot car
+2687 | K2 | That's all of us, nobody's had a real bath since the ninth
+2688 | K1 | Good news is them things can't pick us out over each other
+2689 | K2 | Bad news is I can
+
+##### s9_c01_vernon_shelter_010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|mood=funny
+2690 | K1 | Uncle Vernon's fallout shelter, dug it in sixty-two, nobody's been down there since his funeral
+2691 | K2 | Anything good?
+2692 | K1 | Forty cans of powdered orange drink, a Geiger counter, and a Bible with a hole cut out for a flask
+2693 | K2 | Flask still in it?
+2694 | K1 | Empty, Vernon was ready for everything but Vernon
+
+##### s9_c07_spot_by_door_027 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh|day=2,30|mood=sad|world=door
+2695 | K1 | You can have the loft if you want it, it's warmer up there
+2696 | K2 | My husband's gone, both my boys too, could I just have the spot by the door? I like to see out, if that's alright
+2697 | K1 | Spot by the door's yours, I'll bring you the good pillow
+
+##### s12_bell_coda_rule_035 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker|tmp=seasoned|mood=grim
+2698 | K1 | So that's why we don't answer the bell no more, not one of us, not for nothing
+2699 | K2 | And if it's folks needing help?
+2700 | K1 | Folks knock, we've been over it, folks come up the drive and knock
+
+##### s12_mail_dont_answer_048 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker|tmp=seasoned|hour=21,2|mood=grim|world=door,cold
+2701 | K1 | New rule and I'm sorry about it, nobody answers anything left in that box
+2702 | K2 | What if it's somebody needing help?
+2703 | K1 | Then they can need it at the gate where I can see their face
+2704 | K3 | That's cold
+2705 | K1 | It's cold, write it on the door anyway so nobody has to argue with me about it
+
+##### s12_mut2_noon_only_052 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker|tmp=seasoned|hour=6,11|mood=calm|world=door,trees
+2706 | K1 | Morning only, two people, one watching the trees
+2707 | K1 | I'll write it on the door so nobody has to argue with me about it
+
+##### s12_wave_asks_about_water_009 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker|tmp=seasoned|mood=grim|world=fence
+2708 | K1 | That fella at the fence asked three questions and every one of 'em was about the water
+2709 | K2 | Man's thirsty
+2710 | K1 | He didn't drink the cup I give him, held it the whole time and set it down full
+2711 | K3 | Well, that's poor manners
+2712 | K1 | It's poor manners, it's also the fourth stranger this month asked about our well and not our food
+
+##### s12_wave_coda_rule_038 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker|tmp=seasoned|mood=grim
+2713 | K1 | So we don't wave at porches no more, not on Tanner, not on Bethel Ridge, eyes front, keep driving
+2714 | K2 | That's a hard way to live next to folks
+2715 | K1 | It is, eyes front
+
+##### fw_ld4_arguments_a_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2716 | K1 | You ate the last of the crackers, didn't you? DIDN'T YOU?
+2717 | K2 | I was starving, Carol, I was gonna tell you!
+2718 | K1 | When? After they were gone?!
+2719 | K2 | God, I'm sorry... I'll find us more, I promise
+
+##### fw_ld4_arguments_a_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2720 | K1 | I'm telling you, we should've gone north
+2721 | K2 | North?! North is where all the sirens were, are you out of your mind?
+2722 | K1 | At least there'd be soldiers, instead of this... this nothing
+2723 | K2 | Soldiers shoot first, Dale, you know that, you saw it
+2724 | K1 | Yeah, well, at least I'd be shot by somebody with a plan
+
+##### fw_ld4_arguments_a_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2725 | K1 | Don't touch that, it's mine
+2726 | K2 | It's a can of corn, it's not a family heirloom
+2727 | K1 | It's MY can of corn, I found it, I carried it, I'm eating it
+2728 | K2 | Jesus, fine, hoard it, you greedy son of a bitch
+2729 | K1 | Call me whatever you want, I'm still eating it
+
+##### fw_ld4_arguments_a_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2730 | K1 | Would you PLEASE stop humming?
+2731 | K2 | I'm not humming
+2732 | K1 | You're humming, it's that same stupid song, over and over
+2733 | K2 | It helps me think, alright? It keeps the quiet away
+2734 | K1 | ...yeah, okay, fine, hum, just... hum something else
+
+##### fw_ld4_arguments_a_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=road
+2735 | K1 | You're going to get us killed with that mouth
+2736 | K2 | I didn't say anything!
+2737 | K1 | You said 'hello' to a stranger on an open road, that's saying something
+2738 | K2 | He looked friendly! He looked lost!
+2739 | K1 | Lost people have guns too, you idiot
+
+##### fw_ld4_arguments_a_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2740 | K1 | Whose turn is watch?
+2741 | K2 | Yours
+2742 | K1 | No, it was mine last night
+2743 | K2 | You slept through half of it, so technically I never got relieved
+2744 | K1 | Oh, go to hell, I'm going, I'm going, happy?
+
+##### fw_ld4_arguments_a_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2745 | K1 | You said you'd fix the radio
+2746 | K2 | I said I'd TRY, there's a big difference
+2747 | K1 | It's been three days
+2748 | K2 | It's a hunk of junk with half its guts missing, what do you want from me?
+2749 | K1 | I want to hear a human voice that isn't yours, no offense
+2750 | K2 | Oh, none taken, that's nice, real nice
+
+##### fw_ld4_arguments_a_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2751 | K1 | Stop looking at me like that
+· K2 | Like what?
+2752 | K1 | Like I'm going to turn on you, like I'm bitten, like I'm already dead
+2753 | K2 | I'm just scared, okay? Everybody's scared
+2754 | K1 | Then say you're scared, don't stare at me like a cop
+
+##### fw_ld4_arguments_a_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2755 | K1 | I'm not going back there
+2756 | K2 | We left medicine there, I don't know if any's left, but I keep thinking about it
+2757 | K1 | Marcus died there!
+2758 | K2 | I know, I was there, I'm not asking you to walk back into it just because I'm scared of running out
+2759 | K1 | ...give me a minute, just a minute, I need to breathe
+
+##### fw_ld4_arguments_a_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2760 | K1 | You keep saying it'll be fine
+2761 | K2 | Because it will be
+2762 | K1 | You don't know that, nobody knows that
+2763 | K2 | Then what do you want me to say?! That we're doomed?!
+2764 | K1 | I want you to say 'I don't know' for once, that's all
+
+##### fw_ld4_arguments_a_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2765 | K1 | That's not how you tie a knot
+2766 | K2 | It's holding, isn't it?
+2767 | K1 | It's holding NOW, give it ten minutes
+2768 | K2 | Listen, I did two years in the Navy, I know knots
+2769 | K1 | Two years of cooking, Gary, we all know
+
+##### fw_ld4_arguments_a_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=10,3650|world=wind
+2770 | K1 | Did you hear that? Out there?
+2771 | K2 | I didn't hear anything
+2772 | K1 | There it is again, listen
+2773 | K2 | ...that's just the wind, you're jumpy
+2774 | K1 | Everyone's jumpy, that's the point, the whole damn point
+
+##### fw_ld4_arguments_a_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=10,3650|world=building
+2775 | K1 | I miss coffee so much I could cry
+2776 | K2 | I miss my bed
+2777 | K1 | I miss being able to go to the bathroom without a gun in my hand
+2778 | K2 | Okay, you win, that's worse
+
+##### fw_ld4_arguments_a_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=10,3650
+2779 | K1 | Do you ever think about just... stopping?
+2780 | K2 | Stopping what?
+2781 | K1 | Running, hiding, fighting, all of it
+2782 | K2 | Every day, honestly... every damn day
+2783 | K1 | Me too, I just wanted to hear someone else say it
+
+##### fw_ld4_big_e_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2784 | K1 | You hear that?
+· K2 | What?
+2785 | K1 | Nothing, it's quiet, too quiet, I hate it
+2786 | K2 | Then talk to me, say anything
+2787 | K1 | Pickle
+2788 | K2 | Pickle?
+2789 | K1 | I panicked, it's the first word that came
+
+##### fw_ld4_big_e_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2790 | K1 | I think I'm gonna name my gun
+· K2 | Why?
+2791 | K1 | Because it's the only friend who always shows up
+2792 | K2 | What's his name?
+2793 | K1 | Gerald
+2794 | K2 | Gerald?! You can't name a gun Gerald
+2795 | K1 | Gerald is a name that commands respect
+
+##### fw_ld4_big_e_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2796 | K1 | If I die, take my boots
+2797 | K2 | I don't want your boots
+2798 | K1 | They're good boots
+2799 | K2 | They have holes in them
+2800 | K1 | Holes with character
+
+##### fw_ld4_big_e_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2801 | K1 | Do you think about before?
+2802 | K2 | Constantly
+2803 | K1 | What do you think about?
+2804 | K2 | The smell of my wife's shampoo
+2805 | K1 | ...God, I can't even remember mine
+
+##### fw_ld4_big_e_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2806 | K1 | How long have you known him?
+2807 | K2 | Since third grade
+2808 | K1 | Wow
+2809 | K2 | He tried to eat my paste, and I threw it at him
+2810 | K1 | And you've been friends ever since?
+2811 | K2 | Best friends, even now, even here
+
+##### fw_ld4_big_e_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2812 | K1 | Can I sit with you?
+· K2 | Sure
+2813 | K1 | I don't want to talk
+2814 | K2 | Good, me neither
+2815 | K1 | This is nice
+2816 | K2 | Yeah, it is
+
+##### fw_ld4_big_e_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2817 | K1 | You always sleep on your back?
+· K2 | Why?
+2818 | K1 | You look like a corpse
+2819 | K2 | That's because I'm tired, and you're rude
+
+##### fw_ld4_big_e_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2820 | K1 | Say something nice about me
+2821 | K2 | You have a good laugh
+· K1 | That's it?
+2822 | K2 | What do you want, a medal?
+2823 | K1 | ...a small medal, tin, if you have it
+
+##### fw_ld4_big_e_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2824 | K1 | Why did you come with us?
+2825 | K2 | I didn't have anywhere else
+· K1 | That's it?
+2826 | K2 | And I liked how you shared your last cracker with a stranger
+2827 | K1 | ...that's the nicest thing anyone's said all month
+
+##### fw_ld4_big_e_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2828 | K1 | You ever get used to the quiet?
+· K2 | No
+2829 | K1 | I used to complain about the neighbors
+2830 | K2 | I'd give anything to hear their damn dog now
+2831 | K1 | Yeah. Me too
+
+##### fw_ld4_big_e_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2832 | K1 | Name three things you miss
+2833 | K2 | Pizza, air conditioning, my sister's laugh
+2834 | K1 | Mine are coffee, my dog, and arguing about nothing
+2835 | K2 | Arguing about nothing is underrated
+
+##### fw_ld4_big_e_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2836 | K1 | What would you tell your younger self?
+2837 | K2 | Eat more
+2838 | K1 | Eat more?
+2839 | K2 | Eat everything, every bite, because the cupboard won't always be full
+2840 | K1 | ...deep, weirdly deep
+
+##### fw_ld4_big_e_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2841 | K1 | You think there's a God?
+2842 | K2 | I think there's something
+2843 | K1 | Something good?
+2844 | K2 | Something quiet, which I guess is good enough
+2845 | K1 | I hope you're right
+
+##### fw_ld4_big_e_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2846 | K1 | Do you want my last piece of gum?
+2847 | K2 | No, you keep it
+2848 | K1 | I insist
+2849 | K2 | I insist harder
+2850 | K1 | We're both idiots, let's split it
+
+##### fw_ld4_big_e_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2851 | K1 | We should rest
+· K2 | Not yet
+· K1 | Why not?
+2852 | K2 | Because if I stop, I'll realize how tired I am, and then I won't be able to start again
+2853 | K1 | ...okay, a little further
+
+##### fw_ld4_big_e_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2854 | K1 | I like your jacket
+2855 | K2 | It's my husband's
+2856 | K1 | It looks good on you
+2857 | K2 | He'd laugh, he looked like a scarecrow in it
+2858 | K1 | Then you wear it better
+
+##### fw_ld4_big_e_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2859 | K1 | Guess what I found?
+· K2 | What?
+2860 | K1 | A harmonica
+2861 | K2 | Do you play?
+· K1 | No
+2862 | K2 | Then give it here, I'll learn, how hard can it be?
+
+##### fw_ld4_big_e_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+2863 | K1 | How many fingers am I holding up?
+2864 | K2 | Three
+2865 | K1 | Four
+2866 | K2 | You're holding up three
+2867 | K1 | I was testing you
+2868 | K2 | I'm exhausted, I don't have time for tests

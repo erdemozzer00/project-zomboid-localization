@@ -1,0 +1,628 @@
+# SNAY · Genel NPC sohbetleri · 29/47 · 359 replik
+# Çıktıyı SNAY_29.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 10039–10397 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s12_mut_worms_in_fridge_045 · 1 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=18,22|mood=sad|world=building
+10039 | K1 | Told the boy we'd go fishing Saturday, soon as this quit
+10040 | K1 | Worms are still in the fridge, fridge don't work either
+
+##### s12_tracks_chickens_in_coop_015 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=6,10|mood=grim|world=door
+10041 | K1 | Hens won't come out this morning, door's open, feed's out, they're up on the roost
+10042 | K2 | Fox been around?
+10043 | K1 | No feathers, no dig, no nothing, they're just not coming out and I can't make 'em
+
+##### s12_tracks_dog_barks_at_house_042 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=20,2|mood=fear|world=building
+10044 | K1 | Blue's been barking at our own back bedroom for three nights
+10045 | K2 | There ain't nothing in that bedroom, we use it for flour
+10046 | K1 | Then come stand in the hall with me at eleven and we'll both know there ain't nothing in it
+
+##### s12_tracks_draft_witness_034 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=7,12|mood=grim
+10047 | K1 | You've kept a garden, you know how dirt looks when a thing's been drug across it
+· K2 | I do
+10048 | K1 | Then come look at my melon patch and tell me what got drug and which way it went
+
+##### s12_tracks_garden_barefoot_001 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=fresh,seasoned|hour=6,10|mood=fear
+10049 | K1 | I once found barefoot tracks through my bean rows
+10050 | K2 | One of the kids?
+10051 | K1 | Grown foot.. down the row not across. Looked like whoever it was had planted it
+
+##### s12_tracks_garden_watered_022 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=6,10|mood=fear|world=water
+10052 | K1 | Garden's been watered, rows are wet, ground's dark, and it ain't rained since Sunday
+10053 | K2 | Hauled from the creek?
+10054 | K1 | Creek's two hundred yards down a hill, that's a lot of buckets to carry for somebody else's beans
+
+##### s12_tracks_gate_latched_027 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=6,10|mood=fear
+10055 | K1 | Garden gate was latched this morning and I never latch that gate
+10056 | K2 | Then one of us latched it
+10057 | K1 | I asked all four of you and all four of you said no, and I believe all four of you, that's my trouble
+
+##### s12_tracks_no_weeds_pulled_003 · 3 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=7,12|mood=fear
+10058 | K1 | Somebody's been weeding my garden at night
+10059 | K2 | Well, that's the best thing I've heard all week
+10060 | K1 | They pull 'em and lay them in a pile at the end of the row, neat pile
+10061 | K3 | Maybe it's Glenda being kind and not saying
+10062 | K1 | I asked Glenda, she swears she's not been in my garden, and now she won't come over
+
+##### s12_tracks_scarecrow_moved_019 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=7,12|mood=fear
+10063 | K1 | I found a scarecrow fifteen feet closer to the house than where I'd set it
+10064 | K2 | Kids messing with you
+10065 | K1 | There was a fresh post hole.. dug and tamped whoever moved it brought a shovel
+
+##### s12_tracks_tomatoes_counted_004 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|hour=8,13|mood=grim
+10066 | K1 | Forty one tomatoes on that row Tuesday, thirty six today
+10067 | K2 | Somebody's eating out of your garden, let 'em
+10068 | K1 | I would, but whoever it is picks the ripe ones and leaves the green ones on the vine, that's not hunger
+
+##### s12_wave_shirt_is_wrong_012 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|mood=fear
+10069 | K1 | That's Merle's shirt, I know that shirt, I've patched that shirt
+10070 | K2 | So Merle's alive
+10071 | K1 | That is not the shape of Merle inside of it, and that shirt's clean, and Merle has never been clean
+
+##### s9_c01_mono_find_smooth_013 · 1 konuşmacı #####
+# Oyun koşulları reg=family,civilian|role=family_youth,civilian_woman,civilian_man|mood=funny
+10072 | K1 | Dear diary, today I didn't die, big day, real exciting stuff
+10073 | K1 | Also found a whole jar of peanut butter, crunchy, which is wrong, but I've decided to forgive it
+10074 | K1 | Goals for tomorrow, don't die, find smooth
+
+##### s9_c01_mono_measure_once_022 · 1 konuşmacı #####
+# Oyun koşulları reg=family,civilian|sex=m|mood=funny
+10075 | K1 | Measure twice, cut once, that's what Daddy always said
+10076 | K1 | Daddy never had one of 'em shoving on the other side of the board while he measured
+10077 | K1 | Measure once, cut fast, pray the board's long enough
+
+##### s9_c01_mono_zipper_017 · 1 konuşmacı #####
+# Oyun koşulları reg=family,civilian|tmp=seasoned|sex=f|day=20,150|hour=4,11|mood=sad
+10078 | K1 | Didn't cry at the grave, didn't cry when I painted his name on the board
+10079 | K1 | Zipper stuck on my jacket this morning, Mike always did that zipper, my fingers are no good at it
+10080 | K1 | Stood out in the yard ten minutes bawling over a zipper, ten whole minutes
+
+##### s12_tracks_rule_at_end_050 · 2 konuşmacı #####
+# Oyun koşulları reg=family,civilian,worker|tmp=seasoned|mood=grim|world=trees
+10081 | K1 | New rule, nobody picks in that garden after supper, morning only, two people, one watching the trees
+10082 | K2 | On account of the tracks
+10083 | K1 | On account of the tracks, morning only, two people
+
+##### s11_a03_nell_eats_twice_013 · 2 konuşmacı #####
+# Oyun koşulları reg=family,rescue|tmp=seasoned|day=30,400|mood=calm
+10084 | K1 | Nell eats twice, morning and evening, full plate both
+10085 | K2 | Nobody's arguing that
+10086 | K1 | Somebody will in six weeks when it's beans, so I'm saying it now while it's easy
+
+##### s11_a06_take_your_hat_off_and_ask_035 · 4 konuşmacı #####
+# Oyun koşulları reg=family,rescue|tmp=seasoned|day=40,400|mood=fear
+10087 | K1 | Baby's turned sideways and Nell's been at it eleven hours
+10088 | K2 | Where's the midwife at?
+10089 | K3 | She's in there, says she needs the doctor, and she's asking for him by name
+10090 | K4 | Then go ask him, ask him proper, take your hat off and ask him
+10091 | K1 | I'll go, I'll say please, I got nothing else to trade him but that
+
+##### s12_house_kid_drawing_049 · 2 konuşmacı #####
+# Oyun koşulları reg=family,rescue|tmp=fresh,seasoned|mood=sad|world=trees
+10092 | K1 | There was kid drawings all up the hall, crayon, house, sun, dog, the usual
+10093 | K2 | That's sweet, in a way
+10094 | K1 | The last eight had the same tall fella in 'em, off to the side, in the trees, every time
+
+##### s12_mail_school_papers_038 · 2 konuşmacı #####
+# Oyun koşulları reg=family,rescue|tmp=seasoned|mood=sad
+10095 | K1 | Somebody was putting old school papers in mailboxes.. spelling tests with stars
+10096 | K2 | From the school?
+10097 | K1 | Last spring's.. every kid's name was one I knew half weren't with us anymore
+
+##### s12_mail_to_the_dead_024 · 2 konuşmacı #####
+# Oyun koşulları reg=family,rescue|tmp=fresh,seasoned|mood=sad
+10098 | K1 | I write to June and I put it in the box, I know how that sounds
+10099 | K2 | It don't sound like nothing to me
+10100 | K1 | The box is empty every morning, and I have decided I am not going to think about that too hard
+
+##### s12_tracks_small_feet_017 · 2 konuşmacı #####
+# Oyun koşulları reg=family,rescue|tmp=fresh,seasoned|hour=7,11|mood=fear|world=door,building
+10101 | K1 | I once found a tiny footprint in flour by the pantry door
+10102 | K2 | How big?
+10103 | K1 | Looked four or five years old.. ours were eleven and thirteen both asleep beside me
+
+##### s11_a03_id_rather_walk_full_047 · 3 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=60,400|mood=grim|world=vehicle
+10104 | K1 | Man at Wickham's will give six sacks of feed corn for the Ford
+10105 | K2 | Six sacks for a running truck?
+10106 | K1 | A running truck with no gas and no gas coming, six sacks is a month of eating
+10107 | K3 | And then we're walking
+10108 | K1 | Then we're walking and eating, I'd rather walk full
+
+##### s11_a05_friends_of_everybody_dangerous_039 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=40,400|mood=angry
+10109 | K1 | That old boy up Rickard Hollow was trading liquor to everybody with a gun
+10110 | K2 | That was a business
+10111 | K1 | A business that made friends of everybody dangerous within ten miles of my kids
+
+##### s11_a05_how_bad_it_is_050 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=40,400|mood=sad
+10112 | K1 | That fella with the cap, I know him, hauled hay for my daddy in eighty-seven
+10113 | K2 | You positive?
+10114 | K1 | I'm sure, and he knew me, and he never let on, and that's how I know how bad it is
+
+##### s11_a05_it_aint_the_number_004 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=40,400|mood=grim
+10115 | K1 | They bring us seed corn and then they ask how many rifles we've got
+10116 | K2 | You tell 'em?
+10117 | K1 | I tell 'em a number, it ain't the number, same question every visit, different fella asking
+
+##### s11_a05_never_blow_a_long_one_022 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=30,400|mood=calm
+10118 | K1 | One blast, come home, two, stay put, three, they're inside the wire
+10119 | K2 | And if it's a long one?
+10120 | K1 | Long one means it's me and I'm hurt, don't nobody ever blow a long one for fun
+
+##### s11_a05_thats_not_neighborly_031 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=40,400|mood=grim
+10121 | K1 | Third time this month they've asked about our well
+· K2 | What about it?
+10122 | K1 | How deep, how many gallon an hour, has it got a hand pump, that ain't neighborly
+
+##### s11_a07_keeping_four_trading_three_013 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=80,400|mood=warm|world=fence
+10123 | K1 | Sadie had seven pups in the feed room
+10124 | K2 | Seven more mouths
+10125 | K1 | Seven dogs that bark before a thing gets near the fence, we keep four, we trade three
+
+##### s11_a07_they_know_its_real_039 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|day=80,400|mood=warm
+10126 | K1 | I remember four kids running a water line.. bucket brigade twice a day
+10127 | K2 | Real work for nine-year-olds
+10128 | K1 | They knew it was real.. looked less scared doing it than standing round listening to us
+
+##### s12_mut_hens_029 · 1 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|hour=6,10|mood=grim|world=door
+10129 | K1 | Come on out, door's open, feed's down, come on
+10130 | K1 | Fine, you know something I don't, stay up there
+
+##### s12_tracks_horse_at_gate_013 · 2 konuşmacı #####
+# Oyun koşulları reg=family,worker|tmp=seasoned|hour=5,9|mood=sad|world=vehicle
+10131 | K1 | That mare stands at the gate at five every morning waiting on Delbert's truck
+10132 | K2 | Truck ain't coming
+10133 | K1 | I know the truck ain't coming, you can't explain a truck to a horse
+
+##### s8_gang_bad_saturday_196 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=grim
+10134 | K1 | Inventory, two nines, one forty-five, the sawed-off, the farmer's deer rifle
+10135 | K2 | Rounds?
+10136 | K1 | Thirty-one nine, six for the forty-five, eleven shells, twenty for the rifle
+10137 | K3 | That's a bad Saturday night on Broadway
+10138 | K1 | That's all of it, for all of us, for good
+
+##### s8_gang_bible_latch_137 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=warm
+10139 | K1 | My sister went with the church people in Rosewood, said she ain't living with a gang
+10140 | K2 | She said it like that?
+10141 | K1 | To my face, then she hugged me and put a Bible in my bag
+10142 | K2 | You read it?
+10143 | K1 | It's holding the ammo box lid shut, I'll read it when I fix the latch
+
+##### s8_gang_blaze_orange_135 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10144 | K1 | Why you wearing a hunter orange vest?
+10145 | K2 | Country folks don't shoot at orange, orange means you a person
+10146 | K1 | You look like a traffic cone, man
+10147 | K2 | A traffic cone with no holes in it
+
+##### s8_gang_blink_code_164 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|hour=20,5|mood=calm|world=vehicle,building,rooftop
+10148 | K1 | Flashlight from the roof, one blink, all good, two, something's coming, three, everybody to the van
+10149 | K2 | What's four?
+10150 | K1 | Ain't no four
+10151 | K3 | What if it's people coming? Not them, people
+10152 | K1 | Then two blinks, and you keep the light on 'em so they know we see 'em
+
+##### s8_gang_bmx_scout_197 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=warm
+10153 | K1 | Man-Man scouts on that little BMX, quiet as anything
+10154 | K2 | He fast?
+10155 | K1 | He's twelve and scared, ain't nothing in this county faster than that
+
+##### s8_gang_boss_scared_mutter_189 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|role=gang_boss|mood=fear|world=window
+10156 | K1 | Can't let 'em see me scared, first time they see it, it's over
+10157 | K1 | Mike never looked scared, not once, not when they shot out the windows on Thirty-Eighth
+10158 | K1 | Maybe he was, maybe he was just better at hiding it than me
+
+##### s8_gang_bow_soup_163 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=funny
+10159 | K1 | Pastor at the Rosewood food line made us bow our heads before he'd pour the soup
+10160 | K2 | You bowed?
+10161 | K1 | Bowed, one eye open and one hand on the strap
+10162 | K3 | Soup was good, though
+10163 | K1 | Soup was real good, I might go back and bow some more
+
+##### s8_gang_bus_pass_178 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=2,20|mood=sad|world=vehicle
+10164 | K1 | Still got my monthly bus pass in my wallet, paid through July
+10165 | K2 | Gonna catch a bus?
+10166 | K1 | Number eighteen, rode it every morning with my little brother to his school
+10167 | K2 | Keep the pass
+10168 | K1 | I'm keeping it, it's still good for thirteen more days
+
+##### s8_gang_calling_marcus_174 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|hour=19,23|mood=fear|world=road
+10169 | K1 | You hear that? Lady calling a name out in the dark
+· K2 | Calling who?
+10170 | K1 | Sounds like Marcus, over and over, same way my mama called us in off the street
+10171 | K2 | Want to go look?
+10172 | K1 | Nah, I hear it every night, every night it's a little closer to our end of town
+
+##### s8_gang_can_labels_158 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=warm|world=vehicle
+10173 | K1 | What's that one say?
+10174 | K2 | P... peas
+10175 | K1 | And that one?
+10176 | K2 | Car... carrots, I ain't stupid, I just never went much
+10177 | K1 | Didn't say stupid, said read the next can
+
+##### s8_gang_cardinals_jacket_116 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=fear
+10178 | K1 | I remember one getting through a man's good Cardinals jacket
+10179 | K2 | Through the jacket? That jacket was thick
+10180 | K1 | Thick. That's what he kept telling himself
+10181 | K2 | Did he let anybody look?
+10182 | K1 | No. Kept it zipped, I think he was scared of what we'd say
+
+##### s8_gang_church_court_115 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny|world=fence
+10183 | K1 | Found a ball and a hoop behind the Baptist church, real rim, real net
+10184 | K2 | Can't dribble out here, sound carries
+10185 | K3 | We played one game to eleven, had eight of them watching from the fence by the end
+10186 | K1 | Better crowd than any game at Shawnee Park
+10187 | K3 | Crowd kept trying to come out on the court, though
+
+##### s8_gang_connect_chain_136 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=2,90|mood=grim
+10188 | K1 | Saw our connect by the Dixie Highway exit, still in his good suit, walking wrong
+10189 | K2 | He still owe us for that front?
+10190 | K1 | He owe everybody, he still got the gold chain on
+10191 | K3 | Go get it, then
+10192 | K1 | That chain's staying right where it is, I ain't collecting from that
+
+##### s8_gang_cooler_pills_154 · 4 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|mood=angry
+10193 | K1 | Somebody took the pills out the cooler
+10194 | K2 | Never touched it
+10195 | K3 | Me neither, man
+10196 | K4 | Nobody touched nothing, so everybody empty your pockets on the hood
+10197 | K1 | Whoever it was gets one night to put 'em back, after that it ain't a question no more
+
+##### s8_gang_cornbread_counts_145 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|day=7,3650|mood=funny
+10198 | K1 | Trailer park in Irvington pays us in food now, two cans a trailer, every Sunday
+10199 | K2 | What they get for it?
+10200 | K1 | Nobody else robs 'em, and we put down the dead ones at the gate
+10201 | K3 | Lady in number nine paid in cornbread
+10202 | K1 | Cornbread counts, tell her it counts double
+
+##### s8_gang_corner_love_125 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=calm
+10203 | K1 | Old head told me when I was twelve, the corner don't love you back
+10204 | K2 | He was right
+10205 | K1 | He was, corner's gone now, still don't love me
+10206 | K2 | Crew does, some days
+
+##### s8_gang_count_off_186 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|hour=5,9|mood=fear|world=window,building
+· K1 | Count off
+· K2 | One
+10207 | K3 | Two
+10208 | K1 | Three's me, where's four? Where's Kev at?
+10209 | K2 | His blanket's still warm
+10210 | K3 | Bathroom window's open
+
+##### s8_gang_counting_bag_106 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=sad
+10211 | K1 | Why you still counting that bag every night?
+10212 | K2 | Eleven thousand four hundred, two years on the corner
+10213 | K1 | Can't buy a stick of gum with it, man
+10214 | K2 | I know what it can't do, let me count
+10215 | K1 | And when you done?
+10216 | K2 | Start over, keeps my hands busy
+
+##### s8_gang_country_dark_101 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|hour=21,4|mood=fear
+10217 | K1 | Man, it's too dark out here, where the streetlights at?
+10218 | K2 | County don't do streetlights, county does crickets
+10219 | K3 | Something just walked through that corn
+10220 | K1 | Something like a cow, or something like them?
+10221 | K3 | I don't know what a cow sounds like, man, I'm from Portland
+
+##### s8_gang_country_set_171 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10222 | K1 | Why'd you throw up the set at that farmer?
+10223 | K2 | Habit, he was mean-mugging me
+10224 | K1 | He waved back
+10225 | K2 | He waved with a shotgun
+10226 | K1 | That's a country set, we don't want no beef with that set
+
+##### s8_gang_cow_fryer_132 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=7,3650|mood=funny
+10227 | K1 | It's a cow, just standing there, that's a whole lot of burgers
+10228 | K2 | You know how to cut up a cow?
+10229 | K1 | No, you?
+10230 | K3 | I worked the fryer at the chicken place on Broadway two summers
+10231 | K2 | That's chicken, comes already cut
+10232 | K3 | I'm saying I'm the closest thing we got
+
+##### s8_gang_cowboy_coffee_172 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|hour=5,10|mood=warm
+10233 | K1 | Who made coffee?
+10234 | K2 | Miss Loretta from room eleven, boiled it in a pot with the grounds right in it
+10235 | K1 | It's full of grounds
+10236 | K2 | She says strain it through your teeth
+10237 | K1 | It's good, though
+10238 | K2 | Don't tell her, she'll start charging
+
+##### s8_gang_d_cells_126 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|day=10,3650|mood=funny|world=vehicle
+10239 | K1 | Forget dope, batteries is the new work
+10240 | K2 | What's D-cells going for?
+10241 | K1 | Four of 'em gets you a box of shells or a bag of rice in Riverside
+10242 | K3 | We got a whole electronics store stockroom sitting in the van
+10243 | K1 | Then we the biggest dealers in Knox County, nobody lick the product
+
+##### s8_gang_dairy_name_168 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=7,3650|mood=funny
+10244 | K1 | Country kid we picked up needs a name
+10245 | K2 | What's his real name?
+10246 | K3 | Dwight
+10247 | K1 | We can't have a Dwight
+10248 | K2 | He milked that cow by himself, call him Dairy
+10249 | K3 | My name's Dwight
+10250 | K1 | Not no more, Dairy
+
+##### s8_gang_deputy_gas_108 · 4 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=angry
+10251 | K1 | Deputy out at the Rosewood station wants to know which way the big crowd of them is heading
+10252 | K2 | We don't talk to police
+10253 | K3 | It's one deputy with a gas can, he ain't police no more, he's a man with a gas can
+10254 | K2 | Badge still on his shirt
+10255 | K4 | He trades gas for what we know, that's business, that ain't snitching
+10256 | K2 | Then you tell him, I'm not saying one word to no badge
+
+##### s8_gang_deuce_ditch_173 · 4 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|day=7,3650|mood=angry|world=road
+10257 | K1 | West Point raiders knew exactly when we left the motel yesterday
+10258 | K2 | Somebody told 'em
+10259 | K3 | Deuce been walking out to the road every night, says he's using the ditch
+10260 | K4 | Nobody uses a ditch for forty minutes
+10261 | K1 | Bring Deuce, bring him and a shovel
+10262 | K2 | Shovel for what?
+10263 | K1 | He's gonna dig while he talks
+
+##### s8_gang_dice_shifts_153 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|hour=18,2|mood=funny|world=building
+10264 | K1 | Seven, pay me
+10265 | K2 | Pay you what? We shooting for watch shifts
+10266 | K1 | Then you got my Tuesday
+10267 | K3 | He's got your Tuesday, my Wednesday and Boo's whole weekend
+10268 | K2 | I'm gonna be on that roof till Christmas
+10269 | K1 | Should've walked when you was up
+
+##### s8_gang_do_not_disturb_128 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=funny|world=door
+10270 | K1 | Motel's got twenty-two rooms, we're in six of 'em
+10271 | K2 | What's in the rest?
+10272 | K3 | Guests, still checked in, them doors stay shut
+10273 | K1 | Hang a Do Not Disturb on every knob, this time we mean it
+
+##### s8_gang_filthy_nine_180 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=calm
+10274 | K1 | Your nine is filthy, When's the last time you cleaned it?
+10275 | K2 | Never, never had to, never shot it this much
+10276 | K1 | It jams on you out there, you ain't gonna get another chance to clean it
+10277 | K2 | Show me, then
+10278 | K1 | Sit down, spring comes out first, don't let it fly across the room
+
+##### s8_gang_four_four_103 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|hour=21,23|mood=sad
+10279 | K1 | Every night at ten I still punch four-four into Tone's pager number on the motel phone
+10280 | K2 | That phone ain't even got a dial tone
+10281 | K1 | I know, four-four means we good, he always hit back four-four
+10282 | K2 | What's the code for we ain't good?
+10283 | K1 | Never needed one
+
+##### s8_gang_four_months_shoes_195 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|mood=grim
+10284 | K1 | Them Tone's shoes?
+10285 | K2 | He'd want somebody wearing 'em
+10286 | K1 | He'd want 'em back, he saved four months for them shoes
+10287 | K2 | Then he can come get 'em
+
+##### s8_gang_fourteen_deal_110 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=warm|world=building
+10288 | K1 | If a fourteen-year-old asked you for a gun, what would you say?
+10289 | K2 | You're fourteen
+10290 | K1 | They'd tell you fourteen is grown now, look around
+10291 | K2 | I'd tell them I wanted them to reach fifteen. That's not a job you prove with a gun
+
+##### s8_gang_fresh_ones_run_138 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=fear
+10292 | K1 | Nee-Nee says some of 'em run
+10293 | K2 | Nee-Nee says a lot of stuff
+10294 | K3 | I said the fresh ones run, the ones just turned, like their legs still remember
+10295 | K1 | How long they remember?
+10296 | K3 | Long enough to catch Scooter
+
+##### s8_gang_friday_envelope_149 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=7,3650|mood=warm
+10297 | K1 | It's Friday, Friday was payday
+10298 | K2 | Payday in what?
+10299 | K1 | I'm just saying, every Friday Big Mike came through with the envelopes
+10300 | K2 | Here, envelope, it's a can of peaches
+10301 | K1 | Best payday I had all month
+
+##### s8_gang_fried_bologna_193 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10302 | K1 | What you miss most?
+10303 | K2 | Fried bologna, white bread, mustard, cut the edge so it don't bubble up
+10304 | K1 | That's it? Not your girl? Not your ride?
+10305 | K2 | My girl left in May, my ride got repossessed in June, bologna never did me like that
+
+##### s8_gang_gas_deed_159 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|day=7,3650|hour=16,5|mood=angry|world=vehicle
+10306 | K1 | Raiders out of West Point parked a truck at our gas station
+10307 | K2 | Our gas station? Since when do we own a gas station?
+10308 | K1 | Since we cleared every dead thing out that lot and hand-pumped the tank, that's a deed
+10309 | K3 | They got four rifles on that truck
+10310 | K1 | Then we come back tonight with five
+
+##### s8_gang_god_counting_161 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad
+10311 | K1 | Man-Man asked me if Big Mike went to heaven, with everything he done
+10312 | K2 | What you tell him?
+10313 | K1 | Told him Mike carried three kids out of Cotter Homes on his back, God was probably counting
+10314 | K2 | Was He?
+10315 | K1 | I don't know, I would've counted
+
+##### s8_gang_grave_fishing_194 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=7,3650|mood=calm|world=water
+10316 | K1 | Old man with the shotgun wants somebody to walk him to his wife's grave Sunday
+10317 | K2 | What's he paying?
+10318 | K1 | Says he'll teach whoever goes how to fish the river
+10319 | K3 | I'll walk him
+10320 | K2 | You hate fish
+10321 | K3 | I hate starving more
+
+##### s8_gang_greens_on_109 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad|world=building
+10322 | K1 | My grandmama's house is on Thirty-Fourth Street, plastic still on the couch
+10323 | K2 | You think she's there?
+10324 | K1 | She wasn't leaving, told me on the phone, said she had greens on
+10325 | K2 | Greens?
+10326 | K1 | Said it like it was a reason, greens on the stove, couldn't leave 'em
+
+##### s8_gang_hand_ink_146 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=grim
+10327 | K1 | Church folks saw the ink on my hand and wouldn't let me in their gym
+10328 | K2 | Ink says what it says
+10329 | K1 | Ink says Portland, that's a neighborhood, that's where my mama lived
+10330 | K2 | They don't know that, they know what they heard on the six o'clock news
+
+##### s8_gang_handshake_snap_192 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad
+10331 | K1 | Do the handshake before you go
+10332 | K2 | Man, we ain't twelve
+10333 | K1 | Do it, all the way through, the snap at the end
+· K2 | Why?
+10334 | K1 | Because Tone left without doing it
+
+##### s8_gang_hold_the_block_102 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=1,60|mood=grim|world=vehicle
+10335 | K1 | Big Mike told us get the shorties out the city, said he'd hold the block
+10336 | K2 | Hold it against what? The whole West End was on fire
+10337 | K1 | Said somebody gotta be there when folks come back
+10338 | K3 | Nobody's coming back to Broadway
+10339 | K1 | So who calls it now?
+10340 | K2 | Whoever's still breathing and holding the van keys, that's me
+
+##### s8_gang_hydrant_creek_123 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=0,70|hour=11,18|mood=funny|world=water
+10341 | K1 | Back home we'd crack open the fire hydrant on a day like this
+10342 | K2 | No hydrants out here, they got a creek
+10343 | K3 | Creek's got snakes
+10344 | K1 | Hydrant didn't have snakes
+10345 | K2 | Hydrant had Five-O rolling up in ten minutes to shut it off
+10346 | K3 | I'll take the snakes
+
+##### s8_gang_ice_cream_truck_147 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=fear|world=vehicle
+10347 | K1 | Ice cream truck on the shoulder, keys in it
+10348 | K2 | Anything inside?
+10349 | K1 | Freezer full of melted everything, smells like a birthday party died in there
+10350 | K3 | Does it start?
+10351 | K1 | It starts, and the music box comes on and won't shut off
+10352 | K2 | Leave it, leave it right there
+
+##### s8_gang_ice_machine_165 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny|world=vehicle,door
+10353 | K1 | Nee-Nee put down three of 'em with a tire iron while you was hiding in the ice machine
+10354 | K2 | I was not in the ice machine, I was next to the ice machine
+10355 | K3 | You was in it, your shoes was sticking out the door
+10356 | K1 | From now on Nee-Nee picks who goes on runs
+10357 | K2 | Fine, pick me, I'll show you
+10358 | K3 | Ice machine's still there if you need it
+
+##### s8_gang_juice_debt_117 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|mood=angry|world=door
+10359 | K1 | Juice still owes the crew two thousand from June
+10360 | K2 | Juice is dead, Twan
+10361 | K1 | Then his brother owes it
+10362 | K3 | His brother's fifteen and burning up with fever in the back room
+10363 | K1 | Debt's a debt
+10364 | K2 | Then go collect, go knock on that back room door and collect
+
+##### s8_gang_jump_in_roof_105 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=grim|world=building,rooftop
+10365 | K1 | Remember Shorty wanting to get jumped in?
+10366 | K2 | By who? Half the crew could barely stand
+10367 | K3 | You wanted him on watch instead, to prove he'd show up
+10368 | K1 | Wasn't how it used to go
+10369 | K3 | Nothing was how it used to go anymore
+
+##### s8_gang_jv_jerseys_160 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=funny
+10370 | K1 | Found a box of basketball jerseys at the high school, all the same color
+10371 | K2 | So now we look like a team
+10372 | K3 | Says Junior Varsity on the back, every one of 'em
+10373 | K1 | Wear it, nobody shoots at JV, nobody even hates JV
+
+##### s8_gang_kids_in_fire_157 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,60|mood=angry|world=water
+10374 | K1 | Last I heard, my kids were in the city, I keep thinking about going back
+10375 | K2 | I've heard awful things, doesn't mean I know what's waiting there
+10376 | K1 | Doesn't tell me where my kids are either
+10377 | K3 | Let him go
+10378 | K2 | I'd want him to check what he could take and how he'd get back
+10379 | K3 | And ask for help before he leaves, don't send him off with promises we can't back up
+
+##### s8_gang_knock_nobody_179 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+· K1 | Knock knock
+10380 | K2 | Man, don't
+10381 | K1 | Knock knock!
+· K3 | Who's there?
+10382 | K1 | Nobody, nobody's there, nobody's anywhere, hahaha!
+10383 | K3 | That ain't even a joke
+10384 | K1 | It was funnier in my head
+
+##### s8_gang_know_my_name_mutter_200 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|mood=angry
+10385 | K1 | Everybody I ever had beef with is dead, everybody I ever loved is dead
+10386 | K1 | And the only thing still wants a piece of me don't even know my name
+10387 | K1 | On the block, at least, they knew my name
+
+##### s8_gang_lagrange_brother_183 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad|world=door
+10388 | K1 | My brother's doing six years up at LaGrange
+10389 | K2 | You think they let 'em out?
+10390 | K1 | Either they let 'em out or they locked the doors and left
+10391 | K2 | Maybe he's out
+10392 | K1 | He always said he'd do every day and walk out the front gate, four years left, he'd wait
+
+##### s8_gang_laser_picture_124 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad
+10393 | K1 | Only picture of my daughter I got is her school picture, the one with the lasers behind her
+10394 | K2 | She look like you?
+10395 | K1 | Looks like her mama, thank God, got my ears, though
+10396 | K2 | Where she at?
+10397 | K1 | With her mama, in Shively, I say that like I know

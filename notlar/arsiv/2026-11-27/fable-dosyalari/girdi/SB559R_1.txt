@@ -1,0 +1,334 @@
+# Project A-Life · Project Zomboid Build 42 · Sandbox ayarları · SB559R_1.txt
+# Dünya oluşturma ekranında oyuncu veya sunucu yöneticisi A-Life modunun davranışını ayarlar. Metinler ekran etiketleri, açılır liste değerleri ve açıklamalardır.
+# Yalnızca numaralı İngilizce satırları çevir. Çıktı dosyası SB559R_1.txt; her satır N | Türkçe. Sırayı ve numaraları koru.
+# Sayfa adı ayar grubunun başlığıdır. Ayar adı kontrolün etiketidir; ipucu aynı ayarı açıklar; seçenek N listedeki konumu gösterir. Bölüm başlıkları ve # notları bağlamdır.
+# \n ekrandaki satır sonudur; çıktıda aynı konumda iki karakter olarak \n yaz. Sayıları, seçenek sırasını, birimleri ve varsayılanları kaynakta verildiği gibi aktar. Bu pakette dinamik yer tutucu yok.
+# Aynı ayarın adını ve seçeneklerini ipucunda da aynı Türkçeyle an. Yönetici eyleminde spawn = oluştur, dünyada kendiliğinden belirme = ortaya çıkma.
+# Terimler: [Expert] → [Uzman], NPC → NPC, outpost → karakol, squad → tim, faction → fraksiyon, safehouse → güvenli ev, tile → kare, raid → baskın, encounter → karşılaşma, preset → ön ayar, default → varsayılan, crew → ekip
+
+##### Population #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+1 | ayar adı | Population
+2 | ipucu | How many NPCs, groups and outposts the world holds: spawn rates, caps, encounters and outposts. Only default-valued options change. Reload for full effect.\nDefault High (3).
+3 | seçenek 1 | Low
+4 | seçenek 2 | Medium
+5 | seçenek 3 | High
+6 | seçenek 4 | Very high (heavy, may lag)
+
+##### Backup calls answered by helicopter (percent) #####
+# Sandbox sayfası: A-Life: Aircraft
+7 | ayar adı | Backup calls answered by helicopter (percent)
+8 | ipucu | How often a law, military or elite group that calls for backup gets a helicopter that rappels the squad in, instead of a car. 0 means cars only.\nDefault 40.
+
+##### Helicopters can be shot down #####
+# Sandbox sayfası: A-Life: Aircraft
+9 | ayar adı | Helicopters can be shot down
+10 | ipucu | On: bullets from players and from hostile NPCs wound a low-flying helicopter; a badly hit one loses height and falls, crashes, burns and leaves a wreck. Off: helicopters cannot be hurt.\nDefault on.
+
+##### Helicopter toughness #####
+# Sandbox sayfası: A-Life: Aircraft
+11 | ayar adı | Helicopter toughness
+12 | ipucu | How much damage a helicopter takes before it is shot down. A rifle round does about 16 to 24 points; a pistol round about 8. Hits only count when they find the helicopter.\nDefault 120.
+
+##### Crashed helicopters burn #####
+# Sandbox sayfası: A-Life: Aircraft
+13 | ayar adı | Crashed helicopters burn
+14 | ipucu | A crashed helicopter sets a few fires around the wreck. Off: no fire.\nDefault on.
+
+##### Helicopter wreck stays (game hours) #####
+# Sandbox sayfası: A-Life: Aircraft
+15 | ayar adı | Helicopter wreck stays (game hours)
+16 | ipucu | How long a crashed helicopter stays in the world before it is cleared, once no player is within 120 tiles.\nDefault 48.
+
+##### Crash survivors (percent) #####
+# Sandbox sayfası: A-Life: Aircraft
+17 | ayar adı | Crash survivors (percent)
+18 | ipucu | Chance that each person aboard a crashing helicopter survives, hurt and hostile. The pilot is capped at 20.\nDefault 35.
+
+##### Failing helicopters leave smoke #####
+# Sandbox sayfası: A-Life: Aircraft
+19 | ayar adı | Failing helicopters leave smoke
+20 | ipucu | A badly hit helicopter leaves a trail of smoke on the ground beneath it as it sinks and falls.\nDefault on.
+
+##### Crashed helicopters explode #####
+# Sandbox sayfası: A-Life: Aircraft
+21 | ayar adı | Crashed helicopters explode
+22 | ipucu | A crash ends in an explosion and a fireball at the wreck. Nothing explodes when a player stands within 6 tiles of the impact. Off: only the fires.\nDefault on.
+
+##### Shooting a helicopter has consequences #####
+# Sandbox sayfası: A-Life: Aircraft
+23 | ayar adı | Shooting a helicopter has consequences
+24 | ipucu | Firing at a helicopter and shooting it down is held against the shooter by the faction it belongs to, as if the crew had been shot. Off: no standing changes.\nDefault on.
+
+##### Backup helicopters rappel their squad #####
+# Sandbox sayfası: A-Life: Aircraft
+25 | ayar adı | Backup helicopters rappel their squad
+26 | ipucu | A backup call answered by helicopter sends a real one that hovers near the contact and rappels the squad down. Off: the squad appears on the ground after a delay.\nDefault on.
+
+##### Helicopter lowest flight height (metres) #####
+# Sandbox sayfası: A-Life: Aircraft
+27 | ayar adı | Helicopter lowest flight height (metres)
+28 | ipucu | Each helicopter picks a height between the lowest and the highest value and drifts to a new one every few seconds while circling. Close flights use about half.\nDefault 36.
+
+##### Helicopter highest flight height (metres) #####
+# Sandbox sayfası: A-Life: Aircraft
+29 | ayar adı | Helicopter highest flight height (metres)
+30 | ipucu | Upper end of the height range. Set it equal to the lowest height for a helicopter that always flies at one height. A value below the lowest height is raised to it.\nDefault 60.
+
+##### Helicopter highest flight height that stays on screen (metres) #####
+# Sandbox sayfası: A-Life: Aircraft
+31 | ayar adı | Helicopter highest flight height that stays on screen (metres)
+32 | ipucu | Helicopters never fly above this height, so they stay on screen: in the isometric view each floor of height moves one 96 pixels up. 0 uses the height range alone.\nDefault 18.
+
+##### Helicopter escorts a moving player #####
+# Sandbox sayfası: A-Life: Aircraft
+33 | ayar adı | Helicopter escorts a moving player
+34 | ipucu | While the player drives (or runs), a circling helicopter flies beside the player instead of staying behind, then returns to circling when the player stops. Off: it only circles a slowly moving centre.\nDefault on.
+
+##### Helicopter escort side distance (tiles) #####
+# Sandbox sayfası: A-Life: Aircraft
+35 | ayar adı | Helicopter escort side distance (tiles)
+36 | ipucu | How far to the side of the player the escorting helicopter flies.\nDefault 22.
+
+##### Helicopter escort side #####
+# Sandbox sayfası: A-Life: Aircraft
+37 | ayar adı | Helicopter escort side
+38 | ipucu | Escorts 22 tiles to this side and 6 tiles behind your direction of travel. Auto chooses the more open side and avoids rapid switching.\nDefault Right (1).
+39 | seçenek 1 | Right
+40 | seçenek 2 | Left
+41 | seçenek 3 | Auto
+
+##### Helicopter catch-up speed margin (km/h) #####
+# Sandbox sayfası: A-Life: Aircraft
+42 | ayar adı | Helicopter catch-up speed margin (km/h)
+43 | ipucu | When behind, the helicopter can fly this much faster than your vehicle, within its flight limits. It never teleports.\nDefault 75.
+
+##### Replace the game's helicopter event with ours #####
+# Sandbox sayfası: A-Life: Aircraft
+44 | ayar adı | Replace the game's helicopter event with ours
+45 | ipucu | The game's own helicopter event, set in the base Helicopter sandbox option, sends our Black Hawk instead on the same days and hours. Never both at once. Off: the game's helicopter returns.\nDefault on.
+
+##### Helicopter flyby every (game hours) #####
+# Sandbox sayfası: A-Life: Aircraft
+46 | ayar adı | Helicopter flyby every (game hours)
+47 | ipucu | Average time between helicopters that fly past or circle near a player, at random. Not during the first hours of a character. 0 turns flybys off.\nDefault 36.
+
+##### Helicopter noise that draws zombies (tiles) #####
+# Sandbox sayfası: A-Life: Aircraft
+48 | ayar adı | Helicopter noise that draws zombies (tiles)
+49 | ipucu | How far a flying helicopter is heard by zombies. Lower flight and hovering are louder, passing is quieter. 0 means zombies ignore helicopters.\nDefault 50.
+
+##### Black Hawk helicopter encounters #####
+# Sandbox sayfası: A-Life: Aircraft
+50 | ayar adı | Black Hawk helicopter encounters
+51 | ipucu | Allows the Black Hawk helicopter to appear as a second helicopter encounter. Off: it never appears.\nDefault on.
+
+##### Black Hawk share of helicopter drops (percent) #####
+# Sandbox sayfası: A-Life: Aircraft
+52 | ayar adı | Black Hawk share of helicopter drops (percent)
+53 | ipucu | Chance that a helicopter drop on a backup call is the Black Hawk, not the standard helicopter. Squads over three riders use the standard one.\nDefault 30.
+
+##### Black Hawk door gunners #####
+# Sandbox sayfası: A-Life: Aircraft
+54 | ayar adı | Black Hawk door gunners
+55 | ipucu | The Black Hawk's door gunners fire at you and at zombies near you, but only when the crew is hostile to you (same rule as a drive-by). Off: the Black Hawk never shoots.\nDefault on.
+
+##### Black Hawk gunner hit chance (percent) #####
+# Sandbox sayfası: A-Life: Aircraft
+56 | ayar adı | Black Hawk gunner hit chance (percent)
+57 | ipucu | Chance that one gunner round hits you at point blank. It falls off with distance, down to 15 percent of this value at the gunner's range.\nDefault 8.
+
+##### Black Hawk gunner damage (percent) #####
+# Sandbox sayfası: A-Life: Aircraft
+58 | ayar adı | Black Hawk gunner damage (percent)
+59 | ipucu | How much of a normal rifle wound a gunner hit does to you.\nDefault 25.
+
+##### Black Hawk gunner range (tiles) #####
+# Sandbox sayfası: A-Life: Aircraft
+60 | ayar adı | Black Hawk gunner range (tiles)
+61 | ipucu | Gunners only fire at targets this close to the helicopter.\nDefault 40.
+
+##### Black Hawk gunners spray zombies #####
+# Sandbox sayfası: A-Life: Aircraft
+62 | ayar adı | Black Hawk gunners spray zombies
+63 | ipucu | Some bursts go at zombies near the player instead of at the player. Some of those rounds kill or hurt a zombie.\nDefault on.
+
+##### NPCs on foot step out of the way of moving vehicles #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+64 | ayar adı | NPCs on foot step out of the way of moving vehicles
+65 | ipucu | NPCs on foot in the path of a moving car sidestep out of it and run when it is about to hit. Parked, receding and passing cars are ignored.\nDefault on.
+
+##### NPC flanking #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+66 | ayar adı | NPC flanking
+67 | ipucu | NPC squads send a member round the side of a target they cannot reach head on. Off: they keep fighting from the front.\nDefault on.
+
+##### NPC squad push #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+68 | ayar adı | NPC squad push
+69 | ipucu | Squads advance together on a target that is pinned down or reloading. Off: they hold their positions.\nDefault on.
+
+##### NPC suppressing fire #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+70 | ayar adı | NPC suppressing fire
+71 | ipucu | NPCs pin a target down with bursts and near misses before closing in. Off: they only shoot to hit.\nDefault on.
+
+##### Quick spawn group size #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+72 | ayar adı | Quick spawn group size
+73 | ipucu | How many NPCs the admin quick spawn makes when you spawn a faction. The leader comes first. A faction that needs more members keeps its own minimum.\nDefault 5.
+
+##### Helicopter frequency #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+74 | ayar adı | Helicopter frequency
+# Ekran atfı: A-Life helicopters → A-Life helikopterleri
+75 | ipucu | How often A-Life helicopters show up: flybys, backup, searchlights. They get rarer as the days pass. Low is half as often, High is twice as often, Off stops every A-Life helicopter and its sounds. A-Life helicopters must be on.\nDefault Normal (2).
+76 | seçenek 1 | Low
+77 | seçenek 2 | Normal
+78 | seçenek 3 | High
+79 | seçenek 4 | Off
+
+##### Hostile and raid helicopters #####
+# Sandbox sayfası: A-Life: Aircraft
+80 | ayar adı | Hostile and raid helicopters
+81 | ipucu | Lets helicopters turn hostile and circle to attack, and lets full-scale raids bring a helicopter (raid gunship, helicopter drop). Off: no helicopter ever attacks and raids arrive on foot or by car.\nDefault on.
+
+##### Helicopter circling limit (minutes) #####
+# Sandbox sayfası: A-Life: Aircraft
+82 | ayar adı | Helicopter circling limit (minutes)
+83 | ipucu | A helicopter that circles you or your base flies away after this many minutes, and no new one circles the same place for six game hours. 0 means no limit.\nDefault 8.
+
+##### Helicopter noise attracts zombies #####
+# Sandbox sayfası: A-Life: Aircraft
+84 | ayar adı | Helicopter noise attracts zombies
+85 | ipucu | On: helicopter rotors, arrivals and searchlights make noise that pulls zombies in. Off: they stay audible to you but do not draw zombies.\nDefault off.
+
+##### Helicopter music #####
+# Sandbox sayfası: A-Life: Features
+86 | ayar adı | Helicopter music
+# Ekran atfı: A-Life: Aircraft · bu ayar için seçtiğin Türkçe adı kullan.
+87 | ipucu | Some helicopter flybys play a music track. Off: no helicopter ever plays music, only the rotor. Each player can also turn it off for themselves in the journal Settings, Helicopter music. The track weights are on the A-Life: Aircraft page.\nDefault on.
+
+##### Helicopter flyby: no-music weight #####
+# Sandbox sayfası: A-Life: Aircraft
+88 | ayar adı | Helicopter flyby: no-music weight
+89 | ipucu | Relative chance that a flyby plays no music. Chances are the weights divided by their sum, so they need not add up to 100. All zero: no music. Needs Helicopter flyby music on.\nDefault 50.
+
+##### Helicopter flyby: music track 1 weight #####
+# Sandbox sayfası: A-Life: Aircraft
+90 | ayar adı | Helicopter flyby: music track 1 weight
+91 | ipucu | Relative chance of flyby music track 1. Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.
+
+##### Helicopter flyby: music track 2 weight #####
+# Sandbox sayfası: A-Life: Aircraft
+92 | ayar adı | Helicopter flyby: music track 2 weight
+93 | ipucu | Relative chance of flyby music track 2. Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.
+
+##### Helicopter flyby: music track 3 weight #####
+# Sandbox sayfası: A-Life: Aircraft
+94 | ayar adı | Helicopter flyby: music track 3 weight
+95 | ipucu | Relative chance of flyby music track 3. Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.
+
+##### Helicopter flyby: music track 4 weight #####
+# Sandbox sayfası: A-Life: Aircraft
+96 | ayar adı | Helicopter flyby: music track 4 weight
+97 | ipucu | Relative chance of flyby music track 4 (Bad to the Bone). Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.
+
+##### Helicopter flyby: music track 5 weight #####
+# Sandbox sayfası: A-Life: Aircraft
+98 | ayar adı | Helicopter flyby: music track 5 weight
+99 | ipucu | Relative chance of flyby music track 5 (California Dreamin'). Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.
+
+##### Helicopter flyby: music track 6 weight #####
+# Sandbox sayfası: A-Life: Aircraft
+100 | ayar adı | Helicopter flyby: music track 6 weight
+101 | ipucu | Relative chance of flyby music track 6 (Mother). Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.
+
+##### NPC car frequency #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+102 | ayar adı | NPC car frequency
+# Ekran atfı: Enable NPC vehicles → NPC araçlarını etkinleştir
+# Ekran atfı: Drive-bys · bu ayar için seçtiğin Türkçe adı kullan.
+# Ekran atfı: Police response · bu ayar için seçtiğin Türkçe adı kullan.
+103 | ipucu | How many NPC cars are on the roads: ambient traffic, drive-bys and pull-ups. Low is about 40 percent, High is 1.5 times, Off stops all ambient NPC car traffic (raid, police response and scripted cars follow their own switches). Enable NPC vehicles must be on.\nDefault Normal (2).
+104 | seçenek 1 | Low
+105 | seçenek 2 | Normal
+106 | seçenek 3 | High
+107 | seçenek 4 | Off
+
+##### Enable JS-5 SMG on NPCs #####
+# Sandbox sayfası: A-Life: Weapons
+108 | ayar adı | Enable JS-5 SMG on NPCs
+109 | ipucu | NPCs that would carry the JS-5 submachine gun carry an M9 pistol instead when this is off.\nDefault on.
+
+##### Enable M60 machine gun on NPCs #####
+# Sandbox sayfası: A-Life: Weapons
+110 | ayar adı | Enable M60 machine gun on NPCs
+# Ekran atfı: Juggernauts · bu ayar için seçtiğin Türkçe adı kullan.
+111 | ipucu | Juggernauts, tower gunners and Creator presets that would carry the M60 machine gun carry an M16 assault rifle instead when this is off.\nDefault on.
+
+##### Missed shots look like misses #####
+# Sandbox sayfası: A-Life: Weapons
+112 | ayar adı | Missed shots look like misses
+113 | ipucu | A shot that fails its to-hit roll is a plain miss: no blood, no reaction, no knock-down. Sets the vanilla Firearms Use Damage Chance to Disabled at world start; off restores the old value.\nDefault on.
+
+##### Minimum hit chance against zombies (percent) #####
+# Sandbox sayfası: A-Life: Weapons
+114 | ayar adı | Minimum hit chance against zombies (percent)
+115 | ipucu | At least this share of your aimed shots at zombies deal damage, however low the engine hit chance falls (night, full auto, long range). 0 is vanilla.\nDefault 50.
+
+##### Minimum damage of a bullet hit on a zombie #####
+# Sandbox sayfası: A-Life: Weapons
+116 | ayar adı | Minimum damage of a bullet hit on a zombie
+117 | ipucu | A bullet that hits a zombie takes at least this much of its health, so arm and leg hits count too (a zombie has 0.5 to 3.8 health). 0 is vanilla.\nDefault 0.15
+
+##### Keep outposts away from player bases (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - Bases and outposts · A-Life: UZMAN - Üsler ve karakollar
+118 | ayar adı | Keep outposts away from player bases (tiles)
+119 | ipucu | New outposts and installation-type encounters stay at least this far from claimed safehouses and player-built bases. Raise it if one appears too close to your base.\nDefault 45.
+
+##### [Expert] Bullet penetration #####
+# Sandbox sayfası: A-Life: Weapons
+# Bağlam: [Expert] Bullet penetration → [Uzman] Mermi delip geçme
+# Bağlam: A round an NPC puts into a zombie goes on into the zombie standing right behind it. Rifles reach up to three squares, shotguns two. Zombies only, never people; better against a horde.\nDefault Rifles and shotguns (2). Pistols and SMGs only count under All firearms. → NPC'nin bir zombiye sıktığı mermi, hemen arkasında duran zombiye de geçer. Tüfekler üç kareye, pompalılar iki kareye kadar ulaşır. Yalnızca zombilere, insanlara asla; sürüye karşı daha etkili.\nVarsayılan: Tüfekler ve pompalılar (2). Tabancalar ve SMG'ler yalnızca Tüm ateşli silahlar seçeneğinde sayılır.
+120 | seçenek 1 | Off
+121 | seçenek 2 | Rifles and shotguns (default)
+122 | seçenek 3 | All firearms
+
+##### Clues: most searchers per trace #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+123 | ayar adı | Clues: most searchers per trace
+124 | ipucu | How many survivors may search the same trace at once. The rest pick another trace or carry on. Lower stops crowds gathering at one spot.\nDefault 2.
+
+##### Clues: most investigators near the player #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+125 | ayar adı | Clues: most investigators near the player
+126 | ipucu | Most survivors within about 25 tiles of a player that may answer sounds or search traces at once. 0 turns the limit off.\nDefault 4.
+
+##### [Expert] Clues: seconds before a searched trace draws survivors again #####
+# Sandbox sayfası: A-Life: EXPERT - behaviour modules · A-Life: UZMAN - davranış modülleri
+127 | ayar adı | [Expert] Clues: seconds before a searched trace draws survivors again
+128 | ipucu | After one search of a trace finishes, nobody else is sent to it for this long.\nDefault 90.
+
+##### [Expert] Clues: minutes a running engine stays a trace #####
+# Sandbox sayfası: A-Life: EXPERT - behaviour modules · A-Life: UZMAN - davranış modülleri
+129 | ayar adı | [Expert] Clues: minutes a running engine stays a trace
+130 | ipucu | A car left running draws survivors for this long, then stops counting as a fresh trace until its engine is restarted.\nDefault 5.
+
+##### Menu colour theme #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+131 | ayar adı | Menu colour theme
+132 | ipucu | Colours of the A-Life windows. Cyber: graphite panels, cyan for the selected item, amber for what matters. Classic cyan: the old all-cyan look. Amber: amber instead of cyan.\nDefault Cyber.
+133 | seçenek 1 | Cyber (cyan + amber)
+134 | seçenek 2 | Classic cyan
+135 | seçenek 3 | Amber
+
+##### Maneuver recorder (admin tool) #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+136 | ayar adı | Maneuver recorder (admin tool)
+137 | ipucu | Turns on the maneuver recorder: a key starts and stops a recording of what you do (moves, aim, shots, reloads) into a file for the developer. Single player, or admins on a server. Off means nothing runs. Takes effect when the game starts.\nDefault off.
+
+##### Recorder starts when you aim #####
+# Sandbox sayfası: A-Life: Admin and debug · A-Life: Yönetici ve hata ayıklama
+138 | ayar adı | Recorder starts when you aim
+139 | ipucu | With the recorder on, raising a weapon starts a recording and lowering it for a few seconds stops it.\nDefault off.

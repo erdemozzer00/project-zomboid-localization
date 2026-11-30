@@ -1,0 +1,567 @@
+# SNAY · Genel NPC sohbetleri · 47/47 · 295 replik
+# Çıktıyı SNAY_47.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 16438–16732 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s9_c02_shift_bell_012 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|hour=14,16|mood=funny|world=road
+16438 | K1 | About shift-change time.. you feel that?
+· K2 | Feel what?
+16439 | K1 | Shift change, my whole body wants to go stand in the parking lot and smoke
+16440 | K2 | You quit smoking in eighty-eight
+16441 | K1 | My body didn't get the memo, and it didn't quit the parking lot
+
+##### s9_c02_strike_vote_001 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|mood=funny
+16442 | K1 | Union meeting was set for the fourteenth, we had the votes
+16443 | K2 | We were gonna walk out
+16444 | K1 | Well, plant's shut down, every line, every shift
+16445 | K2 | Not how I pictured winning
+
+##### s9_c02_water_tower_taps_011 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=2,30|mood=calm
+16446 | K1 | Water tower's still got pressure on the east side of town
+16447 | K2 | How long's it hold?
+16448 | K1 | Gravity don't need a power plant, till it's empty, three weeks, if folks don't leave taps running
+16449 | K2 | Folks already are, half those houses got a tap open and nobody home
+16450 | K1 | Then we go shut 'em off, house by house, bring the big wrench
+
+##### s9_c07_cut_back_stress_016 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|mood=funny|world=building
+16451 | K1 | Plant nurse told me in June my blood pressure was through the roof, said cut back on stress
+16452 | K2 | How's that coming along?
+16453 | K1 | Quit the job
+
+##### s9_c07_mono_potholes_005 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=10,200|mood=calm|world=road
+16454 | K1 | Filled potholes on this stretch of road nineteen years, every spring, the same holes
+16455 | K1 | Nobody's filling 'em now, by next spring they'll be ditches
+16456 | K1 | Somebody'll cuss the county for it, I hope somebody's around to do the cussing
+
+##### s11_a01_bad_hip_and_a_girl_015 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|mood=grim
+16457 | K1 | You think I enjoy reading that list out loud?
+16458 | K2 | I think you enjoy the back room
+16459 | K1 | I got a bad hip and a girl that's nine, yeah, I like the back room fine
+
+##### s11_a01_loretta_said_please_036 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|hour=4,11|mood=grim
+16460 | K1 | Diesel come up out of the ground this morning, two drums of it
+16461 | K2 | So somebody said please
+16462 | K1 | Loretta said it, in front of everybody, looked him right in the face doing it
+16463 | K2 | What'd that cost her
+16464 | K1 | Don't know yet, neither does she
+
+##### s11_a01_never_the_same_watch_044 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|mood=calm
+16465 | K1 | Notice he never puts me and Weldon on the same watch?
+16466 | K2 | Now you say it
+16467 | K1 | Two men that like each other will cover for each other, he knows the trade
+
+##### s11_a01_tree_would_apologize_038 · 3 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=60,400|mood=funny|world=trees
+16468 | K1 | You reckon if a tree fell on Kemble the tree'd apologize?
+16469 | K2 | Hah, quit it
+16470 | K3 | Tree'd say it was aiming at somebody else
+16471 | K1 | There it is, alright, that's enough of that, back to work
+
+##### s11_a01_waiting_on_please_007 · 3 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=angry
+16472 | K1 | He knows where that diesel's buried, has done three weeks
+16473 | K2 | Then ask him
+16474 | K1 | That's just how it works, he's waiting on us to come say please
+16475 | K3 | So somebody say please and let's get the pump turning
+16476 | K1 | You say it, I've said please to that man twice this month already
+
+##### s11_a02_hung_the_other_three_right_007 · 3 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=grim|world=fence
+16477 | K1 | That front gate swings inward, hinges set on the inside of the fence
+· K2 | So?
+16478 | K1 | So you go ahead and ask yourself who they hung that gate for
+16479 | K3 | Maybe they just hung it wrong
+16480 | K1 | Maybe, they hung the other three right
+
+##### s11_a02_sorts_beans_005 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=calm|world=building
+16481 | K1 | Bed don't cost you, food don't cost you, you pull your shift up on the wall, is all
+16482 | K2 | And a man with a bad back?
+16483 | K1 | Then he sorts beans in the church kitchen, everybody works or everybody walks
+
+##### s11_a02_stack_on_the_curve_021 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=grim|world=vehicle,road
+16484 | K1 | Two mile of road up to that gate and not one dead car sat on it
+16485 | K2 | They cleared it, good for them
+16486 | K1 | They cleared it and they stacked 'em, and the stack's on the outside of the curve
+16487 | K2 | Huh, so you come round that curve and you can't turn a truck around
+16488 | K1 | Not a truck, not a car, not a bicycle, hardly
+
+##### s11_a02_what_else_has_he_done_036 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=grim
+16489 | K1 | Four on, eight off, three shifts, and nobody sleeps on post
+16490 | K2 | That's real soldiering
+16491 | K1 | That's a man who's done it before, makes me wonder what else he's done before
+
+##### s11_a03_like_its_one_number_020 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=calm
+16492 | K1 | I remember counting nineteen heads.. six who couldn't work four kids and two old
+16493 | K2 | Thirteen working
+16494 | K1 | Thirteen working nineteen eating.. we kept saying nineteen like it was one number
+
+##### s11_a03_needle_where_both_can_see_026 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|mood=calm|world=vehicle
+16495 | K1 | Bring the scale, set it on the tailgate where both sides can see the needle
+16496 | K2 | That's calling the man a liar before he opens his mouth
+16497 | K1 | It's calling everybody honest in advance, comes out cheaper that way
+
+##### s11_a03_then_he_lifts_005 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,400|mood=grim
+16498 | K1 | You fix a well pump? Pull a calf? Then you eat, and you eat good
+16499 | K2 | And if all a man can do is lift?
+16500 | K1 | Then he lifts, there's plenty to lift, I'm sorry, that's how it runs now
+
+##### s11_a03_watched_his_face_008 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|mood=angry
+16501 | K1 | He called it twenty pound of flour, it's fourteen, weighed it on the feed scale
+16502 | K2 | He mis-sacked it, maybe
+16503 | K1 | He knew it was fourteen when he shook my hand, I watched his face while he done it
+
+##### s11_a05_got_back_on_the_mower_040 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,300|mood=funny|world=vehicle,road
+16504 | K1 | There's a state road crew still working, orange truck, three men, cutting the shoulder
+16505 | K2 | Clearing it for who, exactly?
+16506 | K1 | I asked him that, fella said it's his job, then he got back on the mower
+
+##### s11_a05_like_a_christmas_025 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=30,300|mood=warm
+16507 | K1 | Them Guard boys at the water plant traded fair, twelve gallon of diesel for four hens
+16508 | K2 | Four hens for twelve gallon?
+16509 | K1 | They been eating out of cans since the fourth, Sergeant looked at them hens like a Christmas
+
+##### s11_a05_nobody_talks_049 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=20,200|mood=calm
+16510 | K1 | Them boys at the blockade will trade for eggs, they ain't supposed to
+16511 | K2 | Then how's it done?
+16512 | K1 | Walk up, set the basket on the line, step back, one comes and gets it, nobody talks
+
+##### s11_a05_then_they_took_him_027 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|mood=fear|world=generator
+16513 | K1 | They didn't want the food, looked right at it and walked on past
+16514 | K2 | So what'd they take?
+16515 | K1 | Took Orbry, asked which one of us could run a generator, and then they took him
+
+##### s11_a06_old_and_armed_023 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,300|mood=calm
+16516 | K1 | They'll trade a bushel for a day's work on their fence
+16517 | K2 | A whole day for one bushel?
+16518 | K1 | And they feed you dinner while you work, them brothers ain't thieves, just old and armed
+
+##### s11_a06_somebody_thatll_plant_it_again_039 · 3 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=80,400|mood=sad
+16519 | K1 | Both them brothers are dead, older one first, younger about a week behind him
+16520 | K2 | And the garden?
+16521 | K1 | Standing, corn's still stood up in there and nobody's laid a hand on it
+16522 | K3 | Nobody?
+16523 | K1 | Nobody yet, somebody will, I'd like it to be somebody that'll plant it again
+
+##### s11_a07_a_thing_to_feel_sorry_for_019 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=40,400|mood=angry
+16524 | K1 | Put me on something, anything, I've sat in that chair four days now
+16525 | K2 | You've got a broke arm
+16526 | K1 | Then put me on the beans one-handed, I'm no use as a thing to feel sorry for
+
+##### s11_a07_we_wave_and_keep_driving_021 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|day=60,400|mood=calm
+16527 | K1 | Wickham's is Tuesday, the Ekron folks are the first of the month
+16528 | K2 | And the Zink Road bunch?
+16529 | K1 | The Zink Road bunch we don't trade with, we wave and we keep on driving
+
+##### s12_bell_bell_drowned_018 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim
+16530 | K1 | That bell in Cane Run got took down in seventy nine when the steeple went
+16531 | K2 | So where's it at?
+16532 | K1 | In the ground behind the church, on its side, full of dirt, I helped bury it, I was nineteen
+16533 | K2 | Then that ain't what you're hearing
+16534 | K1 | No sir, that is what I'm hearing
+
+##### s12_bell_hum_follows_024 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=fear|world=vehicle
+16535 | K1 | Every time I moved the truck that hum come with me, took me four stops to say it out loud
+16536 | K2 | Alternator whine
+16537 | K1 | I killed the engine, Earl, four times, key out and everything
+
+##### s12_bell_the_saw_stops_028 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=19,0|mood=fear
+16538 | K1 | That saw south of us quit this morning
+16539 | K2 | Well, good, you been on about it a week
+16540 | K1 | I know I have, now I want it back on, and I don't much care for what that says about me
+
+##### s12_bell_wrong_side_004 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=20,2|mood=fear
+16541 | K1 | The bell come from the wrong side of us last night, West
+16542 | K2 | Church is east
+16543 | K1 | Church is east, I'd like to hear your explanation, 'cause I've been working on mine all day
+
+##### s12_house_clock_wound_019 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=19,1|mood=grim
+16544 | K1 | Mantel clock in that house was wound, right time, too, within a minute
+16545 | K2 | Eight day clock, they run a week
+16546 | K1 | It's been longer than a week since the sixth, Earl
+· K2 | Yeah
+16547 | K1 | So somebody's been in that front room with a key in their hand
+
+##### s12_house_hedge_number_044 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim|world=window,building
+16548 | K1 | There was four beds made up in that one room, five, I'd say five
+16549 | K2 | In one room?
+16550 | K1 | Five beds, all facing the same wall, and there ain't a window in that wall
+
+##### s12_house_pencil_days_002 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=20,2|mood=grim|world=stairs,building
+16551 | K1 | Got four steps up the stairs at the Kelso place and come right back down
+16552 | K2 | Stairs bad?
+16553 | K1 | Stairs are fine, somebody wrote the days on the wall in pencil, clean through to the twenty-ninth
+16554 | K2 | The twenty-ninth ain't happened
+16555 | K1 | No it has not
+
+##### s12_house_swing_inside_015 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=fear|world=building
+16556 | K1 | Somebody took the porch swing off the porch and hung it in the living room
+16557 | K2 | Hung it
+16558 | K1 | Chains through the ceiling joists and everything, did a better job than the porch
+16559 | K2 | Why
+16560 | K1 | That is the exact thing I was thinking about when I walked out
+
+##### s12_house_two_locks_new_032 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim|world=door,building
+16561 | K1 | New hasp on the outside of that bedroom door, brass, hardware store sticker still on it
+16562 | K2 | Bought after all this started
+16563 | K1 | Bought and hung, somebody drove to the Handy Pantry in July to buy a lock for a bedroom
+
+##### s12_mail_address_wrong_016 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim|world=road
+16564 | K1 | House numbers on that whole stretch got changed, Repainted, all of 'em, neat as you like
+16565 | K2 | Changed to what?
+16566 | K1 | To numbers that ain't on that road, eight hundreds, road's a two hundred road
+
+##### s12_mail_flat_ending_037 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=calm|world=vehicle
+16567 | K1 | So I put the note in and I went back to the truck and I watched till it got light out
+· K2 | Then?
+16568 | K1 | Then it got light out and the note was gone and I drove home, that's all that happened
+
+##### s12_mail_stamp_licked_005 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim|world=road
+16569 | K1 | There was a letter in that box, stamped, addressed, ready to go, dated the fourteenth
+16570 | K2 | So somebody wrote a letter last week
+16571 | K1 | Somebody wrote a letter last week and licked a stamp and walked out to the road to mail it
+
+##### s12_mut2_backwards_prints_026 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=6,11|mood=grim
+16572 | K1 | Heel to toe backwards, all the way to the pump
+16573 | K1 | Somebody walked out backwards, that's the sensible answer and I'm keeping it
+
+##### s12_mut2_hum_follows_007 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=19,1|mood=fear
+16574 | K1 | Four stops, key out every time
+16575 | K1 | And it come with me on all four, alright, I'm saying it out loud now, so that's done
+
+##### s12_mut2_minnows_024 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=10,17|mood=grim|world=water
+16576 | K1 | Stood in that creek to my knees and nothing moved
+16577 | K1 | First time in fifty years I've been in that water and had it be still
+
+##### s12_mut_i_finished_his_truck_055 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=16,21|mood=sad|world=vehicle
+16578 | K1 | He was halfway through that truck when it happened, I finished it
+16579 | K1 | Took me a week 'cause I kept turning round to ask him what come next
+
+##### s12_mut_saw_quit_023 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=6,11|mood=grim
+16580 | K1 | Saw quit this morning
+16581 | K1 | Two days I wanted it to quit, and now I want it back on, look at me
+
+##### s12_tracks_birds_wrong_way_012 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=17,20|mood=grim|world=water
+16582 | K1 | Whole field of starlings went up at once and went away from the river
+16583 | K2 | Hawk got in 'em
+16584 | K1 | Maybe, birds don't fly away from water in this heat, is all I'm telling you
+
+##### s12_tracks_cattle_bunched_008 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=6,11|mood=grim
+16585 | K1 | Thirty head bunched in the far corner and the gate standing wide open
+16586 | K2 | So shut the gate
+16587 | K1 | They could walk out of there any time they want, they ain't walking out
+
+##### s12_tracks_creek_no_minnows_045 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim|world=water
+16588 | K1 | No minnows in the creek at the ford, none, I stood in it to my knees
+16589 | K2 | Water's low, they went to the deep holes
+16590 | K1 | That's probably right, it's the first time in my life I've been in that creek and had it be still
+
+##### s12_tracks_wrong_direction_006 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|mood=grim
+16591 | K1 | I once found tracks by a pump, heel to toe backwards
+16592 | K2 | Somebody walked out backwards
+16593 | K1 | That's the sensible answer, still seemed a lot of trouble to go to
+
+##### s12_wave_no_sweat_018 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|hour=12,17|mood=fear|world=road
+16594 | K1 | Ninety eight out there and that man is dry as a bone, long sleeves, buttoned at the wrist
+16595 | K2 | Some folks don't sweat much
+16596 | K1 | Everybody sweats in this, I've got a shirt I could wring out, he come off that road dry
+
+##### s9_c02_mono_county_agent_004 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,civilian|tmp=seasoned|sex=m|day=10,120|mood=funny|world=rain
+16597 | K1 | Lord, I'm not asking about the rest of it, that's between You and the Army
+16598 | K1 | Rain, an inch would do, half an inch, and I'll quit cussing the county extension agent
+16599 | K1 | Extension agent's probably dead, strike that part, just the rain
+
+##### s11_a01_quarry_foreman_028 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=40,400|mood=calm
+16600 | K1 | I worked under a foreman at the quarry just like him, Hollis Tharp
+16601 | K2 | Was he bad?
+16602 | K1 | He was safe, nobody lost a hand on his shift in nineteen years, also a son of a bitch
+16603 | K2 | So which one do you tell your kids about?
+16604 | K1 | Both, you tell 'em both or you ain't telling it
+
+##### s11_a02_offered_my_wife_nothing_023 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=30,400|mood=angry|world=door
+16605 | K1 | Soon as I said pipefitter, that whole room turned around on me
+16606 | K2 | Good turn?
+16607 | K1 | They offered me a house, a house, with a door that locks from the inside
+· K2 | Take it
+16608 | K1 | They offered my wife nothing, just me and the house, so, no
+
+##### s11_a03_food_aint_the_problem_006 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=30,400|mood=angry|world=inside,water,rain
+16609 | K1 | I remember people counting cans while the creek got low and the well went gritty
+16610 | K2 | They thought having food was enough?
+16611 | K1 | They kept saying, we've got food. Like that answered what we'd drink
+
+##### s11_a03_gallon_a_head_011 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=30,400|mood=calm|world=water
+16612 | K1 | Gallon a head a day just for drinking, sixteen head, that's sixteen gallon hauled
+16613 | K2 | And washing?
+16614 | K1 | Washing's a want, the garden ain't, I'll wash in the creek and be happy
+
+##### s11_a03_lids_is_the_trouble_014 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=40,300|mood=calm
+16615 | K1 | Two hundred foot of green beans and a hard freeze the second week of October
+16616 | K2 | So we can everything
+16617 | K1 | We can everything, and that's jars, lids and a fire three days, lids is the trouble
+
+##### s11_a03_not_a_seasoning_problem_018 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=40,400|mood=grim
+16618 | K1 | Salt, nobody thought about salt and now everybody's thinking about salt
+16619 | K2 | How much have we got?
+16620 | K1 | Box and a half, salt's how you keep meat, so that ain't a seasoning problem
+
+##### s11_a03_rich_and_stupid_029 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=60,400|mood=funny
+16621 | K1 | Hogs are hanging, we've got salt for one and we've got two hogs
+16622 | K2 | So one gets eat now
+16623 | K1 | One gets eat this week and every soul here is gonna feel rich and stupid about it
+
+##### s11_a03_so_the_corn_knows_040 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=40,300|mood=funny
+16624 | K1 | Somebody sits in that corn dark to light, every night, till it's picked
+16625 | K2 | Sits there doing what, exactly?
+16626 | K1 | Sitting, that's the job, you sit in the corn so the corn knows somebody's there
+
+##### s11_a03_two_toes_and_a_tail_034 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=40,400|mood=funny
+16627 | K1 | Somebody's been in them beans
+16628 | K2 | Somebody with two toes and a tail, it's deer, look at the tracks
+16629 | K1 | Huh, best news I've had all month and I still lost the beans
+
+##### s11_a05_two_ruts_and_a_prayer_021 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=40,400|mood=calm|world=vehicle
+16630 | K1 | We drop them two big elms across the drive at the curve, no truck gets past that
+16631 | K2 | Neither does ours
+16632 | K1 | Ours goes out the field gate, it's two ruts and a prayer, but it goes
+
+##### s11_a07_cant_loot_a_house_for_seed_028 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=100,400|mood=grim
+16633 | K1 | Seed, that's what I lay awake on now, not cans, seed
+16634 | K2 | Seed?
+16635 | K1 | You can loot a house for beans, you can't loot a house for next year's seed corn
+
+##### s11_a07_get_the_potatoes_out_027 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=200,400|hour=4,11|mood=warm|world=building
+16636 | K1 | Ground's working, I put my hand in it this morning and it's ready
+16637 | K2 | It's February
+16638 | K1 | It's the twenty-sixth of February and that ground is ready, get the potatoes out the cellar
+
+##### s12_mut2_cattle_corner_015 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|hour=6,11|mood=grim
+16639 | K1 | Gate's wide open, girls, walk on out if you want
+16640 | K1 | No? Thirty head bunched in a corner with the gate open, alright
+
+##### s12_tracks_feed_disappears_021 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|mood=grim
+16641 | K1 | Somebody's taking a coffee can of corn out of the crib every night, one can
+16642 | K2 | Coon
+16643 | K1 | Coon don't put the lid back on the can and set it where it was
+
+##### s9_c02_hay_company_002 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|day=5,60|mood=grim
+16644 | K1 | First cutting's still laying in the Hagan field, got rained on twice
+· K2 | Leave it
+16645 | K1 | Daddy never left hay down in a field in his whole life
+16646 | K2 | Daddy never had a field full of company
+
+##### s9_c02_mono_clementine_008 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,family|tmp=seasoned|hour=4,7|mood=calm
+16647 | K1 | Easy, Clementine, easy, I know I'm late, I know
+16648 | K1 | Nobody's buying the milk, I'm pouring it in the ditch, and I'm sorry about that
+16649 | K1 | Doesn't matter to you, though, does it? You still got to be milked, hold still, girl
+
+##### s3_c03_bank_fisherman_047 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=5,300|mood=sad
+16650 | K1 | Old man on the bank below the power plant, lawn chair, pole in a forked stick
+16651 | K2 | One of them?
+16652 | K1 | No, he waved, asked if they were biting
+16653 | K2 | And you told him?
+16654 | K1 | Said not much today, he said that's alright, he mostly comes for the sitting
+
+##### s3_c03_bank_parade_024 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=3,200|mood=fear|world=water
+16655 | K1 | They followed us along the bank for two miles
+· K2 | Walking?
+16656 | K1 | Walking right along with the boat, like folks following a float at the Christmas parade
+16657 | K2 | How'd you lose them?
+16658 | K1 | Went around the far side of the island, they just kept walking, right on into the river
+
+##### s3_c03_empty_johnboat_041 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=3,300|mood=fear
+16659 | K1 | Johnboat drifting past, nobody in it
+16660 | K2 | Anything aboard?
+16661 | K1 | Cooler, two poles, a thermos, lines still in the water
+16662 | K2 | Grab the cooler
+16663 | K1 | Grab it yourself, the lines are still in the water
+
+##### s3_c03_fouled_prop_033 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=3,300|mood=fear
+16664 | K1 | I once heard a boat motor whining with something wrapped on the prop
+16665 | K2 | Weeds?
+16666 | K1 | Not weeds, I wish I hadn't looked over the side
+· K2 | What was it?
+16667 | K1 | I still can't talk about it, just remember staring at the bank after
+
+##### s3_c03_gray_boat_018 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=3,120|hour=4,9|mood=fear|world=water,trees
+16668 | K1 | Army's running a gray patrol boat up the river at dawn, big gun up on the bow
+16669 | K2 | Should we wave them down?
+16670 | K1 | If you've got to wave, wave from inside the tree line
+16671 | K2 | They're our Army
+16672 | K1 | They're somebody's Army, they don't know we're somebody
+
+##### s3_c03_pull_start_043 · 1 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|mood=fear
+16673 | K1 | Come on, Choke's out, Primer bulb's hard, come on, you sorry thing
+16674 | K1 | Please, I'll clean your plug, I'll buy you the good oil, please
+16675 | K1 | There, there she goes, good girl, I'm sorry for the sorry thing
+
+##### s3_c03_whistles_027 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|mood=funny
+16676 | K1 | On the water, nobody hollers, one whistle, stop, two, back up, three, get down
+16677 | K2 | What's a long one?
+16678 | K1 | A long one means I fell in, come get me
+16679 | K2 | What if I'm the one who falls in?
+16680 | K1 | Then blow long and I'll think it over
+
+##### s3_c04_april_baby_031 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=10,300|mood=calm
+16681 | K1 | Three women asked me for birth control pills this week
+16682 | K2 | That's what we're spending a run on?
+16683 | K1 | You want to deliver a baby in a hay barn next April with no hospital? Then yes, it's on the list
+
+##### s3_c04_cornbread_night_049 · 3 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=5,300|hour=18,23|mood=angry
+16684 | K1 | I remember arguing those children deserved the truth about their parents
+16685 | K2 | They were seven
+16686 | K3 | They already knew.. I thought they were waiting to see if we'd lie
+16687 | K1 | I wanted to tell them
+16688 | K2 | Not that night.. they'd had cornbread I wanted them to have one night with cornbread
+
+##### s3_c04_glenda_knife_032 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=5,300|mood=sad
+16689 | K1 | Glenda's glasses are still hanging on their chain off the register
+16690 | K2 | Your tech?
+16691 | K1 | Nineteen years she counted pills by fives with a butter knife, faster than me
+16692 | K2 | You okay over there?
+16693 | K1 | I'm fine, it's just the, the tray, I can't count on the tray right without her knife
+
+##### s3_c04_glovebox_nitro_030 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=5,120|mood=fear
+16694 | K1 | Where's Harold been keeping his heart pills?
+16695 | K2 | Glovebox of his truck, since Friday
+16696 | K1 | Nitro tablets in a glovebox in July, they're about as strong as breath mints by now
+16697 | K2 | So what do we do?
+16698 | K1 | Find him a fresh bottle before his chest finds out
+
+##### s3_c04_goldfish_box_034 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=10,300|mood=funny
+16699 | K1 | Pet store in Muldraugh has fish antibiotics, same pills as people get, with a goldfish on the box
+16700 | K2 | Is that safe?
+16701 | K1 | Same powder as the capsules I sold you last winter for your sinuses, minus the goldfish
+
+##### s3_c04_half_doses_024 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=7,300|mood=calm
+16702 | K1 | I've split every blood pressure pill in the bag, half doses for everybody
+16703 | K2 | Is half a dose any good?
+16704 | K1 | Half a dose on a Thursday beats a whole one you haven't got
+
+##### s3_c04_lazy_pills_026 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=10,300|mood=funny
+16705 | K1 | Expiration date on this bottle says June
+16706 | K2 | Throw it out
+16707 | K1 | It didn't turn to poison on the first of July, it just got a little lazy, most of them do
+
+##### s3_c04_phenobarbital_025 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=5,300|mood=calm
+16708 | K1 | Somebody cleaned the phenobarbital out of the Rosewood drugstore, nothing else, just that
+16709 | K2 | Who takes that?
+16710 | K1 | Seizures, two people filled it with me, old Mr. Kersey, and a little girl named Amber
+16711 | K2 | Mr. Kersey was ninety-one
+16712 | K1 | So Amber's people are alive, and they're walking distance from Rosewood
+
+##### s3_c04_sitting_is_fine_022 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|day=3,300|mood=angry
+16713 | K1 | Don't pray over my brother, I mean it, not one word
+16714 | K2 | Alright, I won't
+16715 | K1 | God had forty years to say something to him and picked this week to go quiet
+16716 | K2 | Alright, I'll just sit, then, is sitting alright?
+16717 | K1 | Sitting's fine
+
+##### s3_c04_star_by_name_033 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|tmp=seasoned,veteran|day=7,300|mood=grim
+16718 | K1 | Which of these can people do without?
+16719 | K2 | Thyroid, a while, Cholesterol, forever, Seizure pills and insulin, not a day
+16720 | K1 | And the heart ones?
+16721 | K2 | Depends on the heart, I'm putting a star by the ones where it doesn't depend
+
+##### s3_c04_still_doc_028 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|mood=warm
+16722 | K1 | Folks still call me Doc
+16723 | K2 | You're a pharmacist
+16724 | K1 | Told them that for thirty-one years, they'd nod and pull up their sleeve to show me the rash anyway
+
+##### s3_c04_sugar_morphine_027 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|mood=funny
+16725 | K1 | Before I locked up, I filled a stock bottle with sugar pills and set it on the counter marked morphine
+16726 | K2 | Did they take it?
+16727 | K1 | First night, somebody out there is real calm and real disappointed
+
+##### s3_c04_sugar_salt_water_029 · 2 konuşmacı #####
+# Oyun koşulları reg=worker,rescue|role=worker,rescue_medical|day=5,300|mood=calm|world=building
+16728 | K1 | I remember children getting sick with diarrhea at a shelter
+16729 | K2 | What could you do for them?
+16730 | K1 | Try to find proper rehydration supplies and qualified help, I wouldn't trust a recipe half remembered in a panic
+16731 | K2 | People kept telling you sugar, salt and water?
+16732 | K1 | They did. Getting quantities wrong matters, and I couldn't promise a homemade drink would keep every child alive

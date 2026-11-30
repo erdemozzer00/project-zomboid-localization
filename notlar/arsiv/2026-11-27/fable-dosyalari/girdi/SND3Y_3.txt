@@ -1,0 +1,165 @@
+# SND3Y · Parça 3/3 · 80 replik
+# Çıktıyı SND3Y_3.txt adıyla kaydet. Yalnızca N | Türkçe satırlarını yaz. 229–308 numaralarını sırayla ve birer kez kullan.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky, salgın sonrası. Oyuncu yakındaki NPC’lerin kendi aralarındaki kısa ortam sohbetine tanık olur.
+# Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC’leri gösterir. · ile başlayan İngilizce replikleri bağlam olarak oku ve çıktıya alma.
+# panic_days salgının ilk günlerindeki NPC sohbetlerini gösterir. Haber, söylenti ve panik iç içedir. Karakterlerin o anda bildiğiyle sınırlı kal.
+# Sahne başındaki kodlar oyunun sahne seçim koşullarıdır. reg NPC profili, tmp deneyim, mood ruh hali, day salgından beri geçen gün aralığı, hour saat aralığı, world ortamdır. civilian sivil, family aile profili, worker işçi, rescue kurtarma görevlisi, fresh acemi, seasoned tecrübeli, veteran kıdemli. Birden çok profil, sahnenin farklı NPC’lerle oynanabileceğini gösterir.
+# Doğal Türkçe konuşma ritmini kullan. Kimliği ve yakınlığı kaynak desteklediği ölçüde yansıt. Tek kişiye sen de. Grup hitabında çoğulu koru. Olayı, sayıları, güvenlik durumunu ve kimin ne yaptığını koru.
+# Sabit karşılıklar ilgili bağlamda outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Numaralı repliklerde yer tutucu, yüzde biçim kodu, biçim etiketi veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld7_pla_0086 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=law|day=0,4|mood=sad
+229 | K1 | How do you do it? How do you keep going?
+230 | K2 | I walk to the next block, then I walk to the next one
+· K1 | That's it?
+231 | K2 | That's all I've got, I can't see past the next block, so I don't try
+
+##### fw_ld7_pla_0090 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=law|day=0,4|mood=angry
+232 | K1 | You left the interstate wide open, you left the whole thing open!
+233 | K2 | There's nothing to close it with, there's three of us
+234 | K1 | Then close it with your bodies!
+235 | K2 | And then who'd be left to tell you how the day went?
+
+##### fw_ld7_pla_0093 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=law|day=0,4|mood=fear
+236 | K1 | What's that on the radio? That sound, like static but with a voice in it?
+237 | K2 | That's the Army's channel, they're talking, but it's all code
+238 | K1 | Can you understand any of it?
+239 | K2 | One word, "contain," and then a lot of nothing
+
+##### fw_ld7_pla_0097 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=law|x1=f|day=0,4|mood=sad
+240 | K1 | I just want to go home
+· K2 | Where's home?
+241 | K1 | Muldraugh, the blue house, it's got a swing set
+242 | K2 | Then I'll get you as far as I can, ma'am, that's two blocks from where I'm going anyway
+
+##### fw_ld7_pla_0099 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=law|day=0,4|mood=grim
+243 | K1 | They said the president was gonna speak, did he?
+244 | K2 | If he did, I missed it
+245 | K1 | What if he doesn't?
+246 | K2 | Then it's up to us, whoever that is
+
+##### fw_ld7_pla_0103 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=law|day=0,4|mood=sad
+247 | K1 | Could you say a prayer? You're a public servant, you're allowed
+248 | K2 | I'm not that kind of public servant
+· K1 | Please, just one, I keep thinking about my husband, I need somebody to say it
+249 | K2 | ...Lord, look after these folks, and look after us too, that's all I've got, amen
+
+##### fw_ld7_pla_0105 · panic_days · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=civilian,family,worker,rescue|r3=law|day=0,4|mood=angry
+250 | K1 | He's the one who left us at the bridge!
+· K2 | Calm down
+251 | K3 | I left you because the Guard was shooting, I'd do it again, I'm sorry
+252 | K1 | Sorry doesn't bring back Sandra!
+253 | K3 | I know it doesn't, and I'll carry that, I'm not asking you to forgive me
+
+##### fw_ld7_plc_0016 · panic_days · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law|r1=civilian,family,worker,rescue|r2=civilian,family,worker,rescue|r3=law|day=0,4|mood=fear
+254 | K1 | Is the bridge safe to cross?
+255 | K2 | I don't know who's there now
+· K3 | If anybody stops us, don't make sudden moves, let them talk
+256 | K1 | What do we say?
+257 | K3 | Tell them the truth. Being nervous isn't something you have to apologize for
+
+##### fw_ld7_pla_0001 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=angry
+258 | K1 | Goddamn infection spreading everywhere, deputies, maybe you know where we should go?
+259 | K2 | Wish I did, I'm getting the same hiss on the radio that you are
+260 | K1 | Then what are you even FOR?
+261 | K2 | Right now I'm for standing here so you've got somebody to yell at
+
+##### fw_ld7_pla_0003 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=angry
+262 | K1 | Why isn't anybody DOING something? You're the police!
+263 | K2 | I've been doing something since four in the morning, I just can't tell you what it's done
+264 | K1 | That's not an answer!
+265 | K2 | It's the only one I've got, and I've been saving it all day
+
+##### fw_ld7_pla_0004 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=law,swat|r2=civilian,family,worker,rescue|day=0,4|mood=grim
+266 | K1 | Folks, get inside, everybody inside, now
+267 | K2 | We ARE inside, we've been inside for two days
+268 | K1 | Then stay inside, don't open it for anybody, you hear me, not even me
+269 | K2 | What does that mean, not even you?
+
+##### fw_ld7_pla_0006 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|x1=f|day=0,4|mood=sad
+270 | K1 | Are they dead? Are those things dead? You shot one, I saw you
+271 | K2 | I put four in his chest and he kept coming, so I honestly don't know what dead means anymore
+· K1 | Oh God
+272 | K2 | Head, ma'am, it's the only thing I've seen work, and I wish I'd never found that out
+
+##### fw_ld7_pla_0007 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|tmp=fresh|day=0,4|mood=fear
+273 | K1 | I once begged a cop to look at my bitten husband in our van
+274 | K2 | What did he tell you?
+275 | K1 | I kept saying he must have a first aid kit. Like saying it would fix everything
+· K2 | A uniform doesn't mean somebody has a kit, or that a kit can fix a bite, I'm sorry you had to ask
+
+##### fw_ld7_pla_0008 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=law,swat|r2=civilian,family,worker,rescue|day=0,4|mood=fear
+276 | K1 | Anybody here bitten? Anybody scratched? Don't lie to me, I'm not gonna shoot you, I just need to know
+277 | K2 | No, nobody, we've been inside
+278 | K1 | Roll up your sleeves, all of you, slow
+279 | K2 | Nobody's hurt, see? SEE?
+
+##### fw_ld7_pla_0010 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=fear
+280 | K1 | Where do we sleep? Where's anybody sleeping?
+281 | K2 | The Baptist church on the corner's got room, some of the deputies' families are there
+282 | K1 | Is it safe?
+283 | K2 | It's got four walls and some men with guns, that's about as safe as it gets right now
+
+##### fw_ld7_pla_0011 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=sad
+284 | K1 | Ever have somebody beg you for a ride for their children?
+· K2 | More than once, couldn't promise a seat I didn't have
+285 | K1 | They tell you how little the kids are, how quiet they'll be
+· K2 | Makes you want to say yes before thinking, but wanting room doesn't make room
+
+##### fw_ld7_pla_0012 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=grim
+286 | K1 | If I found a gun, would I have to hand it over?
+287 | K2 | I'd want you to learn to handle it safely before carrying it
+288 | K1 | I never shot anything but cans
+289 | K2 | Then don't pretend otherwise. That's a better start than showing off
+
+##### fw_ld7_pla_0014 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=law,swat|r2=civilian,family,worker,rescue|day=0,4|mood=fear
+290 | K1 | I need you to show me the neighbor
+291 | K2 | I'm not going back there, I'm NOT, he's one of them now
+292 | K1 | Then just point, I'll go
+293 | K2 | Third one on the left, the one with the red shutters, don't go in without- just don't, please
+
+##### fw_ld7_pla_0015 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=fear
+294 | K1 | Somebody said the police are leaving town
+· K2 | Not me
+295 | K1 | But you could, couldn't you? You could just go?
+296 | K2 | I could, and I've thought about it twice today, so I wouldn't ask me that again
+
+##### fw_ld7_pla_0016 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=fear
+297 | K1 | Deputy, are you scared?
+298 | K2 | Terrified, I wet myself an hour ago and nobody's the wiser
+299 | K1 | ...why would you tell me that?
+300 | K2 | Because you looked like you needed company
+
+##### fw_ld7_pla_0018 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=calm
+301 | K1 | I was a medic in the Guard, I can help, I can do something
+302 | K2 | You any good?
+303 | K1 | Eight years, two tours of nothing, I'm real good
+304 | K2 | Then come with me, I've got a man bleeding behind the pharmacy
+
+##### fw_ld7_pla_0020 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue,law,swat|r1=civilian,family,worker,rescue|r2=law,swat|day=0,4|mood=angry
+305 | K1 | Is there a curfew? Somebody put a flyer on a pole, it says curfew
+306 | K2 | Not from my office, I haven't seen it
+307 | K1 | Then who put it up?
+308 | K2 | Whoever's still giving orders, I'd stay in, it's not worth finding out

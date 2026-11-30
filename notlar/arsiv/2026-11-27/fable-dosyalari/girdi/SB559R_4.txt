@@ -1,0 +1,360 @@
+# Project A-Life · Project Zomboid Build 42 · Sandbox ayarları · SB559R_4.txt
+# Dünya oluşturma ekranında oyuncu veya sunucu yöneticisi A-Life modunun davranışını ayarlar. Metinler ekran etiketleri, açılır liste değerleri ve açıklamalardır.
+# Yalnızca numaralı İngilizce satırları çevir. Çıktı dosyası SB559R_4.txt; her satır N | Türkçe. Sırayı ve numaraları koru.
+# Sayfa adı ayar grubunun başlığıdır. Ayar adı kontrolün etiketidir; ipucu aynı ayarı açıklar; seçenek N listedeki konumu gösterir. Bölüm başlıkları ve # notları bağlamdır.
+# \n ekrandaki satır sonudur; çıktıda aynı konumda iki karakter olarak \n yaz. Sayıları, seçenek sırasını, birimleri ve varsayılanları kaynakta verildiği gibi aktar. Bu pakette dinamik yer tutucu yok.
+# Aynı ayarın adını ve seçeneklerini ipucunda da aynı Türkçeyle an. Yönetici eyleminde spawn = oluştur, dünyada kendiliğinden belirme = ortaya çıkma.
+# Terimler: [Expert] → [Uzman], NPC → NPC, outpost → karakol, faction → fraksiyon, reputation → itibar, tile → kare, raid → baskın, encounter → karşılaşma, preset → ön ayar, default → varsayılan, visitor → ziyaretçi, crew → ekip
+
+##### Gang, raider and prison factions spawn #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+418 | ayar adı | Gang, raider and prison factions spawn
+419 | ipucu | Off stops the crime, gang, club, raider and prison factions from spawning on their own. NPCs already in the world stay. Raids from them stop too.\nDefault on.
+
+##### Melee keep-out around a closed car #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+420 | ayar adı | Melee keep-out around a closed car
+421 | ipucu | How far a melee fighter stands from a car whose rider cannot be reached (doors shut, windows whole) instead of pressing against it. 0 switches it off. Ranged fighters are not affected.\nDefault 3.
+
+##### NPCs driving cars #####
+# Sandbox sayfası: A-Life: Features
+422 | ayar adı | NPCs driving cars
+423 | ipucu | Master switch for every NPC vehicle system: NPC cars, virtual traffic, car arrivals, car encounters, car actions and car offline simulation. Off: no NPC ever drives and no NPC car spawns.\nDefault on.
+
+##### Drive-bys #####
+# Sandbox sayfası: A-Life: Features
+424 | ayar adı | Drive-bys
+425 | ipucu | Off: NPC cars never carry out drive-by shootings or ambushes.\nDefault on.
+
+##### Police response #####
+# Sandbox sayfası: A-Life: Features
+426 | ayar adı | Police response
+427 | ipucu | Off: police cars and officers never answer crimes, gunfire or alarms.\nDefault on.
+
+##### Special weapons #####
+# Sandbox sayfası: A-Life: Features
+428 | ayar adı | Special weapons
+429 | ipucu | Off: NPCs never get the heavy machine gun or the JS-5 SMG. They use ordinary weapons instead.\nDefault on.
+
+##### Reputation #####
+# Sandbox sayfası: A-Life: Features
+430 | ayar adı | Reputation
+431 | ipucu | Off: reputation is not tracked: no gains, losses, bar or toasts, NPCs use their faction default and reputation-gated talk is open. Stored reputation is kept.\nDefault on.
+
+##### Fast outpost building #####
+# Sandbox sayfası: A-Life: Features
+432 | ayar adı | Fast outpost building
+433 | ipucu | On: sites on loaded ground are built in a short burst over a few ticks, fixed checkpoints first, and a waiting site builds the moment its ground loads. Off: one build budget per round.\nDefault on.
+
+##### Outpost crews keep a way out #####
+# Sandbox sayfası: A-Life: Features
+434 | ayar adı | Outpost crews keep a way out
+435 | ipucu | On: outposts leave the crew a walkway, the last open door is never boarded, barricades go up last, and a crew stuck behind its own barricade for 90 seconds tears it down. Off: old placement.\nDefault on.
+
+##### Custom animations #####
+# Sandbox sayfası: A-Life: Features
+436 | ayar adı | Custom animations
+437 | ipucu | On: NPCs use the A-Life animation sets (military and police gaits and holds, crouch, kneel and prone poses, custom death, hit and rappel clips). Off: NPCs use only the vanilla animations; movement, combat and death keep working. Reload the save after changing it.\nDefault on.
+
+##### Juggernauts #####
+# Sandbox sayfası: A-Life: Features
+438 | ayar adı | Juggernauts
+439 | ipucu | Off: no heavily armoured juggernaut NPC is ever created, in raids or anywhere else.\nDefault on.
+
+##### Endings and Oris tower #####
+# Sandbox sayfası: A-Life: Features
+440 | ayar adı | Endings and Oris tower
+441 | ipucu | Off: the 365-day ending, its cinematic and the Oris tower war never start. Nothing ticks.\nDefault on.
+
+##### Radio and field band #####
+# Sandbox sayfası: A-Life: Features
+442 | ayar adı | Radio and field band
+# Ekran atfı: Numbers station · bu ayar için seçtiğin Türkçe adı kullan.
+443 | ipucu | Off: A-Life adds no radio broadcasts, field band chatter or numbers station.\nDefault on.
+
+##### Visitors and traders #####
+# Sandbox sayfası: A-Life: Features
+444 | ayar adı | Visitors and traders
+445 | ipucu | Off: no visitor or trader ever comes to a player base and visitor events do not run.\nDefault on.
+
+##### Quests, tasks and missions #####
+# Sandbox sayfası: A-Life: Features
+446 | ayar adı | Quests, tasks and missions
+447 | ipucu | Off: NPCs offer no tasks, missions or quests, including Left Behind. No task board and no markers.\nDefault on.
+
+##### Speech bubbles #####
+# Sandbox sayfası: A-Life: Features
+448 | ayar adı | Speech bubbles
+449 | ipucu | Off: NPCs show no speech bubbles above their heads. Dialogue windows are unaffected.\nDefault on.
+
+##### NPCs trample crops #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+450 | ayar adı | NPCs trample crops
+451 | ipucu | On: A-Life NPCs can destroy crops they walk over, like vanilla zombies. Off: crops are never destroyed by NPCs alone.\nDefault off.
+
+##### NPC firearm source #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+452 | ayar adı | NPC firearm source
+453 | ipucu | Faction roster keeps each faction's own guns. Fixed percent lets the next option decide how many built-in NPCs carry a gun. Creator profiles are unchanged.\nDefault Faction roster (1).
+454 | seçenek 1 | Faction roster (default)
+455 | seçenek 2 | Fixed percent of NPCs carry a gun
+
+##### NPCs carrying a gun (percent) #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+456 | ayar adı | NPCs carrying a gun (percent)
+457 | ipucu | Used only with Fixed percent: 10 means one built-in NPC in ten carries a gun, 100 means all do, even ones their faction leaves unarmed. Stays the same after a reload.\nDefault 100.
+
+##### [Expert] Gunsmith: The 1993 Arsenal support #####
+# Sandbox sayfası: A-Life: Weapons
+458 | ayar adı | [Expert] Gunsmith: The 1993 Arsenal support
+459 | ipucu | With Gunsmith: The 1993 Arsenal active, a share of NPC guns become its 1993 firearms in low, mid and high tiers by faction category, with parts fitted at spawn. Off: the mod is ignored and NPCs keep vanilla guns. Does nothing when the mod is not loaded.\nDefault on.
+
+##### [Expert] Gunsmith high tier from day #####
+# Sandbox sayfası: A-Life: Weapons
+460 | ayar adı | [Expert] Gunsmith high tier from day
+461 | ipucu | World day from which NPCs may carry the high tier 1993 guns (assault rifles, battle rifles, the Desert Eagle). Before it, high tier rolls fall back to mid tier.\nDefault 90.
+
+##### [Expert] Alert levels for NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+462 | ayar adı | [Expert] Alert levels for NPCs
+463 | ipucu | NPCs go from calm to suspicious to alert to fighting, and hold each level for a while before calming down.\nDefault on.
+
+##### [Expert] Fighting alert hold (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+464 | ayar adı | [Expert] Fighting alert hold (seconds)
+465 | ipucu | How long an NPC stays at full alert after the last sign of a fight.\nDefault 12.
+
+##### [Expert] Alert hold (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+466 | ayar adı | [Expert] Alert hold (seconds)
+467 | ipucu | How long an NPC stays alert after it spotted a threat and lost sight of it.\nDefault 20.
+
+##### [Expert] Suspicion hold (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+468 | ayar adı | [Expert] Suspicion hold (seconds)
+469 | ipucu | How long an NPC stays suspicious after a noise or a glimpse.\nDefault 15.
+
+##### [Expert] Callout distance (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+470 | ayar adı | [Expert] Callout distance (tiles)
+471 | ipucu | How far an NPC's shout about a threat reaches crewmates. 0 turns callouts off.\nDefault 25.
+
+##### [Expert] Callout delay (ms) #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+472 | ayar adı | [Expert] Callout delay (ms)
+473 | ipucu | How long a crewmate takes to react to a shout.\nDefault 900.
+
+##### Slow time while choosing a reply #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+474 | ayar adı | Slow time while choosing a reply
+475 | ipucu | Single player only. While you pick a reply the game runs slowly, then eases back when you choose or close.\nDefault on.
+
+##### Slow-down speed while choosing #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+476 | ayar adı | Slow-down speed while choosing
+477 | ipucu | How fast the game runs while you choose a reply: 1 is normal speed, 0.2 is one fifth, 0.05 is almost frozen. Only used when slowing time is on.\nDefault 0.2.
+
+##### Fade the talk window in and out #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+478 | ayar adı | Fade the talk window in and out
+479 | ipucu | Replies and the window fade in and out, the chosen reply flashes. Off when Animated text is off.\nDefault on.
+
+##### Talk list style: impact replies first #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+480 | ayar adı | Talk list style: impact replies first
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+481 | ipucu | Replies that have a consequence show in yellow at the top, asked questions drop out of the list, and skill or reputation replies show a small tag.\nDefault on.
+
+##### Talk with the flashlight key when someone is there #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+482 | ayar adı | Talk with the flashlight key when someone is there
+483 | ipucu | With someone to talk to in sight, F opens the conversation instead of the flashlight; otherwise F stays the flashlight. The talk key always works. Off: talk key only.\nDefault on.
+
+##### Talk window style #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+484 | ayar adı | Talk window style
+485 | ipucu | Which conversation window players get. New is the side panel; Old cinematic is the earlier window with numbered answers. A player's Journal setting still wins unless you pick a forced value.\nDefault New (1).
+486 | seçenek 1 | New
+487 | seçenek 2 | Old cinematic
+488 | seçenek 3 | New (forced)
+489 | seçenek 4 | Old cinematic (forced)
+
+##### Show locked skill and reputation replies #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+490 | ayar adı | Show locked skill and reputation replies
+# Ekran atfı: Reputation · bu ayar için seçtiğin Türkçe adı kullan.
+491 | ipucu | Shows the skill and reputation replies you do not qualify for yet, greyed out with their requirement.\nDefault off.
+
+##### Easter egg encounters #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+492 | ayar adı | Easter egg encounters
+493 | ipucu | Rare harmless meme encounters that appear once in a while near a player: a dancer on the road, a cone collector, a lost tourist. They never appear in a base or during a fight.\nDefault on.
+
+##### Easter egg frequency (0 off, 1 rare, 2 normal, 3 often) #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+494 | ayar adı | Easter egg frequency (0 off, 1 rare, 2 normal, 3 often)
+495 | ipucu | How often the game rolls for an egg: 1 about every 3 hours, 2 every 90 minutes, 3 every 45 minutes (game time), and a roll can find nothing. 0 turns eggs off.\nDefault 2.
+
+##### Allow mythic easter eggs #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+496 | ayar adı | Allow mythic easter eggs
+497 | ipucu | Mythic eggs are the very rare ones and some of them can only be seen once per world. Turn this off to keep only the common and rare eggs.\nDefault on.
+
+##### Easter egg debug hint #####
+# Sandbox sayfası: A-Life: EXPERT - World and activities · A-Life: UZMAN - Dünya ve etkinlikler
+498 | ayar adı | Easter egg debug hint
+499 | ipucu | Shows a small note above the player when an egg spawns, so an admin can go and look. Everyone else is not told.\nDefault off.
+
+##### Order wheel size (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+500 | ayar adı | Order wheel size (percent)
+501 | ipucu | Size of the hold-Q companion order wheel as a share of its normal size, so it covers less of the player. 70 to 130.\nDefault 100.
+
+##### Order wheel animation #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+502 | ayar adı | Order wheel animation
+503 | ipucu | Fades and scales the order wheel in and out for about a tenth of a second. Players who chose static text in the A-Life options always get an instant wheel.\nDefault on.
+
+##### Limit how often NPCs ask you questions #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+504 | ayar adı | Limit how often NPCs ask you questions
+505 | ipucu | Only one question is open at a time, questions from different people keep a gap, and low-value ones are rationed. Danger and robbery questions always get through.\nDefault on.
+
+##### Gap between questions from different NPCs (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+506 | ayar adı | Gap between questions from different NPCs (seconds)
+507 | ipucu | Real seconds before a lesser question from another person or crew may reach you after the last one. Needs the question limit on.\nDefault 60.
+
+##### Gap between questions from the same NPC (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+508 | ayar adı | Gap between questions from the same NPC (seconds)
+509 | ipucu | Real seconds before the same person or crew may ask you something new after their last question. Needs the question limit on.\nDefault 180.
+
+##### Greetings and offers per real hour #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+510 | ayar adı | Greetings and offers per real hour
+511 | ipucu | At most this many trade offers and small-talk questions reach you per real hour; 0 blocks them. Needs the question limit on.\nDefault 4.
+
+##### Skill checks on talk replies #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+512 | ayar adı | Skill checks on talk replies
+513 | ipucu | Robbing or ordering people about needs Strength, more for harder groups. A reply you cannot pass shows greyed with its requirement.\nDefault on.
+
+##### Strictness of talk checks (percent) #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+514 | ayar adı | Strictness of talk checks (percent)
+515 | ipucu | Scales the Strength needed against each group. 100 is the standard table (military 10, civilians about 4), 50 halves it. The cap stays 10.\nDefault 100.
+
+##### Ambient meta sounds #####
+# Sandbox sayfası: A-Life: Ambient sounds
+516 | ayar adı | Ambient meta sounds
+# Ekran atfı: TV and radio noise · bu ayar için seçtiğin Türkçe adı kullan.
+# Ekran atfı: Distant gunfire and screams · bu ayar için seçtiğin Türkçe adı kullan.
+# Ekran atfı: Bells and sirens · bu ayar için seçtiğin Türkçe adı kullan.
+# Ekran atfı: Numbers station · bu ayar için seçtiğin Türkçe adı kullan.
+517 | ipucu | Master switch for the ambient world sounds: phones, alarms, TV and radio noise, police chatter, distant gunfire and screams, bells and sirens, ocean and forest, the numbers station. Off silences all of them.\nDefault on.
+
+##### Phones and beeping #####
+# Sandbox sayfası: A-Life: Ambient sounds
+518 | ayar adı | Phones and beeping
+519 | ipucu | House phones, the phones of the dead, and alarm beeps. A dead body's phone also stops drawing zombies when this is off.\nDefault on.
+
+##### TV and radio noise #####
+# Sandbox sayfası: A-Life: Ambient sounds
+520 | ayar adı | TV and radio noise
+521 | ipucu | Emergency broadcast tones, radio backup calls and the radio cutting out.\nDefault on.
+
+##### Police radio chatter #####
+# Sandbox sayfası: A-Life: Ambient sounds
+522 | ayar adı | Police radio chatter
+523 | ipucu | Dispatch chatter from police cars near you.\nDefault on.
+
+##### Distant gunfire and screams #####
+# Sandbox sayfası: A-Life: Ambient sounds
+524 | ayar adı | Distant gunfire and screams
+525 | ipucu | Far-off shootouts, artillery, explosions, screams and cries for help.\nDefault on.
+
+##### Bells and sirens #####
+# Sandbox sayfası: A-Life: Ambient sounds
+526 | ayar adı | Bells and sirens
+527 | ipucu | Church bells, police and service sirens, air raid sirens.\nDefault on.
+
+##### Nature ambience #####
+# Sandbox sayfası: A-Life: Ambient sounds
+528 | ayar adı | Nature ambience
+529 | ipucu | Ocean waves near open water and wind in the forest.\nDefault on.
+
+##### Numbers station #####
+# Sandbox sayfası: A-Life: Ambient sounds
+530 | ayar adı | Numbers station
+531 | ipucu | The numbers station and its gong on radios and TVs.\nDefault on.
+
+##### Meta sound volume (percent) #####
+# Sandbox sayfası: A-Life: Ambient sounds
+532 | ayar adı | Meta sound volume (percent)
+533 | ipucu | Scales every ambient meta sound above. 0 silences them.\nDefault 100.
+
+##### Phones #####
+# Sandbox sayfası: A-Life: Ambient sounds
+534 | ayar adı | Phones
+535 | ipucu | Turns every ringing phone off or on: house phones, the phones of the dead and the Cell Phone item that can ring in your bag.\nDefault on.
+
+##### Phone ring frequency #####
+# Sandbox sayfası: A-Life: Ambient sounds
+536 | ayar adı | Phone ring frequency
+537 | ipucu | How often phones ring in a game week, house phones and carried Cell Phones together. Low: about 3 a week. Medium: 5. High: 7, the old rate.\nDefault Low (1).
+538 | seçenek 1 | Low
+539 | seçenek 2 | Medium
+540 | seçenek 3 | High
+
+##### Cell Phone rarity #####
+# Sandbox sayfası: A-Life: Ambient sounds
+541 | ayar adı | Cell Phone rarity
+542 | ipucu | How often a plain zombie body carries a Cell Phone that can ring and be answered. Never an A-Life survivor. Low: about 1 body in 330. Medium: 1 in 100. High: 1 in 33.\nDefault Low (1).
+543 | seçenek 1 | Low
+544 | seçenek 2 | Medium
+545 | seçenek 3 | High
+
+##### Phone call reply time (seconds) #####
+# Sandbox sayfası: A-Life: Ambient sounds
+546 | ayar adı | Phone call reply time (seconds)
+547 | ipucu | How long you have to pick a reply in a phone call before the caller hangs up. The timer restarts on every new line. A missed call does not ring again.\nDefault 15.
+
+##### NPC car spawn distance (tiles) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+548 | ayar adı | NPC car spawn distance (tiles)
+549 | ipucu | Ambient NPC cars (travelers, start traffic, cars that become real when you near them) never appear closer than this to a player. Raid, pull-up, drive-by and police cars may come closer but never inside your view, and walls do not hide them.\nDefault 70.
+
+##### Car keep-out around bases (tiles) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+550 | ayar adı | Car keep-out around bases (tiles)
+551 | ipucu | NPC cars never spawn or appear this close to a player base edge, and arriving crews stop and get out before it. 0 keeps them out of the base itself only.\nDefault 40.
+
+##### NPCs climb ladders #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+552 | ayar adı | NPCs climb ladders
+553 | ipucu | NPCs climb ladders (game 42.22 and later) to reach a target on another floor when there is no stairs route. Does nothing without ladders.\nDefault on.
+
+##### A-Life: EXPERT - Preset values (Difficulty and Population) #####
+# Sandbox sayfa başlığı.
+554 | sayfa adı | A-Life: EXPERT - Preset values (Difficulty and Population)
+
+##### A-Life: Ambient sounds #####
+# Sandbox sayfa başlığı.
+555 | sayfa adı | A-Life: Ambient sounds
+
+##### A-Life: Features #####
+# Sandbox sayfa başlığı.
+556 | sayfa adı | A-Life: Features
+
+##### A-Life: Aircraft #####
+# Sandbox sayfa başlığı.
+557 | sayfa adı | A-Life: Aircraft
+
+##### A-Life: Cars & Vehicles #####
+# Sandbox sayfa başlığı.
+558 | sayfa adı | A-Life: Cars & Vehicles
+
+##### A-Life: Weapons #####
+# Sandbox sayfa başlığı.
+559 | sayfa adı | A-Life: Weapons

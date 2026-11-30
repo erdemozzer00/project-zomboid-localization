@@ -1,0 +1,511 @@
+# SNAY · Genel NPC sohbetleri · 46/47 · 296 replik
+# Çıktıyı SNAY_46.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 16142–16437 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s3_c02_valves_by_hand_030 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,200|hour=4,9|mood=calm|world=building
+16142 | K1 | Pumps at the plant need power, so I run the gravity feed from the reservoir by hand
+16143 | K2 | How many valves?
+16144 | K1 | Fourteen, open at dawn, closed at dusk, so the tower doesn't run dry overnight
+16145 | K2 | Does anybody even know you're doing it?
+16146 | K1 | Somebody on Main Street turns a faucet and something comes out, that's how they know
+
+##### s3_c02_vcr_christmas_028 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=10,300|hour=16,5|mood=sad|world=generator
+16147 | K1 | I want ten minutes of generator tonight, for the VCR
+16148 | K2 | What's on the tape?
+16149 | K1 | Christmas ninety-one, mama's in it about four minutes, mostly fussing at the camera
+16150 | K2 | Ten minutes, then, I'll carry the gas can over myself
+
+##### s3_c02_windstorm_88_035 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=seasoned,veteran|day=14,300|mood=sad|world=vehicle
+16151 | K1 | After that windstorm in eighty-eight, we worked nineteen days straight putting poles back up
+16152 | K2 | This is longer
+16153 | K1 | That one had a finish line, somebody's porch light comes on and they wave at the truck
+16154 | K2 | Nobody's waving
+16155 | K1 | No, nobody is
+
+##### s3_c03_boat_cook_044 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|hour=3,6|mood=sad|world=building
+16156 | K1 | Every towboat I ever worked had a cook, last one was Miss Bernice
+16157 | K1 | Biscuits at four in the morning for eight men, twenty-eight days running, never missed
+16158 | K1 | About this time she'd bang that pan on the stove, I keep listening for it
+
+##### s3_c03_bug_light_025 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|hour=21,3|mood=sad
+16159 | K1 | Indiana's all lit up tonight
+16160 | K2 | Army lights along the far bank
+16161 | K1 | Somebody over there's got a porch light on, too, yellow bug light
+16162 | K2 | Come in, mosquitoes are eating you alive
+16163 | K1 | Few more minutes, go on without me
+
+##### s3_c03_channel_sixteen_034 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|mood=sad
+16164 | K1 | Marine channel sixteen used to be all tow captains cussing each other out
+16165 | K2 | What's on it now?
+16166 | K1 | One tow captain, cussing at nobody
+16167 | K2 | You ever answer him?
+16168 | K1 | Once, he cussed me out too, best talk I've had all week
+
+##### s3_c03_coffee_can_bail_030 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=warm
+16169 | K1 | Boat's taking water again
+16170 | K2 | Bad?
+16171 | K1 | About a coffee can every four minutes, the Mattingly boy's keeping up
+16172 | K2 | Pay him something
+16173 | K1 | Told him he could steer on the way back, he's bailing like the boat's his
+
+##### s3_c03_coil_line_023 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=funny
+16174 | K1 | Coil that line clockwise, clockwise
+16175 | K2 | What's it matter?
+16176 | K1 | It matters when you throw it and it comes off in a knot with one of them on the bank
+16177 | K2 | It's just a rope
+16178 | K1 | It's a line, call it a rope on my boat again and you swim home
+
+##### s3_c03_days_off_003 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=sad
+16179 | K1 | I decked on a towboat, twenty-eight days on, fourteen off
+16180 | K2 | When was your off?
+16181 | K1 | That Sunday, bag packed, and a ride coming to the landing in Louisville
+16182 | K2 | Who was the ride?
+16183 | K1 | My wife, bringing both kids and a cooler
+16184 | K1 | Anyway, you want to learn a bowline or don't you?
+
+##### s3_c03_drift_quiet_037 · 3 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|hour=20,2|mood=warm|world=vehicle
+16185 | K1 | Last night we cut the motor and drifted from the cove all the way down to the bend
+16186 | K2 | On purpose?
+16187 | K3 | To hear something besides engines and them
+16188 | K1 | Frogs, water on the hull, then the Parker girl started singing real low
+16189 | K2 | Nobody hushed her?
+16190 | K1 | Nobody said one word till the bend
+
+##### s3_c03_eyeballed_mix_008 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=funny
+16191 | K1 | What ratio did you mix the outboard gas at?
+16192 | K2 | I eyeballed it
+16193 | K1 | You eyeballed it
+16194 | K2 | Looked about right
+16195 | K1 | That's why we paddled the last four miles
+
+##### s3_c03_flathead_010 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=funny|world=water
+16196 | K1 | Pulled a flathead catfish off the dock big as a beagle
+16197 | K2 | You're not eating that!
+16198 | K1 | After what's been floating in this river? Ate the whole tail end last night
+16199 | K2 | How do you feel?
+16200 | K1 | Like a man who ate a river catfish, ask me tomorrow
+
+##### s3_c03_flood_37_022 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=veteran,seasoned|mood=warm|world=window,road
+16201 | K1 | My papaw rowed a boat down Main Street in West Point in the thirty-seven flood
+16202 | K2 | Down the street?
+16203 | K1 | Water up to the second floor windows, he tied up to the bank building like it was a dock
+16204 | K2 | And West Point came back
+16205 | K1 | Took years, but he opened a hardware store there in forty-one, and I swept it
+
+##### s3_c03_game_warden_036 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=funny
+16206 | K1 | Game warden would have a fit, no license, a trotline, and three over the limit
+16207 | K2 | Where's the game warden at?
+16208 | K1 | If he shows up, I'll buy two licenses and hug him on the dock
+
+##### s3_c03_gravity_valve_035 · 3 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=seasoned,veteran|day=5,300|mood=calm|world=building,water
+16209 | K1 | Marina fuel tank sits up the hill from the dock
+16210 | K2 | Dock pump's electric, though
+16211 | K1 | Crack the valve and gravity does the pumping
+16212 | K3 | Then why hasn't anybody else drained it?
+16213 | K1 | Because nobody else knows the valve's behind the bait fridge
+
+##### s3_c03_heron_029 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|hour=5,10|mood=warm
+16214 | K1 | Blue heron's been on that same snag every morning we've gone out
+16215 | K2 | Waiting on fish
+16216 | K1 | Waiting on us, I think, flies off when the motor catches and lands right back
+16217 | K2 | Name him
+16218 | K1 | Already did, he's the harbormaster
+
+##### s3_c03_houseboat_cove_011 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=10,300|mood=warm
+16219 | K1 | I once saw six houseboats rafted up in a cove.. kids jumping off the roofs
+16220 | K2 | In that water?
+16221 | K1 | They didn't get much say about the water.. they had a say about staying off the land
+16222 | K2 | They'd have to come ashore sometime
+16223 | K1 | They had tomatoes in kiddie pools on the decks.. I kept thinking how hard they were trying
+
+##### s3_c03_indiana_trader_020 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=10,300|mood=calm
+16224 | K1 | Fella rows over from the Indiana side at night, trades cigarettes for gasoline
+16225 | K2 | The Army lets him?
+16226 | K1 | The Army doesn't know about him, now you do, so hush
+
+##### s3_c03_jump_on_three_038 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=fresh|mood=fear
+16227 | K1 | When the bow touches, you jump for the dock with the line, not before
+16228 | K2 | What if I miss?
+16229 | K1 | Then you're wet, and I'm embarrassed, and we try it again
+16230 | K2 | What if one of them's on the dock?
+16231 | K1 | Then you don't jump, that's why you look first, look now
+
+##### s3_c03_lock_chamber_026 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|mood=funny|world=building
+16232 | K1 | Best sleep I've had since Friday was tied up inside the lock chamber
+16233 | K2 | Inside the lock?
+16234 | K1 | Concrete walls forty feet up, nothing climbs down to you in there
+16235 | K2 | And if somebody opens the gates?
+16236 | K1 | Then I wake up in a hurry and ten feet lower
+
+##### s3_c03_lockmaster_014 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=10,300|mood=warm
+16237 | K1 | Lockmaster's still up in his tower at the dam, works the gates by hand
+16238 | K2 | Who's even coming through?
+16239 | K1 | Anybody who pulls up and asks polite
+16240 | K2 | What's he charge?
+16241 | K1 | News, wants to know what's upriver, writes every word of it in the lock log
+
+##### s3_c03_loose_barges_002 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=funny|world=window
+16242 | K1 | A tow of twelve barges broke loose and drifted into the bank below West Point
+16243 | K2 | What's in them?
+16244 | K1 | Six of corn, one smells like fertilizer, one's got a whole house trailer chained on top
+16245 | K2 | Anybody in the trailer?
+16246 | K1 | Curtains are shut, I'm leaving them that way
+
+##### s3_c03_marina_ledger_049 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=10,300|mood=warm|world=water
+16247 | K1 | Marina owner's letting anybody take a boat that's still tied up, keeps a list of who took which
+16248 | K2 | Why keep a list?
+16249 | K1 | So when the owners come back he can tell them their boat was out saving somebody
+16250 | K2 | Think any of them are coming back?
+16251 | K1 | He dusts the list every morning
+
+##### s3_c03_mile_boards_040 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=calm|world=water
+16252 | K1 | How do you know where we are? There's no signs out here
+16253 | K2 | Mile boards on the bank, white ones, every mile of river
+16254 | K1 | Lived here thirty years and never noticed one
+16255 | K2 | You were driving, river folks know the mile, town folks know which feed store
+
+##### s3_c03_never_tied_up_004 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|mood=calm|world=water
+16256 | K1 | There's a towboat pilot who never tied up, runs up and down between the locks, day and night
+16257 | K2 | Running on what?
+16258 | K1 | Those boats carry enough diesel to run till Christmas
+16259 | K2 | Why won't he land?
+16260 | K1 | Says he's seen what's on the land, river's the only thing left he trusts
+
+##### s3_c03_postcards_032 · 3 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|hour=16,22|mood=sad|world=building,water
+16261 | K1 | Marina store's got ice chests, fishing line, and a bait fridge of nightcrawlers gone to soup
+16262 | K2 | Anything else?
+16263 | K3 | Wire rack of postcards, Greetings from the Ohio River, with a sunset
+16264 | K2 | Take one
+16265 | K3 | To send to who?
+16266 | K2 | Take one anyway
+
+##### s3_c03_radar_night_048 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=veteran,seasoned|hour=21,4|mood=calm|world=water
+16267 | K1 | Tow captains ran this river at night by radar and a spotlight
+16268 | K2 | We've got neither
+16269 | K1 | We've got a flashlight with a red sock on it, and me, I did it for twenty years
+16270 | K2 | With radar
+16271 | K1 | With radar, hush and watch for the bridge piers
+
+##### s3_c03_river_smell_050 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|hour=5,9|mood=calm|world=water
+16272 | K1 | River smells different this morning
+16273 | K2 | Different how?
+16274 | K1 | Like it rained up in Pittsburgh, mud and cold
+16275 | K2 | You can smell Pittsburgh?
+16276 | K1 | I can smell the water coming up, tie everything down twice tonight
+
+##### s3_c03_sandbars_001 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=seasoned,veteran|day=5,300|hour=16,22|mood=calm|world=water
+16277 | K1 | River's down this week, Sandbars are showing off Brandenburg
+16278 | K2 | So we go at night
+16279 | K1 | At night, no lights, on the Ohio? You'll find a barge with your face
+16280 | K2 | Dusk, then
+16281 | K1 | Dusk, and you sit up front and holler log
+
+##### s3_c03_second_mortgage_015 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=funny|world=water
+16282 | K1 | Lot of boats on this river named after wives
+16283 | K2 | Mine's named after my mother, the Mae Belle
+16284 | K1 | Mine's named Second Mortgage
+· K2 | Where's she at?
+16285 | K1 | Tied up at the marina, Payment's due the first, I plan on being late
+
+##### s3_c03_shear_pins_007 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=calm|world=building
+16286 | K1 | Took six shear pins for the outboard, snapped four between here and Brandenburg
+16287 | K2 | What's all in the water?
+16288 | K1 | Logs, a lawn chair, a mailbox still on its post
+16289 | K2 | A mailbox floats?
+16290 | K1 | Something was holding it up, I didn't lean over to see what
+
+##### s3_c03_sunk_bass_boat_046 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=funny|world=building
+16291 | K1 | Tournament bass boat sank right at the ramp, glitter paint, two hundred horses
+16292 | K2 | How'd it sink?
+16293 | K1 | Somebody left the drain plug out, some things didn't change
+
+##### s3_c03_three_flashes_017 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,200|mood=sad
+16294 | K1 | Ricky took the johnboat across Tuesday night, said he'd flash a light from the Indiana side
+16295 | K2 | He do it?
+16296 | K1 | Somebody flashed a light, three times, around eleven
+16297 | K2 | Was it Ricky?
+16298 | K1 | It was three flashes, that's what he said he'd do
+
+##### s3_c03_towhead_cache_039 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=seasoned,veteran|day=10,300|mood=calm
+16299 | K1 | Stash half the gas cans on the towhead island below the bend
+16300 | K2 | Why split it?
+16301 | K1 | So if somebody takes the boat, they don't get the gas with it
+16302 | K2 | Who's somebody?
+16303 | K1 | Anybody who isn't in this boat
+
+##### s3_c03_trotline_021 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|hour=5,9|mood=grim
+16304 | K1 | Ran the trotline at daylight, forty hooks
+16305 | K2 | What'd we get?
+16306 | K1 | Three channel cats and a work boot
+16307 | K2 | Just the boot?
+16308 | K1 | I didn't look close, I cut that stretch of line loose
+
+##### s3_c03_upstream_012 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=seasoned,veteran|mood=funny
+16309 | K1 | Ohio runs about three miles an hour through here, upstream, you're fighting it all day
+16310 | K2 | West Point's upstream
+16311 | K1 | West Point's upstream, the gas is downstream, and the Lord loves a joke
+
+##### s3_c03_wake_rule_045 · 3 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=angry
+16312 | K1 | You came into the cove at full throttle, your wake swamped the Hardins' canoe
+16313 | K2 | They were fine
+16314 | K3 | They lost a sack of flour and a pair of glasses over the side
+16315 | K2 | There was one on the bank, I wasn't slowing down for it
+16316 | K1 | Next time slow down for the canoe, the one on the bank can't catch a boat
+
+##### s3_c04_earth_science_040 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=3,300|mood=sad
+16317 | K1 | The kids asked me why the dead get back up
+16318 | K2 | What'd you say to that?
+16319 | K1 | I've taught earth science twenty-two years, answering why is the whole job
+16320 | K2 | So what was the answer?
+16321 | K1 | I said I don't know, first time I ever said it to a class and meant it
+
+##### s3_c04_everybody_passes_037 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|hour=4,11|mood=warm
+16322 | K1 | I've still got report cards for fourth period, never got them in the mail
+16323 | K2 | What'd you give them?
+16324 | K1 | Everybody passes, I decided this morning
+16325 | K2 | Even the Bledsoe boy?
+16326 | K1 | Especially the Bledsoe boy, he sleeps on a gym floor and hasn't cried once where the little ones can see
+
+##### s3_c04_fire_drill_line_036 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=funny|world=door
+16327 | K1 | Line up at the door, hand on the shoulder in front of you, fire drill rules
+16328 | K2 | And the kids did it?
+16329 | K1 | Third graders did it in forty seconds flat, the grown men took two minutes and argued
+
+##### s3_c04_gym_chart_047 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=calm|world=building
+16330 | K1 | At the gym I kept a chart, every name, every pill, what time they took it
+16331 | K2 | Sounded like a seating chart
+16332 | K1 | It was that too. Asked them not to trade cots without telling me, so I could find the right person
+
+##### s3_c04_gym_whistles_039 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|mood=funny|world=building
+16333 | K1 | I remember telling every kid to keep a buddy
+16334 | K2 | How were they meant to tell you if they lost one?.. Hollering brought them
+16335 | K1 | Whistles from the gym.. one tweet for a lost buddy
+16336 | K2 | And two?
+16337 | K1 | A frog.. I had to take a whistle after somebody found a frog
+
+##### s3_c04_hardesty_rule_041 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=14,300|mood=sad
+16338 | K1 | Principal Hardesty used to say nobody left till every child was picked up
+16339 | K2 | That stayed with you
+16340 | K1 | There were four still waiting when I left
+16341 | K2 | So you couldn't follow the rule
+16342 | K1 | No.. I couldn't, I keep hearing it anyway
+
+##### s3_c04_hominy_spelling_038 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=10,300|mood=funny
+16343 | K1 | Spelling words this week come off the can labels, peaches, beans, hominy
+16344 | K2 | Hominy's a hard one
+16345 | K1 | Hominy is a fifth-grade word, they'll survive hominy
+
+##### s3_c04_humming_choir_048 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=warm
+16346 | K1 | I taught music.. once had twenty kids humming with their mouths shut
+16347 | K2 | Why shut?
+16348 | K1 | We wanted it quiet enough to stay inside the room
+16349 | K2 | Must've sounded pretty
+16350 | K1 | Only choir I ever had that stayed quiet on purpose
+
+##### s3_c04_lice_shampoo_042 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=funny
+16351 | K1 | School nurse's office, ice packs, forty, tweezers, two, lice shampoo, a whole case
+16352 | K2 | What do we need lice shampoo for?
+16353 | K1 | You just scratched your head twice while I was reading, so don't get proud
+
+##### s3_c04_lorene_beans_043 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|mood=warm|world=building
+16354 | K1 | Miss Lorene had run the lunch line twenty years.. then tried feeding ninety from that kitchen
+16355 | K2 | What did she serve?
+16356 | K1 | Whatever was in a can.. and you would eat your green beans
+16357 | K2 | Were the kids still arguing about beans?
+16358 | K1 | Grown men argued too.. grown men lost
+
+##### s3_c04_lounge_rule_045 · 3 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|mood=funny
+16359 | K1 | Teachers' lounge had one rule, nobody talks about work at lunch
+16360 | K2 | What'd you all talk about?
+· K3 | Work
+16361 | K1 | New rule, nobody talks about them at supper
+16362 | K2 | And what do we talk about?
+16363 | K3 | Them
+
+##### s3_c04_roll_call_035 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=5,300|hour=6,10|mood=sad
+16364 | K1 | I still call roll every morning, habit
+16365 | K2 | Everybody here?
+16366 | K1 | Everybody who's here is here
+
+##### s3_c04_senior_portraits_044 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|day=7,300|mood=warm|world=door
+16367 | K1 | Senior portraits came back the week before all this.. box of them in the office
+16368 | K2 | What did you do with them?
+16369 | K1 | Handed one over whenever a student came back
+16370 | K2 | Did many come?
+16371 | K1 | Three.. the Pruett girl laughed at her hair so hard she sat down
+
+##### s3_c04_substitute_046 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|role=worker|tmp=fresh|day=5,300|mood=funny
+16372 | K1 | I was a substitute, two weeks on the list
+16373 | K2 | And now you're the whole faculty
+16374 | K1 | I still don't know where they keep the good chalk
+
+##### s9_c02_biscuits_in_005 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|hour=16,21|mood=sad|world=vehicle,building
+16375 | K1 | Used to key the truck radio ten minutes out so Pam could put the biscuits in
+16376 | K2 | Dispatch hated that
+16377 | K1 | Dispatch loved it, whole shop knew when Pam's biscuits went in the oven
+16378 | K2 | I'd key it for you, if you wanted
+16379 | K1 | Nah, leave the channel quiet
+
+##### s9_c02_brake_job_004 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|mood=funny|world=door
+16380 | K1 | Man dropped his truck off Thursday for brakes, said he'd be back Monday to pick it up
+16381 | K2 | He show?
+16382 | K1 | Showed up Tuesday, walked straight into the bay door, twice
+16383 | K2 | Well, now you know why he needed brakes
+
+##### s9_c02_canadian_quarter_003 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=3,120|mood=sad
+16384 | K1 | Tip jar's still up by the register, eleven dollars and a Canadian quarter
+16385 | K2 | That quarter's Hank's, every Friday, same quarter, like I wouldn't notice
+16386 | K1 | You want to split it?
+16387 | K2 | You take the dollars, I'm keeping Hank's quarter
+
+##### s9_c02_distillery_bottle_009 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|mood=funny
+16388 | K1 | Twenty-six years at the distillery, and I never once took a bottle home
+16389 | K2 | And since Friday?
+16390 | K1 | Now I'm making up for lost time
+
+##### s9_c02_fire_lane_010 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=3,120|mood=sad|world=vehicle
+16391 | K1 | Last thing Deb ever said over the plant intercom was, whoever's parked in the fire lane, move your vehicle
+16392 | K2 | Blue pickup, you know who you are
+16393 | K1 | That's the one, whole plant heard it
+16394 | K2 | Was it you?
+16395 | K1 | It was me, I never did move it
+
+##### s9_c02_mono_booth_four_005 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|sex=f|hour=5,9|mood=sad
+16396 | K1 | Coffee's on, full pot, nobody's coming, and I made the full pot anyway
+16397 | K1 | Booth four, you'd be Mr. Stull, eggs over hard, and send 'em back 'cause they're too hard
+16398 | K1 | I'd warm your cup for free the rest of my life, Mr. Stull, I'd let you send back every egg
+
+##### s9_c02_mono_gym_floor_011 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|mood=funny
+16399 | K1 | Waxed that gym floor every July for sixteen years, three coats, nobody on it for a week after
+16400 | K1 | Now there's a whole crowd of 'em shuffling around in there, half of 'em in socks
+16401 | K1 | Leaving marks, every last one of 'em leaving marks on my floor
+
+##### s9_c02_mono_lawn_chairs_002 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|sex=m|day=1,40|mood=funny
+16402 | K1 | Four hundred and six thousand miles on that rig, left her on the shoulder at the Muldraugh exit
+16403 | K1 | Keys on the visor, like a decent person, Logbook filled out through Friday
+16404 | K1 | Trailer's full of lawn chairs, six hundred lawn chairs for a store in Nashville
+16405 | K1 | So if anybody in this county needs to sit down, I know a place
+
+##### s9_c02_mono_safety_sign_003 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=2,90|mood=funny
+16406 | K1 | Sign over the time clock still says forty-one days without a lost-time accident
+16407 | K1 | Somebody ought to go change that, we're at zero, we've been at zero a while
+16408 | K1 | Guess nobody's getting the free pizza
+
+##### s9_c02_mono_slow_sign_006 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|mood=funny
+16409 | K1 | Slow, stop, slow, stop, twenty-two years flipping this sign on 31W
+16410 | K1 | Nobody ever once slowed down for it, blew my hat off twice
+16411 | K1 | Now everybody's slow, hahaha, everybody in the county's so slow
+
+##### s9_c02_mono_square_crosses_010 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=5,150|mood=grim
+16412 | K1 | Two-by-fours and three-inch screws, knocked out nine crosses before lunch
+16413 | K1 | Mr. Haddix in shop class would be proud, square, every one of 'em, I checked with the framing square
+16414 | K1 | Not proud of much else this week, I'm proud they're square
+
+##### s9_c02_mono_squirrel_call_001 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|hour=8,18|mood=sad
+16415 | K1 | Used to look up at every pole I passed.. even on my day off
+16416 | K1 | A squirrel would crack a transformer and there went the afternoon.. one little squirrel
+16417 | K1 | I'd give a week's pay for a squirrel call right now
+
+##### s9_c02_mono_thinking_of_you_007 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|day=5,120|mood=funny
+16418 | K1 | Aisle five, soup, gone, aisle six, baby stuff, gone, aisle nine, pet food, gone, and I know who ate it
+16419 | K1 | Aisle eleven, greeting cards, full up, not one card missing
+16420 | K1 | Get Well Soon, thinking of You, hahaha, a whole rack of Thinking of You
+
+##### s9_c02_mono_timecard_rack_009 · 1 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=3,60|mood=grim
+16421 | K1 | Timecards still in the rack by the guard shack, Friday night shift, forty-four punched in, eleven punched out
+16422 | K1 | I look at that rack every time I walk by, the in side
+16423 | K1 | Somebody should pull the cards, I'm not gonna be the somebody
+
+##### s9_c02_pink_copy_007 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|mood=funny
+16424 | K1 | Foreman wrote me up Friday for being four minutes late off break
+16425 | K2 | Can't hold it against you now
+16426 | K1 | I got the pink copy folded in my wallet, when I see him, I'm handing it back
+16427 | K2 | What if he's one of them?
+16428 | K1 | Then I'll hand it back real fast
+
+##### s9_c02_sale_barn_cattle_008 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=5,90|mood=sad|world=fence,road
+16429 | K1 | The Hagan cattle got through the fence, saw 'em walking the Dixie Highway in a line
+16430 | K2 | Headed where?
+16431 | K1 | Sale barn, if I had to guess, same road they went down every August on the trailer
+16432 | K2 | Somebody oughta turn 'em around
+16433 | K1 | And tell 'em what? They know that road better than we do
+
+##### s9_c02_school_slab_006 · 2 konuşmacı #####
+# Oyun koşulları reg=worker|tmp=seasoned|day=7,120|mood=sad|world=cars
+16434 | K1 | We poured the slab for the Riverside elementary addition on the eighth, four trucks
+16435 | K2 | It's cured by now
+16436 | K1 | Forty feet of good slab with nothing on it, I finished that edge myself
+16437 | K2 | Kids would've had a real gym

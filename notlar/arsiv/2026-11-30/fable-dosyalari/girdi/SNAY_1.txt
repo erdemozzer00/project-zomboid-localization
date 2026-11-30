@@ -1,0 +1,638 @@
+# SNAY · Genel NPC sohbetleri · 1/47 · 359 replik
+# Çıktıyı SNAY_1.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 1–359 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### king_scene_apology · 2 konuşmacı #####
+# Oyun koşulları mood=calm
+1 | K1 | If I get short with you, tell me
+2 | K2 | Will that make it worse?
+3 | K1 | Maybe for a second, I'd still rather know
+4 | K2 | All right. Same goes for me
+5 | K1 | Deal. We'll be difficult people honestly
+
+##### king_scene_missing_word · 2 konuşmacı #####
+# Oyun koşulları mood=calm
+6 | K1 | I had something to ask you. Lost it completely
+7 | K2 | Was it important?
+8 | K1 | Probably not, I would've looked more worried
+9 | K2 | Tell me when it comes back
+10 | K1 | Yeah, thanks for not making it a big thing
+
+##### king_scene_permission_quiet · 2 konuşmacı #####
+# Oyun koşulları mood=calm
+11 | K1 | I'm not good company every minute
+12 | K2 | Didn't ask you to be
+13 | K1 | I keep thinking I owe people something for staying
+14 | K2 | You can just be here for a bit
+15 | K1 | That sounds nice. Strange, but nice
+
+##### king_scene_something_funny · 2 konuşmacı #####
+# Oyun koşulları mood=funny
+16 | K1 | I thought of something funny and immediately forgot why
+17 | K2 | At least you had a good second
+18 | K1 | I was going to share it. Very generous of me
+19 | K2 | I'll remember the gesture
+20 | K1 | Somebody ought to, I clearly won't
+
+##### king_scene_wrong_confidence · 2 konuşmacı #####
+# Oyun koşulları mood=grim
+21 | K1 | If I say I'm sure, ask me how I know
+22 | K2 | You think you might lie?
+23 | K1 | I think I might want something to be true too badly
+24 | K2 | Fair enough, you ask me too
+25 | K1 | All right, I'd rather be annoyed than wrong about something that matters
+
+##### king_scene_good_memory · 2 konuşmacı #####
+# Oyun koşulları mood=sad
+26 | K1 | I get annoyed when I remember something good
+27 | K2 | Why annoyed?
+28 | K1 | Feels like something I can't afford to think about
+29 | K2 | You don't have to throw it away
+30 | K1 | I know, I'm trying to believe that part
+
+##### king_scene_tomorrow_word · 2 konuşmacı #####
+# Oyun koşulları mood=sad
+31 | K1 | I nearly said remind me tomorrow
+32 | K2 | You still can
+33 | K1 | Feels like tempting something
+34 | K2 | It's only a word. We're allowed to want another day
+35 | K1 | Then remind me tomorrow. About this
+
+##### king_scene_not_a_test · 2 konuşmacı #####
+# Oyun koşulları mood=warm
+36 | K1 | You don't have to have the right answer every time I talk
+37 | K2 | I never know when somebody is testing me anymore
+38 | K1 | This time I'm just talking
+39 | K2 | All right, I can try that
+40 | K1 | Good, I wasn't doing especially well with the questions either
+
+##### king_scene_ordinary_request · 2 konuşmacı #####
+# Oyun koşulları mood=warm
+41 | K1 | Tell me something ordinary about yourself
+42 | K2 | I used to check the same pocket twice for my keys
+43 | K1 | That's properly ordinary
+44 | K2 | What were you expecting?
+45 | K1 | Nothing. That's why I asked, I wanted something that wasn't terrible
+
+##### king_scene_small_talk · 2 konuşmacı #####
+# Oyun koşulları mood=warm
+46 | K1 | What did you used to talk about when there was nothing to talk about?
+47 | K2 | Mostly other people, I wasn't very interesting
+48 | K1 | I complained about being bored
+49 | K2 | We could complain about that. For practice
+50 | K1 | Yeah, I'm already feeling better about it
+
+##### s11_a01_back_room_list_003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=40,400|mood=angry|world=door
+51 | K1 | Started out Sowder's cousin gets the back room 'cause she was expecting
+52 | K2 | She had that baby in October
+53 | K1 | There's a list on the door now, four names, I ain't on it and neither are you
+
+##### s11_a01_democratic_and_hungry_048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=60,400|mood=funny
+54 | K1 | That bunch over at Wickham's feed store's got no boss at all, they vote every little thing
+55 | K2 | How they doing?
+56 | K1 | Hungry, real democratic and real hungry
+
+##### s11_a01_dont_ask_about_the_van_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=40,400|mood=calm|world=vehicle
+57 | K1 | You'll do fine, pull your shift, stay out of the big shed, and I'd leave the van alone
+58 | K2 | What van?
+59 | K1 | There you go, you're doing it already, don't ask about the van
+
+##### s11_a01_keep_your_boots_on_041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=40,400|mood=calm
+60 | K1 | Y'all got a fella runs this place?
+61 | K2 | We got a fella
+62 | K1 | Every place does now, is he the kind you can sleep near?
+63 | K2 | You can sleep, keep your boots on
+
+##### s11_a01_my_name_in_pencil_027 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=60,400|mood=fear|world=door
+64 | K1 | Somebody put a fifth name on the door list last night, in pencil
+65 | K2 | Whose?
+66 | K1 | Mine, in my hand? No, somebody wrote my name up there for me
+67 | K3 | That's either the kindest thing anybody's done for you or it's a hook
+
+##### s11_a02_already_coiled_006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=fear|world=vehicle
+68 | K1 | I asked what come of them folks that had the blue van
+69 | K2 | And?
+70 | K1 | Fella got real busy coiling a hose that was already coiled, never did answer me
+
+##### s11_a02_fact_said_friendly_020 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=fear
+71 | K1 | Told the man at the gate we'd think on it and come back Friday
+72 | K2 | What'd he say to that?
+73 | K1 | Said that's fine, said folks that think on it mostly don't come back, then he smiled
+74 | K3 | That's a threat
+75 | K1 | That's a fact said friendly, which I'd call worse
+
+##### s11_a02_never_past_the_shed_002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=grim
+76 | K1 | Showed us the garden, the water tank, the clinic, same route every single time
+77 | K2 | Sounds alright to me
+78 | K1 | Never once the shed at the end of that lane, went around it twice, I marked that
+
+##### s11_a02_somebodys_got_paint_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=calm
+79 | K1 | Sign at the turnoff reads Families Welcome, Inquire At Gate
+80 | K2 | Hand painted?
+81 | K1 | Painted neat, somebody took their time on it, somebody's got paint
+
+##### s11_a02_somebodys_mowing_them_032 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=fear|world=window
+82 | K1 | Forty houses in that town, I counted thirty-one people in two days of looking
+83 | K2 | Some folks stay inside
+84 | K1 | Nine houses with the curtains pulled and the grass cut short, somebody's mowing 'em
+
+##### s11_a02_talked_faster_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=grim
+85 | K1 | Fella showing us round never quit talking, not for a minute, the whole hour
+86 | K2 | Friendly sort
+87 | K1 | Friendly, and every time we come near that lane by the tank, he talked faster
+
+##### s11_a02_used_my_name_first_047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=fear
+88 | K1 | Man at that gate used my name before I ever gave it him
+89 | K2 | Somebody told him
+90 | K1 | Somebody did, and whoever it was knew where we been camping, too
+
+##### s11_a02_week_is_all_it_took_041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=seasoned|day=30,400|mood=fear
+91 | K1 | Man in the next bunk's been in a week and he already talks like them
+92 | K2 | Talks like them how?
+93 | K1 | Starts near every sentence with what the administrator says, one week, that's all it took
+
+##### s1_army_cure_rumor_042 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=4,14|world=water
+94 | K1 | Man at the creek says they've got a shot for it at the base, only for soldiers so far
+95 | K2 | How's he know?
+96 | K1 | His nephew's a cook at Knox
+97 | K3 | A cook, if they had a shot, the cook would be the last to know and the first to lie about it
+
+##### s1_army_everywhere_039 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,14|hour=20,2|mood=grim|world=fence
+98 | K1 | What if it's not just Knox County? What if it's the whole country?
+99 | K2 | Then who's putting up the fences?
+100 | K3 | Maybe everybody's putting up fences, every county fencing off every other county
+101 | K1 | Well thanks a lot, now I'll sleep like a baby
+
+##### s1_army_fence_posts_012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,8|mood=fear|world=fence,road
+102 | K1 | They're putting up fence out along the highway past the county line, posts every ten feet
+103 | K2 | To keep them things in
+104 | K1 | Or to keep us in with them, the wire's on our side of the posts
+
+##### s1_army_forty_eight_037 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=6,14|mood=angry|world=building
+105 | K1 | They said forty-eight hours, help within forty-eight hours
+106 | K2 | When was that?
+107 | K1 | Last Sunday, I wrote the time on the wall right there, that's a lot of forty-eights
+
+##### s1_army_gold_eat_010 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|mood=funny|world=building
+108 | K1 | Whole Army sitting over at Knox guarding a basement full of gold
+109 | K2 | Gold's worth something
+110 | K3 | Not to me, you can't fry it, you can't put it in a sandwich
+111 | K1 | Hard to hit a dead guy with, too, too heavy
+
+##### s1_army_gunfire_far_025 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=fear
+112 | K1 | Hear that? Gunfire, lots of it, out east
+113 | K2 | That's the Army working, that's good
+114 | K3 | Or that's somebody's last stand in a Methodist church
+115 | K2 | Why can't you ever let me have one thing?
+
+##### s1_army_gym_rumor_011 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,6|world=road
+116 | K1 | Lady down the road heard there's a relief center at the high school gym in Brandenburg, cots, water, doctors
+117 | K2 | Heard from who?
+118 | K1 | From her sister, who heard it on the scanner
+119 | K3 | So a scanner told a sister told a lady, I'll pack a bag but I won't unpack hope
+
+##### s1_army_hear_engines_047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|hour=5,9|mood=fear|world=vehicle,cars,road
+120 | K1 | Engines, big ones, on the road
+121 | K2 | Army?
+122 | K1 | Too loose, too loud, those are pickups with no mufflers
+123 | K2 | Then get down, it's not the Army
+
+##### s1_army_hovered_032 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,12|mood=grim
+124 | K1 | That helicopter hung right over the Baptist church a full minute, just hovering
+125 | K2 | Looking for survivors?
+126 | K1 | Counting something, maybe, then it went off toward Rosewood and didn't come back
+
+##### s1_army_indiana_boat_022 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|world=water
+127 | K1 | Indiana's right there across the river, we find a jon boat and we row
+128 | K2 | And when they see a boat from the Kentucky side?
+129 | K1 | They'd shoot at a boat full of families?
+130 | K3 | Somebody on the scanner said they already did, out by Brandenburg
+
+##### s1_army_jets_on_time_034 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=4,14|hour=6,10|mood=funny
+131 | K1 | There go the jets, seven-fifteen
+132 | K2 | Same as yesterday
+133 | K3 | Least something in this county still runs on time
+134 | K1 | Wish they'd drop coffee
+
+##### s1_army_martial_law_044 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,6|mood=fear
+135 | K1 | Man on the radio said martial law, said it plain
+136 | K2 | What's that mean for us, exactly?
+137 | K1 | Means you don't argue with anybody holding a rifle, I reckon
+138 | K2 | I wasn't planning to
+
+##### s1_army_rescue_list_048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=4,14|mood=sad
+139 | K1 | I wrote down everybody I'm looking for, for when the Red Cross gets here with their tables
+140 | K2 | How many?
+141 | K1 | Eleven, my brother, his kids, my ex-wife, front and back of the page
+142 | K2 | Put me on there, somebody should be looking for me too
+
+##### s1_army_shooting_rumor_029 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,12|mood=angry
+143 | K1 | Folks are saying the soldiers are shooting anybody who walks up to the line, even with their hands up
+144 | K2 | American soldiers wouldn't
+145 | K3 | American soldiers who are scared out of their minds and been told to hold a line?
+146 | K2 | I still don't believe it
+147 | K1 | Then you walk up and wave
+
+##### s1_army_test_theory_015 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=angry|world=fence,building
+148 | K1 | Army cooked this up at Knox, some germ test, now they're fencing us in so nobody talks
+149 | K2 | Why would they test it next door to their own base?
+150 | K1 | Because they figured they'd get it right!
+151 | K3 | Doesn't matter who made it, doesn't change how many are in the yard
+
+##### s1_army_trucker_cb_027 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,6|mood=fear
+152 | K1 | Trucker on channel nineteen says they've got the interstate shut at both ends, concrete barriers
+153 | K2 | Both ends of what?
+154 | K1 | Of us, I think, both ends of us
+155 | K3 | Did he say anything else?
+156 | K1 | Said keep the shiny side up, then he was gone
+
+##### s1_army_tuned_flat_019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,12|mood=funny
+157 | K1 | Stay tuned for further instructions, it says
+158 | K2 | How long we been tuned now?
+159 | K1 | Long enough that if they don't hurry up I'm gonna go flat
+
+##### s1_army_west_point_bridge_006 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,6|mood=angry|world=vehicle
+160 | K1 | My cousin tried to cross at West Point, soldiers turned him right around
+161 | K2 | Did they say why?
+162 | K1 | Some kid with a rifle, couldn't be nineteen, just kept saying sir, turn it around
+163 | K3 | Nineteen years old and he's the whole government now
+
+##### s1_bite_arm_check_007 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,12|mood=calm
+164 | K1 | New rule, everybody shows their arms and legs before lights out, me included
+165 | K2 | Like tick checks at Bible camp
+166 | K3 | Ticks at my camp didn't get back up afterwards
+167 | K2 | We had a counselor named Stu who might have
+168 | K1 | Arms, now, both of you
+
+##### s1_bite_barber_magazine_020 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=grim|world=building
+169 | K1 | I read where if you take the arm off fast enough it can't spread
+170 | K2 | Read it where?
+171 | K1 | One of them magazines down at the barber shop, with the aliens on the front
+172 | K3 | Nobody in this house is losing an arm on account of the barber shop
+
+##### s1_bite_bingo_041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=0,6|mood=sad
+173 | K1 | First one I ever saw was Loretta from bingo night, she'd bit the caller
+174 | K2 | Good Lord
+175 | K1 | She always did say he called the numbers too fast, heh, she always said that
+176 | K1 | Anyhow, you want the last of the crackers?
+
+##### s1_bite_bleach_cousin_009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|hour=20,5
+177 | K1 | My cousin swears on bleach, pour it straight in the bite and it burns the sickness out
+178 | K2 | Your cousin swears the moon landing was shot on a sound stage in Nevada
+179 | K1 | So that's a no on the bleach
+180 | K2 | That's an I don't know, nobody knows a damn thing, that's what gets me
+
+##### s1_bite_boot_heel_005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|mood=funny
+181 | K1 | One of 'em got my boot on the way in, chewed clean through the heel, hahaha!
+182 | K2 | Did it get skin?
+183 | K1 | Heel's fine, I'm pretty sure the heel's fine
+184 | K2 | Take the boot off
+185 | K1 | In a minute
+
+##### s1_bite_cooler_ice_047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,10|mood=fear
+186 | K1 | She keeps asking for ice, says her whole side's on fire
+187 | K2 | There's a bag left in the cooler
+188 | K1 | That's the last bag
+189 | K2 | Give it to her anyway
+
+##### s1_bite_first_aid_013 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=0,10|mood=funny
+190 | K1 | Anybody here a nurse? A vet? Anybody ever taken so much as a first aid class?
+191 | K2 | I did CPR at the YMCA in eighty-seven, on a plastic dummy with no arms
+192 | K3 | That's more than I got
+193 | K1 | Then you're the doctor, congratulations
+194 | K2 | Just so you know, I never applied for it
+
+##### s1_bite_glass_elbow_025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=0,14|mood=calm
+195 | K1 | Hold still, it's window glass, it's not them
+196 | K2 | You're positive it's glass?
+197 | K1 | I watched you put your elbow through the pane, bite down on this dish towel
+198 | K2 | Ow, Ow! Okay, yeah, that's glass
+
+##### s1_bite_gloves_051 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=calm
+199 | K1 | Dishwashing gloves, yellow ones, wear them any time you touch a body
+200 | K2 | There's only one pair
+201 | K3 | Then only one of us touches bodies
+202 | K2 | Well I'm not volunteering, so don't look at me like that
+
+##### s1_bite_hidden_bandage_048 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|mood=angry
+203 | K1 | Found this in the trash, a gauze pad, all bloody, somebody here's hiding something
+204 | K2 | That's mine, it's my monthly, you want to see that too?
+205 | K1 | I, no, sorry, sorry, ma'am
+206 | K3 | Real smooth, detective
+
+##### s1_bite_horseshoe_031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|mood=grim
+207 | K1 | A person's bite don't look like a dog's, it's the shape of it, like a little horseshoe
+208 | K2 | How do you know that?
+209 | K1 | I didn't, not until Friday
+
+##### s1_bite_mutter_milkjug_033 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=funny
+210 | K1 | Held that lady's hand in the church lot trying to pull her up, cold as a milk jug, hahaha
+211 | K1 | Cold hands, warm heart, that's what Mamaw always said
+212 | K1 | I wonder what mine feel like right now
+
+##### s1_bite_rabies_theory_045 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=0,5
+213 | K1 | It's rabies, some new kind, that's why the biting and why they can't stand still
+214 | K2 | Rabies doesn't get you back up once you're dead
+215 | K1 | Some new kind, I said
+216 | K3 | Could y'all argue about it quieter? I don't want anything hearing us
+
+##### s1_bite_recliner_036 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|hour=18,2|mood=fear|world=building
+217 | K1 | Whoever sleeps on the couch keeps the shotgun next to them tonight, on account of the fella in the recliner
+218 | K2 | He's asleep, he's just sleeping
+219 | K3 | He's been just sleeping since four o'clock this afternoon
+
+##### s1_bite_river_gate_028 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|hour=16,5|mood=sad|world=water
+220 | K1 | I'll head on out before dark, y'all don't need to do a thing
+221 | K2 | Head out where?
+222 | K1 | Down to the river, I reckon, always did like the river, just leave the back gate unlatched for me, if that's alright
+
+##### s1_bite_scared_sleep_029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|hour=21,4|mood=fear
+223 | K1 | I don't want to fall asleep, what if I wake up and I'm not me anymore?
+224 | K2 | Then you won't know about it
+225 | K1 | That's not near as comforting as you think it is
+226 | K2 | Wasn't trying to comfort you, I'm too tired to lie
+
+##### s1_bite_shirt_blood_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=0,14|mood=fear|world=building
+227 | K1 | Whose blood is that down your shirt?
+228 | K2 | Not mine
+229 | K1 | You sure about that?
+230 | K2 | Checked twice in the gas station bathroom in Ekron, then a third time, it's not mine
+
+##### s1_bite_sleeve_002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,10|mood=fear|world=building
+231 | K1 | You've had that sleeve pulled down since you walked in, it's ninety-four degrees
+232 | K2 | I burn easy
+233 | K1 | In a basement?
+234 | K2 | Leave it, please, I'll say something if it turns into anything, okay?
+
+##### s1_bite_slow_ones_034 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|mood=fear
+235 | K1 | It's been a day and a half since he got bit, he's still eating, still telling that joke about the rooster
+236 | K2 | Maybe it don't take in some people
+237 | K1 | Or maybe it takes its sweet time in some people
+238 | K2 | Don't you say that where he can hear it
+
+##### s1_bite_summer_cold_023 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=angry|world=building
+239 | K1 | She's burning up, everybody in this room can see it
+240 | K2 | It's a summer cold, she had the sniffles before she ever got here
+241 | K3 | She have that mark on her calf before she got here too?
+242 | K4 | Lower your voice, she's right in the next room
+243 | K1 | Good, somebody oughta say it to her face
+
+##### s1_bite_two_bites_049 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|mood=funny
+244 | K1 | Mosquitoes ate me alive last night, got a dozen bites on each leg
+245 | K2 | You might want to phrase that different around here
+246 | K1 | Right... bugs got me, just bugs
+
+##### s1_bite_wash_hands_039 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|hour=4,11|mood=angry
+247 | K1 | Wash your hands before you touch the water jug, that's twice now I've watched you not
+248 | K2 | I washed up this morning
+249 | K1 | You also carried that man out by his ankles this morning
+250 | K2 | Fine, fine! Where'd you hide the soap?
+
+##### s1_bite_whose_turn_042 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,14|hour=16,5|mood=grim
+251 | K1 | If Terry turns tonight, who does it?
+252 | K2 | Not me, I've never so much as killed a chicken
+253 | K3 | I'll do it
+254 | K1 | You sure?
+255 | K3 | No, but I said it first, so it's mine
+
+##### s1_bite_wrist_grip_018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|mood=funny
+256 | K1 | Fella I pulled out of that wreck on 31W grabbed my wrist so tight, hahaha, real tight, like a handshake at church
+257 | K2 | Did he break the skin?
+258 | K1 | You know, I keep meaning to look
+
+##### s1_c01_best_by_014 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,14
+259 | K1 | These cans from the church donation box say best by nineteen ninety
+260 | K2 | Best by, it doesn't say dead by
+261 | K3 | My cousin got so sick off a can of chili he missed his own wedding
+262 | K2 | Was the can dented?
+263 | K3 | I don't know, it was his second wedding, nobody asked
+264 | K2 | This one's not dented, we eat the chili
+
+##### s1_c01_brother_tim_028 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,8|mood=funny
+265 | K1 | My sister says this is the Rapture, says the good ones got taken and the rest of us got left
+266 | K2 | Brother Tim from the Holiness church is out watering his roses right now, I just saw him
+267 | K1 | So?
+268 | K2 | So if Brother Tim is still here, this ain't the Rapture, that man hasn't missed a service in forty years
+269 | K3 | Maybe they took him and sent him back for the roses
+
+##### s1_c01_gaines_pump_040 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=5,14
+270 | K1 | Mr. Gaines has a well with a hand pump on it, and a padlock
+271 | K2 | Has he said anything?
+272 | K1 | Two gallons a household, before noon, said it sitting on the pump with a shotgun across his lap
+273 | K3 | That's more than fair, that's more than I'd do
+274 | K2 | That's exactly what you'd do, and you'd charge a quarter a gallon
+
+##### s1_c01_iga_okra_012 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,5|mood=funny
+# Bağlam satırında {town} = konuşana en yakın kasaba (bulunamazsa bu ilçe).
+· K1 | IGA in {town} is stripped, bread, water, milk, batteries, all gone by noon Saturday
+275 | K2 | Nothing left at all?
+276 | K1 | Cake sprinkles, a whole shelf of pickled okra, and a bag of charcoal somebody dropped and busted open
+277 | K3 | Well, pickled okra is a vegetable
+278 | K1 | I got nine jars, nobody make that face at me
+
+##### s1_c01_instant_cold_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=5,14|hour=5,10|mood=funny|world=road
+279 | K1 | Instant coffee won't melt in cold water, it just floats around in little clumps
+280 | K2 | Stir it
+281 | K1 | I stirred it, it tastes like a wet parking lot
+282 | K2 | Is it helping?
+283 | K1 | Yeah, God help me, it's helping
+
+##### s1_c01_laundromat_machine_010 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,8
+284 | K1 | Busted open the snack machine at the laundromat, oatmeal pies, peanuts, and four packs of the orange crackers
+285 | K2 | Anybody see you do it?
+286 | K3 | A lady folding towels, she's still in there folding towels, same towels, I think
+287 | K1 | I gave her a pack of peanuts, she said thank you, hon, and kept on folding
+
+##### s1_c01_mutter_can_math_037 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,14|mood=fear
+288 | K1 | Twenty-two cans, four people, two cans a day between us
+289 | K1 | That's eleven days, eleven, if nobody new comes knocking
+290 | K1 | Somebody's gonna come knocking
+
+##### s1_c01_needs_water_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=4,14|mood=grim|world=building
+291 | K1 | Funny how much food takes water first. Rice, macaroni, oatmeal, beans
+292 | K2 | And what doesn't need water?
+293 | K1 | Some of it makes you thirsty, I used to forget that when I was shopping
+294 | K2 | So we'd have to think about both before calling a pantry full
+
+##### s1_c01_pool_flush_019 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=5,14|hour=4,11
+295 | K1 | The Varneys' above-ground pool is still full, twelve thousand gallons, the sticker says
+296 | K2 | You're not drinking that, it's gone green on the steps
+297 | K1 | Not drinking, Flushing, two buckets a flush
+298 | K3 | Their gate's open, and there was something floating in the deep end this morning
+299 | K1 | Then we flush a whole lot less
+
+##### s1_c01_prayer_chain_door_034 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,10|hour=4,11|mood=warm|world=door
+300 | K1 | Church used to run a prayer chain, somebody gets sick, you call the next lady on the list
+301 | K2 | Phones are out
+302 | K1 | So I wrote Mrs. Hensley's name on a piece of paper and stuck it in the Carvers' screen door
+· K2 | And?
+303 | K1 | This morning there was a second name written under it, different handwriting
+
+##### s1_c01_prayer_shift_035 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,14|hour=20,4|mood=funny|world=building
+304 | K1 | Who's on prayer tonight?
+305 | K2 | You're making a schedule for praying now?
+306 | K1 | Watch is two hours, Prayer's two hours, somebody's awake either way, they might as well do both
+307 | K3 | I'll take both, I can't sleep, and God's the only one in this house that doesn't shush me
+
+##### s1_c01_six_cigarettes_015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,10|mood=funny|world=door
+308 | K1 | I'm down to six cigarettes, I'm telling everybody now so you know it's nothing personal later
+309 | K2 | You could quit
+310 | K1 | I quit in eighty-six, and eighty-nine, I am not quitting during this
+311 | K2 | Then smoke 'em at the back door and blow it out through the screen
+
+##### s1_c01_sunday_school_offer_046 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,14|hour=4,11|mood=sad
+312 | K1 | I told God I'd go back to church, every Sunday, Wednesday nights too, Tithe the whole ten percent
+313 | K2 | He answer you?
+314 | K1 | Nothing, so this morning I offered to teach Sunday school, the first graders
+315 | K2 | That's a big offer
+316 | K1 | It's the biggest I got, I don't know what else He'd want off me
+
+##### s1_c01_swing_set_prayer_031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,14|mood=grim
+317 | K1 | You pray for them? The ones outside?
+318 | K2 | Every night, every one of them was somebody's boy or somebody's mama
+319 | K1 | That one by the swing set has been clawing at our back door for two days
+320 | K2 | Then he gets prayed for a little louder
+
+##### s1_c01_waiting_beep_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,14|hour=19,4|mood=warm
+321 | K1 | I tried praying last night, first time since my mother's funeral
+322 | K2 | How'd it go?
+323 | K1 | Fine, till the end, I didn't know how to finish, I kept waiting for the beep, like a machine
+324 | K2 | You say amen
+325 | K1 | I know you say amen, it just felt like hanging up on somebody
+
+##### s1_c01_water_heater_006 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=4,14|mood=calm|world=building
+326 | K1 | There's forty gallons of drinking water sitting in the basement and not one of us thought of it
+· K2 | Where?
+327 | K1 | The water heater, there's a little spigot on the bottom, put the stock pot under it
+328 | K3 | It's coming out orange
+329 | K1 | Let it run a minute, that's rust, it's not poison, I'm near about sure it's not poison
+
+##### s1_c02_boil_advisory_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=5,12|mood=funny|world=building
+330 | K1 | I remember a boil-water advisory coming over the radio
+331 | K2 | Our stove was electric and we'd lost power
+332 | K1 | Man only advised, didn't tell us how to solve that part
+
+##### s1_c02_bring_the_dog_036 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,10|mood=warm|world=building
+333 | K1 | They'll come in, but they want to bring the dog
+334 | K2 | That dog barks at wind, it barked at the mailman every day for six years
+335 | K1 | She says then she'll stay out on the porch with him
+336 | K2 | Nobody's sleeping on any porch, bring them in, bring the dog, we'll work out the barking
+
+##### s1_c02_buses_tomorrow_041 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,5|world=cars,road
+337 | K1 | They say there's buses coming to the Methodist church lot at noon, taking people up to Louisville
+338 | K2 | Who says?
+339 | K1 | Everybody, it's all up and down the street
+340 | K3 | I walked over there at noon yesterday, forty people and a dog, sitting on suitcases
+341 | K2 | And the buses?
+342 | K3 | Everybody said tomorrow
+
+##### s1_c02_busy_signal_020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=1,5|mood=warm
+343 | K1 | TV put a number on the screen, call for information
+344 | K2 | You call it?
+345 | K1 | Forty-one times, busy
+346 | K2 | So forty thousand people know something we don't
+347 | K1 | Or forty thousand people are listening to the same busy signal as me, that helps some, honestly
+
+##### s1_c02_chainsaw_trade_035 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,12|world=door,trees,road
+# Bağlam satırında {town} = konuşana en yakın kasaba (bulunamazsa bu ilçe).
+348 | K1 | Man at the door wants to trade a chainsaw for four cans of food
+349 | K2 | What would we do with a chainsaw?
+350 | K1 | Cut firewood, drop a tree across the road
+· K3 | Pull that cord one time and every one of them in {town} comes to see what's running
+351 | K2 | Give him two cans, put the saw in the shed and nobody touches it
+
+##### s1_c02_clerk_in_germany_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=3,12|mood=calm
+352 | K1 | You were in the Army, just tell me yes or no, are they coming?
+353 | K2 | Two years as a clerk in Germany, I typed, I don't know one thing the TV doesn't
+354 | K1 | Then guess
+355 | K2 | My guess is don't plan around it, plan like they're coming around Christmas
+
+##### s1_c02_cotton_candy_040 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian|tmp=fresh|day=2,8|mood=funny
+356 | K1 | Man on the CB said Louisville's holding, Downtown's fenced off, lights on, National Guard on every corner
+357 | K2 | What was his handle?
+358 | K1 | Cotton Candy, something like that
+359 | K3 | A grown man calling himself Cotton Candy on a CB, I don't take his word on a whole city

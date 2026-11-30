@@ -1,0 +1,227 @@
+# SNE10Y · Yürüyüş, anılar ve karakol sahneleri · Parça 3/3 · 105 replik
+# Çıktıyı SNE10Y_3.txt adıyla kaydet. 224–328 numaralarını sırayla ve birer kez kullan. Yalnızca N | Türkçe satırlarını yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Oyuncu yakındaki NPC'lerin ortam konuşmasına tanık olur.
+# Oyun koşullara uygun bir sahne seçer. Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC'leri gösterir. · ile başlayan replikler yalnızca bağlamdır.
+# walk yürüyüş sohbeti, story geçmişten anı anlatma, night_watch gece nöbeti, outpost_* karakol işleri, small_comforts küçük teselliler, crash_talk araç kazası sonrası, patrol_departure devriyeye çıkış.
+# reg uygun NPC profilleri, r1/r2/r3 K1/K2/K3 için uygun profiller, tmp deneyim, st tutum, mood ruh hali, day/hour gün ve saat aralığı, world çevre koşulları.
+# civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi, law kolluk, swat özel harekat, military asker, elite seçkin asker, outlaw kanun kaçağı. fresh acemi, seasoned tecrübeli, veteran kıdemli.
+# İlgili sabit karşılıklar: outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Replikteki gerçek ölçüleri konuşma dilinde metrik ver. Art arda aynı ölçüden bahsediliyorsa tutarlılığı, abartı varsa abartıyı koru. Yer adlarını ve yol numaralarını koru.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld6_walk_raw_1_0071 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+224 | K1 | I'd kill somebody for a Mountain Dew
+225 | K2 | You'd kill somebody for water
+226 | K1 | I'd kill somebody for a warm Mountain Dew, and I'd say thank you
+227 | K3 | I'd say thank you twice
+
+##### fw_ld6_walk_raw_1_0072 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+228 | K1 | Why are you walking so goddamn slow?
+229 | K2 | I've got a blister the size of a quarter
+230 | K1 | Take your fuckin' boot off then and look!
+
+##### fw_ld6_walk_raw_1_0073 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+231 | K1 | My feet are so swollen I can't tell where the boot ends
+232 | K2 | That's the sock
+233 | K1 | That's a very sweaty sock, I'll give you that
+
+##### fw_ld6_walk_raw_1_0074 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=sad
+234 | K1 | I keep thinking I'll hear a car
+· K2 | I know
+235 | K1 | Even now, I hear one and I turn, and it's just my own head
+
+##### fw_ld6_walk_raw_1_0075 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+236 | K1 | Stop fucking singing
+237 | K2 | I'm not singing
+238 | K1 | You're humming, it's the same four notes, I'm gonna lose my fucking mind
+239 | K3 | It's the one about the river, let 'em have it
+
+##### fw_ld6_walk_raw_1_0076 · walk · 2 konuşmacı #####
+# Espri sabit bir mesafeyle sokak bloklarını ölçmenin tutmaması üzerine. Aynı metrik karşılığı 240, 242 ve 243’te kullan. 63 blok ve Louisville esprinin parçası.
+# Oyun koşulları reg=civilian,worker|mood=funny
+240 | K1 | How far is a mile?
+241 | K2 | Sixty-three blocks
+242 | K1 | That's not a mile
+243 | K2 | It's a mile if you do it in Louisville
+
+##### fw_ld6_walk_raw_1_0077 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+244 | K1 | That is the ugliest cow I've ever seen
+245 | K2 | It's a bull
+246 | K1 | It's the ugliest bull I've ever seen, then
+
+##### fw_ld6_walk_raw_1_0078 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+247 | K1 | Don't tell me how to walk, I've been walking for forty-two years
+248 | K2 | You walk like a drunk
+249 | K1 | I walk like a man who's earned it
+
+##### fw_ld6_walk_raw_1_0079 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+250 | K1 | I could eat a whole goddamn cow right now!
+251 | K2 | We've got some jerky
+252 | K1 | Jerky's not a cow, it's the idea of a cow
+253 | K3 | It's a cow that's given up
+
+##### fw_ld6_walk_raw_1_0080 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=sad
+254 | K1 | I'm so tired I could cry, but I'm too thirsty
+255 | K2 | Save it for later
+256 | K1 | I'll save it, I've got a lot of it
+
+##### fw_ld6_walk_raw_1_0081 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+257 | K1 | If we pass that same fucking house one more time I'm burning it down
+258 | K2 | It's a different house
+259 | K1 | It's the same goddamn house with a different color door!
+
+##### fw_ld6_walk_raw_1_0082 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+260 | K1 | You hear that banjo?
+261 | K2 | There's no banjo
+262 | K1 | It's Kentucky, there's always a banjo, I can hear it in my head
+
+##### fw_ld6_walk_raw_1_0083 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=fear|world=window
+263 | K1 | Don't look at the windows
+· K2 | Why?
+264 | K1 | I just don't like them, they're like eyes
+
+##### fw_ld6_walk_raw_1_0084 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+265 | K1 | What's the fastest way to get there?
+266 | K2 | Walking
+267 | K1 | That's the only way, that's not fast
+268 | K3 | It's fast if you don't stop to talk about it
+
+##### fw_ld6_walk_raw_1_0085 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+269 | K1 | Keep up, for fuck's sake, we've got maybe four hours of light
+270 | K2 | I'm TRYING, I've got a blister the size of--
+271 | K1 | I don't wanna hear about the blister!
+
+##### fw_ld6_walk_raw_1_0086 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+272 | K1 | Which way, which fucking way?!
+273 | K2 | I'm not sure
+274 | K3 | You're never sure
+275 | K1 | Somebody pick a direction before I pick one for you
+
+##### fw_ld6_walk_raw_1_0088 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny|world=building
+· K1 | Are we lost?
+· K2 | No
+276 | K1 | Then why are we walking in a circle, there's the same goddamn mailbox!
+
+##### fw_ld6_walk_raw_1_0090 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+277 | K1 | If that dog follows us one more mile I'm gonna-- I'm gonna name it
+278 | K2 | What would you name it?
+279 | K1 | Dog!
+
+##### fw_ld6_walk_raw_1_0092 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+280 | K1 | Slow down, you ass, I've got thirty pounds on my back
+281 | K2 | And I've got fifty
+282 | K1 | Then you slow down too!
+
+##### fw_ld6_walk_raw_1_0094 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+283 | K1 | I'd give a month's pay for a goddamn bench
+284 | K2 | A bench?
+285 | K1 | A bench, a stump, a tractor tire, anything I can put my ass on!
+
+##### fw_ld6_walk_raw_1_0096 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|hour=9,19|mood=angry
+286 | K1 | I told you we should've left at dawn!
+287 | K2 | You said noon
+288 | K1 | I said dawn, I said DAWN, I said it three times
+
+##### fw_ld6_walk_raw_1_0098 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=funny
+289 | K1 | If I see one more cow I'm gonna lose it
+290 | K2 | They're cows
+291 | K1 | They're looking at us!
+292 | K3 | They look at everybody, it's what they do
+
+##### fw_ld6_walk_raw_1_0100 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry
+293 | K1 | Don't walk behind me like that, I can hear you breathing
+· K2 | I'm walking
+294 | K1 | I know you're walking, I'm saying quit breathing on my neck!
+
+##### fw_ld6_walk_raw_1_0102 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=sad
+295 | K1 | I used to run this stretch every morning, I thought I was in shape
+· K2 | You were
+296 | K1 | Nobody's in shape for this, Jesus Christ
+
+##### fw_ld6_walk_raw_1_0104 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|mood=angry|world=summer
+297 | K1 | How the hell is it still this hot at six?!
+· K2 | It's summer
+298 | K1 | I KNOW it's summer, I'm asking God, not you
+299 | K3 | God's busy
+
+##### ordinary_socks · small_comforts · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|st=friendly,neutral
+300 | K1 | When did socks become something worth thinking about?
+301 | K2 | Right after the blisters
+302 | K1 | I used to get angry when somebody gave me socks for Christmas
+303 | K2 | You owe several aunts an apology
+
+##### s10_crash_clean_cut_017 · crash_talk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=fresh,seasoned|mood=fear
+304 | K1 | Cut my arm going out the window, hahaha, real clean cut, look at that
+305 | K2 | Window glass?
+306 | K1 | Glass, or that fella who was already lying in the ditch, hard to say, it all went real quick
+
+##### s10_farm_second_leaf_001 · outpost_farm · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=fresh,seasoned|day=15,200|mood=funny
+307 | K1 | Hill the dirt up to the second leaf, not over it
+308 | K2 | I did taxes for twenty-two years, I don't know which one's the second leaf
+309 | K1 | It's the one right after the first leaf
+310 | K2 | Thank you, that clears up everything
+
+##### s10_guard_dentist_gate_023 · outpost_guard · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=8,300|mood=funny
+311 | K1 | Fella at the gate says he's a dentist
+312 | K2 | Can he prove it?
+313 | K1 | Looked at you from forty feet off and said you grind your teeth at night
+314 | K2 | Well, I do grind at night
+315 | K3 | Let the man in
+
+##### s10_medic_counted_by_fives_029 · outpost_medic · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=fresh,seasoned|day=10,300|mood=funny
+316 | K1 | Everybody in camp calls me Doc now
+317 | K2 | Weren't you the tech at the drugstore counter?
+318 | K1 | Two years, I counted pills by fives with a little spatula
+319 | K2 | Well, you've counted more pills than the rest of us put together, Doc
+
+##### s10_patrol_pen_not_pencil_022 · patrol_departure · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=5,300|mood=calm
+# K1 hazırlıklarını kendi kendine sıralıyor. Numarasız replikte {destination}, varsa NPC'nin planındaki hedef yerin adıdır.
+320 | K1 | Knife, water, hammer, matches in the sandwich bag
+· K1 | Note on the table says where I went. {destination}, back by dark
+321 | K1 | Wrote it in pen this time, pencil smeared the last one to nothing
+
+##### s12_bell_three_in_morning_002 · night_watch · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=0,5|mood=grim
+322 | K1 | Little Bethel rang at three this morning, six of 'em, slow, like a funeral
+323 | K2 | Rope's loose, wind gets in that steeple
+324 | K1 | Wind don't count to six and quit
+
+##### s12_mut2_fires_answer_009 · night_watch · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,2|mood=grim
+325 | K1 | One Wednesday, three Thursday
+326 | K1 | We ain't lighting another one, cold supper till I say different
+
+##### s12_mut_crickets_010 · night_watch · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,3|mood=fear|world=summer
+327 | K1 | No crickets, summer, and no crickets
+328 | K1 | Well... guess I'll sit closer to the fire, then

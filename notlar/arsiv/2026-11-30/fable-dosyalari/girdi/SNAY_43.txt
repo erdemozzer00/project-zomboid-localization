@@ -1,0 +1,639 @@
+# SNAY · Genel NPC sohbetleri · 43/47 · 360 replik
+# Çıktıyı SNAY_43.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 15064–15423 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s11_a07_preach_to_em_anyway_023 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=60,400|mood=funny
+15064 | K1 | Fourteen come out Sunday, that's more than I had in ninety-two
+15065 | K2 | That ain't a compliment to your preaching
+15066 | K1 | No it ain't, I know exactly what it is, and I'm going to preach to 'em anyway
+
+##### s12_house_bible_on_bible_038 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|mood=grim
+15067 | K1 | I've been in a lot of houses this month, Brother, I come out of one on Frogtown and sat in the grass
+15068 | K2 | You want to tell it?
+15069 | K1 | Not real bad, somebody had wrote out the same verse about two hundred times on butcher paper
+15070 | K2 | Which verse?
+15071 | K1 | It quit being a verse about page four, after that it was just the one word over and over
+
+##### s12_mon_clergy_043 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|tmp=seasoned|hour=20,2|mood=sad
+15072 | K1 | Three families this week have asked me about voices on them little monitors, Brother
+· K2 | What do you tell 'em?
+15073 | K1 | I tell 'em to unplug it and sleep in the same room, I don't tell 'em what I think it is
+15074 | K2 | What do you think it is?
+15075 | K1 | I think I'm a preacher and not an electrician, and that's as far as I'll go tonight
+
+##### s12_mut2_clergy_032 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|tmp=seasoned|hour=21,3|mood=sad
+15076 | K1 | Three families this week, all asking me about voices on them little monitors
+15077 | K1 | I tell 'em unplug it and sleep in one room, I don't tell 'em the rest of what I think
+
+##### s12_mut2_medic_033 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|tmp=seasoned|hour=19,1|mood=calm
+15078 | K1 | Pulse fine, pupils fine, answers everything
+15079 | K1 | Same tone for his name as for where it hurts, I'll work on him outside, in the light
+
+##### s12_wave_rescue_triage_044 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned,veteran|mood=calm
+15080 | K1 | Pulse is fine, pupils are fine, he answers every question I ask him
+15081 | K2 | Then what's got you standing there with the bag still shut?
+15082 | K1 | He answers 'em all the same way, same tone, same speed, whether I ask his name or where it hurts
+15083 | K3 | Ask him something with no answer
+15084 | K1 | I did, I asked what color Tuesday is, he said the same way he said his name, let's work outside
+
+##### s3_c01_aerial_lookout_029 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=3,90|hour=4,11|mood=calm|world=vehicle,stairs,building,water,fire
+15085 | K1 | Ran the aerial up seventy feet this morning, you can see clean to the river
+15086 | K2 | See anything?
+15087 | K1 | Smoke over West Point, and somebody on a roof in Riverside waving a white towel
+15088 | K3 | Ladder truck's got a quarter tank
+15089 | K1 | Quarter tank gets us there, boots on
+
+##### s3_c01_arms_first_002 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=3,200|mood=calm|world=road
+15090 | K1 | Run it for me, somebody's down in the road, what's first?
+15091 | K2 | Scene safety, then airway
+15092 | K1 | Wrong, arms and ankles first, before I even kneel down
+15093 | K2 | That's not how the book has it
+15094 | K1 | I'm the book now, write it in the margin
+
+##### s3_c01_belt_tourniquet_045 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter,rescue_medical|tmp=seasoned,veteran|mood=calm
+15095 | K1 | Arm's pumping blood, you've got nothing but your belt, go
+15096 | K2 | Belt above the wound, stick through the loop, twist till it quits
+15097 | K1 | Good, and after?
+15098 | K2 | Then I write the time on his forehead
+15099 | K1 | Write it with what?
+15100 | K2 | Lipstick, ink, his own blood, whatever's in reach, somebody has to know how long it's been on
+
+##### s3_c01_blood_cooler_010 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=3,60|mood=grim
+15101 | K1 | I carried the O negative out in a lunch cooler with a cartoon dog on the lid
+15102 | K2 | How many units?
+15103 | K1 | Nine, seven went into people, two cooked in a Sunday school room with no ice
+15104 | K2 | Seven's good, seven is seven people
+
+##### s3_c01_blue_h_signs_034 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|day=3,60|hour=4,11|mood=sad|world=door
+15105 | K1 | Folks are still following the blue H signs off 31W
+15106 | K2 | To the hospital?
+15107 | K1 | Station wagon in the ER circle this morning, doors open, Hazards still blinking, real faint
+15108 | K2 | Paint over the signs
+15109 | K1 | I've got one can, I'm starting with the one at the county line
+
+##### s3_c01_brandenburg_74_017 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|tmp=veteran,seasoned|day=2,120|mood=grim|world=door
+15110 | K1 | We did this after the Brandenburg tornado in seventy-four, house to house, paint on the door
+15111 | K2 | What'd you paint?
+15112 | K1 | The date, and a number for how many inside, back then the number meant bodies
+15113 | K2 | What's it mean now?
+15114 | K1 | Same, you just knock different before you go in
+
+##### s3_c01_call_lights_007 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=1,60|mood=sad|world=generator
+15115 | K1 | Every call light on the third floor was lit when we went out the back
+15116 | K2 | Generator does that when it switches over, lights them all up
+15117 | K1 | You worked that floor nine years, you ever once see it do that?
+15118 | K2 | Pass me the tape
+
+##### s3_c01_carry_water_032 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=5,300|mood=angry
+15119 | K1 | We treat the one who can carry water tomorrow, that's the only arithmetic left
+· K2 | That's not medicine
+15120 | K1 | Then you tell me what it is
+15121 | K3 | It's the kind of thing you say out loud once, so you never have to say it again
+15122 | K2 | I'm doing the old lady first, write me up
+
+##### s3_c01_ceiling_tech_044 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=2,120|mood=warm|world=building
+15123 | K1 | Pharmacy tech hid up in the drop ceiling over the med room for two days
+15124 | K2 | Those tiles won't hold a cat
+15125 | K1 | She lay across the pipes, came down when she heard us calling Nadine, Nadine, like calling a dog in
+15126 | K2 | She tell you that?
+15127 | K1 | First thing out of her mouth, then she hugged me so hard my badge cracked
+
+##### s3_c01_chief_complaint_013 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=3,200|mood=funny
+15128 | K1 | Found an old run sheet in my jacket, lady on Thursday night, chief complaint, anxiety
+15129 | K2 | Anxiety
+15130 | K1 | Said she felt like something awful was about to happen, we gave her a paper bag to breathe in
+15131 | K2 | Cross it out, chief complaint, correct
+
+##### s3_c01_collar_guard_014 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=5,300|mood=calm
+15132 | K1 | Six cervical collars, nobody out here gets a neck injury worth a collar anymore
+15133 | K1 | Wrap one around a forearm, though, Velcro holds, hard plastic, too
+15134 | K1 | Huh, well, that's six arm guards, then
+
+##### s3_c01_curtain_bays_043 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=1,40|mood=fear|world=building
+15135 | K1 | Friday night we put the bitten in the left bays and everybody else on the right
+15136 | K2 | Curtain down the middle
+15137 | K3 | A curtain, like that was a wall
+15138 | K1 | Around two in the morning, a lady on the right side asked could we pull it a little tighter
+
+##### s3_c01_dayroom_recliner_028 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|tmp=veteran,seasoned|mood=funny|world=door
+15139 | K1 | Captain, there's three of them inside the station
+15140 | K2 | Where inside?
+15141 | K1 | Dayroom, one of them's sitting in your recliner
+15142 | K2 | Pull the bay door down and let him keep it, footrest was broke anyhow
+
+##### s3_c01_dig_deep_020 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|tmp=seasoned|day=4,300|mood=grim|world=fence
+15143 | K1 | People think burning a body is quick, takes most of a cord of wood to do one right
+15144 | K2 | We don't have a cord of wood
+15145 | K1 | We've got the backhoe the county left parked at the ball field
+15146 | K2 | Then we dig, deep, the way Daddy set fence posts, past where the dogs could get to
+
+##### s3_c01_dixie_baby_025 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=3,200|mood=warm|world=window,road
+15147 | K1 | Baby girl born in the back of Box 9 the third night, parked in the ditch on 31W
+15148 | K2 | What'd they name her?
+15149 | K3 | Her mama looked out the back window at the highway sign and said Dixie
+15150 | K1 | Dixie, seven pounds even, I weighed her on a fish scale
+
+##### s3_c01_drill_moulage_001 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=2,90|mood=funny|world=vehicle
+15151 | K1 | Remember the mass casualty drill at the fairgrounds in April? School bus rollover, fake blood, the works
+15152 | K2 | Drama club kids played the victims
+15153 | K3 | One boy played dead so well he fell asleep on the grass
+15154 | K1 | We tagged him black and he snored through the whole debrief
+15155 | K3 | Tall kid, braces, I hope he's still that good at lying still
+
+##### s3_c01_ems_mug_036 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=7,300|mood=funny
+15156 | K1 | County gave us a coffee mug for EMS Week back in May, thanks for all you do, printed on the side
+15157 | K2 | Where's yours at?
+15158 | K1 | On the dash, it's where I keep the loose rounds
+15159 | K2 | Thanks for all you do
+
+##### s3_c01_fireworks_tent_046 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=2,60|mood=sad|world=vehicle
+15160 | K1 | I worked the first aid tent at the fireworks in West Point on the Fourth
+15161 | K2 | Busy?
+15162 | K1 | Two bee stings, one burned thumb, and a boy who ate a whole funnel cake and threw it back up
+15163 | K2 | Sounds like a real bad night
+15164 | K1 | Worst one I had all summer, I told my husband, he laughed at me in the car
+
+##### s3_c01_gloves_small_019 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=7,300|mood=funny
+15165 | K1 | Last box of exam gloves in the county, and it's size small
+15166 | K2 | My hands are a large
+15167 | K1 | Your hands are a small now, squeeze
+
+##### s3_c01_helipad_sleep_035 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=0,21|mood=calm|world=window,building
+15168 | K1 | Last helicopter off the roof took two patients and Dr. Haskins
+15169 | K2 | He'd been on for thirty hours straight
+15170 | K1 | He was asleep before it cleared the parking deck, I watched his head tip against the window
+15171 | K2 | Good, somebody got to sleep
+
+##### s3_c01_her_first_016 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|mood=warm
+15172 | K1 | Fella came in with a hole in his thigh I could've put my thumb in
+15173 | K2 | Bleeding bad?
+15174 | K1 | Wouldn't let me near it, kept pointing at his wife, her first, he says, her wrist hurts
+15175 | K2 | So what'd you do with him?
+15176 | K1 | Wrapped her wrist first, took forty seconds, he watched every one of them like a clock
+
+##### s3_c01_hold_breath_011 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|mood=funny
+15177 | K1 | I had a man on the X-ray table when the code came over, told him take a deep breath and hold it
+· K2 | What'd he do?
+15178 | K1 | Held it, and I ran, I never did tell him he could breathe
+15179 | K2 | Well, he's probably still holding it
+
+##### s3_c01_hold_the_light_047 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=1,120|hour=19,5|mood=warm|world=building,inside
+15180 | K1 | I can't do stitches, I can't do anything in here
+15181 | K2 | Can you hold a flashlight dead still for twenty minutes?
+· K1 | I think so
+15182 | K2 | Then you're the most important person in this room, right there, don't you move it
+
+##### s3_c01_hydrant_pressure_005 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=2,40|mood=calm
+15183 | K1 | Hydrant on Main is down to a dribble
+15184 | K2 | Water tower's draining, nobody's running the pumps
+15185 | K1 | Somebody is, pressure came back for about an hour on Tuesday
+15186 | K2 | Then somebody's still out at the water plant turning valves by hand
+15187 | K1 | Somebody ought to go take that person a sandwich
+
+##### s3_c01_inhaler_puffs_033 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=5,200|mood=fear
+15188 | K1 | The Coomer boy's inhaler has maybe ten puffs in it
+15189 | K2 | Ten puffs is a week, if he's careful
+15190 | K1 | He's nine, he isn't careful with anything he owns
+15191 | K2 | Then I hold it, he comes and asks me, every single time
+
+##### s3_c01_kid_tape_037 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=3,300|mood=sad
+15192 | K1 | There's a color tape in the pediatric bag, lay it next to the child and it tells you the dose
+15193 | K2 | You had to use it yet?
+15194 | K1 | Twice, both times I rolled it back up without reading the color out loud
+
+##### s3_c01_last_normal_run_012 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=3,200|mood=sad
+15195 | K1 | Last normal run I made was chest pain on Dixie Highway, sixty-year-old man, sweaty, scared
+15196 | K1 | Aspirin, oxygen, nitro under the tongue, signed him over at one-fourteen in the morning
+15197 | K1 | Normal, I keep going back over it like there's something hid in it
+
+##### s3_c01_lobby_piano_050 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=2,90|mood=grim|world=vehicle,generator
+15198 | K1 | Lobby music was still playing when we went back in for the suture trays
+15199 | K2 | Off the generator?
+15200 | K1 | Soft piano, and three of them standing in the gift shop in front of the get-well balloons
+15201 | K2 | You get the trays?
+15202 | K1 | Got the trays, hummed that piano thing all the way to the truck, still can't shake it
+
+##### s3_c01_maggots_024 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=10,300|mood=funny
+15203 | K1 | Don't you pick those out of his leg
+15204 | K2 | They're maggots!
+15205 | K1 | They only eat what's already dead, Surgeons in the Civil War worked that out
+15206 | K2 | I would like to go back to not knowing that
+
+##### s3_c01_noon_siren_030 · 4 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=5,120|mood=grim|world=road,generator
+15207 | K1 | Town siren, tested every Saturday noon for forty years, and every one of them can hear it
+15208 | K2 | You want to set it off?
+15209 | K1 | Once, pull them all to the station while the church bunch slips out the back road
+15210 | K3 | Siren needs power
+15211 | K4 | Generator's in the bay, I know where the switch is
+15212 | K2 | And who stays behind to throw it?
+15213 | K4 | I said I know where the switch is
+
+##### s3_c01_odometer_022 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=5,300|hour=4,11|mood=warm|world=vehicle
+15214 | K1 | Box 7 rolled over two hundred and twelve thousand miles this morning
+· K2 | Where at?
+15215 | K1 | Right in front of the feed store, I tapped the horn, real quiet
+15216 | K2 | That rig's going to outlive the whole ambulance service
+15217 | K1 | She already has
+
+##### s3_c01_one_more_run_048 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|tmp=veteran,seasoned|day=7,300|hour=21,4|mood=sad|world=vehicle
+15218 | K1 | One more run, that's what I told Paula at supper Friday, one more run and I'm home
+15219 | K1 | She said she'd believe it when she saw the truck in the drive
+15220 | K1 | Still on that run, Paula, still on it
+
+##### s3_c01_opal_grill_008 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=1,90|mood=sad
+15221 | K1 | Miss Opal from the cafeteria kept the flat-top going till the gas quit
+15222 | K2 | Grilled cheese for anybody in scrubs, I ate three standing up
+15223 | K1 | Did she get out?
+15224 | K2 | Last I saw, she was making another one, cutting it corner to corner, like always
+
+##### s3_c01_pancake_plates_023 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|mood=funny|world=building
+15225 | K1 | Found four hundred paper plates in the station closet, left over from the pancake breakfast
+15226 | K2 | That's four hundred meals
+15227 | K3 | If you find four hundred pancakes
+15228 | K1 | I'm just saying the plates are handled, plates were always the hard part
+
+##### s3_c01_parsonage_burn_006 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=2,120|mood=grim|world=building
+# Bağlam satırında {street} = yakındaki veya oyun listesinden seçilen sokak adı.
+· K1 | The parsonage on {street} burned all night, we stood in the church lot and watched it go
+15229 | K2 | Pumper's loud, it would've pulled every one of them for a mile
+15230 | K3 | So we wet down the Hensley roof next door with buckets out of the baptistry
+15231 | K1 | Hensleys still have a roof, that's what goes in my report
+
+##### s3_c01_phone_tree_041 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=5,200|hour=20,23|mood=sad|world=trees
+15232 | K1 | Volunteer phone tree, I'm number six, six calls seven
+15233 | K2 | Who's seven?
+15234 | K1 | Harlan Goins, I try him on the CB every night at nine
+15235 | K2 | Answer yet?
+15236 | K1 | Not yet, I'm still six, though
+
+##### s3_c01_ratio_sign_015 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=5,300|mood=funny
+15237 | K1 | Remember when we were going to walk out over staffing? Five nurses for forty beds?
+15238 | K2 | I made a picket sign, it had glitter on it
+15239 | K1 | Now it's the two of us and eleven cots
+15240 | K2 | Best ratio I ever worked, nobody mentioned what came with it
+
+##### s3_c01_response_time_039 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=7,300|mood=funny
+15241 | K1 | County average response time used to be eleven minutes, we got a plaque for it
+15242 | K2 | What is it now?
+15243 | K1 | Depends how fast you can walk to us
+
+##### s3_c01_rig_bedroom_040 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|hour=20,4|mood=calm|world=door
+15244 | K1 | You sleeping in the rig again?
+15245 | K2 | Doors lock, it's got a cot, and the back stays cooler than the house
+15246 | K1 | It smells like bleach and old boots in there
+15247 | K2 | Smells like work, I sleep better when it smells like work
+
+##### s3_c01_rig_door_names_027 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=5,300|mood=sad|world=door
+15248 | K1 | I'm writing names on the inside of the rig door, everybody who was on shift Friday night
+15249 | K2 | How many so far?
+15250 | K1 | Thirty-one
+15251 | K2 | Leave some room at the bottom
+· K1 | For who?
+15252 | K2 | The ones neither of us has remembered yet
+
+##### s3_c01_roscoe_tunnel_009 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|mood=warm|world=door
+15253 | K1 | Only man with a key to every door in that building was Roscoe on night housekeeping
+15254 | K2 | Roscoe walked us out through the steam tunnel to the parking deck
+15255 | K3 | He knew that tunnel because he snuck cigarettes down there for twenty years
+15256 | K1 | Twenty years of write-ups for smoking, eleven people breathing
+15257 | K2 | First store we find with a carton, that carton is Roscoe's
+
+##### s3_c01_shaking_hands_038 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=7,300|mood=warm|world=vehicle
+· K1 | Your hands are shaking
+15258 | K2 | Low on sugar, it's nothing
+15259 | K1 | Sit down on that bumper and eat half of this
+15260 | K2 | That's your half
+15261 | K1 | It was, eat
+
+##### s3_c01_siren_thumb_018 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=4,120|mood=calm|world=road
+15262 | K1 | Every intersection, my thumb goes looking for the siren switch
+15263 | K1 | Haven't touched it since Friday night, thumb didn't get the memo
+15264 | K1 | Taped a bottle cap over it, now it's got something to argue with
+
+##### s3_c01_sleeve_patch_026 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|mood=calm
+15265 | K1 | People see that patch on your sleeve and come running with every rash in the county
+15266 | K2 | Cut it off, then
+15267 | K1 | My daughter sewed that one on, crooked, it stays
+
+##### s3_c01_smoke_detectors_031 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=10,150|mood=calm|world=door,road
+15268 | K1 | Every smoke detector in town is dying at once, chirp, every forty seconds, up and down the street
+15269 | K2 | And it's pulling them right into the houses
+15270 | K1 | Somebody ought to go door to door and yank the batteries
+15271 | K2 | Nine-volts, we need nine-volts for the handhelds
+15272 | K1 | Well, now it's a supply run
+
+##### s3_c01_tape_ankle_003 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|tmp=seasoned,veteran|day=2,200|mood=grim
+15273 | K1 | We ran out of black tags the second day
+15274 | K2 | What'd you use?
+15275 | K1 | Electrical tape, around the wrist for dead, around the ankle for bit
+15276 | K2 | Why the ankle?
+15277 | K1 | So whoever comes along later knows which end to watch
+
+##### s3_c01_tones_habit_004 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|day=3,90|hour=4,11|mood=sad|world=vehicle,generator
+15278 | K1 | Station tones went off at two this morning, generator hiccup, I figure
+15279 | K2 | I had my boots on before I was awake
+15280 | K3 | All three of us did, standing at the engine with our coats half on
+15281 | K1 | Nobody said a word, we just hung the coats back up on the pegs
+
+##### s3_c01_triage_officer_021 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=1,30|mood=funny
+15282 | K1 | That Guard medic kept asking me where the triage officer was
+15283 | K2 | It was you
+15284 | K1 | I know it was me, I kept looking over my shoulder for somebody better
+
+##### s3_c01_turnout_heat_042 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|hour=11,18|mood=funny
+15285 | K1 | Turnout coat stops teeth, I've seen it happen
+15286 | K2 | It also cooks you, it's ninety-six in the shade
+15287 | K1 | So I get to pick between bit and baked
+15288 | K2 | Pick baked, somebody can pour water on baked
+
+##### s3_c01_worst_wrong_049 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=5,300|mood=grim|world=vehicle
+15289 | K1 | Tell me the worst call you ever ran, before all this
+· K2 | How come?
+15290 | K1 | Because I want to hear one where the bad part ended
+15291 | K3 | School bus and a grain truck, eighty-six, we had them all out in forty minutes
+· K1 | All of them?
+15292 | K3 | All of them, two in helicopters, every one went home by Christmas
+
+##### s3_c03_bottom_walker_006 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|hour=16,22|mood=funny
+15293 | K1 | I swear I saw one walking along the bottom off the boat ramp, eight feet down
+15294 | K2 | You saw it?
+15295 | K1 | Clear as day
+15296 | K2 | The Ohio River has never once been clear as day in its whole life
+15297 | K1 | Clear as dusk, then, it was walking
+
+##### s3_c03_brandenburg_list_028 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|day=5,200|mood=calm|world=water,road
+15298 | K1 | I remember a drugstore a block up from the Brandenburg boat ramp
+15299 | K2 | Wouldn't tell us whether the road or river was usable now
+15300 | K1 | No. Or what's left in the store, I'd want a proper list of what people actually needed
+15301 | K2 | And diapers?
+15302 | K1 | Worth asking about, just don't tell anybody we've found them yet
+
+##### s3_c03_four_blocks_009 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=7,200|mood=grim
+15303 | K1 | We tie up under the bridge on the Louisville side and walk four blocks to the hospital pharmacy
+15304 | K2 | Four blocks
+15305 | K1 | Four blocks is nothing
+15306 | K3 | Four blocks of Louisville right now is the Battle of the Bulge
+15307 | K1 | Then we run the four blocks
+
+##### s3_c03_life_jackets_019 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|mood=grim|world=water
+15308 | K1 | Everybody wears a life jacket, I'm not arguing about it
+15309 | K2 | They're orange, anything on the bank can see us for a mile
+15310 | K1 | Anything on the bank can see you, and I can find you downstream afterward
+15311 | K2 | That's a real cheerful way to put it
+15312 | K1 | I've pulled forty people out of this river, not a one of them had a jacket on
+
+##### s3_c03_paddle_in_013 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter,rescue_medical|hour=19,5|mood=fear
+15313 | K1 | If we ever approach a landing by boat, I'd want to look from a distance first
+15314 | K2 | Why not motor right in?
+15315 | K1 | I don't know who's on either bank, I'd rather not advertise we're coming
+15316 | K2 | And check the current before we count on reaching the bank?
+15317 | K1 | Exactly. Paddle harder isn't a substitute for knowing where we could get out
+
+##### s3_c03_pike_pole_016 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter|tmp=seasoned,veteran|day=5,300|mood=grim|world=water
+15318 | K1 | Fifteen years on the river rescue squad, I did recoveries with a pike pole
+15319 | K2 | Hooking them in
+15320 | K1 | Hooking them in for their families, now I use that pole to push them off the bow
+15321 | K2 | Same pole
+15322 | K1 | Same pole, other direction
+
+##### s3_c03_river_wall_031 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter,rescue_medical|mood=grim|world=water
+15323 | K1 | Can they swim?
+15324 | K2 | Not that I've seen, they go in and they don't come up
+15325 | K1 | So the river's a wall
+15326 | K2 | The river's a wall that washes them up at every bend a week later
+
+##### s3_c03_salt_river_bar_005 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_firefighter,rescue_medical|day=3,120|mood=fear
+15327 | K1 | Family out on the sandbar where the Salt River comes into the Ohio, four of them, waving a red shirt
+15328 | K2 | How long they been out there?
+15329 | K3 | Since yesterday, there's three of them standing at the waterline on the West Point side
+15330 | K1 | So we come in on the far side of the bar
+15331 | K2 | And pray the johnboat starts on the first pull
+
+##### s3_c03_seasick_medic_042 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|mood=funny|world=water,trees
+15332 | K1 | Fourteen years a paramedic, and I get seasick on a river
+15333 | K2 | It's flat water
+15334 | K1 | Tell my stomach it's flat
+15335 | K2 | Pick a tree on the bank and stare it down, don't let it win
+
+##### s3_c04_bell_rope_004 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=3,200|mood=sad
+15336 | K1 | I tied a bell rope up once.. didn't want children swinging on it
+15337 | K2 | You stopped it ringing on Sunday?
+15338 | K1 | First time in a hundred and twelve years.. I checked the history
+15339 | K2 | It'll ring again
+15340 | K1 | I kept wanting to be the one who untied it.. that's all
+
+##### s3_c04_bless_in_passing_015 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy,rescue_medical,rescue_firefighter|mood=funny
+15341 | K1 | You think anybody's still in there? In them?
+15342 | K2 | I don't know, I bless them as I walk past, just in case
+15343 | K3 | Out loud?
+15344 | K2 | Under my breath, the Lord hears fine, and so do they
+
+##### s3_c04_chapel_door_018 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy,rescue_medical|day=2,120|mood=grim|world=door
+15345 | K1 | Hospital chapel was the last room with lights on, forty people in eleven pews
+15346 | K2 | And the door held?
+15347 | K1 | Solid oak, given by the Brooks family in fifty-nine, little brass plaque and all
+15348 | K2 | Somebody ought to write the Brooks family a thank-you note
+15349 | K1 | I did, on the back of a visitor card, it's still in my pocket
+
+##### s3_c04_creek_baptism_010 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=7,120|mood=funny|world=water
+15350 | K1 | We had six baptisms set for the creek on the eighteenth
+15351 | K2 | Do them anyway, people need something to show up for
+15352 | K1 | There's one of them standing waist deep right where I'd stand
+15353 | K2 | Well, that's either an early start or a real bad sign
+15354 | K1 | We'll use the horse trough behind the parsonage
+
+##### s3_c04_forty_one_names_005 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=5,300|mood=sad
+15355 | K1 | Read forty-one names at the service Sunday, didn't have a body for a one of them
+15356 | K2 | Did that matter?
+15357 | K1 | Not to anybody in the pews, they just wanted to hear their person said out loud in a church
+
+##### s3_c04_good_fences_023 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=5,300|mood=warm|world=fence
+15358 | K1 | Little Timmy Ashby asked me if Heaven has any of them in it
+15359 | K2 | Lord, what'd you come up with?
+15360 | K1 | I said no, he asked how they keep them out, I said real good fences
+15361 | K2 | Fences
+15362 | K1 | That's what his daddy's been building all week, it made perfect sense to him
+
+##### s3_c04_hazel_dish_011 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=5,300|mood=sad
+15363 | K1 | Forty years, folks brought casseroles to the parsonage, I've still got Hazel Dunn's dish
+15364 | K2 | Supposed to go back to her?
+15365 | K1 | Her name's on masking tape on the bottom, in her hand
+15366 | K2 | Leave the tape on
+
+##### s3_c04_lawnmower_confession_002 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=2,300|mood=warm
+15367 | K1 | Man with a bite on his shoulder asked me to hear his confession, I'm Methodist, told him I'd do my best
+15368 | K2 | What'd he confess?
+15369 | K1 | Stealing a riding lawnmower off a church lot in nineteen sixty-eight
+15370 | K2 | Nothing worse in sixty years?
+15371 | K1 | Nothing he could think of, wanted it off the books before he went, I told him it was off
+
+##### s3_c04_oyster_crackers_001 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy,rescue_medical,rescue_firefighter|day=5,300|mood=funny|world=building
+15372 | K1 | Communion this Sunday is oyster crackers and a can of grape juice out of the pantry
+15373 | K2 | Is that allowed?
+15374 | K1 | Grape juice has been good enough for Baptists a hundred years, the crackers are new
+15375 | K3 | What's the Lord think about oyster crackers?
+15376 | K1 | He's worked with less, pass them down the row
+
+##### s3_c04_red_hymnals_013 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=10,300|mood=funny
+15377 | K1 | Don't you burn those hymnals
+15378 | K2 | These are the old red ones, we got the new blue ones in May
+15379 | K1 | Burn the red ones, then, all but mine, mine's got my mother's name written in the front
+
+##### s3_c04_revival_tent_008 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|hour=10,19|mood=funny
+15380 | K1 | The tent from the August revival is still folded up in the fellowship hall
+15381 | K2 | Put it up, it's shade
+15382 | K1 | It says JESUS SAVES across the top in letters four foot tall
+15383 | K2 | Then it's shade with a word from our sponsor
+
+##### s3_c04_same_list_050 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=7,300|hour=22,4|mood=sad
+15384 | K1 | Well, Lord, same list as last night
+15385 | K1 | Hazel, the Mattox boys, everybody on that bridge, the little girl at the ball field
+15386 | K1 | I'll keep reading it till You tell me to quit, or till somebody else learns it by heart
+
+##### s3_c04_same_work_012 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|tmp=veteran,seasoned|mood=grim
+15387 | K1 | Pastor, is it a sin, what we do to them?
+15388 | K2 | You ever help bury somebody?
+15389 | K1 | My daddy, my uncle Clay
+15390 | K2 | Was that a sin?
+15391 | K1 | No, sir
+15392 | K2 | Same work, son, you're just getting to it a little early
+
+##### s3_c04_sermon_jokes_017 · 1 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|day=7,300|mood=sad
+15393 | K1 | Found my notes for Sunday the eleventh, sermon on patience, three jokes penciled in the margin
+15394 | K1 | One about the line at the post office, one about my brother-in-law and his bass boat
+15395 | K1 | Can't make out the third, I'd give a good deal to know what I thought was funny
+
+##### s3_c04_short_prayer_009 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy,rescue_firefighter,rescue_medical|hour=7,18|mood=funny
+15396 | K1 | Pastor, say something over us before we go, short, real short
+15397 | K2 | Lord, please
+15398 | K1 | That's it? That's your prayer?
+15399 | K2 | Amen, go on, you're burning daylight
+
+##### s3_c04_sister_agnes_007 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy,rescue_medical|mood=warm|world=hot
+15400 | K1 | Sister Agnes still wears the whole habit, veil and all
+15401 | K2 | In ninety-eight degrees?
+15402 | K1 | She says the Lord knows it's hot, he also knows she promised
+15403 | K2 | She stitched my hand without her glasses on, best stitches I've got on me
+
+##### s3_c04_some_mornings_003 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|hour=5,10|mood=calm
+15404 | K1 | Do you still believe, Pastor?
+15405 | K2 | Some mornings
+15406 | K1 | Which ones?
+15407 | K2 | The ones where somebody's already put the water on to boil before I get up
+
+##### s3_c04_this_child_020 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy|tmp=veteran,seasoned|day=7,300|mood=grim
+15408 | K1 | I've done six hundred funerals, near about
+15409 | K2 | What's different now?
+15410 | K1 | I used to know the family and the name and the hymn they wanted
+15411 | K2 | And these days?
+15412 | K1 | Now I say this child of God, and I make that cover everything
+
+##### s3_c04_who_to_tell_006 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_clergy,rescue_medical|mood=calm
+15413 | K1 | What do I say to somebody who's bit? I never know what to say
+15414 | K2 | Don't tell them it'll be alright, they know better, and after that they can't trust you
+15415 | K1 | So what, then?
+15416 | K2 | Ask who they want told, then write the name down where they can watch you do it
+
+##### s3_hosp_001 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical,rescue_firefighter|day=0,30|mood=grim|world=vehicle,door,building,wind
+15417 | K1 | Did you ever find out who propped the ambulance bay doors open that night?
+· K2 | Does it matter?
+15418 | K1 | It matters to me, somebody wedged them with a mop bucket
+15419 | K2 | Then it was somebody who wanted a breeze, it was ninety-four degrees in that hallway
+
+##### s3_hosp_002 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|role=rescue_medical|mood=sad
+15420 | K1 | I still pat my pocket for the narcotics keys every time I stand up
+15421 | K2 | You gave those keys to a deputy the second night
+15422 | K3 | And the deputy gave them to one of them, near as I could tell
+15423 | K1 | Point is my hand still checks, twelve years of checking

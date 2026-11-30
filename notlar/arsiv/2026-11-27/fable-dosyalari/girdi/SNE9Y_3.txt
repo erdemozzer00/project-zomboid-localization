@@ -1,0 +1,191 @@
+# SNE9Y · Yürüyüş sohbetleri ve anılar · Parça 3/3 · 112 replik
+# Çıktıyı SNE9Y_3.txt adıyla kaydet. 218–329 numaralarını sırayla ve birer kez kullan. Yalnızca N | Türkçe satırlarını yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Oyuncu yakındaki NPC'lerin ortam konuşmasına tanık olur.
+# Oyun koşullara uygun bir sahne seçer. Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC'leri gösterir. · ile başlayan replikler yalnızca bağlamdır.
+# walk yürüyüş sohbeti, story geçmişten anı anlatma, night_watch gece nöbeti, outpost_* karakol işleri, small_comforts küçük teselliler, crash_talk araç kazası sonrası, patrol_departure devriyeye çıkış.
+# reg uygun NPC profilleri, r1/r2/r3 K1/K2/K3 için uygun profiller, tmp deneyim, st tutum, mood ruh hali, day/hour gün ve saat aralığı, world çevre koşulları.
+# civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi, law kolluk, swat özel harekat, military asker, elite seçkin asker, outlaw kanun kaçağı. fresh acemi, seasoned tecrübeli, veteran kıdemli.
+# İlgili sabit karşılıklar: outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Replikteki gerçek ölçüleri konuşma dilinde metrik ver. Art arda aynı ölçüden bahsediliyorsa tutarlılığı, abartı varsa abartıyı koru. Yer adlarını ve yol numaralarını koru.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld6_walk_raw_1_0097 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+218 | K1 | Is that smoke? Over there, over the hill?
+219 | K2 | Could be anything
+220 | K1 | Could be someone, could be a house, could be--
+221 | K2 | Stop, don't talk yourself into it
+
+##### fw_ld6_walk_raw_1_0099 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=warm
+222 | K1 | Hey, you okay? You've gone all quiet
+223 | K2 | I'm fine, I'm just thinking of home
+224 | K1 | Me too, it's the walking, it makes you think
+
+##### fw_ld6_walk_raw_1_0101 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear|world=road
+225 | K1 | Whoa, whoa, hold it, hold it, there's something in the road
+· K2 | What is it?
+226 | K1 | I don't-- it's a bag, it's a bag, okay, it's a bag
+227 | K3 | Walk around it, don't touch it
+
+##### fw_ld6_walk_raw_1_0103 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+228 | K1 | Ow! Dammit! Rock!
+· K2 | Where?
+229 | K1 | In my shoe, it's been there for a mile, I was ignoring it!
+
+##### fw_ld6_walk_raw_1_0105 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+230 | K1 | I'm so thirsty I'd drink out of that puddle
+· K2 | Don't
+231 | K1 | I'm thinking about it, I'm thinking real hard
+
+##### p_story_civ_barber · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+232 | K1 | Twenty years behind a chair, everyone tells their business to a barber
+233 | K2 | Secrets?
+234 | K1 | Nothing I can repeat, but I can say who was cheating, who was drinking, and who was going to run for sheriff
+235 | K2 | Which one ran?
+236 | K1 | The drinker, won in a landslide, people like a man with a flaw
+237 | K2 | Is he still alive?
+238 | K1 | Last I heard, he was holding the courthouse, not bad for a drunk
+
+##### p_story_civ_bread_route · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle,building,road
+239 | K1 | I drove a bread truck out of Elizabethtown, four in the morning, every morning
+240 | K2 | You must have known every road in the county
+241 | K1 | Every road, every dog, every gas station with a good bathroom, you learn who's up early
+242 | K2 | Who was?
+243 | K1 | Old men, mostly, they'd be on their porches in the dark with a cigarette, waiting for a delivery that was never for them
+244 | K2 | I wonder if any of them are still sitting there
+245 | K1 | I don't drive that way, I'd rather remember it with the porch lights on
+
+##### p_story_civ_church_bake · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building
+246 | K1 | Third Sunday of the month, fried chicken and pie in the church basement, forty women, one oven
+247 | K2 | The pie fights
+248 | K1 | There was no fighting, there was a lot of sighing and one cold war over a coconut cream
+· K2 | Who won?
+249 | K1 | Mavis, because she'd lie about the recipe and nobody could copy her, she took it with her
+250 | K2 | I'd trade this whole pack for one slice of that
+251 | K1 | Get in line behind me
+
+##### p_story_civ_church_choir · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=water
+252 | K1 | Alto in the choir at Mount Zion, eleven years
+253 | K2 | Can you still sing?
+254 | K1 | Not out loud, not here
+255 | K2 | Hum something
+256 | K1 | All right, quietly, it's a hymn my grandmother liked, about a river
+257 | K2 | That's lovely, don't stop
+258 | K1 | I'll stop when the words run out, and they never do
+
+##### p_story_civ_corner_store · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+259 | K1 | Ran the corner store on Elm for thirty years, penny candy, lottery tickets, a jar of pickled eggs
+260 | K2 | Pickled eggs
+261 | K1 | Nobody bought them, they've been in that jar since eighty-four, mine to dust
+262 | K2 | Dusted them for ten years?
+263 | K1 | Eleven, I'd miss them, honestly, they were mine
+264 | K2 | Seems like the jar is still there
+265 | K1 | Somewhere, probably on the shelf, perfectly preserved, the only thing in town that didn't change
+
+##### p_story_civ_dad_truck · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle,rain
+266 | K1 | My dad had a Ford with no radio, he sang the whole way to school, off key, every single day
+267 | K2 | Mine drove me nuts about the seat belt, pulled on it even after it clicked
+268 | K1 | I used to slide down so nobody would see me in that truck
+· K2 | And now?
+269 | K1 | Now I'd ride in the bed in the rain just to hear him, off key and everything
+270 | K2 | Yeah, yeah, me too
+
+##### p_story_civ_diner_eggs · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+271 | K1 | Friday morning I was pouring coffee at the diner on 31W, same regulars as always
+272 | K2 | Before it started
+273 | K1 | Right up to the minute, Mr. Haskins ordered his eggs over easy and the sirens began while the grill was still hot
+274 | K2 | Did he get his eggs?
+275 | K1 | I left them on the pass, they're probably still sitting there, going green
+276 | K2 | I hope somebody ate them, he'd have wanted that
+277 | K1 | He tipped a dollar every day for nineteen years, nobody tips a dollar anymore
+
+##### p_story_civ_first_car · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle,road
+278 | K1 | My first car was a Pinto that backfired at stop signs, cost me four hundred dollars
+279 | K2 | It exploded?
+280 | K1 | Never once, it just scared the old women crossing the road
+281 | K2 | Did you keep it?
+282 | K1 | Sold it for scrap and cried in the parking lot, I should have kept the horn
+283 | K2 | Why the horn?
+284 | K1 | It played the first four notes of "La Cucaracha." I miss it more than the car
+
+##### p_story_civ_first_gun · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+285 | K1 | My father took me squirrel hunting when I was ten, I cried when I hit one
+· K2 | And then?
+286 | K1 | He sat me down on a log and told me it was all right to be sorry, that sorry was a good sign
+· K2 | Smart man
+287 | K1 | Last week I put down someone's mother and I haven't spoken since, he's why I'm still able to feel anything
+288 | K2 | You're still talking to me
+289 | K1 | A little, thanks for that
+
+##### p_story_civ_first_night_basement · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=4,9|world=door,stairs,building
+290 | K1 | First night, I took the kids down to the basement and sat against the furnace, four hours I didn't breathe right
+291 | K2 | Did they sleep?
+292 | K1 | The little one did, the older one stared at the stairs the whole time
+293 | K2 | Smart kid
+294 | K1 | He asked me at dawn if the monsters could open doors, I said no, I didn't know that
+· K2 | And then?
+295 | K1 | Then the neighbor knocked, same as always, a pot of coffee in his hand, that was the last good cup
+
+##### p_story_civ_fishing_pond · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=water
+296 | K1 | There's a pond behind my parents' place, catfish the size of a man's arm
+297 | K2 | Did you ever land one?
+298 | K1 | Once, Dad took a picture, I looked like I'd won a war
+299 | K2 | I'd love a picture
+300 | K1 | Polaroid, in my wallet, it's all faded, I can barely see him
+301 | K2 | May I?
+302 | K1 | Later, when I can stand to have it out of my pocket
+
+##### p_story_civ_grandma_quilt · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+303 | K1 | Grandma made a quilt from every shirt my granddad ever wore, forty years of flannel
+304 | K2 | Where is it now?
+305 | K1 | On a bed in Radcliff, in a house I can't go back to
+306 | K2 | Maybe it's still holding up
+307 | K1 | Those stitches would hold up through anything, she sewed like she was angry at the cloth
+308 | K2 | She sounds like a hard woman
+309 | K1 | She was soft as a biscuit, she just never wanted you to know
+
+##### p_story_civ_harvest_supper · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=road
+310 | K1 | At the end of harvest, the whole road came to our place, folding tables in the yard, sixty people
+311 | K2 | Sounds loud
+312 | K1 | Loud as a wedding, pork, corn, three kinds of potato salad, a fiddle
+313 | K2 | A fiddle?
+314 | K1 | Old Mr. Terrell, couldn't see his own hands but never missed a note
+315 | K2 | That's a good memory to have
+316 | K1 | It's the one I take out when the nights are long
+
+##### p_story_civ_ice_storm · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building,road,winter
+317 | K1 | Winter of eighty-nine, ice took down every line in Hardin County, eleven days without power
+318 | K2 | You got through that
+319 | K1 | We lived in the kitchen with the oven open, the whole street sharing soup, best winter I remember
+320 | K2 | I'd remember being cold, not the soup
+321 | K1 | Everybody was cold and everybody showed up, that's what this winter could be, if we let it
+322 | K2 | I'd like that
+323 | K1 | Me too, hand me that pot
+
+##### p_story_civ_kitchen_table · story · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+324 | K1 | Mom cooked for nine people every night and set a place for the dog
+· K2 | The dog?
+325 | K3 | He was the tenth, don't argue with her
+326 | K1 | Sat in his own chair, I swear, and begged during grace
+327 | K2 | How do you do grace with a begging dog?
+328 | K3 | Loud, quick, and with one hand under the table
+329 | K1 | Amen, pass the beans

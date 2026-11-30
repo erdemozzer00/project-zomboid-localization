@@ -1,0 +1,687 @@
+# SNAY · Genel NPC sohbetleri · 38/47 · 360 replik
+# Çıktıyı SNAY_38.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 13269–13628 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s9_c05_tags_in_boot_009 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw|role=deserter|mood=sad
+13269 | K1 | You still got your dog tags?
+13270 | K2 | Threw 'em in the Ohio off the Brandenburg ramp
+13271 | K1 | Mine are down in my boot, so somebody knows who to write to
+13272 | K2 | Who's gonna write?
+13273 | K1 | Somebody, someday, leave me that one
+
+##### s9_c05_wanted_forever_010 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw|tmp=seasoned|day=10,200|mood=funny
+13274 | K1 | You still got those warrants on you over in Hardin County?
+13275 | K2 | Two of 'em
+13276 | K1 | Reckon they're still any good?
+13277 | K2 | Paper's good till somebody tears it up, ain't nobody left over there to tear it up
+13278 | K1 | So you're wanted forever
+13279 | K2 | I'm wanted, first time in my whole life anybody wanted me that bad
+
+##### s12_bell_jukebox_029 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,club,crime|tmp=predator,seasoned|hour=22,4|mood=grim|world=vehicle
+13280 | K1 | Somebody's got a jukebox going in the tavern out on 31W, middle of the night
+13281 | K2 | Then let's go drink their beer
+13282 | K1 | Power's off on that whole stretch, light poles are down in the ditch, you still want to go?
+13283 | K2 | I'd like to see it
+13284 | K1 | Then you can see it, I'll wait with the truck and I'll leave at first light either way
+
+##### s12_house_stacked_shoes_034 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,crime|tmp=predator,seasoned|mood=grim
+13285 | K1 | We turned over a place on Tanner and left it, first time I ever left a full house
+13286 | K2 | Somebody home?
+13287 | K1 | Somebody had every shoe in that house in one pile in the bathtub, filled it
+13288 | K2 | And you walked out over shoes
+13289 | K1 | I walked out over the fact that they was all tied together, laces, every one
+
+##### s12_mail_dead_drop_013 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,crime,raider|tmp=predator,seasoned|mood=calm
+13290 | K1 | We been using the box at the end of Frogtown for passing word, you know that
+13291 | K2 | Yeah, so?
+13292 | K1 | Somebody's reading it before us and putting it back the same way, same fold, same corner
+13293 | K2 | How'd you catch it?
+13294 | K1 | I put a hair in the fold, old trick, hair's gone and the note ain't moved a hair's width
+
+##### fw_ld4_arguments_a_0024 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13295 | K1 | Who took my smokes?
+· K2 | Not me
+13296 | K1 | You're lying, I can tell, you're sweating
+13297 | K2 | It's a hundred degrees, you moron, everybody's sweating
+13298 | K1 | Give me my smokes or I'll break your face
+
+##### fw_ld4_arguments_a_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13299 | K1 | You're skimming off the top, Tommy
+13300 | K2 | Am not
+13301 | K1 | I counted, there's three bullets short
+13302 | K2 | So I used 'em, big deal, you want a receipt?
+13303 | K1 | I want you to stop lying to me, that's all
+
+##### fw_ld4_arguments_a_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13304 | K1 | Boss says we hit the farm tomorrow
+13305 | K2 | Boss says a lot of crap
+13306 | K1 | You wanna tell him that to his face?
+13307 | K2 | ...no, no I do not
+13308 | K1 | Then shut up and sharpen your knife
+
+##### fw_ld4_arguments_a_0027 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13309 | K1 | Hey, that's my spot
+13310 | K2 | I don't see your name on it
+13311 | K1 | I'll carve it on your forehead if you want
+13312 | K2 | Ha, ha, alright, alright, calm down, I'll move
+
+##### fw_ld4_arguments_a_0028 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13313 | K1 | You're drunk
+13314 | K2 | I'm celebrating
+13315 | K1 | Celebrating WHAT?
+13316 | K2 | Being alive, genius, it's a low bar but I cleared it
+
+##### fw_ld4_arguments_a_0029 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|tmp=predator
+13317 | K1 | Why'd you let her go?
+13318 | K2 | She wasn't worth a bullet
+13319 | K1 | She SAW us!
+13320 | K2 | She saw nothing, she was too scared to look, relax
+13321 | K1 | If she talks, it's on you
+
+##### fw_ld4_big_e_0034 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13322 | K1 | Hey, what's your real name?
+· K2 | Why?
+13323 | K1 | Because I'm sick of calling you 'Hey'
+13324 | K2 | It's Walter
+13325 | K1 | Walter? Walter?! You look like a Rex
+13326 | K2 | My mother wanted a Rex, she got a Walter
+
+##### fw_ld4_big_e_0035 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+· K1 | What do you want?
+13327 | K2 | To be left alone
+13328 | K1 | Yeah, everybody wants that, try again
+13329 | K2 | Steak, a long nap... happy now?
+
+##### fw_ld4_big_e_0036 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13330 | K1 | Who was it you knew who always asked strangers for a light?
+13331 | K2 | My brother, just liked an excuse to talk
+13332 | K1 | Sounds like somebody worth knowing
+13333 | K2 | He was. Kept a nice lighter, hardly used it
+13334 | K1 | Where's he?
+13335 | K2 | In a better place, I hope, I'm still looking for one myself
+
+##### fw_ld4_big_e_0037 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13336 | K1 | Why are we always on the move?
+13337 | K2 | Because the minute we stop, they catch up
+13338 | K1 | Who's they?
+13339 | K2 | The dead, the law, the debt, take your pick
+13340 | K1 | All of the above, then
+
+##### fw_ld4_big_e_0038 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13341 | K1 | Hey, wanna see a trick?
+· K2 | No
+· K1 | Come on
+13342 | K2 | Last time you set your sleeve on fire
+13343 | K1 | That was ONE time
+13344 | K2 | One time is plenty
+
+##### fw_ld4_comfort_a_0023 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13345 | K1 | Why're you sitting alone?
+· K2 | Thinking
+· K1 | About what?
+13346 | K2 | About my sister, she's out there somewhere
+13347 | K1 | Want me to help look?
+13348 | K2 | ...yeah, actually, I do
+
+##### fw_ld4_comfort_a_0024 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|world=cold
+13349 | K1 | Hey, take my jacket
+· K2 | I'm fine
+13350 | K1 | You're shivering
+13351 | K2 | ...thanks, I guess you're not so bad
+
+##### fw_ld4_crim_a_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13352 | K1 | How many bullets we got?
+· K2 | Enough
+13353 | K1 | That's not a number
+13354 | K2 | It's the only number that matters, Dwayne
+
+##### fw_ld4_crim_a_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13355 | K1 | I used to run numbers outside Shively
+13356 | K2 | Yeah? What happened to that?
+13357 | K1 | Same thing that happened to everything else, it died, and nobody gave a damn
+13358 | K2 | Ha, true, true
+
+##### fw_ld4_crim_a_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13359 | K1 | You think the boss ever sleeps?
+13360 | K2 | He sleeps with his boots on
+13361 | K1 | How d'you know that?
+13362 | K2 | Because I tried to steal them once
+· K1 | And?
+13363 | K2 | And I sleep with a limp now
+
+##### fw_ld4_crim_a_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13364 | K1 | There's a girl at the camp I like
+· K2 | Which one?
+13365 | K1 | The one with the red bandana
+13366 | K2 | She'd cut your throat for a can of peaches
+13367 | K1 | ...I think that's why I like her
+
+##### fw_ld4_crim_a_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+· K1 | Pass the bottle
+13368 | K2 | It's empty
+13369 | K1 | Then why are you holding it?
+13370 | K2 | Comfort, man, it's called comfort
+
+##### fw_ld4_crim_a_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|world=cars
+13371 | K1 | I never wanted this life
+13372 | K2 | Sure you didn't
+13373 | K1 | I'm serious, I wanted to be a mechanic, work on Fords
+13374 | K2 | Then be a mechanic
+13375 | K1 | ...there are no cars, genius
+13376 | K2 | There's always cars somewhere, shut up and drive
+
+##### fw_ld4_crim_a_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13377 | K1 | You ever kill anybody?
+13378 | K2 | What kind of a question is that?
+13379 | K1 | A real one
+13380 | K2 | ...once, before all this, I was nineteen, drunk, stupid
+13381 | K1 | How's that sit with you?
+13382 | K2 | Worse than all the rest of it, honestly
+
+##### fw_ld4_crim_a_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13383 | K1 | This place has a good feel to it
+13384 | K2 | It has a stink to it
+13385 | K1 | That's what a good feel smells like, dummy
+13386 | K2 | Then I've been spoiled by clean air
+
+##### fw_ld4_crim_a_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13387 | K1 | Look at those idiots, wandering around like they own the place
+13388 | K2 | They're scared
+13389 | K1 | Of us?
+13390 | K2 | Of everything, that's their problem, and our opportunity
+13391 | K1 | ...you're a poet, Marty
+
+##### fw_ld4_crim_a_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13392 | K1 | Don't tell the boss, but I miss my mom
+13393 | K2 | Dude
+· K1 | I know, I know
+13394 | K2 | ...mine made the best pound cake in Hardin County
+13395 | K1 | Shut up, you're making me cry
+
+##### fw_ld4_crim_a_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|world=vehicle
+13396 | K1 | I got a plan
+13397 | K2 | Last time you had a plan we lost a truck
+13398 | K1 | This time there's no truck to lose
+13399 | K2 | Fine, what's the plan?
+13400 | K1 | We go in, we take stuff, we leave
+13401 | K2 | Wow, so just what we always do
+
+##### fw_ld4_crim_a_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13402 | K1 | Hey, you owe me ten bucks
+13403 | K2 | Money's worthless
+13404 | K1 | Then you owe me ten worthless bucks
+13405 | K2 | Fine, here, a bundle of dead presidents, spend it wisely
+
+##### fw_ld4_crim_a_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|world=road
+13406 | K1 | Wanna hear something funny?
+· K2 | Always
+13407 | K1 | Cops used to chase me for jaywalking
+· K2 | And now?
+13408 | K1 | Now I'm the only guy on this road with a badge, and I stole it
+13409 | K2 | Ha, 'Officer', you look good in blue
+
+##### fw_ld4_crim_a_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|tmp=predator
+13410 | K1 | Watch this
+13411 | K2 | Don't, we need the guy
+13412 | K1 | He's slow, and he's loud, and he's an idiot
+13413 | K2 | And he knows where the stash is
+13414 | K1 | ...fine, I'll wait, but I'm gonna enjoy it later
+
+##### fw_ld4_crim_a_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|tmp=predator
+13415 | K1 | She begged
+13416 | K2 | They all beg
+13417 | K1 | But this one begged WELL, I almost let her go
+13418 | K2 | Almost?
+· K1 | Almost
+
+##### fw_ld4_crim_a_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|tmp=predator
+13419 | K1 | Pretty soon, there won't be anybody left to rob
+13420 | K2 | There'll always be somebody
+13421 | K1 | Yeah? Who?
+13422 | K2 | The guy who's holding what you want, that's who
+
+##### fw_ld4_crim_a_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|hour=21,4
+13423 | K1 | Quiet tonight
+13424 | K2 | Quiet's good, quiet means no dead, no cops, no nothing
+13425 | K1 | Quiet makes me nervous
+13426 | K2 | Everything makes you nervous, Billy
+
+##### fw_ld4_crim_a_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|hour=21,4
+13427 | K1 | If we ever have to share a blanket, you're keeping your feet to yourself
+13428 | K2 | That's a lot of rules for an imaginary blanket
+13429 | K1 | I'm getting the argument out of the way early
+· K2 | Fine, but no funny business
+13430 | K1 | I wouldn't dare
+
+##### fw_ld4_culture_a_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13431 | K1 | Last good meal I had was a steak at a roadhouse in Bardstown
+13432 | K2 | With a beer?
+13433 | K1 | With three, a baked potato, the works
+· K2 | And then?
+13434 | K1 | And then I stole the tip jar and left, simpler times
+
+##### fw_ld4_food_a_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13435 | K1 | Anybody got hot sauce?
+13436 | K2 | I've got ketchup
+13437 | K1 | That's not hot sauce
+13438 | K2 | It's red, it's a sauce, close enough
+
+##### fw_ld4_food_a_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13439 | K1 | Ever had somebody tell you squirrel was rabbit?
+13440 | K2 | Squirrel's food too
+13441 | K1 | Squirrel? I don't eat squirrel
+13442 | K2 | You might change your mind if you were hungry
+13443 | K1 | I'd still want to know before I took a leg
+
+##### fw_ld4_grief_a_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13444 | K1 | He was a pain in the ass, but he was OUR pain in the ass
+· K2 | Yeah
+13445 | K1 | Who's gonna steal my smokes now?
+13446 | K2 | Nobody, nobody steals them anymore, and I hate it
+13447 | K1 | Me too, me too
+
+##### fw_ld4_grief_a_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13448 | K1 | You cryin'?
+· K2 | No
+13449 | K1 | Your eyes are wet
+13450 | K2 | It's allergies
+13451 | K1 | You've never had allergies in your life
+13452 | K2 | ...shut up, Marty
+
+##### fw_ld4_group_b_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13453 | K1 | Remember that newbie who wanted in?
+13454 | K2 | Said he could do anything
+13455 | K1 | What could he do?
+13456 | K2 | He said he could shoot
+13457 | K1 | You had him shoot at a can, didn't you?
+13458 | K2 | Missed the can. Admitted it, that was why I liked him
+
+##### fw_ld4_group_b_0023 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13459 | K1 | We should split up
+· K2 | Why?
+13460 | K1 | Too many of us in one place, too easy to hit
+13461 | K2 | And if one gets caught?
+13462 | K1 | Then one gets caught, the rest eat well
+
+##### fw_ld4_haggle_a_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13463 | K1 | Tell you what, I'll sell you protection
+· K2 | From what?
+13464 | K1 | From me
+· K2 | ...how much?
+13465 | K1 | Everything, plus interest
+
+##### fw_ld4_haggle_a_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13466 | K1 | That's my knife
+13467 | K2 | It was your knife
+13468 | K1 | Give it back
+13469 | K2 | What are you gonna give me?
+13470 | K1 | A bruise
+13471 | K2 | ...fair, here, it's a crummy knife anyway
+
+##### fw_ld4_jokes_a_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13472 | K1 | What's the difference between me and a cop?
+· K2 | What?
+13473 | K1 | I steal from people that deserve it
+· K2 | And?
+13474 | K1 | Okay, I steal from everybody, but I look better doing it
+
+##### fw_ld4_jokes_a_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13475 | K1 | Hey, you know what I hate about this new world?
+· K2 | What?
+13476 | K1 | No more bail bondsmen
+13477 | K2 | Why do you care?
+13478 | K1 | I was in the middle of a lovely court case
+
+##### fw_ld4_jokes_a_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13479 | K1 | Hey, Tommy, what's the plan?
+13480 | K2 | Rob 'em first, shoot 'em if that fails, and if that fails too, hide
+13481 | K1 | What if A and B fail?
+13482 | K2 | Then it's plan D: pray
+13483 | K1 | Does C work?
+13484 | K2 | Never tried it, I'm not that smart
+
+##### fw_ld4_misc_c_0030 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13485 | K1 | Why do you carry that picture?
+13486 | K2 | It's my mom
+· K1 | She look like you?
+13487 | K2 | She looks like she'd slap you for asking
+
+##### fw_ld4_misc_c_0031 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13488 | K1 | What's the best thing you ever stole?
+13489 | K2 | A trombone
+13490 | K1 | A TROMBONE?
+13491 | K2 | I don't know why either, but I learned to play it, badly
+
+##### fw_ld4_misc_c_0032 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|world=cold
+· K1 | You scared?
+13492 | K2 | Me? No
+13493 | K1 | Your hands are shaking
+13494 | K2 | It's cold
+13495 | K1 | It's eighty degrees
+13496 | K2 | ...shut up
+
+##### fw_ld4_misc_d_0024 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13497 | K1 | Hey, you ever been in love?
+· K2 | Once
+· K1 | What happened?
+13498 | K2 | She had better taste in men
+13499 | K1 | Ouch
+13500 | K2 | Yeah, I still think about her, every time I count my teeth
+
+##### fw_ld4_misc_d_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13501 | K1 | Why do you always pick the fights?
+13502 | K2 | Because someone has to
+13503 | K1 | That's a lousy reason
+· K2 | It's the only one I've got
+
+##### fw_ld4_misc_d_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13504 | K1 | I got you something
+· K2 | What?
+13505 | K1 | A bracelet, off a dead guy
+13506 | K2 | ...that's gross, and thoughtful, and I'm keeping it
+
+##### fw_ld4_mixed_b_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13507 | K1 | This new guy talks too much
+13508 | K2 | He's nervous
+13509 | K1 | I hate nervous people
+13510 | K2 | You hate everybody
+13511 | K1 | Not everybody, I like you
+13512 | K2 | Because I don't talk
+
+##### fw_ld4_mixed_b_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13513 | K1 | What's the split?
+13514 | K2 | Sixty-forty
+13515 | K1 | Who gets sixty?
+· K2 | Me
+13516 | K1 | Sounds fair
+13517 | K2 | I thought it would
+
+##### fw_ld4_party_a_0027 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13518 | K1 | You ever think we're the bad guys?
+13519 | K2 | We ARE the bad guys
+13520 | K1 | No, I mean, in the grand scheme
+13521 | K2 | In the grand scheme, there's no good guys, just hungry guys
+13522 | K1 | ...that's the smartest thing you've said all week
+
+##### fw_ld4_party_a_0028 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13523 | K1 | You owe me a drink
+· K2 | For what?
+13524 | K1 | For saving your ass yesterday
+13525 | K2 | Fine, you can have a drink, if you find one
+13526 | K1 | I'll find one, I always do
+
+##### fw_ld4_party_a_0029 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13527 | K1 | What are you gonna do with your cut?
+13528 | K2 | Buy a farm
+13529 | K1 | With what? Nobody's selling
+13530 | K2 | Then I'll take one, same thing
+
+##### fw_ld4_party_a_0030 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+· K1 | I'm gonna miss this place
+13531 | K2 | You've been here six days
+13532 | K1 | Longest I've stayed anywhere since '88
+13533 | K2 | ...we should send a postcard
+
+##### fw_ld4_quick_a_0072 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13534 | K1 | Gimme a drink
+13535 | K2 | Say please
+13536 | K1 | Gimme a drink, please
+13537 | K2 | Better
+
+##### fw_ld4_quick_a_0073 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13538 | K1 | What's your problem?
+· K2 | You
+13539 | K1 | Funny, I was gonna say the same
+13540 | K2 | Great minds
+
+##### fw_ld4_quick_a_0074 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13541 | K1 | Don't touch my stuff
+13542 | K2 | I wasn't
+13543 | K1 | You were
+13544 | K2 | Fine, I was, it's nice stuff
+
+##### fw_ld4_quick_a_0075 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+· K1 | How's the leg?
+13545 | K2 | Hurts
+13546 | K1 | Good, means it's still there
+13547 | K2 | Thanks, I think
+
+##### fw_ld4_quick_a_0076 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13548 | K1 | What's your name?
+13549 | K2 | Doesn't matter
+13550 | K1 | I'll call you Fred
+13551 | K2 | I hate Fred
+13552 | K1 | Fred it is
+
+##### fw_ld4_quick_b_0050 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13553 | K1 | You owe me
+· K2 | For what?
+13554 | K1 | For not shooting you
+13555 | K2 | Fair, what do you want?
+
+##### fw_ld4_quick_b_0051 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+· K1 | What's that smell?
+13556 | K2 | Your cooking
+13557 | K1 | It's stew
+13558 | K2 | It's wet regret
+
+##### fw_ld4_quick_b_0052 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13559 | K1 | Hey, tough guy
+· K2 | What?
+13560 | K1 | You dropped something
+· K2 | What?
+13561 | K1 | Your dignity
+
+##### fw_ld4_quick_b_0053 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13562 | K1 | Wanna fight?
+· K2 | Not really
+· K1 | Me neither
+13563 | K2 | Then let's pretend we did, and I won
+
+##### fw_ld4_quick_c_0032 · 3 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13564 | K1 | Who stole my bottle?
+· K2 | Not me
+· K3 | Not me
+13565 | K1 | It was on the shelf
+13566 | K2 | Maybe it evaporated
+13567 | K3 | Maybe you drank it
+
+##### fw_ld4_quick_c_0033 · 3 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13568 | K1 | We split three ways
+13569 | K2 | Why three?
+13570 | K3 | There's three of us
+13571 | K1 | There's four
+13572 | K2 | Four? Who's the fourth?
+13573 | K3 | ...the dog
+
+##### fw_ld4_quick_c_0034 · 3 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13574 | K1 | Cut the cards
+· K2 | Why?
+13575 | K3 | Because I trust nobody
+· K1 | Smart
+13576 | K2 | Just kidding, I trust you, I just want to win
+
+##### fw_ld4_quick_c_0035 · 3 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison|hour=4,9
+13577 | K1 | Boss wants the loot by sunrise
+13578 | K2 | What loot?
+13579 | K3 | Whatever we can steal
+13580 | K1 | That's vague
+13581 | K2 | He likes vague, it keeps us guessing
+
+##### fw_ld4_quick_d_0041 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13582 | K1 | How much did you steal?
+· K2 | Enough
+13583 | K1 | Enough for what?
+13584 | K2 | Enough to keep me out of the cold
+
+##### fw_ld4_quick_d_0042 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13585 | K1 | Why do you always sing?
+13586 | K2 | Because it keeps me awake
+13587 | K1 | It keeps ME awake
+13588 | K2 | Then we're both alert
+
+##### fw_ld4_quick_d_0043 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13589 | K1 | Something's wrong with the food
+13590 | K2 | It's moldy
+13591 | K1 | It's expired
+13592 | K2 | Same thing, eat it
+
+##### fw_ld4_quick_e_0035 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13593 | K1 | You touched my bottle
+· K2 | I didn't
+13594 | K1 | I can smell it on you
+13595 | K2 | ...it was a sip, one sip
+
+##### fw_ld4_quick_e_0036 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13596 | K1 | Don't snitch
+13597 | K2 | I wouldn't
+13598 | K1 | Swear
+13599 | K2 | On my mother
+13600 | K1 | Your mother's dead
+13601 | K2 | That's why I mean it
+
+##### fw_ld4_quick_e_0037 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13602 | K1 | You've got blood on your sleeve
+13603 | K2 | It's not mine
+· K1 | Whose?
+13604 | K2 | Doesn't matter, forget it
+
+##### fw_ld4_quick_e_0038 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13605 | K1 | Why'd you do it?
+· K2 | Do what?
+13606 | K1 | Shoot the old man
+13607 | K2 | He looked at me funny
+13608 | K1 | That's it? That's your reason?
+13609 | K2 | It's the only one I have
+
+##### fw_ld4_quick_f_0038 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13610 | K1 | You scared of dying?
+· K2 | Nope
+· K1 | Liar
+13611 | K2 | Fine, a little, mostly of dying boring
+
+##### fw_ld4_quick_f_0039 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13612 | K1 | You ever pray?
+· K2 | Never
+13613 | K1 | Not even now?
+13614 | K2 | Especially not now, I'd be a hypocrite
+
+##### fw_ld4_quick_f_0040 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13615 | K1 | You gonna share?
+13616 | K2 | With you? Never
+· K1 | Come on
+13617 | K2 | Fine, a sip, a tiny one
+
+##### fw_ld4_quick_g_0040 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13618 | K1 | You're staring
+13619 | K2 | I'm thinking
+· K1 | About what?
+13620 | K2 | About what I'm gonna steal next
+13621 | K1 | Take my hat
+· K2 | Done
+
+##### fw_ld4_quick_g_0041 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13622 | K1 | Never trust a smiling man
+· K2 | Why?
+13623 | K1 | He wants something
+· K2 | I'm smiling
+13624 | K1 | And I want your sandwich
+
+##### fw_ld4_quick_g_0042 · 2 konuşmacı #####
+# Oyun koşulları reg=outlaw,raider,gang,club,crime,prison
+13625 | K1 | Hey, boss
+· K2 | What?
+13626 | K1 | Can I go home?
+13627 | K2 | Where's home?
+13628 | K1 | ...good question

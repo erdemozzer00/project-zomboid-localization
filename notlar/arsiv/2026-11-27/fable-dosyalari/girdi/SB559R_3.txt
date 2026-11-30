@@ -1,0 +1,336 @@
+# Project A-Life · Project Zomboid Build 42 · Sandbox ayarları · SB559R_3.txt
+# Dünya oluşturma ekranında oyuncu veya sunucu yöneticisi A-Life modunun davranışını ayarlar. Metinler ekran etiketleri, açılır liste değerleri ve açıklamalardır.
+# Yalnızca numaralı İngilizce satırları çevir. Çıktı dosyası SB559R_3.txt; her satır N | Türkçe. Sırayı ve numaraları koru.
+# Sayfa adı ayar grubunun başlığıdır. Ayar adı kontrolün etiketidir; ipucu aynı ayarı açıklar; seçenek N listedeki konumu gösterir. Bölüm başlıkları ve # notları bağlamdır.
+# \n ekrandaki satır sonudur; çıktıda aynı konumda iki karakter olarak \n yaz. Sayıları, seçenek sırasını, birimleri ve varsayılanları kaynakta verildiği gibi aktar. Bu pakette dinamik yer tutucu yok.
+# Aynı ayarın adını ve seçeneklerini ipucunda da aynı Türkçeyle an. Yönetici eyleminde spawn = oluştur, dünyada kendiliğinden belirme = ortaya çıkma.
+# Terimler: [Expert] → [Uzman], NPC → NPC, squad → tim, faction → fraksiyon, tile → kare, dedicated server → özel sunucu, default → varsayılan, crew → ekip
+
+##### Hold fire for friends in the way #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+279 | ayar adı | Hold fire for friends in the way
+280 | ipucu | A shooter does not fire through a squadmate. It holds, then steps to a side lane with a clear line.\nDefault on.
+
+##### Aiming a weapon cancels hold-ups and demands #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+281 | ayar adı | Aiming a weapon cancels hold-ups and demands
+282 | ipucu | A gun, or a weapon raised at close range, ends what that NPC was doing to you: hold-up, standoff, demand, question. Hostile crews fight, scared people run, friends lower their weapon.\nDefault on.
+
+##### Aiming while backing away makes a crew escalate #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+283 | ayar adı | Aiming while backing away makes a crew escalate
+284 | ipucu | Keep a gun on a crew that holds you at bay and back away: hostile crews fire, careful ones fire a warning shot first. Backing away is not giving in.\nDefault on.
+
+##### Seconds of aiming before a retreat counts #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+285 | ayar adı | Seconds of aiming before a retreat counts
+286 | ipucu | How long the crosshair must stay on a crew member before backing away is answered.\nDefault 1.0.
+
+##### Seconds between warning shot and fire #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+287 | ayar adı | Seconds between warning shot and fire
+288 | ipucu | A careful crew fires a warning shot, then opens fire after this long if you keep aiming and backing away.\nDefault 1.5.
+
+##### Tiles of backing away that count as a retreat #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+289 | ayar adı | Tiles of backing away that count as a retreat
+290 | ipucu | How much farther from the crew than your nearest point you must get, while aiming, before it counts as backing away.\nDefault 1.
+
+##### Fast first shot at close range #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+291 | ayar adı | Fast first shot at close range
+292 | ipucu | Hostile NPCs in close quarters raise the weapon sooner, think more often and skip the first-sight freeze. Warn-first crews still warn first.\nDefault on.
+
+##### Close-quarters range for the fast first shot (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+293 | ayar adı | Close-quarters range for the fast first shot (tiles)
+294 | ipucu | Inside this distance the fast first shot applies.\nDefault 8.
+
+##### One speaker per group #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+295 | ayar adı | One speaker per group
+296 | ipucu | A group asks, warns or demands once. One member speaks; the others hold or cover you. When that member escalates, the whole group fights. Aiming at any of them ends the demand.\nDefault on.
+
+##### Pause between two groups talking to you (ms) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+297 | ayar adı | Pause between two groups talking to you (ms)
+298 | ipucu | A second group waits this long after the first group spoke before it opens its own question.\nDefault 2500.
+
+##### Group speaker timeout (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+299 | ayar adı | Group speaker timeout (seconds)
+300 | ipucu | Longest a group keeps one speaker on you. The role passes sooner when the speaker dies, goes down, runs or loses sight of you.\nDefault 45.
+
+##### Crews keep out of an angle you hold #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+301 | ayar adı | Crews keep out of an angle you hold
+302 | ipucu | Hold your aim on a stair top, doorway or corridor end and hostile crews stop walking into that line and wait outside it behind cover. Reckless ones still push now and then.\nDefault on.
+
+##### Seconds of aiming that count as holding an angle #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+303 | ayar adı | Seconds of aiming that count as holding an angle
+304 | ipucu | How long you must stand still with the crosshair on one point before crews treat it as held.\nDefault 2.5.
+
+##### How long a crew remembers a deadly angle (seconds) #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+305 | ayar adı | How long a crew remembers a deadly angle (seconds)
+306 | ipucu | A crew that loses someone in an angle you hold keeps away from it for this long, even after you lower the weapon.\nDefault 120.
+
+##### Hits stagger NPCs less and less #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+307 | ayar adı | Hits stagger NPCs less and less
+308 | ipucu | A person who keeps getting hit is staggered for a shorter time each time, then shrugs off the next hits for a moment, and ducks low after a gunshot. Off: every hit staggers like before.\nDefault on.
+
+##### Turn toward a zombie before a melee swing #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+309 | ayar adı | Turn toward a zombie before a melee swing
+310 | ipucu | A melee NPC turns to face its target and swings only when the target is inside the swing angle. After 0.6 seconds it swings anyway, so it never freezes.\nDefault on.
+
+##### Melee swing angle (degrees) #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+311 | ayar adı | Melee swing angle (degrees)
+312 | ipucu | How far off its target a melee NPC may be facing and still swing. Lower is stricter. Needs the turn-before-swing option on.\nDefault 35.
+
+##### Fight the zombie that is biting first #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+313 | ayar adı | Fight the zombie that is biting first
+314 | ipucu | An NPC prefers the zombie that is biting or clawing it over a nearer or lower one, so it does not keep swinging at a crawler while another zombie chews on it.\nDefault on.
+
+##### Seconds before a forgotten hands-up pose ends #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+315 | ayar adı | Seconds before a forgotten hands-up pose ends
+316 | ipucu | An NPC ordered to surrender lowers its hands this long after the player walked off or stopped paying attention. A hands-up pose with no owner at all is cleared after the same time.\nDefault 60.
+
+##### Shot noise burst gap (milliseconds) #####
+# Sandbox sayfası: A-Life: Weapons
+317 | ayar adı | Shot noise burst gap (milliseconds)
+318 | ipucu | NPC gunfire makes one noise per burst. Shots closer together than this make no new noise, so zombies keep walking. Nearby shooters share one noise.\nDefault 1500.
+
+##### Zombie lunge cone at NPCs (degrees) #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+319 | ayar adı | Zombie lunge cone at NPCs (degrees)
+320 | ipucu | A zombie lunges at an NPC only when the NPC is inside this angle in front of it. Outside it the zombie turns and walks closer first. 180 turns the check off.\nDefault 75.
+
+##### Zombie notice range for NPCs (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+321 | ayar adı | Zombie notice range for NPCs (tiles)
+322 | ipucu | A zombie starts hunting an NPC it merely sees only inside this distance. Gunfire and a target it already has still reach further. Lower means NPCs are left alone from farther away.\nDefault 12.
+
+##### Zombie gives up on an NPC beyond (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - Danger, raids and injuries · A-Life: UZMAN - Tehlike, baskın ve yaralanma
+323 | ayar adı | Zombie gives up on an NPC beyond (tiles)
+324 | ipucu | A zombie hunting an NPC by sight drops the chase once the NPC is farther than this. A chase drawn by gunfire follows the gunfire range instead.\nDefault 20.
+
+##### [Expert] NPC melee charge run #####
+# Sandbox sayfası: A-Life: EXPERT - combat tuning · A-Life: UZMAN - çatışma ince ayarı
+325 | ayar adı | [Expert] NPC melee charge run
+326 | ipucu | A hostile NPC holding a melee weapon runs at its human target until it is in reach, and sprints over longer gaps while it has the breath. It never runs on a wounded leg or when winded. Off keeps the guarded walk. Default on.
+
+##### Zombie swipe, lunge and grapple attacks on NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - War, cars and factions · A-Life: UZMAN - Savaş, arabalar ve fraksiyonlar
+327 | ayar adı | Zombie swipe, lunge and grapple attacks on NPCs
+328 | ipucu | A zombie hitting an NPC picks a swipe, a lunge or a bite by distance and chance, and the NPC staggers harder after a swipe or lunge.\nDefault on.
+
+##### Zombies attack cars that carry NPCs #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+329 | ayar adı | Zombies attack cars that carry NPCs
+330 | ipucu | Zombies that reach a parked or slow car with a seated NPC claw at it and wear down its windows and doors. A car faster than 8 km/h is never attacked.\nDefault on.
+
+##### [Expert] Zombie car attack range (tiles) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+331 | ayar adı | [Expert] Zombie car attack range (tiles)
+332 | ipucu | Zombies this close to a car with a seated NPC count as gathered at it, and the crew can react. Zombies touching the hull attack. At most 8 attack one car at a time.\nDefault 6.
+
+##### [Expert] Car damage per attacking zombie (points per second) #####
+# Sandbox sayfası: A-Life: Cars & Vehicles
+333 | ayar adı | [Expert] Car damage per attacking zombie (points per second)
+334 | ipucu | Condition points taken from a window or door per second by each attacking zombie. Engine, tires and fuel tank are never touched and doors stop at 30. 0 means the zombies only pose.\nDefault 2.
+
+##### [Expert] Time between hits of one zombie on an NPC (ms) #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+335 | ayar adı | [Expert] Time between hits of one zombie on an NPC (ms)
+336 | ipucu | A zombie that has hit an NPC waits this long before it can hit again. Lower is deadlier. 3000 default, 4500 was the old value.
+
+##### Zombie path requests per second #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+337 | ayar adı | Zombie path requests per second
+338 | ipucu | Cap on new chase path requests the horde logic sends to the engine each second. Lower it if hordes make the game stall.\nDefault 16.
+
+##### Zombie path requests in flight #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+339 | ayar adı | Zombie path requests in flight
+340 | ipucu | Most far-away chasing zombies allowed to wait on an unanswered path request at once. Chases close to their target are never held.\nDefault 24.
+
+##### Zombie path near range (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+341 | ayar adı | Zombie path near range (tiles)
+342 | ipucu | A zombie this close to its target always gets a fresh path at once when the target changes.\nDefault 6.
+
+##### Question range (tiles) #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+343 | ayar adı | Question range (tiles)
+344 | ipucu | How far away an NPC can be when it puts a question to you (a standoff, a robbery, a call-out). Farther than this the question is not shown and cannot be answered.\nDefault 25.
+
+##### Questions need line of sight #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+345 | ayar adı | Questions need line of sight
+346 | ipucu | An NPC only puts a question to you when you can see it. Off lets questions open from behind walls.\nDefault on.
+
+##### Companions #####
+# Sandbox sayfası: A-Life: START HERE · A-Life: BURADAN BAŞLA
+347 | ayar adı | Companions
+348 | ipucu | Some NPCs can join a player as companions: they follow, take orders and fight next to you. Off: they stay ordinary NPCs.\nDefault on.
+
+##### Companions auto-board your vehicle #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+349 | ayar adı | Companions auto-board your vehicle
+# Ekran atfı: Companions · bu ayar için seçtiğin Türkçe adı kullan.
+350 | ipucu | Following companions walk to the car you sit in and take a free seat, and get out when you do. Companions on hold or wait never board. Off: only the Get in the car order seats them.\nDefault on.
+
+##### Companion torch needs an item #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+351 | ayar adı | Companion torch needs an item
+352 | ipucu | A companion lights a torch at night or in a dark building only when she carries a charged hand torch. Off: she lights one without owning it.\nDefault on.
+
+##### Companion torch battery (hours) #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+353 | ayar adı | Companion torch battery (hours)
+354 | ipucu | Game hours a full battery lasts while a companion's torch is lit. 0: the battery never drains.\nDefault 12.
+
+##### Companion sheet #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+355 | ayar adı | Companion sheet
+356 | ipucu | Lets players open the companion sheet (stats, tasks, journal and gear) from the order wheel, the right-click menu, the journal and the admin console. Turn off to hide every entry point.\nDefault on.
+
+##### Companion inventory access #####
+# Sandbox sayfası: A-Life: EXPERT - Visitors and companions · A-Life: UZMAN - Ziyaretçiler ve yol arkadaşları
+357 | ayar adı | Companion inventory access
+358 | ipucu | The owner of a companion can look at what they carry, take or hand over items, drop items and change their weapon from the Gear tab. Other players can only look.\nDefault on.
+
+##### [Expert] Immersive Driving adapter #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+359 | ayar adı | [Expert] Immersive Driving adapter
+360 | ipucu | Enable the A-Life compatibility adapter when Immersive Driving is active. Applied once at world startup; restart after changing this. Turning it off disables only this adapter, not the other mod.
+
+##### [Expert] The Mutants adapter #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+361 | ayar adı | [Expert] The Mutants adapter
+362 | ipucu | Enable the A-Life compatibility adapter when The Mutants is active. Applied once at world startup; restart after changing this. Turning it off disables only this adapter, not the other mod.
+
+##### [Expert] Companion Dogs adapter #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+363 | ayar adı | [Expert] Companion Dogs adapter
+364 | ipucu | Enable the A-Life compatibility adapter when Companion Dogs is active: companion dogs fight only the NPCs the dog options below allow, and NPCs can fight back. Applied once at world startup; restart after changing this. Turning it off disables only this adapter, not the other mod. It stands down by itself while the separate compatibility patch is enabled.
+
+##### [Expert] Companion dogs attack NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+365 | ayar adı | [Expert] Companion dogs attack NPCs
+366 | ipucu | Which A-Life NPCs a companion dog may attack, by their stance towards its owner. The owner's own people, NPCs that surrendered and injured NPCs are never attacked.\nDefault Hostile only (1).
+367 | seçenek 1 | Hostile only
+368 | seçenek 2 | Hostile and careful
+369 | seçenek 3 | All but friendly
+370 | seçenek 4 | Everyone
+371 | seçenek 5 | Never
+
+##### [Expert] NPCs can kill companion dogs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+372 | ayar adı | [Expert] NPCs can kill companion dogs
+373 | ipucu | Off: an NPC's hits stop at the health threshold below, and NPCs leave a dog alone once it is there or panicking. On: no floor, and the dog can die from NPC hits.\nDefault off.
+
+##### [Expert] Companion dog health threshold #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+374 | ayar adı | [Expert] Companion dog health threshold
+375 | ipucu | Fraction of a dog's maximum health where NPC hits stop (while NPCs cannot kill dogs) and the dog takes the status below.\nDefault 0.1.
+
+##### [Expert] Companion dog status at the threshold #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+376 | ayar adı | [Expert] Companion dog status at the threshold
+377 | ipucu | What a dog hit down to the health threshold by an NPC becomes. A breed that can never panic is always made terrified.\nDefault Panicking (1).
+378 | seçenek 1 | Panicking
+379 | seçenek 2 | Terrified
+
+##### [Expert] Companion dog bite damage on NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+380 | ayar adı | [Expert] Companion dog bite damage on NPCs
+381 | ipucu | Multiplier on the damage a companion dog's bite does to an A-Life NPC (scaled to the NPC's own health pool).\nDefault 1.0.
+
+##### [Expert] Companion dog defense against NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+382 | ayar adı | [Expert] Companion dog defense against NPCs
+383 | ipucu | Divides the damage an A-Life NPC's hit does to a companion dog. Higher means the dog takes less.\nDefault 1.0.
+
+##### [Expert] Companion dogs alert on NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+384 | ayar adı | [Expert] Companion dogs alert on NPCs
+385 | ipucu | On: a dog's sentinel alert can include A-Life NPCs, by its scent skill (levels below). Off: the alert covers zombies only. The owner's own people never raise it.\nDefault on.
+
+##### [Expert] Companion dog scent level to sense NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+386 | ayar adı | [Expert] Companion dog scent level to sense NPCs
+387 | ipucu | Scent skill a dog needs before A-Life NPCs raise its sentinel alert at all. With dog skills off in Companion Dogs every dog counts as fully skilled.\nDefault 2.
+
+##### [Expert] Companion dog scent level to tell hostile NPCs #####
+# Sandbox sayfası: A-Life: EXPERT - compatibility · A-Life: UZMAN - uyumluluk
+388 | ayar adı | [Expert] Companion dog scent level to tell hostile NPCs
+389 | ipucu | Scent skill at which a dog alerts only on NPCs hostile to its owner and ignores the rest. Never below the sense level.\nDefault 8.
+
+##### Performance level #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+390 | ayar adı | Performance level
+391 | ipucu | Auto lowers background work when A-Life costs more than its budget and raises it again when there is room. Pick a level to pin it. Combat and anything you can see is never reduced.\nDefault Auto (recommended) (1).
+392 | seçenek 1 | Auto (recommended)
+393 | seçenek 2 | Ultra
+394 | seçenek 3 | High
+395 | seçenek 4 | Medium
+396 | seçenek 5 | Low
+397 | seçenek 6 | Minimal
+
+##### Performance: A-Life frame budget (ms) #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+398 | ayar adı | Performance: A-Life frame budget (ms)
+399 | ipucu | How much game-frame time A-Life may use per frame before Auto steps the level down. Higher keeps more background work running on a fast PC.\nDefault 2.
+
+##### Performance: A-Life tick budget (ms) #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+400 | ayar adı | Performance: A-Life tick budget (ms)
+401 | ipucu | How long one A-Life world tick may take before Auto steps the level down. Matters most on a dedicated server.\nDefault 8.
+
+##### Performance: seconds over budget before stepping down #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+402 | ayar adı | Performance: seconds over budget before stepping down
+403 | ipucu | Auto waits this long over budget before it lowers the level one step. A burst of heavy frames lowers it at once.\nDefault 10.
+
+##### Performance: seconds under budget before stepping up #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+404 | ayar adı | Performance: seconds under budget before stepping up
+405 | ipucu | Auto waits this long well under budget before it raises the level one step. Longer avoids flip-flopping.\nDefault 30.
+
+##### Performance: seconds to wait after the world loads #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+406 | ayar adı | Performance: seconds to wait after the world loads
+407 | ipucu | Auto leaves the level alone for this long after loading, so loading hitches do not lower it. 0 turns the wait off.\nDefault 60.
+
+##### Performance: seconds within budget before stepping back up #####
+# Sandbox sayfası: A-Life: EXPERT - Sound, helicopters and performance · A-Life: UZMAN - Ses, helikopterler ve performans
+408 | ayar adı | Performance: seconds within budget before stepping back up
+409 | ipucu | Auto raises the level one step after this long inside the budget with no long freezes, even when it is not well under it.\nDefault 180.
+
+##### Police and sheriff factions spawn #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+410 | ayar adı | Police and sheriff factions spawn
+411 | ipucu | Off stops the law factions (police, sheriff, and any Creator faction set to the law bloc) from spawning on their own. NPCs already in the world stay.\nDefault on.
+
+##### Army and guard factions spawn #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+412 | ayar adı | Army and guard factions spawn
+413 | ipucu | Off stops the military factions (army, guard, special forces) from spawning on their own. NPCs already in the world stay.\nDefault on.
+
+##### Fire and rescue factions spawn #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+414 | ayar adı | Fire and rescue factions spawn
+415 | ipucu | Off stops the fire and rescue factions from spawning on their own. NPCs already in the world stay.\nDefault on.
+
+##### Town and settler factions spawn #####
+# Sandbox sayfası: A-Life: EXPERT - People and spawning · A-Life: UZMAN - İnsanlar ve ortaya çıkma
+416 | ayar adı | Town and settler factions spawn
+417 | ipucu | Off stops the civilian, family, worker and federation factions from spawning on their own. NPCs already in the world stay.\nDefault on.

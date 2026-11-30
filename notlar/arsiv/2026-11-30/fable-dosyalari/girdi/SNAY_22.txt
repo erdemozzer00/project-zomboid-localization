@@ -1,0 +1,713 @@
+# SNAY · Genel NPC sohbetleri · 22/47 · 360 replik
+# Çıktıyı SNAY_22.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 7525–7884 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s6_c03_havent_said_stop_005 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=11,17|mood=calm
+7525 | K1 | Your lips are white
+· K2 | I'm fine
+7526 | K1 | Drink until I say stop
+7527 | K2 | Sergeant
+7528 | K1 | I haven't said stop
+
+##### s6_c03_hay_bales_048 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=5,19|mood=funny
+7529 | K1 | Round bales in the field, good cover
+7530 | K2 | Stops nothing
+7531 | K1 | Stops them seeing us, which is the whole war right now
+
+##### s6_c03_head_high_corn_002 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=0,60|mood=calm
+7532 | K1 | Corn's head high, straight through saves two miles
+7533 | K2 | In there nobody sees us
+7534 | K1 | In there nobody sees anything, we go around
+
+##### s6_c03_mailbox_numbers_047 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=building,road
+7535 | K1 | Street signs are gone, go by the mailbox numbers
+7536 | K2 | Half the mailboxes are flattened
+7537 | K1 | Then go by the half that aren't
+
+##### s6_c03_map_1978_035 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny|world=water
+7538 | K1 | Map shows a bridge here
+7539 | K2 | Map's from 1978
+7540 | K1 | So's the bridge, it's in the creek
+
+##### s6_c03_members_porch_032 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny|world=building
+7541 | K1 | Golf course is four hundred meters of open fairway
+7542 | K2 | It's the fast way
+7543 | K1 | Fast way to get noticed from the clubhouse porch
+7544 | K2 | Who's on the porch?
+7545 | K1 | Members
+
+##### s6_c03_minivan_both_lanes_017 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=21,4|mood=calm
+7546 | K1 | Blackout drive, goggles only, keep it under twenty
+7547 | K2 | Deer
+7548 | K1 | I see the deer, I'm worried about the minivan across both lanes behind it
+
+##### s6_c03_move_in_storm_012 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm
+7549 | K1 | Storm's building southwest
+7550 | K2 | We move in it
+7551 | K1 | Can't hear a thing in that
+7552 | K2 | Neither can anything else
+
+##### s6_c03_ohio_mile_wide_039 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|mood=grim|world=water
+7553 | K1 | River's near a mile wide at Brandenburg
+7554 | K2 | Current?
+7555 | K1 | Enough to land you in Indiana two miles downstream, tired
+7556 | K2 | And the Indiana bank?
+7557 | K1 | Has its own rifles pointed at the water
+
+##### s6_c03_ones_in_front_010 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm
+7558 | K1 | Count on Main
+7559 | K2 | Forty, southbound, slow
+7560 | K1 | Following something?
+7561 | K2 | Following the ones in front
+
+##### s6_c03_open_front_door_053 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=door
+7562 | K1 | Front door's standing open
+7563 | K2 | Somebody left in a hurry
+7564 | K1 | Or somebody came in and never found the knob again, back door
+
+##### s6_c03_pick_which_038 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=9,12|mood=calm
+7565 | K1 | No movement from 1100 to 1600
+7566 | K2 | That's five hours gone
+7567 | K1 | Five hours or one man, pick which
+
+##### s6_c03_railroad_ties_007 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7568 | K1 | Follow the rail bed to West Point, walk the ties, Gravel's loud
+7569 | K2 | Ties are spaced for nobody's legs
+7570 | K1 | Then shorten your legs
+
+##### s6_c03_river_fog_044 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=4,9|mood=calm|world=water,fog
+7571 | K1 | River fog till nine
+7572 | K2 | Cover
+7573 | K1 | Cover both ways, they come out of it at arm's reach
+
+##### s6_c03_scope_fogged_024 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=5,9|mood=funny
+7574 | K1 | Scope's fogged on the inside
+7575 | K2 | Seal's gone?
+7576 | K1 | Seal's gone, it's got Kentucky in it now
+
+##### s6_c03_screen_door_wind_046 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=22,4|mood=calm|world=door
+7577 | K1 | Screen door banging two houses down
+· K2 | Wind
+7578 | K1 | There isn't any wind
+
+##### s6_c03_shower_curtain_028 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=building
+7579 | K1 | Every closet, every bathtub
+7580 | K2 | Bathtubs?
+7581 | K1 | Rosewood, lady in the tub with the curtain pulled, she waited until we turned our backs
+
+##### s6_c03_signal_for_dog_001 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny|world=trees
+7582 | K1 | Hand signals only until the treeline
+7583 | K2 | What's the hand signal for dog?
+· K1 | There isn't one
+7584 | K2 | There's a dog
+
+##### s6_c03_six_minutes_018 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm
+7585 | K1 | Flat, rear left
+7586 | K2 | Jack's under the gear
+7587 | K1 | Everything's under the gear, six minutes, I'm counting
+
+##### s6_c03_something_isnt_number_011 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7588 | K1 | Pace count
+7589 | K2 | Eleven hundred and something
+7590 | K1 | Something isn't a number
+7591 | K2 | It is when you stop to put three of them in a ditch
+
+##### s6_c03_still_going_somewhere_031 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim
+7592 | K1 | Blood trail into the laundromat
+7593 | K2 | Fresh?
+7594 | K1 | Fresh enough that whoever left it is still going somewhere
+7595 | K2 | Not our somewhere
+
+##### s6_c03_straight_through_creek_022 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=water
+7596 | K1 | Tracks in the creek mud, bare feet
+7597 | K2 | Adult?
+7598 | K1 | Adult, into the water in a dead straight line and out the other bank the same way
+
+##### s6_c03_sweat_salt_052 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=12,18|mood=calm
+7599 | K1 | White lines on your shirt
+7600 | K2 | Salt
+7601 | K1 | Eat the crackers, all of them, then drink
+
+##### s6_c03_three_leaves_003 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim
+7602 | K1 | Watch the vine, three leaves
+7603 | K2 | Too late, I'm in it to the elbow
+7604 | K1 | Don't scratch, anybody seen scratching out here gets looked at twice
+
+##### s6_c03_treehouse_op_042 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=warm
+7605 | K1 | I once used a kid's treehouse to look out over town
+7606 | K2 | Did it hold your weight?
+7607 | K1 | Held me and the rifle.. his dad had built it right I still worried about it coming down
+
+##### s6_c03_v8_no_lights_041 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=21,4|mood=calm|world=vehicle,road
+7608 | K1 | Engine, V8, coming up from Ekron, no lights
+7609 | K2 | Somebody out there knows what they're doing
+7610 | K1 | Then get off the road, I don't want to meet them either
+
+##### s6_c03_walk_in_cooler_020 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=door
+7611 | K1 | Gas station's clear
+7612 | K2 | Walk-in cooler?
+7613 | K1 | The clerk's in the walk-in, he's been knocking on the door since we came in
+7614 | K2 | Door's latched?
+7615 | K1 | Latched, leave it latched
+
+##### s6_c03_wall_side_021 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=stairs,building
+7616 | K1 | Stay wall side on the stairs
+7617 | K2 | Old house, every step talks
+7618 | K1 | Then let it say less
+
+##### s6_c03_we_wade_025 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=cars,window
+7619 | K1 | Salt River bridge, cars jammed both directions
+7620 | K2 | Walk through?
+7621 | K1 | Two hundred cars, windows up, and something in half of them?
+7622 | K2 | We wade
+
+##### s6_c03_why_look_at_me_037 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny|world=stairs
+7623 | K1 | Want eyes up the water tower
+7624 | K2 | Ladder cage is rusted through
+7625 | K1 | Then somebody light
+7626 | K3 | Why is everybody looking at me?
+
+##### s6_c03_windows_down_050 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=vehicle,window,inside
+7627 | K1 | Windows down in the truck
+7628 | K2 | It's a hundred degrees, there's air in here
+7629 | K1 | Windows down, I want to hear it before I see it
+
+##### s6_c04_abroad_clause_009 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=funny
+7630 | K1 | Policy covers death abroad
+7631 | K2 | Kentucky's not abroad
+7632 | K1 | Read that clause three times last night, Kentucky is abroad now
+
+##### s6_c04_angola_dry_023 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|hour=11,18|mood=calm
+7633 | K1 | Angola was hotter, but dry
+7634 | K2 | Everybody has a place where the heat was dry
+7635 | K1 | Angola's was, you could hang a shirt and it was dry before you let go
+
+##### s6_c04_ball_cap_bet_027 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7636 | K1 | Five dollars says the next one's wearing a ball cap
+7637 | K2 | Everybody in Kentucky wears a ball cap
+7638 | K3 | Ten says it's a Wildcats cap
+7639 | K1 | Nobody's taking that bet, get a better bet
+
+##### s6_c04_bite_joke_dies_042 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim
+7640 | K1 | Which one of us turns first, you think?
+7641 | K2 | Vance, he never finishes anything
+7642 | K3 | Vance finished
+7643 | K2 | Yeah, sorry, forgot
+
+##### s6_c04_both_numbers_021 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=8,999|mood=grim
+7644 | K1 | Six came in
+· K2 | Four
+7645 | K1 | Six came in, four now, I say both numbers, every time
+
+##### s6_c04_card_game_losses_040 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=12,21|mood=funny
+7646 | K1 | You owe me nine hundred dollars in rummy
+7647 | K2 | Put it on my tab
+7648 | K3 | His tab is at eleven thousand
+7649 | K2 | I'm good for it, after
+
+##### s6_c04_clipboard_015 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_delta|tmp=veteran|mood=funny
+7650 | K1 | Selection was worse than this
+7651 | K2 | Selection didn't try to eat you
+7652 | K1 | Selection had a cadre man with a clipboard who wrote nothing down, give me teeth any day
+
+##### s6_c04_country_ham_001 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7653 | K1 | Smokehouse behind the farm, country hams hanging
+7654 | K2 | Salty?
+7655 | K1 | Salty enough to cure you while you eat it, go slow
+7656 | K2 | I have never once in my life gone slow
+
+##### s6_c04_crack_music_box_041 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=8,999|mood=sad
+7657 | K1 | You took a music box out of that house
+7658 | K2 | Weighs nothing
+7659 | K1 | Everything weighs something
+7660 | K2 | Then I'll carry it, you won't feel a thing
+
+##### s6_c04_dark_humor_obituary_037 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=10,999|mood=funny
+7661 | K1 | Official story's going to be a training accident
+7662 | K2 | Helicopter
+7663 | K1 | Helicopter in Honduras, nobody at the funeral's going to buy it, and they'll all nod anyway
+
+##### s6_c04_easy_job_026 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_operator,elite_delta|tmp=veteran|mood=sad
+7664 | K1 | My brother's with the 101st at Campbell
+7665 | K2 | Campbell's outside the line
+7666 | K1 | He always said I got the easy job, I'd like to hear him say it one more time
+
+##### s6_c04_eleven_boots_016 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim
+7667 | K1 | If I get bit, you take the boots
+7668 | K2 | You're a ten and a half, I'm an eleven
+7669 | K1 | Then suffer, they're good boots
+
+##### s6_c04_ex_wife_039 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7670 | K1 | My ex-wife lives in Radcliff
+7671 | K2 | Want to check on her?
+7672 | K1 | She'll be fine, nothing out here is that brave
+
+##### s6_c04_first_joke_055 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=3,999|mood=warm|world=water
+7673 | K1 | Sergeant just laughed
+7674 | K2 | At what?
+7675 | K3 | Me falling in the creek
+7676 | K1 | First time since we came in, fall in it again tomorrow
+
+##### s6_c04_four_arms_005 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=warm
+7677 | K1 | What's that?
+7678 | K2 | Drawing my daughter did, me jumping out of a plane
+7679 | K1 | You've got four arms
+7680 | K2 | She's five, she figures I need four
+
+##### s6_c04_four_games_out_017 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=4,999|mood=funny
+7681 | K1 | Reds were four games out when we came in
+7682 | K2 | Further out now
+7683 | K1 | Everybody's further out now
+
+##### s6_c04_four_pieces_002 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=5,9|mood=calm
+7684 | K1 | Sleep?
+7685 | K2 | Forty minutes
+7686 | K1 | Straight?
+7687 | K2 | In four pieces
+
+##### s6_c04_glue_gave_004 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=4,999|hour=16,5|mood=grim
+7688 | K1 | Seal on the case is broken
+7689 | K2 | Heat, the glue gave
+7690 | K1 | The glue gave
+7691 | K2 | It's ninety-eight degrees, everything gave
+7692 | K1 | Nobody sleeps next to it tonight
+
+##### s6_c04_grids_right_024 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=4,8|mood=warm
+7693 | K1 | You talked in your sleep
+7694 | K2 | What'd I say?
+7695 | K1 | Grid coordinates, then 'Mom'
+7696 | K2 | Were the grids right?
+7697 | K1 | The grids were right
+
+##### s6_c04_grief_flat_brass_047 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=3,999|mood=grim
+7698 | K1 | We never buried Kline
+7699 | K2 | No time, you know that
+7700 | K1 | I know it, I wanted it said out loud once
+
+##### s6_c04_gum_rationing_052 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7701 | K1 | Last piece of gum, split it?
+7702 | K2 | You can't split gum
+7703 | K1 | I chew it Monday through Wednesday, you get Thursday on
+
+##### s6_c04_hand_not_cold_025 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|mood=grim
+7704 | K1 | Your hand
+7705 | K2 | Cold
+· K1 | It's ninety degrees
+7706 | K2 | Then it's not cold, leave it
+
+##### s6_c04_helmet_coffee_013 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=4,9|mood=funny
+7707 | K1 | Coffee's grounds from the diner in Muldraugh, boiled in a helmet
+7708 | K2 | Tastes like helmet
+7709 | K1 | Helmet's the best part
+
+##### s6_c04_hot_shower_ranking_032 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=7,999|mood=funny
+7710 | K1 | First thing when we get out
+7711 | K2 | Shower, hot, an hour
+7712 | K3 | Steak, rare, two
+7713 | K1 | I'm going to sit in a room with the air conditioning on and not guard anything
+
+##### s6_c04_hundred_days_051 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=30,999|mood=grim
+7714 | K1 | Month's up
+7715 | K2 | We came in for three days
+7716 | K1 | We did three days, then a few more, then this
+
+##### s6_c04_ice_cube_046 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=11,19|mood=funny
+7717 | K1 | What would you pay for one ice cube?
+7718 | K2 | The SAW
+7719 | K1 | With or without ammunition?
+7720 | K2 | I'd throw in the ammunition and the gunner
+
+##### s6_c04_it_was_light_006 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=3,999|mood=grim
+7721 | K1 | Mendez
+· K2 | Go ahead
+7722 | K1 | Bit at the school, I took care of it, tags are in my pocket
+7723 | K2 | Time?
+7724 | K1 | Don't know, it was light out
+
+##### s6_c04_knew_his_kid_053 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=4,999|mood=sad|world=road
+7725 | K1 | Found a kid's sneaker on the road, light-up heel
+· K2 | Keep walking
+7726 | K1 | My son's got those, they still blink when you step down
+
+##### s6_c04_last_morphine_020 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|mood=sad
+7727 | K1 | You used the last morphine on the farmer
+· K2 | I did
+7728 | K1 | He was bit, he had an hour
+7729 | K2 | He was scared for that hour, that's what it's for
+
+##### s6_c04_laugh_turns_050 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|mood=sad|world=road
+7730 | K1 | Doyle would've complained about this road for six miles
+7731 | K2 | Six? He'd have complained about the complaining
+7732 | K1 | Heh, he'd have said, 'Sergeant, with all due respect,' and then
+· K2 | Yeah
+
+##### s6_c04_liar_liar_030 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=22,4|mood=warm
+7733 | K1 | You scared?
+· K2 | No
+· K1 | Me neither
+· K2 | Liar
+· K1 | Liar
+
+##### s6_c04_medic_hold_still_033 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=door
+7734 | K1 | Hold still
+7735 | K2 | It's a splinter
+7736 | K1 | It's a splinter from a door they were chewing on, hold still
+
+##### s6_c04_merc_pretoria_031 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=calm
+7737 | K1 | Why take a job in Kentucky?
+7738 | K2 | Paid in dollars, no malaria, nobody said anything about the rest
+
+##### s6_c04_never_named_045 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=6,999|mood=grim
+7739 | K1 | Gonzales was going to put in for warrant officer
+7740 | K2 | He'd have made it
+7741 | K1 | He'd have been insufferable
+7742 | K2 | He'd have been insufferable, heh, every single day he'd have been
+
+##### s6_c04_not_a_hero_054 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=angry
+7743 | K1 | The civilians think we're here to save them
+7744 | K2 | We're here for the client's boxes
+7745 | K1 | I know what we're here for, I'm telling you what they think, it gets in the way
+
+##### s6_c04_one_round_expended_018 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=grim|world=building
+7746 | K1 | Doll in a kitchen said 'I love you' when I stepped on it
+· K2 | Batteries
+7747 | K1 | I know it's batteries, I put a round in it anyway
+7748 | K2 | Log it
+7749 | K1 | Log what?
+7750 | K2 | One round expended
+
+##### s6_c04_only_on_aircraft_019 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm
+7751 | K1 | You pray?
+7752 | K2 | Only on the aircraft
+7753 | K1 | There's no aircraft
+7754 | K2 | That's what I pray about
+
+##### s6_c04_peaches_saved_038 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=18,23|mood=warm
+7755 | K1 | Open the fruit cocktail
+7756 | K2 | We said that was for when we got out
+7757 | K3 | We said that four days ago
+7758 | K1 | Open it, Cherries go to whoever took point
+
+##### s6_c04_per_diem_003 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_operator,elite_delta|tmp=veteran|mood=funny
+7759 | K1 | What's per diem for Kentucky?
+7760 | K2 | Thirty-some dollars a day
+7761 | K1 | I'd like to put in to spend some of it
+
+##### s6_c04_poker_face_043 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|day=12,999|mood=calm
+7762 | K1 | Four months left on my contract
+7763 | K2 | Planning to finish it?
+7764 | K1 | Planning to be somewhere on the day it ends, anywhere, that's the plan
+
+##### s6_c04_quarters_036 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=3,999|mood=sad
+7765 | K1 | Why are you carrying a roll of quarters?
+7766 | K2 | Payphone money, for when the phones come back
+7767 | K1 | Put it in your left pocket, the right one jingles
+
+##### s6_c04_quiet_the_dog_028 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=4,999|mood=warm
+7768 | K1 | Dog needs a name
+7769 | K2 | Dog needs to be quiet
+7770 | K1 | Quiet, then
+7771 | K2 | That's not a name
+7772 | K1 | He comes when I say it
+
+##### s6_c04_ranger_tab_048 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_operator,elite_delta|tmp=veteran|mood=funny|world=trees
+7773 | K1 | Ranger School prepared me for this
+· K2 | How?
+7774 | K1 | Starving and sleepless in the woods while something wants you dead, they just had different uniforms
+
+##### s6_c04_reading_material_044 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=12,20|mood=funny|world=building
+· K1 | What are you reading?
+7775 | K2 | Church cookbook, ring-bound, from the fellowship hall
+7776 | K1 | We don't have an oven
+7777 | K2 | Opal Hensley's hash brown casserole, serves twelve, I'm reading it as twelve people
+
+##### s6_c04_revival_all_welcome_022 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7778 | K1 | Church sign in Rosewood says revival all week, all welcome
+7779 | K2 | Turnout?
+7780 | K1 | Standing room only, nobody in there is sitting
+
+##### s6_c04_snakes_driveway_029 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_operator,elite_delta|tmp=veteran|mood=sad|world=building
+7781 | K1 | Fourth of July I was grilling bratwurst in Fayetteville
+7782 | K2 | Kids?
+7783 | K1 | Lighting those black snake things on the driveway, the marks are still on the concrete, I bet
+
+##### s6_c04_status_report_joke_007 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7784 | K1 | How many operators does it take to change a light bulb?
+· K2 | Don't
+7785 | K1 | None, power's out
+7786 | K2 | Not a joke, just a status report
+
+##### s6_c04_tate_sing_011 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=6,999|mood=sad
+7787 | K1 | Thirty-six today
+7788 | K2 | Tate would've sung
+7789 | K1 | Tate couldn't sing
+7790 | K2 | He'd have done it anyway, standing on something
+
+##### s6_c04_texas_training_010 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_operator,elite_delta|tmp=veteran|mood=sad|world=hot
+7791 | K1 | Last thing I told Denise was two weeks, training, Texas
+7792 | K2 | Close
+7793 | K1 | It's hot, that's the only part I got right
+
+##### s6_c04_this_horse_014 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=12,22|mood=funny
+7794 | K1 | Check
+7795 | K2 | That's not how the horse moves
+7796 | K1 | It's how this horse moves
+7797 | K2 | You've cheated for nine days
+7798 | K1 | And you've kept playing for nine days
+
+##### s6_c04_unquit_012 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=2,999|mood=funny
+7799 | K1 | You quit smoking in '89
+7800 | K2 | I un-quit Sunday
+
+##### s6_c04_wedding_ring_034 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=10,999|mood=sad
+7801 | K1 | You're wearing your ring
+7802 | K2 | Took it off for the op, put it back on Friday
+· K1 | Why?
+7803 | K2 | So whoever finds me knows to tell somebody
+
+##### s6_c04_wedge_the_can_008 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|mood=sad
+7804 | K1 | Somebody toss that can of dip off the dash, it rolls every turn
+7805 | K2 | It's Hollis's
+7806 | K1 | Wedge it, then, so it doesn't roll
+
+##### s6_c04_weight_room_035 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=funny
+7807 | K1 | You're doing push-ups
+7808 | K2 | Fifty a day
+7809 | K1 | We walked twenty miles today
+7810 | K2 | Walking's legs, this is for when I get home and she asks
+
+##### s6_c04_wife_letter_rules_049 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=19,23|mood=sad
+7811 | K1 | I wrote Linda a letter
+7812 | K2 | OPSEC
+7813 | K1 | Nothing in it but the kids' names and the lawn, the lawn needs doing
+
+##### s6_c05_ask_me_tomorrow_039 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=19,1|mood=sad
+· K1 | You alright?
+7814 | K2 | Ask me tomorrow
+7815 | K1 | I'll ask you tomorrow
+
+##### s6_c05_cattle_underpass_003 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=12,19|mood=calm|world=water,road
+7816 | K1 | Rail bed north, two klicks, cattle underpass at the county road
+7817 | K1 | Hold at the Methodist church until full dark
+7818 | K1 | Then the river, then we see what the river says
+
+##### s6_c05_checked_your_sector_002 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|hour=21,3|mood=sad
+7819 | K1 | Checked your sector for you, Ruiz
+7820 | K1 | Same as every night, nothing in it
+7821 | K1 | Get some sleep, I've got it
+
+##### s6_c05_client_needs_rescue_022 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=funny
+7822 | K1 | Twelve years of contracts, Angola, Croatia, a mine in Colombia
+7823 | K1 | First job where the client's the one who needs rescuing
+7824 | K1 | From his own boxes
+
+##### s6_c05_crack_old_song_048 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=20,1|mood=sad|world=vehicle
+7825 | K1 | You keep whistling the ice cream truck tune
+· K2 | Am I?
+7826 | K1 | My kids used to chase that truck every Thursday
+7827 | K2 | I'll stop
+7828 | K1 | Didn't ask you to
+
+##### s6_c05_cross_one_off_033 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=40,999|mood=sad|world=vehicle
+7829 | K1 | Found a feed store calendar, tractor on it
+7830 | K2 | What's the date?
+7831 | K1 | No idea, I just wanted to cross one off
+
+##### s6_c05_cut_name_tape_034 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=20,999|mood=grim
+7832 | K1 | Cut your name tape off
+· K2 | Why?
+7833 | K1 | Raider on nineteen is reading out soldiers' names off shirts, asking who's missing one
+
+##### s6_c05_dont_talk_first_037 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=20,2|mood=grim
+7834 | K1 | If it's me
+7835 | K2 | It won't be
+7836 | K1 | If it's me, don't talk first, the talking is for you, not for me
+· K2 | Understood
+
+##### s6_c05_fishing_pole_004 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=9,17|mood=angry
+7837 | K1 | Look at this one, rifle over his shoulder like a fishing pole
+7838 | K1 | Center line of 31W at noon, whistling
+7839 | K1 | Somebody better teach him before he gets us killed
+
+##### s6_c05_four_count_019 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|role=elite_delta|tmp=veteran|mood=calm|world=door
+7840 | K1 | Four in, hold four, four out
+7841 | K1 | Door, left corner, low
+· K1 | Go
+
+##### s6_c05_gate_open_013 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=angry
+7842 | K1 | Left the gate open, wide open
+7843 | K1 | Amateur, like a Saturday hunter
+7844 | K1 | Once, that's the one I get
+
+##### s6_c05_great_at_waiting_017 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=5,999|mood=funny
+7845 | K1 | There it goes, sure
+7846 | K1 | Keep going, we'll wait
+7847 | K1 | We're very good at it now
+
+##### s6_c05_hale_would_like_option_029 · 4 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=18,22|mood=funny
+7848 | K1 | Watch rotation
+7849 | K2 | Me, then Hale
+7850 | K3 | Hale had first watch last night
+7851 | K4 | Hale doesn't sleep anyway
+7852 | K3 | Hale would still like the option
+
+##### s6_c05_hands_after_contact_044 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=4,999|mood=fear
+7853 | K1 | Hands won't quit
+7854 | K2 | Adrenaline
+7855 | K1 | Contact was an hour ago
+7856 | K2 | Then it's the other thing, sit, it passes, it passed for me Thursday
+
+##### s6_c05_heaviest_sock_007 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|role=mercenary|tmp=veteran|mood=funny
+7857 | K1 | Eleven thousand dollars in a sock
+7858 | K1 | Heaviest sock in Kentucky
+7859 | K1 | Nothing left to buy with it but a better sock
+
+##### s6_c05_hi_dwayne_035 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=18,999|mood=funny
+7860 | K1 | Uniform's gone, found a work shirt at the hardware store
+7861 | K2 | Name on the pocket says Dwayne
+7862 | K3 | Morning, Dwayne
+7863 | K1 | Dwayne's got more mags than any of you
+
+##### s6_c05_its_a_vote_now_031 · 4 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=14,999|mood=angry|world=water
+7864 | K1 | The case goes in the river
+7865 | K2 | Negative, it's the reason we came
+7866 | K3 | It's the reason we're still here
+7867 | K4 | Vote
+7868 | K2 | This is not a vote
+7869 | K4 | It is since Tuesday
+
+##### s6_c05_kid_walkie_040 · 2 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=3,999|mood=sad|world=door
+7870 | K1 | I once found a kid's walkie-talkie.. somebody was on the other one
+7871 | K2 | Talking?
+7872 | K1 | Asking if Daddy was there.. every few minutes
+7873 | K2 | Did you switch it off?
+7874 | K1 | Held my thumb on the battery door for ten minutes.. couldn't decide
+
+##### s6_c05_kids_room_posters_016 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|mood=calm|world=building
+7875 | K1 | I remember clearing a kitchen.. then the hall
+7876 | K1 | Kid's room.. posters bunk bed
+7877 | K1 | I kept telling myself to move.. not look at the posters
+
+##### s6_c05_last_one_standing_joke_050 · 3 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|day=20,999|mood=funny|world=vehicle
+7878 | K1 | Whoever's last gets the book deal
+7879 | K2 | Nobody's reading books
+7880 | K3 | Then the last one gets the truck
+7881 | K1 | The truck's a better deal anyway
+
+##### s6_c05_line_three_008 · 1 konuşmacı #####
+# Oyun koşulları reg=elite|tmp=veteran|hour=4,7|mood=grim
+7882 | K1 | Trip line one, good, line two, good
+7883 | K1 | Line three's snapped, something walked through three
+7884 | K1 | And kept walking, toward the house

@@ -1,0 +1,654 @@
+# SNAY · Genel NPC sohbetleri · 42/47 · 360 replik
+# Çıktıyı SNAY_42.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 14704–15063 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s7_haul_punch_card_031 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|day=7,200|mood=funny
+14704 | K1 | I remember that fella by the feed store. We'd got him the week before too
+14705 | K2 | The one with the big ears?
+14706 | K1 | Saw us coming and started emptying his pockets, didn't even wait for us to ask
+14707 | K2 | You called him a regular. Said we ought to give him a punch card
+14708 | K1 | I said tenth one's free, he didn't laugh
+
+##### s7_haul_ring_soap_003 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|mood=grim|world=vehicle
+14709 | K1 | Old man's ring wouldn't come off, finger swelled right up on him
+14710 | K2 | Dish soap, I told you, dish soap, slides off like butter
+14711 | K1 | He kept saying forty-two years, forty-two years, like I asked
+14712 | K3 | I'm gonna go check on the truck
+14713 | K2 | Truck's fine, sit down
+
+##### s7_haul_scoped_rifle_012 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=angry
+14714 | K1 | Rifle with the scope goes to whoever can actually hit something with it
+14715 | K2 | That's me
+14716 | K3 | You shot at a stop sign Sunday and missed, a stop sign
+14717 | K2 | Sign moved
+14718 | K1 | It goes to Hollis, Hollis, quit grinning or I'll change my mind
+
+##### s7_haul_shells_tailgate_002 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=angry|world=vehicle
+14719 | K1 | Forty-one shells on the tailgate, boss takes half off the top, that's twenty and a half
+14720 | K2 | He'll round up, he always rounds up
+14721 | K1 | So I'm out here risking my neck for ten shotgun shells and a can of peas
+14722 | K2 | Eleven if you count the one in your boot, which he will
+
+##### s7_haul_siphon_027 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|hour=16,5|mood=funny|world=vehicle
+14723 | K1 | Got about eight gallons off the church bus before it started coming up rusty
+14724 | K2 | Who sucked on the hose?
+14725 | K1 | Petey
+14726 | K2 | That why he's been burping gasoline all afternoon?
+14727 | K1 | Nobody light a smoke anywhere near Petey tonight
+
+##### s7_haul_sister_voice_036 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|mood=sad
+14728 | K1 | Please, mister, I just want to get to my sister's, just to my sister's, okay? Hahaha
+14729 | K2 | He did talk like that, real soft
+14730 | K3 | He said his wife was already gone, his boy too
+14731 | K1 | So what?
+14732 | K3 | So nothing, do the voice again, go on
+14733 | K1 | Nah, it's not funny when you ask for it
+
+##### s7_haul_spitter_014 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=angry|world=building,rooftop,rain
+14734 | K1 | Woman in the green house spit right in Tully's face, square in the eye
+14735 | K2 | And he let her walk
+14736 | K1 | He laughed, then everybody laughed, and honestly, that was some distance on that spit
+14737 | K2 | Boss hears you let a spitter walk, it won't be impressive, it'll be you on the roof all night in the rain
+
+##### s7_haul_sweet_tea_044 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|mood=sad
+14738 | K1 | Old lady made us sweet tea, before, poured it in the good glasses
+14739 | K2 | She knew what we were there for
+14740 | K1 | Course she did, she still put a lemon in mine
+· K2 | Did you drink it?
+14741 | K1 | Drank it, then we cleaned out her pantry, what was I gonna do, leave the lemon?
+
+##### s7_haul_taped_pistol_046 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|mood=grim|world=building
+14742 | K1 | Pistol taped under the kitchen table, right under where he was sitting with his hands up
+14743 | K2 | Boone had him, Boone was right on top of him
+14744 | K3 | Two cans of chili and a sleeve of saltines, that's what that house was worth
+14745 | K1 | Somebody's got to tell Boone's girl
+14746 | K2 | You tell her, you searched the kitchen
+
+##### s7_haul_timeshare_010 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|mood=funny
+14747 | K1 | A guy once offered us a timeshare in Gatlinburg, two weeks every October
+14748 | K2 | Did you take it?
+14749 | K1 | I said I was thinking about it. Leaves are pretty in October
+14750 | K3 | He was crying all over the paper, you can't even read the dates
+14751 | K1 | I said I'd go whenever I wanted. Called it flexible booking, didn't make him laugh
+
+##### s7_haul_wax_bottle_040 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|mood=fear|world=building
+14752 | K1 | Whose is the good bottle? The one with the red wax on top
+14753 | K2 | Boss's
+14754 | K1 | Says who? I found it in that cellar
+14755 | K3 | Says the last guy who opened it, go ask him
+14756 | K1 | Where's he at?
+14757 | K3 | Exactly
+
+##### s7_haul_wedding_dress_048 · 3 konuşmacı #####
+# Oyun koşulları reg=raider|day=2,120|mood=sad|world=vehicle
+14758 | K1 | Why'd you take the wedding dress?
+14759 | K2 | Crystal wanted it
+14760 | K3 | I did not want it, I said it was pretty
+14761 | K2 | Out here that's the same thing
+14762 | K3 | Still in the plastic from the cleaners, ticket says ready for pickup July twelfth
+14763 | K1 | Well, nobody's picking it up
+
+##### s9_c05_little_league_name_001 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=funny
+14764 | K1 | Boss wants us to call ourselves something, something with teeth in it
+· K2 | Like what?
+14765 | K1 | The Ekron Wolves
+14766 | K2 | We're from Irvington
+14767 | K1 | The Irvington Wolves, then
+14768 | K2 | Sounds like a Little League team, my nephew played for the Irvington Wolves
+
+##### s9_c05_mono_good_jam_009 · 1 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|hour=21,3|mood=sad
+14769 | K1 | That old lady looked at me like my mama used to look at me
+14770 | K1 | Took her pantry anyway, took the good jam, blackberry, with her name wrote on the lid
+14771 | K1 | Can't eat it, it just sits in my pack looking at me
+
+##### s9_c05_mono_kings_eat_008 · 1 konuşmacı #####
+# Oyun koşulları reg=raider|role=raider|hour=19,23|mood=funny
+14772 | K1 | Boss says we're the kings of Knox County now, says kings eat good
+14773 | K1 | King had a can of dog food for supper, warm
+14774 | K1 | Next house we hit, I'm taking the dog, the dog's eating better than the king
+
+##### s9_c05_mono_knox_navy_011 · 1 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|day=5,150|mood=funny
+14775 | K1 | Always wanted a boat, took one today off a man at Fallas Lake, bass boat, Sparkly paint
+14776 | K1 | Don't know how to drive a boat, sat in it on the trailer and ate Vienna sausages
+14777 | K1 | Admiral of the Knox County Navy, parked in a gravel lot
+
+##### s9_c05_mono_lousy_with_kids_007 · 1 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=angry
+14778 | K1 | I remember everybody we stopped pleading that they had kids
+14779 | K1 | Brandenburg.. Rosewood I got sick of hearing it
+14780 | K1 | Wanted gas more than I wanted to listen.. that's what I remember about myself
+
+##### s9_c05_mono_whole_speech_010 · 1 konuşmacı #####
+# Oyun koşulları reg=raider|role=raider|mood=funny|world=generator
+14781 | K1 | Your money or your life, no, nobody's got money
+14782 | K1 | Your food or your life, your gas or your life, your, uh, generator or your life
+14783 | K1 | Your stuff, just give me your stuff, that's the speech, that's all I got
+
+##### s9_c05_purse_bite_007 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=funny|world=vehicle
+14784 | K1 | That little old lady bit me when I grabbed her purse, hahaha! Eighty years old!
+14785 | K2 | She sick?
+14786 | K1 | Didn't look sick, looked mad, real mad
+14787 | K1 | Wonder how I'll look by Tuesday
+14788 | K2 | Truck needs gas
+
+##### s9_c05_rustys_cans_003 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|day=5,150|mood=grim
+14789 | K1 | Boss shot Rusty for taking extra
+14790 | K2 | Rusty took two cans, two
+14791 | K1 | I got the cans now, Rusty's cans
+14792 | K2 | You eat 'em?
+14793 | K1 | Ate one, can't eat the other one
+
+##### s9_c05_savings_bonds_004 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|mood=funny
+14794 | K1 | Man handed over a stack of savings bonds, swore up and down they're worth a fortune
+· K2 | When?
+14795 | K1 | Says right here, Matures in two thousand and three
+14796 | K2 | I'll put 'em in the glovebox, somebody remind me
+
+##### s9_c05_singing_treeline_005 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|hour=1,4|mood=fear|world=trees
+14797 | K1 | You hear that? Singing, out past the tree line
+14798 | K2 | Church folk
+14799 | K1 | At two in the morning?
+14800 | K2 | Church folk that don't sleep
+14801 | K1 | I ain't going out there, you go out there
+
+##### s9_c05_tell_his_wife_002 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|mood=sad
+14802 | K1 | Man we tied up at the bait shop asked me to tell his wife he wasn't scared
+· K2 | You gonna?
+14803 | K1 | Don't know his wife, don't know her name, don't know where she's at
+14804 | K2 | Then tell me
+14805 | K1 | He wasn't scared
+
+##### s9_c05_trailer_park_babies_006 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator,seasoned|hour=16,5|mood=angry|world=road
+14806 | K1 | Boss wants the trailer park by the quarry hit tonight
+14807 | K2 | That trailer park's got babies in it, I heard 'em from the road
+14808 | K1 | Boss don't care about babies
+14809 | K2 | I didn't say he did, I said I do
+14810 | K1 | Then you're gonna need to say it louder than him
+
+##### s9_c07_lookout_sergeant_022 · 2 konuşmacı #####
+# Oyun koşulları reg=raider|mood=funny
+14811 | K1 | Boss gave me a promotion
+· K2 | To what?
+14812 | K1 | Lookout sergeant
+14813 | K2 | What's that pay?
+14814 | K1 | I get to sit in the shade
+14815 | K2 | Congratulations, I'm reporting to you now, I guess
+
+##### s9_c07_mono_jail_or_dead_009 · 1 konuşmacı #####
+# Oyun koşulları reg=raider|tmp=predator|mood=funny
+14816 | K1 | Mama always said I'd end up in jail or dead, every Sunday after church
+14817 | K1 | Well, the jail's full of them things now, and dead ain't what it used to be
+14818 | K1 | Beat 'em both, Mama, wish you'd lived to be wrong
+
+##### s12_mail_asking_price_022 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,gang|tmp=predator|mood=funny|world=road
+14819 | K1 | We put word in the boxes down that road, half your gas or we come see you
+14820 | K2 | Anybody write back?
+14821 | K1 | One box wrote back, said we could have it all, come on up to the house, any night
+· K2 | Well, good
+14822 | K1 | Ain't good, nobody says come on up to the house, we're going around that house
+
+##### s12_mut2_predator_034 · 1 konuşmacı #####
+# Oyun koşulları reg=raider,gang|tmp=predator|hour=22,4|mood=grim|world=road
+14823 | K1 | Tended garden and nobody in the house, two nights I watched it
+14824 | K1 | Whoever tends it can keep it, we'll work the other road
+
+##### s12_wave_predator_reads_029 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,gang,crime|tmp=predator|mood=grim|world=building
+14825 | K1 | That one on the porch don't act right, I've robbed about forty houses and I know how folks act
+14826 | K2 | He's scared, that's all
+14827 | K1 | Scared men look at the gun, he looked at my boots and then at my hands and then he smiled
+14828 | K2 | So we take the house
+14829 | K1 | We take the shed and we go, I ain't going in a house behind a man that smiles at hands
+
+##### s12_mon_predator_finds_041 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,gang,outlaw|tmp=predator|hour=22,4|mood=grim|world=road
+14830 | K1 | We once picked up voices on a kid's monitor. Clear enough we thought we knew the house
+14831 | K2 | You thought you knew when they slept?
+14832 | K1 | Thought we did, then heard somebody breathing on the channel
+14833 | K2 | One of yours?
+14834 | K1 | Couldn't tell, we stopped treating voices on a box like a map of somebody else's life
+
+##### s12_bell_predator_joke_039 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,gang,prison|tmp=predator|hour=22,4|mood=funny
+14835 | K1 | Bell's going again, somebody in this county's got religion real bad
+14836 | K2 | Or somebody's herding
+14837 | K1 | Herding, yeah, whoever it is can have the county, I ain't arguing with a man who rings a bell
+
+##### s12_house_broom_corner_006 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,outlaw|tmp=predator,seasoned|mood=grim
+14838 | K1 | We ain't hitting that white house on Piney Fork again
+14839 | K2 | You scared of a house now?
+14840 | K1 | I'm careful about whoever swept it, little pile of glass in the corner, broom stood up next to it
+· K2 | And?
+14841 | K1 | Somebody's keeping house in there, go on by yourself if it's bothering you
+
+##### s12_tracks_predator_takes_037 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,outlaw|tmp=predator|mood=grim
+14842 | K1 | I watched a garden on Piney Fork once. Watered, weeded, staked up proper
+14843 | K2 | You'd think there were people in the house
+14844 | K1 | I watched two nights without seeing anybody, couldn't tell who was tending it
+14845 | K2 | Somebody could have come while you weren't looking
+14846 | K1 | Could have. That's what I kept telling myself
+
+##### s12_mut_predator_walks_away_037 · 1 konuşmacı #####
+# Oyun koşulları reg=raider,outlaw,prison|tmp=predator|hour=21,4|mood=grim|world=building
+14847 | K1 | Full pantry in there and I walked out over a bathtub full of shoes
+14848 | K1 | Laces all tied together, every pair, whoever done that has got time to spare
+
+##### s7_c01_short_straw_042 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=angry
+14849 | K1 | Straws for the Bowie knife, short one wins
+14850 | K2 | Short one? Since when does short win?
+14851 | K1 | Since I'm the one holding the straws
+14852 | K3 | Let me see your other hand
+14853 | K1 | Ain't nothing in my other hand
+14854 | K3 | Then open it
+
+##### s7_c01_silver_half_044 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny
+14855 | K1 | Flip for the sunglasses, heads, they're mine
+14856 | K2 | Where'd you get a half dollar?
+14857 | K1 | Old man's coin book, nineteen sixty-four, real silver
+14858 | K2 | Then I want the coin, forget the sunglasses
+14859 | K1 | Too late, it's in the air
+
+##### s7_c01_squares_per_man_045 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny
+14860 | K1 | Nobody touches the toilet paper, that's crew property
+14861 | K2 | I found it, I carried eight rolls a mile in a pillowcase
+14862 | K1 | Thanks for the service, it's still crew property
+14863 | K3 | Put a count on it, eighteen squares a day, a man
+14864 | K2 | Eighteen? What am I, a parakeet?
+
+##### s7_c02_boots_to_bed_020 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=fear
+14865 | K1 | You sleep with your boots on now?
+14866 | K2 | Since Floyd's went missing, right off his feet, while he was asleep
+14867 | K3 | Floyd says it was a raccoon
+14868 | K2 | A raccoon that wears a ten and a half
+
+##### s7_c02_mutter_stopped_talking_024 · 1 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|hour=18,2|mood=fear|world=vehicle,stairs,building,rooftop
+14869 | K1 | Three of 'em by the truck, talking low, quit the second I walked up
+14870 | K1 | Could be about cards, could be about me
+14871 | K1 | Sleeping on the roof tonight, pulling the ladder up after me
+
+##### s7_c02_skeeter_cooking_022 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=funny
+14872 | K1 | I don't eat nothing Skeeter cooks no more
+· K2 | Why not?
+14873 | K1 | I owe him forty shells, and he's being real nice about it
+14874 | K3 | He put hot sauce in yours, that's him being nice
+14875 | K1 | That's what he wants you to think the hot sauce is for
+
+##### s7_c02_toothbrush_skim_040 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=fear
+14876 | K1 | Somebody's been in my bag, my toothbrush is on the wrong side
+14877 | K2 | Your toothbrush
+14878 | K1 | I keep it on the left, it's on the right, somebody took everything out and put it back wrong
+14879 | K2 | Anything missing?
+14880 | K1 | No, that's what scares me, they were looking for something I ain't got yet
+
+##### s7_c04_bathroom_scale_011 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny|world=building
+14881 | K1 | Bathroom scale split, every pile weighs the same
+14882 | K2 | My pile's all charcoal, it's heavy and it's worthless
+14883 | K3 | Mine's two pistols, weighs nothing, worth everything
+14884 | K1 | Scale don't care, scale's fair
+14885 | K2 | Scale's stupid
+
+##### s7_c04_bulldozer_road_039 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=3,200|mood=angry|world=vehicle,cars,road
+14886 | K1 | Army piled cars across the Rosewood road with a bulldozer, our car's in the pile
+14887 | K2 | Which car?
+14888 | K1 | The Monte Carlo, third from the top, upside down
+14889 | K3 | We stole that car
+14890 | K1 | And now the United States Army stole it, there's no justice left in this country
+
+##### s7_c04_bursts_then_one_025 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|hour=20,4|mood=grim
+14891 | K1 | Shooting over toward Riverside, three bursts, then one
+14892 | K2 | Army shoots in bursts
+14893 | K3 | Crews empty everything they got, that was bursts
+14894 | K1 | And the one at the end?
+14895 | K2 | The one at the end is somebody making sure
+
+##### s7_c04_did_cody_027 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|day=5,200|mood=grim|world=vehicle
+14896 | K1 | I did Cody, out behind the pump house
+14897 | K2 | He ask you to?
+14898 | K1 | Didn't have to ask, looked right at me and then looked at the rifle
+· K2 | Alright
+14899 | K1 | His boots are by the tailgate, somebody's gonna need boots
+
+##### s7_c04_lighter_hammer_029 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|hour=23,4|mood=fear
+14900 | K1 | Who cocked a hammer just now?
+· K2 | Nobody
+14901 | K1 | I heard a hammer
+14902 | K3 | That was my lighter
+14903 | K1 | Light it, then, go on, let me see the lighter
+
+##### s7_c04_masks_in_a_line_003 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=3,200|mood=fear
+14904 | K1 | Saw a squad on 31W in them rubber masks, walking in a line like ducks
+14905 | K2 | Masks means they think it's in the air
+14906 | K3 | Masks means they don't want nobody remembering their faces after
+14907 | K1 | Either way I held my breath till they passed, whole minute and a half
+
+##### s7_c04_mutter_diesel_033 · 1 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=4,200|mood=fear|world=vehicle,cars
+14908 | K1 | Diesel engine, down past the church, could be a farm truck
+14909 | K1 | Could be a Humvee, farm trucks don't idle that long
+14910 | K1 | Stay down, count to five hundred, then count it again
+
+##### s7_c04_names_on_the_tailgate_051 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=14,200|hour=19,23|mood=sad|world=vehicle
+14911 | K1 | Somebody's been scratching names into the tailgate, with a nail
+· K2 | Ours?
+14912 | K1 | Buck, Wendell, Cody, Kenny
+14913 | K3 | That's me, I didn't want 'em rattling around loose
+14914 | K2 | Leave room on there
+
+##### s7_c04_no_patches_004 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=6,200|hour=16,5|mood=fear
+14915 | K1 | The ones at the rail yard had no patches, no name tapes, nothing on 'em
+· K2 | Guard?
+14916 | K3 | Guard's got patches all over, guard's got their mama's name sewed on
+14917 | K1 | These didn't talk, hand signals, put down six of them things and never quit walking
+14918 | K2 | We're moving camp, tonight
+
+##### s7_c04_pardon_for_crews_046 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=10,200|mood=calm
+14919 | K1 | When the TV comes back on, somebody's gonna make a list of who did what
+14920 | K2 | They'll need a lot of paper
+14921 | K1 | I'm just saying, some of us need to be real far from Kentucky when the TV comes back on
+
+##### s7_c04_rotor_kill_fire_001 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|hour=20,4|mood=fear
+14922 | K1 | Rotors, kill the fire, kill it!
+14923 | K2 | Piss on it, it's faster
+14924 | K3 | I ain't pissing on supper
+14925 | K1 | Supper or a spotlight, pick one quick
+
+##### s7_c04_same_boots_two_days_044 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=12,200|mood=warm
+14926 | K1 | Who left the dry socks on my boots?
+· K2 | Nobody
+14927 | K1 | Nobody, wool ones, rolled up the way my mamaw rolled 'em
+14928 | K2 | Nobody in this crew does nice things, Skeeter, put 'em on before somebody sees
+
+##### s7_c04_shooting_dogs_038 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=5,200|mood=fear|world=road
+14929 | K1 | Army's shooting dogs on the Brandenburg road, every dog
+14930 | K2 | Why dogs?
+14931 | K1 | Don't know, maybe dogs carry it, maybe dogs bark
+14932 | K3 | Or maybe it's practice for folks
+14933 | K2 | Shut up, Dukes
+
+##### s7_c04_splitting_ice_021 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|hour=11,18|mood=funny
+14934 | K1 | Bag of ice out of that man's cooler, who gets it?
+14935 | K2 | Split it
+14936 | K3 | How do you split ice?
+14937 | K1 | While y'all figure it out, it's splitting itself
+14938 | K2 | Everybody put a hand on it, go on, just hold it
+
+##### s7_haul_birdshot_debt_045 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=funny
+14939 | K1 | You owe me four shells from Tuesday
+14940 | K2 | Paid you back Thursday
+14941 | K1 | With birdshot, birdshot ain't a payment, birdshot's an insult
+14942 | K2 | Shoots, don't it?
+14943 | K1 | It tickles, Randy, it tickles people
+
+##### s7_haul_boots_size_015 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny
+14944 | K1 | Took the boots off that deputy, real leather, hardly scuffed
+14945 | K2 | What size?
+· K1 | Nine
+14946 | K2 | You wear an eleven
+14947 | K1 | I'm aware of what I wear, I'm breaking 'em in
+14948 | K2 | You're breaking your toes in
+
+##### s7_haul_checkbook_006 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=funny|world=vehicle
+14949 | K1 | Kept that fella's checkbook, name and address printed right on every page
+· K2 | What for?
+14950 | K1 | Gonna write myself one for a million dollars, memo line says thanks for the truck
+14951 | K2 | Bank's closed, genius
+14952 | K1 | Then it can't bounce till they open
+
+##### s7_haul_cigarette_split_021 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=angry
+14953 | K1 | Carton splits five ways, two packs apiece
+14954 | K2 | You don't even smoke
+14955 | K1 | Don't have to smoke, a pack of smokes gets you a box of shells in Brandenburg right now
+14956 | K2 | Fine, you're not getting menthols, menthols are mine
+14957 | K1 | Nobody wants your menthols, nobody in history has ever wanted menthols
+
+##### s7_haul_deputy_revolver_028 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|day=1,40|mood=fear|world=door
+14958 | K1 | Found a service revolver in a shoebox, house had a deputy's hat on the rack by the door
+14959 | K2 | Where's the deputy?
+14960 | K1 | Wife said he went on shift Friday night and never came home
+14961 | K3 | That's his gun, man, you don't carry a dead deputy's gun
+14962 | K1 | It's a gun, it don't know who owned it
+14963 | K3 | It knows
+
+##### s7_haul_gold_bite_037 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=funny
+14964 | K1 | Which one of these is real gold?
+14965 | K2 | Bite it, real gold, your teeth leave a mark
+14966 | K1 | I'm not biting nothing that came off a woman's neck
+14967 | K2 | Biting's how this whole mess started anyhow
+14968 | K1 | Exactly my point, you bite it
+
+##### s7_haul_hominy_mutter_013 · 1 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny|world=stairs
+14969 | K1 | Fourteen beans, three corn, two peaches in heavy syrup
+14970 | K1 | One hominy, what in God's name is a person supposed to do with hominy?
+14971 | K1 | Peaches go up the ladder, hominy comes down to me, every single time
+
+##### s7_haul_hunter_calm_041 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=fear
+14972 | K1 | That hunter took it real calm, handed over the knives handle first
+14973 | K2 | Polite
+14974 | K1 | Then he looked at every one of us, slow, like he was memorizing
+14975 | K2 | He's one old man with no knives
+14976 | K1 | Said he knew every holler from here to Ekron, said it friendly, too
+
+##### s7_haul_lottery_ticket_022 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|day=2,90|mood=grim
+14977 | K1 | Wallet had a lottery ticket in it, drawing was supposed to be Saturday
+14978 | K2 | Check the numbers?
+14979 | K1 | Against what? Nobody drew nothing Saturday
+14980 | K2 | So he could be a millionaire
+14981 | K1 | He could be, he's also face down in the ditch by the Dixie Highway
+
+##### s7_haul_nurse_bag_032 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=calm
+14982 | K1 | Nurse bag out of the house by the clinic, what's all this?
+14983 | K2 | That's gauze, that's tape, that's, hell, I don't know what that is
+14984 | K3 | Don't swallow anything you can't pronounce
+14985 | K2 | I can't pronounce any of it
+14986 | K1 | Then it all goes to trade, somebody out there finished school
+
+##### s7_haul_piggy_bank_035 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny|world=water
+14987 | K1 | Busted the piggy bank, nine dollars and forty cents, all quarters and dimes
+14988 | K2 | Payphone money
+14989 | K1 | Payphone at the bait shop's been dead since Saturday
+14990 | K2 | Then it's skipping-stone money, chuck 'em in the river
+14991 | K1 | Me throw money in a river? That's when you'll know it's really over
+
+##### s7_haul_pills_count_009 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=angry
+14992 | K1 | There was sixty pills in that bottle when we walked out of the pharmacy
+14993 | K2 | Then there's sixty
+14994 | K1 | There's fifty-one, I can count, Dwayne
+14995 | K2 | Count again, heat makes 'em shrink
+14996 | K1 | Open your mouth
+
+##### s7_haul_tampon_box_026 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|mood=funny|world=building
+14997 | K1 | Know where that man kept his bullets? In a box of tampons under the bathroom sink
+· K2 | Smart
+14998 | K1 | It is smart, I walked right past it twice
+14999 | K2 | So from now on we check every box of tampons in Knox County
+15000 | K1 | From now on you check, I've done my part
+
+##### s7_haul_vcr_habit_005 · 2 konuşmacı #####
+# Oyun koşulları reg=raider,prison|tmp=predator|mood=funny
+15001 | K1 | Why is there a VCR in the back of my truck?
+15002 | K2 | Habit, you see a VCR, you grab the VCR
+15003 | K1 | There's no power in the whole county, Lonnie
+15004 | K2 | Still worth something, somewhere, to somebody
+15005 | K1 | Name one person
+15006 | K2 | Me, apparently
+
+##### s7_haul_warm_beer_018 · 3 konuşmacı #####
+# Oyun koşulları reg=raider,prison|hour=10,19|mood=funny
+15007 | K1 | Liquor store on 31W, front glass is gone, but the back cooler had two cases nobody touched
+· K2 | Cold?
+15008 | K1 | Warm as bathwater
+15009 | K3 | Warm beer is still beer, don't be ungrateful
+15010 | K2 | I'm not ungrateful, I'm hot, there's a difference
+
+##### s7_haul_watch_mutter_047 · 1 konuşmacı #####
+# Oyun koşulları reg=raider,prison|hour=4,11|mood=grim
+15011 | K1 | Man's watch still runs, wound it this morning
+15012 | K1 | Initials on the back, R.D.L., and a date from nineteen seventy-one
+15013 | K1 | Keeps good time, too, whatever time's good for anymore
+
+##### s11_a01_hole_he_dug_043 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=40,400|mood=sad
+15014 | K1 | He didn't come to the burying, first one he's missed
+15015 | K2 | Maybe he couldn't
+15016 | K1 | Maybe, or he won't stand at a hole he dug, I'd rather it was the first one
+
+##### s11_a01_prayed_for_him_026 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|hour=4,11|mood=calm
+15017 | K1 | I prayed for that man this morning, took me a while to mean it
+15018 | K2 | You get there?
+15019 | K1 | Partway, asked the Lord to make him gentle and keep him breathing, in that order
+
+##### s11_a01_two_men_one_doorway_006 · 3 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned,veteran|day=20,120|hour=16,5|mood=angry|world=door
+15020 | K1 | We got a deputy and a Guard sergeant both giving orders about the same doorway
+15021 | K2 | So pick one
+15022 | K1 | I run a fire company, I don't get to pick, but somebody's getting shot over a door
+15023 | K3 | Then you pick, Cap, today, before dark, and say it loud
+
+##### s11_a01_who_comes_up_the_stairs_037 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=angry|world=stairs,building
+15024 | K1 | He wants the wall men seen first, I see worst first, that's how it's done
+15025 | K2 | He ain't gonna argue medicine with you
+15026 | K1 | He won't argue, he'll just decide who gets up the stairs to me
+
+##### s11_a01_write_the_temperature_020 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=angry|world=building
+15027 | K1 | He wants me to sign that Sowder's fit for watch, Sowder's running a hundred and one
+15028 | K2 | Then don't sign it
+15029 | K1 | Then we're a man short on the wall and that's on my name too
+15030 | K2 | Write the temperature and the date, in ink
+15031 | K1 | I'm a nurse, not a lawyer
+
+##### s11_a02_then_he_had_two_031 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=grim
+15032 | K1 | The administrator asked would I preach Sunday, said folks needed it bad
+15033 | K2 | That's a good sign, ain't it
+15034 | K1 | He also asked what I'd preach on, then he had a suggestion, then he had two
+
+##### s11_a02_who_decides_who_hurts_018 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=grim
+15035 | K1 | Their clinic's got a drug cabinet with a lock on it and a man sat by the lock
+· K2 | That's sensible
+15036 | K1 | It's sensible, it's also somebody choosing who hurts, I'd like a name for that somebody
+
+##### s11_a03_but_it_has_the_habit_036 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=warm|world=building
+15037 | K1 | That pantry at Cedar Grove fed forty families in eighty-nine when the plant shut
+· K2 | And now?
+15038 | K1 | Now it's a card table, a hymn box and one can of pumpkin, but it's got the habit
+
+##### s11_a03_hungry_question_049 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=warm
+15039 | K1 | Woman asked me was it a sin, wanting more than her share
+· K2 | And what did you say?
+15040 | K1 | Wanting ain't a sin, told her she'd asked me a hungry question and to go eat
+
+##### s11_a03_whole_prize_023 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=calm
+15041 | K1 | Sick eat more and work less, that's how it has to run
+15042 | K2 | And them that don't get sick?
+15043 | K1 | They get to not be sick, that's the prize, and it's a good one
+
+##### s11_a04_clean_of_the_count_041 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=30,400|mood=calm
+15044 | K1 | I don't vote on people, said so the first day I come here
+15045 | K2 | That's a luxury and you know it
+15046 | K1 | It's a rule, I'll be stitching whoever loses, and I want my hands clean of the count
+
+##### s11_a04_sit_still_for_a_minute_026 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=40,400|mood=calm
+15047 | K1 | They asked me to open it with a prayer, I did
+15048 | K2 | Did it help any?
+15049 | K1 | Made everybody sit still a minute, that's most of what a prayer does in a room like that
+
+##### s11_a05_dont_get_a_church_024 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=40,400|mood=grim
+15050 | K1 | They asked for the church, not the food, the building
+· K2 | What for?
+15051 | K1 | Wouldn't say, a man that won't say what he wants a church for don't get a church
+
+##### s11_a05_now_they_know_where_i_live_034 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=40,400|mood=grim
+15052 | K1 | They brought me a boy with a hole through his leg, their boy
+15053 | K2 | You fix him?
+15054 | K1 | I fixed him, he'll walk fine, now they know where I live and what I can do
+
+##### s11_a06_it_aint_about_god_032 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=40,400|mood=grim
+15055 | K1 | Half that church won't sit in a pew with him
+15056 | K2 | And the other half?
+15057 | K1 | The other half's been stitched by him, that's the split, plain as that, it ain't about God at all
+
+##### s11_a06_theres_a_word_for_that_man_009 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=40,400|mood=grim
+15058 | K1 | I need y'all to quit asking me things I don't know the answer to
+15059 | K2 | You been right, though, twice you been right
+15060 | K1 | I been lucky, there's a word for a man who lets folks call luck something else
+
+##### s11_a06_which_they_hate_worse_036 · 2 konuşmacı #####
+# Oyun koşulları reg=rescue|tmp=seasoned|day=60,400|mood=grim
+15061 | K1 | Folks keep asking me was it wrong, letting them nine in
+15062 | K2 | What do you tell 'em?
+15063 | K1 | I say I don't know, which they hate, then I say I'd do it again, which they hate worse

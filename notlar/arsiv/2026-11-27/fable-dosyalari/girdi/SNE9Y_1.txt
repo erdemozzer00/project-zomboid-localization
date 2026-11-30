@@ -1,0 +1,241 @@
+# SNE9Y · Yürüyüş sohbetleri ve anılar · Parça 1/3 · 109 replik
+# Çıktıyı SNE9Y_1.txt adıyla kaydet. 1–109 numaralarını sırayla ve birer kez kullan. Yalnızca N | Türkçe satırlarını yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Oyuncu yakındaki NPC'lerin ortam konuşmasına tanık olur.
+# Oyun koşullara uygun bir sahne seçer. Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC'leri gösterir. · ile başlayan replikler yalnızca bağlamdır.
+# walk yürüyüş sohbeti, story geçmişten anı anlatma, night_watch gece nöbeti, outpost_* karakol işleri, small_comforts küçük teselliler, crash_talk araç kazası sonrası, patrol_departure devriyeye çıkış.
+# reg uygun NPC profilleri, r1/r2/r3 K1/K2/K3 için uygun profiller, tmp deneyim, st tutum, mood ruh hali, day/hour gün ve saat aralığı, world çevre koşulları.
+# civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi, law kolluk, swat özel harekat, military asker, elite seçkin asker, outlaw kanun kaçağı. fresh acemi, seasoned tecrübeli, veteran kıdemli.
+# İlgili sabit karşılıklar: outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Replikteki gerçek ölçüleri konuşma dilinde metrik ver. Art arda aynı ölçüden bahsediliyorsa tutarlılığı, abartı varsa abartıyı koru. Yer adlarını ve yol numaralarını koru.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld6_walk_civ_1_0102 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=16,22|mood=calm
+1 | K1 | We'll make it before the sun's down
+· K2 | You think?
+2 | K1 | I think so, if we don't stop again
+3 | K2 | I need to stop again
+
+##### fw_ld6_walk_civ_1_0103 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=3,13
+· K1 | What time is it?
+4 | K2 | No idea
+5 | K1 | You have a watch
+6 | K2 | It's stopped, it's been stopped since Sunday
+
+##### fw_ld6_walk_civ_1_0104 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+7 | K1 | Shade, shade, shade
+8 | K2 | There's no shade
+9 | K1 | I see shade
+10 | K3 | That's a shadow
+
+##### fw_ld6_walk_civ_1_0105 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+11 | K1 | Water break, ten minutes
+12 | K2 | Five
+13 | K1 | Ten
+14 | K3 | Seven, and I'm not moving
+
+##### fw_ld6_walk_civ_1_0106 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+15 | K1 | It's like walking inside somebody's mouth
+16 | K2 | Disgusting
+17 | K1 | It's warm and wet and there's air that's been used
+18 | K2 | Stop talking
+
+##### fw_ld6_walk_civ_1_0107 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+19 | K1 | I'd give anything for a cold shower
+20 | K2 | Cold's too much to ask, lukewarm
+21 | K1 | Lukewarm's a shower
+
+##### fw_ld6_walk_civ_1_0108 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+22 | K1 | You whistle off-key
+23 | K2 | I don't whistle
+24 | K1 | You're whistling right now
+25 | K2 | ...that's the wind
+
+##### fw_ld6_walk_civ_1_0109 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+26 | K1 | Stop humming
+· K2 | I'm not humming
+27 | K1 | You are, it's the same song, over and over
+28 | K3 | It's the one about the river
+
+##### fw_ld6_walk_civ_1_0110 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+29 | K1 | Why are you walking like that?
+· K2 | Like what
+30 | K1 | Like you're on a boat
+31 | K2 | My knee, it's my knee
+
+##### fw_ld6_walk_civ_1_0111 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+32 | K1 | You're sweating on me
+33 | K2 | I'm walking next to you
+34 | K1 | Then walk farther away
+35 | K2 | It's a narrow path
+
+##### fw_ld6_walk_civ_1_0112 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+36 | K1 | If you say we're almost there one more time
+· K2 | I'll stop
+37 | K1 | You don't know where there is
+38 | K2 | That's true, but I feel it
+
+##### fw_ld6_walk_civ_1_0113 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=warm|world=fence
+39 | K1 | Blackberries!
+· K2 | Where?
+40 | K1 | There, on the fence, look at them, they're huge
+41 | K3 | Stop, everybody stop
+
+##### fw_ld6_walk_civ_1_0114 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+42 | K1 | Step over the puddle
+43 | K2 | I got it
+44 | K1 | Over, not in
+45 | K2 | I stepped in it, I'm sorry
+
+##### fw_ld6_walk_civ_1_0115 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=water
+46 | K1 | There's a creek, we can fill up
+47 | K2 | Is it clean?
+48 | K1 | It's moving, that's the best we've got
+49 | K3 | We'll boil it
+
+##### fw_ld6_walk_civ_1_0116 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+50 | K1 | Railroad tracks
+51 | K2 | Follow them
+· K1 | Where do they go?
+52 | K2 | Somewhere, they always go somewhere
+
+##### fw_ld6_walk_civ_1_0117 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=fear
+53 | K1 | Power lines are down
+54 | K2 | Don't touch them
+55 | K1 | They're dead, I think
+· K2 | You think
+
+##### fw_ld6_walk_civ_1_0118 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+56 | K1 | How would you decide if a bridge was safe?
+57 | K2 | I'd want a look before putting my weight on it
+58 | K1 | A look, not somebody volunteering me to find out
+
+##### fw_ld6_walk_civ_1_0119 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=trees
+59 | K1 | I used to navigate by the water tower
+· K2 | Which one?
+60 | K1 | Exactly. Took me a while to realize how many towns have one
+61 | K3 | Knowing what a tower looks like isn't knowing which way Muldraugh is
+
+##### fw_ld6_walk_civ_1_0120 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+62 | K1 | There's a stop sign
+· K2 | Yeah?
+63 | K1 | Somebody put a bullet through the middle
+· K2 | Keep walking
+
+##### fw_ld6_walk_civ_1_0121 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+64 | K1 | Is that a church?
+65 | K2 | It's a church
+66 | K1 | Is anybody in it?
+67 | K3 | I don't know, we're not going in, the door's shut
+
+##### fw_ld6_walk_civ_1_0122 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+68 | K1 | I'm still carrying my car keys
+· K2 | Why?
+69 | K1 | Habit, I guess, or hope...
+
+##### fw_ld6_walk_civ_1_0123 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+70 | K1 | Mama's voice in my head, stand up straight
+71 | K2 | Stand up straight
+72 | K1 | Not you too
+
+##### fw_ld6_walk_civ_1_0124 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+73 | K1 | You got a stripe of sunburn on your neck
+· K2 | Where?
+74 | K1 | All the way across, like a collar
+75 | K3 | Great, I'm a sunburned priest
+
+##### fw_ld6_walk_civ_1_0125 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+76 | K1 | That mosquito bit me in the same spot again
+· K2 | It likes you
+77 | K1 | It's a very bitter relationship
+
+##### fw_ld6_walk_civ_1_0126 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+78 | K1 | I think I'm gonna throw up
+79 | K2 | Not on me
+80 | K1 | I'm not choosing, it's coming
+
+##### fw_ld6_walk_civ_1_0127 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+81 | K1 | Is this poison ivy? It's got three leaves
+82 | K2 | Lots of things have three leaves
+· K1 | I'm not touching it
+
+##### fw_ld6_walk_civ_1_0128 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=11,19
+83 | K1 | My pack's way lighter than this morning
+84 | K2 | We ate it
+85 | K1 | I know, I'm just noting
+
+##### fw_ld6_walk_civ_1_0129 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny|world=trees
+86 | K1 | This hill again
+87 | K2 | It's a different hill
+88 | K1 | It's the same hill, it's got the same dumb tree
+89 | K3 | It's got a different dumb tree
+
+##### fw_ld6_walk_civ_1_0130 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+90 | K1 | Stop talking, you're making me thirsty
+91 | K2 | I haven't said anything
+92 | K1 | You've been breathing very descriptively
+
+##### fw_ld6_walk_civ_1_0131 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+93 | K1 | I'm gonna walk into the next town and ask for a Pepsi
+94 | K2 | There's no Pepsi
+95 | K1 | I'm gonna ask politely
+
+##### fw_ld6_walk_civ_1_0132 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+96 | K1 | Do you ever think we're the only ones?
+97 | K2 | No, I hear radios sometimes, nothing I can understand, but somebody's talking
+· K3 | Somebody's out there
+
+##### fw_ld6_walk_civ_1_0133 · walk · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+98 | K1 | Who's got the map? It's upside down
+99 | K2 | It's right side up, you're just standing wrong
+100 | K3 | That's what upside down is
+
+##### fw_ld6_walk_civ_1_0134 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+101 | K1 | Smells like bacon
+· K2 | No
+102 | K1 | It does, somebody's frying bacon
+103 | K2 | That's your imagination, you're hungry
+
+##### fw_ld6_walk_civ_1_0135 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=funny
+104 | K1 | We should name the dog, the brown one behind us
+105 | K2 | Biscuit
+106 | K1 | That's the one I was gonna say
+
+##### fw_ld6_walk_civ_1_0136 · walk · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|mood=sad
+107 | K1 | My mom would've loved this walk
+108 | K2 | Your mom hated walking
+109 | K1 | She hated it with enthusiasm

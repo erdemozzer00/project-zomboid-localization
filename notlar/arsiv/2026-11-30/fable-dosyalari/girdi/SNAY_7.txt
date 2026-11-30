@@ -1,0 +1,623 @@
+# SNAY · Genel NPC sohbetleri · 7/47 · 360 replik
+# Çıktıyı SNAY_7.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 2150–2509 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s2_c04_farm_or_house_034 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=calm|world=building
+2150 | K1 | Would you rather try a farm or stay in a house? I keep thinking about Echo Creek
+2151 | K2 | Depends on who else was there
+2152 | K3 | Fields might give us a longer view, if we found a place with open ground
+2153 | K4 | And could leave us easier to spot, a long view works both ways
+2154 | K1 | Then we'd have to look properly before voting on anything, not decide over an argument at supper
+
+##### s2_c04_flea_market_chain_010 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=calm
+2155 | K1 | Somebody's running a swap at the old flea market lot off 31W, every other Sunday
+2156 | K2 | Who keeps the peace?
+2157 | K3 | Church bunch from Brandenburg, nobody carries a gun past the chain across the entrance
+2158 | K2 | And the ones who don't listen about the chain?
+2159 | K3 | Heard it happened once, nobody's tried it twice
+2160 | K1 | I'll go look, I'm not bringing anything we can't stand to lose
+
+##### s2_c04_fort_lights_005 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=21,3|mood=fear|world=generator
+2161 | K1 | Lights on at the Fort again, just a few, out past the ridge
+2162 | K2 | Army's still in there, then
+2163 | K3 | Somebody's in there with a generator, that doesn't make it the Army
+2164 | K1 | Doesn't make it not
+2165 | K3 | Close the curtain, whoever it is can see our lamp same as we see theirs
+
+##### s2_c04_four_pots_041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=180,245|hour=17,22|mood=warm|world=fence,building
+2166 | K1 | Heated four pots on the stove, you're getting a hot bath
+2167 | K2 | Me? What about everybody else?
+2168 | K1 | Everybody else voted while you were out on the fence three nights running, get in
+2169 | K2 | I don't know what to say
+2170 | K1 | Say nothing, water goes on the garden after, so don't dawdle
+
+##### s2_c04_freezer_aisle_018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,80|hour=11,19|mood=funny|world=door,water
+2171 | K1 | You know where I'd go right now if I could go anywhere? The frozen food aisle
+2172 | K2 | Not the beach? Not your mama's?
+2173 | K1 | Open the freezer door and stand there with my shirt untucked till the manager comes
+2174 | K2 | Manager's not coming, go stand in the creek
+
+##### s2_c04_froze_standing_011 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=178,235|mood=fear|world=fence
+2175 | K1 | Man at the swap said they freeze solid in January, stand there like fence posts
+2176 | K2 | So we walk right past 'em
+2177 | K3 | Walked past a froze one in the Hobbs yard, it turned its head after me
+2178 | K1 | Its head?
+2179 | K3 | Slow as a clock hand... and I walked past FAST, believe me
+
+##### s2_c04_grain_elevator_015 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,200|mood=fear|world=vehicle
+2180 | K1 | Heard the ones that broke out of the prison took over the grain elevator in Irvington
+2181 | K2 | That's a good ways off
+2182 | K3 | Not in a truck it isn't
+2183 | K1 | Then no more burning green wood, dry wood only, dry wood don't smoke
+
+##### s2_c04_green_sky_024 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=260,340|hour=13,21|mood=fear|world=door,building,wind
+2184 | K1 | Sky's gone green, that's tornado green
+2185 | K2 | Cellar, everybody, grab the lantern
+2186 | K3 | There's two of them standing right by the cellar doors
+· K1 | Then we go down through the kitchen, now, the wind'll take care of those two, or it won't
+
+##### s2_c04_hail_lettuce_025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=270,340|mood=angry
+2187 | K1 | Hail, size of peas, Shredded the lettuce and every one of the young tomatoes
+2188 | K2 | Bean rows?
+2189 | K1 | Beans made it, beans always make it, I am sick to death of beans
+2190 | K2 | Be sick of 'em and fed, then, help me stake what's left
+
+##### s2_c04_hearing_aid_029 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=16,5|mood=angry|world=fence
+# Bağlam satırında {den} = in veya saklanılan yer, özel bilgi yoksa dönmek istemediği bir yer.
+· K1 | That bunch out of {den} hit the Coopers last night, took the goats
+2191 | K2 | Both goats?
+2192 | K3 | And Mr. Cooper's hearing aid, pulled it right out of his ear
+2193 | K1 | What does anybody want with a hearing aid?
+2194 | K3 | The battery
+2195 | K2 | Two on the fence tonight, every night, till we say different
+
+##### s2_c04_houseboat_sheet_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,300|hour=4,11|mood=calm|world=building,water
+2196 | K1 | Houseboat went down the river this morning, slow, bedsheet flying off the roof
+2197 | K2 | Words on it?
+2198 | K1 | Something painted, too far to read it
+2199 | K2 | Could've said help, could've said stay back
+2200 | K1 | Probably said both, everybody's sign says both now
+
+##### s2_c04_january_tomatoes_004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=90,400|mood=calm
+2201 | K1 | Heard some women took over the greenhouse at the vocational school in March Ridge, tomatoes in January
+2202 | K2 | Says who?
+2203 | K1 | The mule man
+2204 | K2 | The mule man also saw a black bear inside a bank
+2205 | K1 | Well, I believe the tomatoes before I believe the bear
+
+##### s2_c04_last_row_wood_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=195,240|mood=grim
+2206 | K1 | Woodpile's down to the last row
+2207 | K2 | February's still got three weeks in it
+2208 | K1 | Then the piano goes
+2209 | K2 | Don't you say that where Mom can hear it
+2210 | K1 | She's the one that said it
+
+##### s2_c04_middle_school_kids_007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,300|mood=sad
+2211 | K1 | I once heard a rumor about kids living alone in a Riverside school
+2212 | K2 | Living on what?
+2213 | K1 | Somebody said the cafeteria was stocked.. nobody knew for sure
+2214 | K2 | Did you go look?
+2215 | K1 | No.. I didn't know what I'd find or how to help, I still wonder
+
+##### s2_c04_mule_senator_003 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=funny
+2216 | K1 | The man with the mule cart came back through, still trading salt for batteries
+2217 | K2 | He got a name?
+2218 | K3 | Says his name's whatever you want to call him
+2219 | K1 | So I call him the man with the mule cart
+2220 | K3 | He said that's fine, he said the mule's name is Senator, though, and to use it
+
+##### s2_c04_mutter_believe_pony_040 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=funny
+2221 | K1 | Army's coming in the spring, Army's gone, there's a cure at the Fort, there's no Fort
+2222 | K1 | Somebody's got a boat, somebody's got a plane, somebody over in Ekron's got a pony
+2223 | K1 | I believe the pony, everything else, I'll see it first
+
+##### s2_c04_mutter_empty_can_017 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=70,400|hour=5,9
+2224 | K1 | Can's been empty since September, still got the smell down in it
+2225 | K1 | Lid off, one good breath, lid back on
+· K1 | Morning
+
+##### s2_c04_november_rotor_038 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=100,400|mood=fear
+2226 | K1 | Helicopter, I heard it, out over Brandenburg
+2227 | K2 | There hasn't been a helicopter since August
+2228 | K3 | I heard it too, real low, then gone
+2229 | K1 | Nobody runs out waving, we find out where it set down and who got out before anybody waves at anything
+
+##### s2_c04_okra_squash_028 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=warm|world=fence
+2230 | K1 | Two of the Echo Creek bunch came by the fence, a man and a girl, hands empty
+2231 | K2 | What'd they want?
+2232 | K1 | To swap seed, they got okra, we got squash
+2233 | K3 | Nobody wants okra
+2234 | K1 | The girl said the exact same thing about our squash, I liked her
+
+##### s2_c04_phone_cord_dream_031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=5,10|mood=funny|world=building
+2235 | K1 | Dreamed the phone rang, the kitchen one, with the long curly cord
+2236 | K2 | Who was it?
+2237 | K1 | Never found out, I was still untangling the cord
+2238 | K2 | That's the most honest dream I ever heard
+
+##### s2_c04_plus_some_037 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=funny
+2239 | K1 | Echo Creek bunch asked what we call ourselves
+2240 | K2 | We don't call ourselves anything
+2241 | K3 | They call themselves the Creek, like a softball team
+2242 | K1 | I told 'em we're the Hendersons, plus some
+2243 | K2 | The Hendersons plus some, I like that, that's us
+
+##### s2_c04_red_cross_paint_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,300|mood=fear
+2244 | K1 | Somebody painted a red cross on the side of the Ekron feed store
+2245 | K2 | Real doctor?
+2246 | K1 | Or somebody wants hurt folks to walk in on their own, hurt folks carry medicine
+2247 | K2 | I wish you hadn't said that, I was halfway to packing a bag
+
+##### s2_c04_riders_dusk_009 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|hour=16,22|mood=fear
+2248 | K1 | Five people on horses crossed the Dixie Highway at dusk, rifles across the saddles
+2249 | K2 | Horses don't need gas
+2250 | K3 | Horses need hay, whoever they are, they got a barn and a field somewhere close
+2251 | K1 | And they're riding around at dusk looking at everybody else's
+
+##### s2_c04_rifle_for_coffee_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=funny
+2252 | K1 | Heard a man in West Point traded a deer rifle for one pound of coffee
+2253 | K2 | A whole rifle?
+2254 | K1 | Scope and all
+2255 | K2 | I'd have traded the rifle and thrown in the deer
+
+##### s2_c04_rosewood_bell_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=calm
+2256 | K1 | Church bell rang over in Rosewood Sunday, twelve times
+2257 | K2 | Somebody's still keeping Sunday
+2258 | K1 | Or somebody's pulling every one of them in town over to that church on purpose
+2259 | K2 | Why would anybody do that?
+2260 | K1 | So they can have the rest of the town to themselves for an afternoon
+
+##### s2_c04_spring_line_012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=120,300|mood=sad
+2261 | K1 | Heard the Army's lifting the line come spring, once the ground thaws
+2262 | K2 | Heard they were lifting it in September too
+2263 | K1 | I heard that one too
+2264 | K2 | And October, and by Thanksgiving, for sure
+2265 | K1 | I know, I just like how spring sounds when somebody says it
+
+##### s2_c04_stale_gas_036 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=150,400|mood=grim|world=vehicle,spring
+2266 | K1 | Truck's running rough, gas is going stale in the tank
+2267 | K2 | How long's gas good for?
+2268 | K1 | Six months, a year if you're lucky, every tank in the county's on that same clock
+2269 | K2 | Then this spring we learn to walk everywhere, or we learn to ride the goat
+
+##### s2_c04_steno_pad_039 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=warm
+2270 | K1 | Lady at the swap trades honey, wouldn't take my shells, she wanted news
+2271 | K2 | News?
+2272 | K1 | Who's alive in March Ridge, who we've seen, names, mostly
+2273 | K2 | And you gave her some?
+2274 | K1 | Every name I had, she wrote them in a steno pad, gave me two jars, and said come back with more
+
+##### s2_c04_stump_trade_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|mood=warm|world=water
+2275 | K1 | Left two jars of beans on the stump at the creek crossing, came back to a box of shotgun shells
+2276 | K2 | Same folks as last time?
+2277 | K1 | Never laid eyes on 'em, don't want to, it works fine like this
+2278 | K2 | Best neighbors we ever had
+
+##### s2_c04_three_chimneys_002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=120,260|hour=6,10|mood=calm
+2279 | K1 | Three chimneys smoking over toward Echo Creek this morning
+2280 | K2 | Three houses? Or one bunch with three stoves?
+2281 | K1 | Can't tell from here, smoke's going straight up, they're not hiding a thing
+2282 | K2 | Either they're not scared of anybody, or they want folks to come
+2283 | K1 | Or both, neither one makes me want to go
+
+##### s2_c04_whitaker_smoke_014 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|hour=6,11|mood=grim|world=door,fire
+2284 | K1 | No smoke from the Whitaker place this morning
+2285 | K2 | Maybe they slept late
+2286 | K3 | They've had smoke going by six every morning since August
+2287 | K1 | We wait till noon, still nothing, two of us walk over
+2288 | K2 | And if it's still nothing when we get there?
+2289 | K1 | Then we take what they'd want us to take, and we shut the door on the way out
+
+##### s2_c04_white_x_006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,300|mood=fear|world=vehicle,door
+2290 | K1 | Houses along Hayden Road got white X's painted on the doors, fresh paint
+2291 | K2 | Somebody clearing them?
+2292 | K1 | Somebody marking them, every house with an X had food in it, the rest are empty
+2293 | K2 | So they're coming back with a truck, check our door
+2294 | K1 | Ours is clean
+2295 | K2 | Check it again tomorrow
+
+##### s2_c04_windows_open_023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=258,300|mood=calm|world=window,stairs
+2296 | K1 | Warm enough to open the windows, first day
+2297 | K2 | House smells like five months of us
+2298 | K1 | Beat the rugs, air the quilts, and burn whatever that is under the stairs
+2299 | K2 | That's Lyle's other boot
+2300 | K1 | Burn it anyway
+
+##### s2_c04_winter_list_033 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,110|mood=calm|world=vehicle,building
+2301 | K1 | Winter list's long, wood, lamp oil, a second stove, and the cellar dug out deeper
+2302 | K2 | A second stove from where?
+2303 | K3 | Methodist parsonage has a potbelly in the fellowship room
+2304 | K1 | Parsonage, then, bring the dolly and four strong backs, those things weigh like a car
+
+##### s2_c04_worst_part_heat_019 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,70|hour=12,18|mood=funny
+2305 | K1 | Worst thing about no air conditioning, go
+2306 | K2 | Sleeping
+2307 | K3 | Sweating through the only shirt I got left
+2308 | K1 | The smell of you two
+
+##### s2_c04_yeast_rolls_032 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=17,22|mood=funny|world=road
+2309 | K1 | First thing I eat when this is over, pizza from the place next to the bowling alley in Muldraugh
+2310 | K2 | That place closed in eighty-nine
+2311 | K1 | It's my dream, it's open in my dream
+2312 | K3 | Then I want the yeast rolls from the steakhouse on Dixie, the basket they bring before you order
+2313 | K2 | Y'all are making it worse, eat your squirrel
+
+##### s2_c05_bag_by_door_flashlight_004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=20,45|hour=16,5|mood=calm|world=cars,door
+2314 | K1 | You still keep your bag packed by the door?
+2315 | K2 | For when the trucks come
+2316 | K1 | Could I borrow the flashlight out of it? Just for tonight
+2317 | K2 | It stays in the bag
+2318 | K1 | Okay, I'll ask you again next week
+
+##### s2_c05_bank_lobby_014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,80|hour=11,18|mood=funny|world=door
+2319 | K1 | I used to walk in the bank on Main just to stand in the lobby, didn't even have an account there
+2320 | K2 | They let you?
+2321 | K1 | Teller asked was I making a deposit, I said yes ma'am, I'm depositing myself
+2322 | K2 | Well, bank's still there, door's off the hinges, go on and make a withdrawal
+
+##### s2_c05_barn_cat_rat_020 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|mood=funny|world=building
+2323 | K1 | Barn cat left a rat on the porch step, big as a squirrel
+2324 | K2 | That's a present
+2325 | K3 | Go out there and tell her thank you, go on
+2326 | K1 | I'm not thanking a cat
+2327 | K3 | She's the only one on this place bringing home meat this week
+
+##### s2_c05_butter_pecan_001 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|mood=sad|world=vehicle,water,road
+2328 | K1 | Route to the Rosewood hardware, up the creek bed, over the tracks, in the back by the loading dock
+2329 | K2 | Carol and me used to get ice cream right across the street from that hardware
+· K3 | Not now
+2330 | K1 | Loading dock, two go in, one stays with the truck, one watches the tracks
+2331 | K2 | Butter pecan, she got butter pecan every single time
+2332 | K1 | You're on the truck
+
+##### s2_c05_cross_the_road_005 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|mood=funny|world=road
+2333 | K1 | Why'd the zombie cross the road?
+2334 | K2 | Don't
+· K3 | Why?
+2335 | K1 | Because we were on the other side of it
+· K3 | Oh
+2336 | K2 | I told you don't
+
+##### s2_c05_february_whistle_012 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=205,235|mood=angry
+2337 | K1 | You whistle that one more time
+2338 | K2 | What? It's February, what else am I supposed to do?
+2339 | K3 | Split wood, whistle out there
+2340 | K2 | It's nine degrees out there
+2341 | K1 | Then whistle faster
+
+##### s2_c05_first_squash_blossom_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=320,370|hour=5,10|mood=warm
+2342 | K1 | Squash bloomed, big yellow flowers all down the row
+2343 | K2 | Last year this row was the Pruitts' side yard
+2344 | K1 | Last year I couldn't have told you a squash plant from a pumpkin
+2345 | K2 | You still can't, that's a pumpkin
+
+##### s2_c05_five_more_minutes_010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|hour=17,21|mood=sad|world=building,road
+2346 | K1 | Supper's ready
+2347 | K1 | Beans and the rest of the rabbit, I kept it warm on the back of the stove
+2348 | K1 | That road's not gonna do anything different if you look away for twenty minutes
+2349 | K2 | I know it, five more minutes
+
+##### s2_c05_forgot_the_radio_016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=20,60|hour=6,11|mood=sad
+2350 | K1 | I didn't turn the radio on last night, first night I forgot
+2351 | K2 | That's alright
+2352 | K1 | What if last night was the night? What if that was when they said it?
+2353 | K2 | Then they'll say it again, nobody says a thing like that only once
+
+##### s2_c05_hens_for_saw_021 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=60,400|mood=calm
+2354 | K1 | The Creek sent a boy up with a note, two laying hens for our bow saw
+2355 | K2 | Our only bow saw
+2356 | K3 | Two laying hens is near an egg a day
+2357 | K2 | And that saw is every stick of firewood between now and March
+2358 | K1 | I'll write back, one hen, and we lend them the saw for a week
+
+##### s2_c05_mutter_hens_017 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|hour=5,9|mood=funny
+2359 | K1 | Morning, girls, four eggs if you're feeling generous, three if you're not
+2360 | K1 | Clara, you were a good girl yesterday, Pearl, I saw what you did
+2361 | K1 | Two, well, everybody has a day
+
+##### s2_c05_mutter_socks_on_stove_025 · 1 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=180,240|hour=18,23|mood=calm|world=building
+2362 | K1 | Boots by the stove, socks on the rail, gloves on the rail
+2363 | K1 | Not too close, last winter I melted a sole doing this
+2364 | K1 | Warm socks in the morning, that's the plan, that's plenty
+
+##### s2_c05_nobody_asks_024 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=40,400|hour=18,23|mood=grim|world=building
+2365 | K1 | Found the Porter place today, all three of them, in the kitchen
+2366 | K2 | Pass the salt
+2367 | K3 | Here
+2368 | K1 | The table was set, four plates
+2369 | K2 | Eat your supper, Dan, tell it tomorrow in the daylight
+
+##### s2_c05_pie_shop_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=90,250|mood=warm|world=building
+2370 | K1 | When this is over, I'm opening a pie shop, right on Main
+2371 | K2 | You say that a lot
+2372 | K1 | Say what?
+2373 | K2 | When this is over, nobody's said it in this house since about October
+2374 | K1 | Should I quit saying it?
+2375 | K2 | No, say it some more, I've been missing it
+
+##### s2_c05_redbud_frost_cloth_023 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=262,290|hour=17,22|mood=calm|world=snow
+2376 | K1 | Stars are too clear, it's gonna frost tonight, and the tomato sets are already out
+2377 | K2 | Bedsheets over the rows, weighed down with bricks
+2378 | K3 | Those are the sheets off our beds
+2379 | K1 | Then we sleep under coats one night, and we eat tomatoes in July
+
+##### s2_c05_same_silo_006 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|hour=4,11|mood=funny
+2380 | K1 | We're not lost
+2381 | K2 | We have passed that silo twice
+2382 | K1 | That's a different silo, same kind
+2383 | K3 | It's got the same hole in it you put there this morning shooting at a crow
+
+##### s2_c05_seed_corn_rope_013 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=90,400|mood=grim
+2384 | K1 | Swap folks say the Brandenburg church bunch hanged a man for stealing
+2385 | K2 | Stealing what?
+2386 | K1 | Seed corn
+2387 | K3 | Seed corn's next year, that's stealing next year off forty people
+2388 | K2 | He's still a man
+2389 | K3 | I never said he wasn't
+
+##### s2_c05_since_tuesday_003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=15,40|mood=sad
+2390 | K1 | I haven't cried since Tuesday
+2391 | K2 | Well, that's something
+2392 | K1 | Is it? Feels like something broke off in there and I didn't hear it go
+2393 | K2 | I don't know what it is, I just know I stopped around the same week you did
+
+##### s2_c05_thermostat_hand_019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400|mood=funny|world=building
+2394 | K1 | I still reach for the thermostat every time I walk past that wall
+2395 | K2 | You still push it down to sixty-eight
+2396 | K1 | And you still come in behind me and push it back up
+2397 | K2 | Habit, mine's winning
+
+##### s2_c05_three_in_a_hill_015 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=280,330|mood=funny
+2398 | K1 | Corn goes in first, knee high, you plant beans at the foot, squash in between
+2399 | K2 | Why all three in one hill?
+2400 | K3 | Beans climb the corn, squash leaves shade out the weeds
+2401 | K4 | And the coons eat all three at once, real efficient
+2402 | K1 | That's what the dog's for
+2403 | K4 | There's no dog, Ray
+2404 | K1 | That's what the dog would be for
+
+##### s2_c05_ugly_coats_007 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=80,150|mood=calm
+2405 | K1 | I remember taking everybody's sizes to a thrift store in Muldraugh
+2406 | K2 | The kids would've outgrown them by spring
+2407 | K1 | I looked for big ones.. we could roll the sleeves
+2408 | K3 | And ugly ones.. nobody ever went back to loot an ugly coat
+
+##### s2_c05_under_the_redbud_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|mood=sad
+2409 | K1 | Bill's gone, in the night, in his sleep, his heart, I think, not them
+2410 | K2 | Not them?
+2411 | K1 | I sat with him an hour to be sure, he stayed Bill the whole hour
+2412 | K2 | Then he gets the spot under the redbud, he always did like the redbud
+
+##### s2_c05_west_culvert_002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|mood=sad|world=fence
+2413 | K1 | You eat anything today?
+2414 | K2 | Fence needs looking at on the west side
+2415 | K1 | I asked about you, not the fence
+2416 | K2 | West side, down by the culvert
+2417 | K1 | I'll leave a plate on the step
+
+##### s2_routine_am_dial_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400|hour=19,23
+2418 | K1 | Anything?
+2419 | K2 | Just the hum, went all the way down the AM dial twice
+2420 | K1 | Leave it on low anyway
+2421 | K2 | Batteries
+2422 | K1 | I know, leave it on low
+
+##### s2_routine_blackberries_032 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,35
+2423 | K1 | Blackberries along the rail line are dead ripe, look at my hands
+2424 | K2 | You watch for copperheads in them brambles?
+2425 | K1 | I watched for everything, snakes are the least of it
+2426 | K2 | Snakes are still on the list
+
+##### s2_routine_bleach_drops_060 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=15,60
+2427 | K1 | Don't give me a bleach recipe you heard from somebody, this is drinking water
+2428 | K2 | I only asked if it would work
+2429 | K1 | I don't know. That's my whole point; let's not gamble on it
+
+##### s2_routine_boot_sole_039 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|world=water
+2430 | K1 | Sole came off my boot on the Irvington run
+2431 | K2 | Shoe glue's in the red toolbox
+2432 | K1 | I used it all on your boot
+2433 | K2 | Duct tape, then, wrap it twice and stay out of the creek
+
+##### s2_routine_chicken_wire_049 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|mood=angry
+2434 | K1 | Rabbits got under the chicken wire again
+2435 | K2 | Bury it a foot down, I told you a foot
+2436 | K1 | You told me six inches
+2437 | K2 | I told you a foot, and you heard six inches because you were tired
+
+##### s2_routine_chicory_006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,160
+2438 | K1 | I've boiled these grounds four times, it's brown water with a memory
+2439 | K2 | Chicory grows wild in the ditch past the church, folks used to roast the roots
+2440 | K1 | Used to meaning when?
+2441 | K2 | Meaning when my great-granny got mad at the price of coffee
+2442 | K1 | Well, I'm mad at the price of coffee, show me the ditch
+
+##### s2_routine_cistern_possum_045 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400|world=water,rain
+2443 | K1 | There's a dead possum in the cistern
+2444 | K2 | How long?
+2445 | K1 | Long enough
+2446 | K2 | Then we haul from the creek till it rains
+2447 | K3 | I'll bail it out, somebody find me a clothespin for my nose
+
+##### s2_routine_clothesline_007 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400
+2448 | K1 | Clothesline's strung between the shed and the maple, don't walk into it at night
+2449 | K2 | Who's walking around the yard at night?
+2450 | K1 | You, every night about two, to pee off the back step, I hear you
+2451 | K3 | Got you there
+
+##### s2_routine_compound_bow_020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=115,165|world=water,trees
+2452 | K1 | Deer are moving, Doe and two yearlings at the tree line behind the water tower
+2453 | K2 | Rifle's loud, everything between here and the river hears it
+2454 | K1 | Bow, then, Mitch had a compound hanging in his garage
+2455 | K2 | Mitch couldn't hit a barn with that bow
+2456 | K1 | Mitch isn't the one shooting it
+
+##### s2_routine_coons_corn_029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=35,90
+2457 | K1 | Coons got in the sweet corn last night, stripped four rows clean
+2458 | K2 | We shoot coons now?
+2459 | K1 | We eat coons now
+2460 | K2 | Well, somebody's papaw is smiling somewhere
+
+##### s2_routine_count_off_056 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=fresh,seasoned|day=15,45|hour=5,8|world=trees
+2461 | K1 | Count off
+· K2 | Here
+2462 | K3 | Here, Ugh
+2463 | K1 | Where's Denny?
+2464 | K2 | Latrine, he's fine, you can quit staring at the woods like that
+
+##### s2_routine_declared_sunday_059 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400
+# Bağlam satırında {weekday} = oyun takvimindeki haftanın günü.
+2465 | K1 | Is it Sunday?
+· K2 | It's {weekday}
+2466 | K1 | Close enough, I'm resting
+2467 | K2 | You can't declare it Sunday because your back hurts
+
+##### s2_routine_fabric_scissors_025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400
+2468 | K1 | Hold still or you're getting a boot camp cut whether you like it or not
+2469 | K2 | I am holding still, your hands are shaking
+2470 | K1 | They're not shaking, it's the scissors, these are fabric scissors
+2471 | K2 | Great, wonderful, go ahead
+
+##### s2_routine_first_tomato_002 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,100|hour=4,11|mood=warm
+2472 | K1 | First ripe tomato came off the vine this morning, Brandywine, out of Mrs. Cole's seed packet
+2473 | K2 | You gonna share it or just hold it like a newborn?
+2474 | K1 | I'm cutting it in four, putting salt on it, and nobody talks while we eat
+2475 | K3 | I'll bring the salt, I been hiding the salt
+2476 | K2 | You been what?
+
+##### s2_routine_freezer_roast_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,50|hour=16,5|world=generator
+2477 | K1 | Generator's got maybe nine hours of gas, I say we run the freezer and nothing else
+2478 | K2 | Freezer's got one roast and forty pounds of ice we can't use
+2479 | K1 | Then we cook the roast tonight and shut it off for good
+2480 | K2 | It's froze solid
+2481 | K1 | Then tomorrow we eat it, I ain't letting that roast rot in a dead freezer
+
+##### s2_routine_gin_rummy_004 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,400|hour=18,23
+2482 | K1 | Gin
+2483 | K2 | That's six in a row, either you're cheating or the Lord's making something up to you
+2484 | K1 | Deal again
+2485 | K3 | Deck's been missing the jack of clubs since Muldraugh, you know
+2486 | K2 | Well, that explains a whole lot about my week
+
+##### s2_routine_glass_of_ice_052 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,110|mood=funny|world=vehicle
+2487 | K1 | Know what I'd trade the truck for? A glass of ice, just ice
+2488 | K2 | You'd trade a running truck for frozen water
+2489 | K1 | Clinking, in a glass, on a coaster
+2490 | K2 | Now you want a coaster
+
+##### s2_routine_green_tomatoes_017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=95,130|hour=5,11|world=vehicle,snow
+2491 | K1 | Frost on the windshield this morning, first one
+2492 | K2 | Pull the last green tomatoes and wrap 'em in newspaper, they'll ripen in the dark
+2493 | K1 | Newspaper's from the tenth of July, front page is all about the flooding out west
+2494 | K2 | Good, the tomatoes will have something to read
+
+##### s2_routine_hand_pump_015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,400
+2495 | K1 | Old hand pump at the Pruitt place still draws, took twenty minutes to prime it
+2496 | K2 | Water tastes like pennies
+2497 | K1 | Tastes like pennies and it's free, I'd marry that pump
+
+##### s2_routine_heat_lightning_027 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=15,80|hour=20,23|world=rain,storm
+2498 | K1 | Heat lightning over toward Brandenburg
+2499 | K2 | No rain in it, there never is
+2500 | K3 | Put the barrels out anyway
+2501 | K2 | They're out, they've been out since July
+
+##### s2_routine_hereford_048 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=20,200
+2502 | K1 | There's a Hereford standing in the middle of Dixie Highway like she paid for it
+2503 | K2 | She might have, nobody else is using it
+2504 | K3 | That's a thousand pounds of beef and no freezer
+2505 | K1 | So we leave her be
+2506 | K3 | So we leave her be, for now
+
+##### s2_routine_i_spy_058 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family|tmp=seasoned|day=30,400|mood=funny
+2507 | K1 | I spy with my little eye something boarded up
+· K2 | Everything
+2508 | K1 | Correct, your turn
+2509 | K2 | I'm not playing this anymore

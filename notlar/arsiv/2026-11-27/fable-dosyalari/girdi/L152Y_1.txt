@@ -1,0 +1,49 @@
+# L152Y · Geride Kalanlar · 14 Dell Tolliver repliği
+# Çıktıyı L152Y_1.txt adıyla kaydet. N | Türkçe biçiminde 1–14 numaralarını aynı sırayla ve birer kez yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Dell Tolliver, bir zombi sürüsü baskınında depoda bıraktıkları Earl’ün çantasını geri almak için oyuncudan yardım istiyor. Numaralı satırların hepsi Dell’in oyuncuya doğrudan söylediği repliklerdir.
+# OYUNCU seçeneği numarasız bağlamdır. Yalnız NPC repliklerini çevir. Her başlık ayrı bir oyun durumu. Oyuncu bir seçenek seçer, oyun o duruma uyan tek cevabı oynatır. 2 ve 3 birbirine alternatif, 7–11 farklı görev sonuçlarına ait, 13 ve 14 birbirine alternatiftir.
+# Left Behind → Geride Kalanlar. Earl, Dell Tolliver, Wade Pruitt ve Six Mile adlarını koru. Wade’s crew haydut grubunu anlatır. Bağlama göre ekip veya tayfa kullanılabilir. Horde → sürü. Tekil hitapta sen kullan.
+# Yalnız 5. satırda yer tutucu var. {place} hedef binanın türü (ör. depo, fabrika veya mağaza), {dist} oyuncudan hedefe yuvarlanmış metre sayısı (hedef yoksa ?), {dir} oyuncudan hedefe pusula yönü (hedef yoksa ileriyi belirten bir ifade). Üç yer tutucunun yazımını aynen koru. Türkçe söz dizimi için sıraları değişebilir. Yer tutuculara ek bağlama. Başka biçim kodu veya kaçış dizisi yok.
+
+##### Oyuncu görevi kabul eder, Dell hedef yerini gösteremez #####
+· OYUNCU | Alright. I'll get your bags back
+1 | NPC · Dell | I'd point you there but I can't even tell where we are anymore.. Ask me again somewhere else
+
+##### Oyuncu teklifi reddeder #####
+· OYUNCU | Not my problem
+2 | NPC · Dell | Figured. Nobody walks into a warehouse for a stranger anymore
+3 | NPC · Dell | Yeah.. can't blame you
+
+##### Oyuncu reddettikten sonra çantaları yeniden sorar #####
+· OYUNCU | About those bags of yours...
+4 | NPC · Dell | Changed your mind? The bag's still out there. So are the dead
+
+##### Görev devam ederken oyuncu hedefi tekrar sorar #####
+· OYUNCU | Where was that place again?
+5 | NPC · Dell | {place}. About {dist} meters {dir}. You'll smell it before you see it
+
+##### Oyuncu çantayı teslim etmeden görevden vazgeçer #####
+· OYUNCU | I'm out. Find someone else
+6 | NPC · Dell | Then I'll go myself. God help me
+
+##### Oyuncu çantayı Dell’e verir #####
+· OYUNCU | Here. Your bag
+# Bu cevabın koşulu Wade’in adamlarıyla çatıştı.
+7 | NPC · Dell | You went through Wade's boys? Over my bags? You're either brave or you don't care anymore.. either way, thank you
+# Bu cevabın koşulu Wade’i konuşarak ikna etti.
+8 | NPC · Dell | You talked Wade Pruitt out of something? Eleven years I've known that man and never once.. thank you
+# Bu cevabın koşulu Çantayı alıp kaçtı.
+9 | NPC · Dell | You ran with it. Smart.. Wade holds a grudge though. Watch the roads for a while
+# Bu cevabın koşulu İçindekilerin bir kısmını Wade ile paylaştı.
+10 | NPC · Dell | Half's gone.. still more than I had this morning. Thank you
+# Bu cevabın koşulu Çantayı sorunsuz geri getirdi.
+11 | NPC · Dell | That's it. That's Earl's bag.. I don't know what to say. Here, take this. You earned it
+
+##### Oyuncu çantanın Six Mile tarafından alındığını söyler #####
+· OYUNCU | Six Mile took it. I'm sorry
+12 | NPC · Dell | Wade's crew took it? ..You came back breathing. That's worth more than what was in that bag. Mostly
+
+##### Görev kapandıktan sonra oyuncu Dell’in halini sorar #####
+· OYUNCU | How are you holding up, Dell?
+13 | NPC · Dell | Getting by. Some days I still hear that loading bay
+14 | NPC · Dell | Keep your head down out there. Wade won't forget your face

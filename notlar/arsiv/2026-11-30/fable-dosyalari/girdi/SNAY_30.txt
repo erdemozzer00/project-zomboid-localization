@@ -1,0 +1,634 @@
+# SNAY · Genel NPC sohbetleri · 30/47 · 358 replik
+# Çıktıyı SNAY_30.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 10398–10755 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s8_gang_list_crossed_176 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|day=10,3650|mood=grim
+10398 | K1 | Had a list in my head, everybody who crossed me since I was fifteen
+10399 | K2 | How many left on it?
+10400 | K1 | None, every name crossed off, I didn't do a single one of 'em
+10401 | K2 | So you won
+10402 | K1 | Don't feel like winning, feels like I got stood up
+
+##### s8_gang_little_league_139 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10403 | K1 | All them years on the block, everything was about the strap
+10404 | K2 | Strap's the loudest thing in this county
+10405 | K1 | Now I'm walking around with a wood bat like I'm back in Little League
+10406 | K2 | How'd you do in Little League?
+10407 | K1 | Struck out every game, every single game
+10408 | K2 | Well, you ain't missing now
+
+##### s8_gang_look_like_her_boys_184 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=14,3650|mood=warm
+10409 | K1 | Lady from number nine brought us beans and cornbread, didn't ask for nothing
+10410 | K2 | We shake her down every Sunday
+· K1 | I know
+10411 | K2 | Then why's she feeding us?
+10412 | K1 | Said we look like her boys
+
+##### s8_gang_lookout_boss_140 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=angry
+10413 | K1 | Dre calling shots like he Big Mike now
+10414 | K2 | Big Mike ain't here
+10415 | K1 | That's my point, Dre was a lookout in June, a lookout
+10416 | K3 | Lookout's the one who saw it coming, only one of us who got his little brother out
+10417 | K1 | So he's the boss for having eyes?
+10418 | K3 | He's the boss for using 'em
+
+##### s8_gang_man_in_tie_167 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=2,3650|mood=funny
+10419 | K1 | Last thing on the motel TV was a man in a tie saying stay in your homes
+10420 | K2 | We was in a motel
+10421 | K1 | So we did what he said, Motel's home now
+10422 | K2 | Worst home I ever had, and I lived over a laundromat with a hole in the floor
+
+##### s8_gang_menthol_rub_199 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,40|mood=grim
+10423 | K1 | Whole town smells like a dumpster behind a fish market
+10424 | K2 | Put some chest rub under your nose
+10425 | K1 | Did, now it smells like a dumpster with a cold
+
+##### s8_gang_newburg_nurse_111 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=calm
+10426 | K1 | Newburg boys took the other end of the motel
+10427 | K2 | We had beef with Newburg since eighty-nine
+10428 | K3 | They got a nurse with 'em, worked the ER at University Hospital
+10429 | K1 | So what, we cool with Newburg now?
+10430 | K2 | We cool with the nurse, Newburg can stand behind her
+
+##### s8_gang_officer_dunn_134 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny|world=vehicle
+10431 | K1 | Never thought I'd say it, I kind of miss Five-O
+10432 | K2 | Man, what?
+10433 | K1 | You knew what they wanted, they wanted you in the car, these want you in their mouth
+10434 | K3 | Officer Dunn chased me down Broadway every Friday for a year, I'd let him catch me now, I'd let him
+
+##### s8_gang_okolona_truck_151 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,90|mood=angry|world=vehicle
+10435 | K1 | Okolona boys want to run with us
+10436 | K2 | Same boys jumped Rico outside Bashford Manor mall in ninety-one?
+10437 | K3 | Same boys, now there's three of 'em and one's got a busted foot
+10438 | K1 | They got a pickup with a full tank
+10439 | K2 | Rico decides
+10440 | K3 | Rico says the truck can come, the boys can walk behind it
+
+##### s8_gang_one_arm_grill_130 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad
+10441 | K1 | Fourth of July at Chickasaw Park, my uncle had the grill going since six in the morning
+10442 | K2 | Your uncle with one arm?
+10443 | K1 | One arm, and he still flipped every rib himself, wouldn't let nobody touch that grill
+10444 | K2 | Them ribs was good
+10445 | K1 | Got sauce on my good shirt, I still got the shirt
+
+##### s8_gang_pages_lane_144 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=0,30|mood=fear|world=vehicle,road
+10446 | K1 | We came down Dixie Highway with the headlights off, pushing ninety
+10447 | K2 | Man stepped out in the road at Pages Lane, just stepped right out
+10448 | K3 | Wasn't a man
+10449 | K2 | I know it wasn't, windshield still got the star in it
+
+##### s8_gang_park_hill_boo_162 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|mood=grim|world=building
+10450 | K1 | Saw Lil Boo from Park Hill today, the one who shot my cousin
+10451 | K2 | You do him?
+10452 | K1 | Somebody beat me to it, he was sitting against the wall of the dollar store, done
+10453 | K2 | How you feel?
+10454 | K1 | Cheated, then something else, then cheated again
+
+##### s8_gang_phone_hand_113 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|role=gang_boss|mood=grim
+10455 | K1 | Twenty soldiers on the first of the month, I made one call and a block shut down
+10456 | K1 | Now I make the call and the phone just sit there in my hand
+10457 | K1 | Seven left, seven's still a crew, seven's enough for a town this size
+
+##### s8_gang_pickle_jar_porch_119 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny|world=door
+10458 | K1 | Old lady on her porch looked at us like we was worse than the dead
+10459 | K2 | Pulled her screen door shut and locked it, a screen door
+10460 | K3 | Then she threw a jar of pickles at one of 'em coming up behind Boo
+10461 | K1 | Hit it square in the head, pickles everywhere
+10462 | K2 | And she still locked the screen door after
+
+##### s8_gang_pickle_tab_112 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=warm
+10463 | K1 | Mr. Harold at the corner store let us run a tab when we was little
+10464 | K2 | I took a pickle and a bag of chips on credit for three years
+10465 | K1 | You ever pay him?
+10466 | K2 | No, he never wrote nothing down, he just knew
+
+##### s8_gang_pink_collar_133 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad|world=vehicle
+10467 | K1 | Trouble jumped out the van and went straight at 'em, all six, bought us the minute
+10468 | K2 | Whole block was scared of that dog
+10469 | K1 | She slept under my little sister's bed every night
+10470 | K2 | You get her collar?
+10471 | K1 | Yeah, Spiked one, my sister picked it out, it's pink
+
+##### s8_gang_pool_laundry_181 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=funny
+10472 | K1 | You used to volunteer for the Newburg side of that motel
+10473 | K2 | I was being neighborly
+10474 | K1 | With the girl who washed clothes in the pool?
+10475 | K2 | She had water, I had dirty clothes. Called it logistics
+
+##### s8_gang_popped_column_114 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=funny|world=vehicle
+10476 | K1 | Took me years to learn to pop a steering column in under a minute
+· K2 | And now?
+10477 | K1 | Now the keys are hanging in every car in Muldraugh, every one, just sitting there
+10478 | K2 | Gas in 'em?
+10479 | K1 | Empty, whole county's a car lot where nothing starts
+
+##### s8_gang_purple_hat_155 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=warm|world=vehicle
+10480 | K1 | Why you dragging that hat around?
+10481 | K2 | Mama's church hat, the purple one with the feather
+10482 | K1 | It's getting crushed in that bag
+10483 | K2 | She used to pop me with it for talking during service, right here, feather first
+10484 | K1 | Put it up on the dashboard, then, where it can breathe
+
+##### s8_gang_quarter_phone_122 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10485 | K1 | Payphone out by the Irvington gas station, picked it up out of habit
+10486 | K2 | Dial tone?
+10487 | K1 | Nothing, put my quarter in anyway
+10488 | K2 | Get it back?
+10489 | K1 | No, phone company still robbing folks at the end of the world
+
+##### s8_gang_rain_knocking_170 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|hour=19,5|mood=calm|world=building,rain
+10490 | K1 | Rain on a tin roof, sounds like my grandmama's back porch
+10491 | K2 | Sounds like somebody knocking
+10492 | K1 | It ain't
+10493 | K2 | I know, still sounds like it
+
+##### s8_gang_ray_ray_bat_148 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=grim
+10494 | K1 | Little man had to do his boy Ray-Ray, friends since second grade
+10495 | K2 | He say anything about it?
+10496 | K1 | Only thing he said was he used Ray-Ray's own bat, so Ray-Ray wouldn't mind
+
+##### s8_gang_rice_glue_187 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10497 | K1 | How much water for rice?
+· K2 | Enough
+10498 | K1 | How much is enough?
+10499 | K2 | My mama never measured, she just looked at it
+10500 | K1 | Well, I'm looking at it, and it's looking back at me like glue
+
+##### s8_gang_ring_out_of_it_169 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=grim
+10501 | K1 | A man in Riverside once offered a rifle and his wife's ring for pain pills
+10502 | K2 | What did you do?
+10503 | K3 | His wife had been bitten, he was desperate to stop her hurting
+10504 | K2 | You still wanted the rifle?
+10505 | K3 | I told myself I was leaving the ring out of it
+10506 | K1 | But not the rifle?
+10507 | K3 | I took the rifle, I ain't a saint
+
+##### s8_gang_roof_mutter_150 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|hour=20,5|mood=fear|world=building,rooftop,road
+10508 | K1 | Stay on the roof, they said, watch the road, shoot anything that ain't us
+10509 | K1 | What if it is us? What if it's Tone walking up that road? What am I supposed to do then?
+10510 | K1 | Shoot it, I guess, shoot it and tell 'em it wasn't nobody
+
+##### s8_gang_rules_left_120 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=calm
+10511 | K1 | New rule, nobody shoots unless there's no other choice, a shot could bring trouble we can't handle
+10512 | K2 | It's always life or death out here
+10513 | K1 | Then you better be sure it's yours
+10514 | K3 | What about the old rules?
+10515 | K1 | Old rules stand, nobody snitches, nobody steals from the crew, nobody gets left
+10516 | K2 | That last one's getting hard
+
+##### s8_gang_say_twelve_131 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=grim
+10517 | K1 | I did the math, twelve from the set since Friday
+10518 | K2 | You don't gotta count
+10519 | K1 | Somebody gotta, their mamas can't
+10520 | K2 | Then say 'em, all twelve, I'm listening
+
+##### s8_gang_scissor_fade_142 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=10,3650|mood=funny
+10521 | K1 | Hold still, I'm doing a fade with scissors and a comb, no clippers
+10522 | K2 | Man, you gonna mess up my line
+10523 | K1 | Who's gonna see your line?
+10524 | K3 | God gonna see it, do it right, Pooh
+10525 | K1 | Then God can hold the mirror
+
+##### s8_gang_second_street_bridge_121 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=1,90|mood=angry
+10526 | K1 | You left Peanut at the Second Street bridge
+10527 | K2 | He was on the ground with four of 'em on him, what was I supposed to do?
+10528 | K1 | Something
+10529 | K3 | Leave him alone, Rico, he ran and he lived, that's something
+10530 | K1 | Peanut used to carry him home drunk, every time
+10531 | K2 | I know what Peanut did, I know
+
+##### s8_gang_shake_him_166 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad
+10532 | K1 | Listen, the stash is under the ice chest in room four, split it even, even
+10533 | K2 | Stop talking like that, nurse is coming
+10534 | K1 | And watch my nephew, he's slow getting up in the morning, don't holler at him, just shake him
+10535 | K2 | Stop it
+10536 | K1 | Just shake him, man, that's all
+
+##### s8_gang_shoulder_box_152 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad
+10537 | K1 | Carried that box on my shoulder from Portland all the way to Muldraugh
+10538 | K2 | It don't even play, you got no batteries
+· K1 | I know
+10539 | K2 | So why carry twenty pounds of nothing?
+10540 | K1 | Last thing I own that I paid for
+
+##### s8_gang_sit_on_gold_182 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10541 | K1 | Fort Knox is right there, all that gold, and no police nowhere
+10542 | K2 | Army's still there, with tanks
+10543 | K1 | Tanks need gas too
+10544 | K3 | And say you get the gold, then what? You gonna eat a bar of it?
+10545 | K1 | I'm gonna sit on it, one time, just to say I sat on it
+
+##### s8_gang_sit_where_he_sees_177 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|hour=22,5|mood=sad
+10546 | K1 | Man-Man woke up screaming again
+10547 | K2 | Tell him hush, sound carries
+10548 | K3 | I'll sit with him, I woke up the same way for a year after my brother got shot
+10549 | K2 | What you gonna tell him?
+10550 | K3 | Nothing, you don't tell 'em nothing, you just sit where they can see your shoes
+
+##### s8_gang_smoke_shaking_127 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,30|mood=grim|world=building
+10551 | K1 | Smoke's been shaking in the bathroom three days
+10552 | K2 | Nothing coming down from Louisville no more, nothing coming from anywhere
+10553 | K3 | He gonna die from it?
+10554 | K2 | Probably not, he's gonna wish he did for about a week
+10555 | K1 | Somebody bring him water, and lock up the cough syrup
+
+##### s8_gang_sophomore_shoes_118 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=14,50|mood=sad
+10556 | K1 | School was supposed to start in three weeks
+10557 | K2 | You worried about school?
+10558 | K1 | Not worried, I was gonna be a sophomore, had the shoes picked out
+10559 | K2 | What shoes?
+10560 | K1 | Don't matter, the white ones
+
+##### s8_gang_squeak_shoes_175 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10561 | K1 | Your shoes squeak, every step, like a gym floor
+10562 | K2 | They new, got 'em out the shoe store in Muldraugh
+10563 | K1 | Then they gonna get you killed brand new
+10564 | K2 | Least I'll look good
+10565 | K1 | Rub mud on 'em, be quiet and ugly
+
+##### s8_gang_stars_188 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|hour=21,4|mood=calm
+10566 | K1 | Look up, man
+· K2 | What?
+10567 | K1 | Stars, that's all stars, never seen that many in my life
+10568 | K2 | They was always there, city was just too bright
+10569 | K1 | City ain't bright no more
+
+##### s8_gang_static_beat_143 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=sad
+10570 | K1 | Kev keeps turning the dial looking for his station out of Louisville
+10571 | K2 | It's gone, static since the second night
+10572 | K1 | He knows, says the static got a beat in it if you listen long enough
+10573 | K2 | Does it?
+10574 | K1 | I been listening, kinda
+
+##### s8_gang_stitch_cuss_141 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=3,3650|mood=funny
+10575 | K1 | Newburg nurse sewed up my arm, eleven stitches
+10576 | K2 | What she charge?
+10577 | K1 | Says I owe her a clean mouth, every time I cuss around her, she's taking a stitch back out
+10578 | K3 | Then you owe her four already, just telling this story
+
+##### s8_gang_three_hundred_yards_156 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|mood=funny|world=building,road
+10579 | K1 | Farmer's rifle hits where you point it from three hundred yards
+10580 | K2 | What I need three hundred yards for? Everything on the block was across the street
+10581 | K1 | Out here across the street is a mile
+10582 | K2 | Then this whole county's across the street, and every porch got a rifle on it
+
+##### s8_gang_tick_leg_107 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=2,120|mood=funny
+10583 | K1 | Yo, there's a bug in my leg, it's in there, it's drinking
+10584 | K2 | That's a tick, hold still
+10585 | K3 | Burn it with a match, my uncle burned 'em off
+10586 | K1 | You not setting my leg on fire over a bug!
+10587 | K2 | Grown man hollering over a tick
+10588 | K1 | I watched a man's face come off Tuesday and didn't holler, this is different, this one's inside me
+
+##### s8_gang_tile_bathroom_190 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny|world=building
+· K1 | What?
+10589 | K2 | I said you shot it inside the bathroom, inside, all that tile
+· K1 | What?
+10590 | K2 | Forget it, you'll hear me Thursday
+
+##### s8_gang_two_dudes_198 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=45,3650|mood=sad
+10591 | K1 | Just us two now
+10592 | K2 | Still a crew
+10593 | K1 | Two ain't a crew, two is a couple of dudes
+10594 | K2 | Then we the best couple of dudes in Knox County
+10595 | K1 | We the only couple of dudes in Knox County
+
+##### s8_gang_wall_map_191 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,3650|hour=16,5|mood=calm|world=door
+10596 | K1 | Motel's here, gas station's ours, Grocery's theirs, past the tracks is all dead folks
+10597 | K2 | What about the school?
+10598 | K1 | School's nobody's, too many doors
+10599 | K3 | Draw a line at the tracks, anybody crosses it after dark ain't friendly
+10600 | K2 | Even Newburg?
+10601 | K3 | Newburg knocks first
+
+##### s8_gang_warning_shots_185 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10602 | K1 | South End boys can't shoot, Shane emptied a whole clip at one standing still
+10603 | K2 | I was warning it
+10604 | K1 | Seventeen warning shots
+10605 | K2 | And it got the message
+
+##### s8_gang_water_tower_letters_104 · 3 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator|day=3,3650|mood=funny
+10606 | K1 | Painted our letters on the Muldraugh water tower last night, twelve feet tall
+10607 | K2 | Who's gonna read it?
+10608 | K1 | Anybody coming up 31W, they gonna know whose town this is
+10609 | K3 | Half the dead walking this town used to live here, they think it's their town
+10610 | K1 | Then they can start paying rent
+
+##### s8_gang_where_you_from_129 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=sad|world=vehicle
+10611 | K1 | Where you from?
+10612 | K2 | You know where I'm from, man
+10613 | K1 | I'm asking like old times, like on the bus, where you from?
+10614 | K2 | Portland, twenty-Sixth and Bank
+10615 | K1 | Russell, there, now we both said it out loud
+
+##### s9_c05_fed_the_fish_013 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|mood=funny
+10616 | K1 | You ever been fishing?
+10617 | K2 | Rode the big riverboat downtown on a school trip, threw up over the side
+10618 | K1 | That's a boat ride, that ain't fishing
+10619 | K2 | I fed the fish, didn't I?
+
+##### s9_c05_mono_kentucky_lucky_014 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator,seasoned|day=5,150|mood=sad|world=vehicle
+10620 | K1 | Lil Tone used to rap on the back of the bus, worst rhymes on Broadway
+10621 | K1 | Rhymed Kentucky with lucky in every single song, every one, heh, last one he did, he
+10622 | K1 | Whatever, pass me the water
+
+##### s9_c05_mono_sunrise_on_purpose_015 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|hour=5,8|mood=warm|world=water,fog
+10623 | K1 | Never watched the sun come up on purpose, only ever saw it coming home
+10624 | K1 | Watched it this morning over the creek bottoms, fog and everything, birds going off
+10625 | K1 | Ain't telling nobody, crew would never let me live it down
+
+##### s9_c05_mono_which_rule_013 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|role=gang_boss|mood=grim
+10626 | K1 | We had three rules.. nobody touched the kids or the water nobody ran
+10627 | K1 | Then a kid ran.. took both water jugs
+10628 | K1 | I kept asking which rule I got to break.. like asking made it less ugly
+
+##### s9_c05_mono_youth_group_012 · 1 konuşmacı #####
+# Oyun koşulları reg=gang|role=gang_member|day=3,90|hour=16,22|mood=funny
+10629 | K1 | Good evening, ma'am, no, evening, ma'am, we're a, uh, youth group
+10630 | K1 | Youth group from Louisville, on a mission trip, we're real sorry about the tattoos
+10631 | K1 | Mission's to not get shot by church folks, that part's true, at least
+
+##### s9_c05_river_be_there_014 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|tmp=predator,seasoned|day=5,150|mood=sad|world=water
+10632 | K1 | Shorty asked if Louisville's gonna be there when we go back
+10633 | K2 | And you told him what?
+10634 | K1 | Told him the river'll be there
+10635 | K2 | That's the truth
+10636 | K1 | That's why I picked it
+
+##### s9_c05_street_on_arm_012 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=2,90|mood=sad|world=vehicle,road
+10637 | K1 | Little brother wrote our street on his arm in marker, Friday night, in the van
+· K2 | What for?
+10638 | K1 | In case somebody found him and wanted to send him home
+10639 | K2 | It still on there?
+10640 | K1 | Faded, I trace it back over every night while he's sleeping
+
+##### s9_c05_walls_no_church_015 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|role=gang_boss,gang_member|day=3,60|hour=16,5|mood=calm|world=vehicle,building
+10641 | K1 | Nine in the van and half a tank, we gotta pick somewhere tonight
+10642 | K2 | Somewhere with walls, somewhere with no church folks pointing rifles
+10643 | K1 | Walls and nobody in 'em, that's a jail, man
+10644 | K2 | Then drive to the jail, first time I ever asked to go
+
+##### s9_c07_order_form_023 · 2 konuşmacı #####
+# Oyun koşulları reg=gang|day=5,150|mood=sad
+10645 | K1 | Grandmama made me swear on her Bible I'd finish high school
+10646 | K2 | You was one semester off
+10647 | K1 | One semester, cap and gown order form's still folded up in my wallet, paid the deposit and everything
+10648 | K2 | What color?
+10649 | K1 | Maroon, she was gonna sit in the front row and holler my whole government name
+
+##### s12_mail_gang_reply_044 · 2 konuşmacı #####
+# Oyun koşulları reg=gang,club|tmp=predator,seasoned|mood=grim
+10650 | K1 | We left a name in that box, ours, figured folks ought to know who they're dealing with
+10651 | K2 | Bold
+10652 | K1 | Somebody wrote it back out, spelled right, and put a date beside it, two weeks out
+· K2 | Meaning what?
+10653 | K1 | I don't know what it means and that is exactly the problem I've got
+
+##### s8_gangcrime_johnboat_273 · 3 konuşmacı #####
+# Oyun koşulları reg=gang,crime|day=3,120|hour=21,5|mood=fear|world=water
+10654 | K1 | Johnboat, no motor, oarlocks wrapped in rags, across the river after midnight
+10655 | K2 | Army's got searchlights on the Indiana bank
+10656 | K3 | Tammy's cousin tried it Tuesday
+· K1 | And?
+10657 | K3 | Light found him halfway, boat drifted back empty next morning, turning in circles
+10658 | K2 | So not tonight
+
+##### s8_gangcrime_office_hours_272 · 3 konuşmacı #####
+# Oyun koşulları reg=gang,crime|day=3,3650|mood=grim|world=door
+10659 | K1 | Doctor's office on Main Street, same doctor wrote half the pills this county ever bought
+10660 | K2 | Door's chained from the inside
+10661 | K3 | So the doctor's inside
+10662 | K1 | He's in there, you can hear him pacing the waiting room
+10663 | K2 | Still keeping office hours
+
+##### s8_gangcrime_socks_jars_296 · 3 konuşmacı #####
+# Oyun koşulları reg=gang,crime|day=7,3650|mood=calm|world=water,road
+10664 | K1 | Route is the motel, the feed store, the creek ford, then the Tate farm, no main roads
+10665 | K2 | Who's carrying the jars?
+10666 | K3 | Whoever's quietest, glass clinks
+10667 | K1 | Wrap every jar in a sock
+10668 | K2 | We ain't got that many socks
+10669 | K3 | Then nobody's wearing socks tomorrow
+
+##### s12_house_folded_carpet_003 · 3 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned,veteran|mood=grim|world=door,building
+10670 | K1 | We cleared 114 Halbert, I'm putting front room clear and leaving it at that
+10671 | K2 | You'll have to put something for the rest of the house
+10672 | K1 | Back bedroom, the carpet was pulled up and folded, folded, Sarge
+10673 | K3 | Folded how?
+10674 | K1 | Like you'd fold a flag, corners and all, I shut that door and we come out
+
+##### s12_house_screen_latched_036 · 2 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned,veteran|mood=calm|world=door
+10675 | K1 | Back door kicked off the frame, splinters everywhere, screen door in front of it latched shut
+10676 | K2 | Latched from which side?
+10677 | K1 | Inside, so whoever come through that door went back out and latched a screen behind 'em
+
+##### s12_mail_key_left_009 · 2 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned,veteran|mood=calm
+10678 | K1 | Somebody's leaving house keys in the mailboxes on Halbert, tagged, too, little paper tags
+10679 | K2 | Tagged with the address?
+10680 | K1 | Tagged with how many's inside, that's the number on the tag, I checked two and I quit
+
+##### s12_mon_dispatch_ghost_024 · 2 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned,veteran|hour=1,5|mood=calm
+10681 | K1 | Somebody raised me as dispatch last night with the right call sign and the right cadence
+10682 | K2 | Give them a code you never use and see what comes back
+10683 | K1 | I did, he said stand by and then he read me my own unit history back, nine years of it
+
+##### s12_mut2_i_answered_the_board_028 · 1 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned|hour=1,5|mood=grim
+10684 | K1 | Prowler call, written on the board in the night, neat printing
+10685 | K1 | Third one from an address nobody's living at, I'm going to stop going to that address
+
+##### s12_mut_law_log_024 · 1 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned,veteran|hour=1,5|mood=calm
+10686 | K1 | Front room clear, rest of the residence, no entry
+10687 | K1 | That's all that's going in the log and whoever reads it can come ask me
+
+##### s12_tracks_deputy_log_043 · 2 konuşmacı #####
+# Oyun koşulları reg=law|tmp=seasoned,veteran|mood=calm
+10688 | K1 | I've got a prowler call from a house nobody's living in, third one from that address
+10689 | K2 | Who's calling it in? Phones are out
+10690 | K1 | Somebody writes it on the board at the office in the night, in printing, neat as a schoolteacher
+
+##### s4_calls_angel_dust_002 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=0,1|mood=calm
+10691 | K1 | Sarge says it's angel dust, bad batch come down from Louisville
+10692 | K2 | Angel dust don't keep a man walking with four rounds in his chest
+10693 | K3 | Sarge also swore the Wildcats were going all the way this year
+10694 | K1 | Just write PCP in the report and let the state lab sort it out
+10695 | K2 | State lab's in Frankfort, good luck getting a body to Frankfort
+
+##### s4_calls_available_032 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,5|mood=fear
+10696 | K1 | Louisville asked for mutual aid on the bridges, then they un-asked
+10697 | K2 | What's that mean, un-asked?
+10698 | K1 | Means the man on the radio quit talking halfway through the word available
+
+##### s4_calls_back_seat_011 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=fear|world=vehicle,door
+10699 | K1 | Cuffed him behind the back, put him in my cage, and he chewed a hole in the seat
+10700 | K2 | That seat's vinyl
+10701 | K1 | I am aware what the seat is made of
+10702 | K3 | Where's he at now?
+10703 | K1 | Still in the car, I'm not opening that door till somebody tells me what he is
+
+##### s4_calls_birdshot_015 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=angry|world=vehicle
+10704 | K1 | State police want every county to hold its own line and quit sending people up 31W
+10705 | K2 | Hold it with what? I got a cruiser with a bad alternator and a box of birdshot
+10706 | K1 | That's near word for word what I told the trooper, he said he had less
+
+##### s4_calls_biting_domestic_001 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=fear
+10707 | K1 | Third biting call since supper, dispatch keeps putting them out as domestics
+10708 | K2 | Lady on Dogwood said her husband bit the mailman, then the mailman bit him back
+· K1 | That's not funny
+10709 | K2 | I'm not telling it funny, I'm reading you what I wrote down
+
+##### s4_calls_burke_riverside_016 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=sad
+10710 | K1 | Burke asked to go check on his mother in Riverside, Sheriff told him no
+10711 | K2 | He went anyway
+10712 | K1 | Took his unit, keyed up once from the Riverside exit, said he was 10-23
+· K2 | And?
+10713 | K1 | And I keep the radio on that channel
+
+##### s4_calls_chief_camper_023 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=angry|world=water
+10714 | K1 | Chief hitched up his camper and left Saturday morning, told the mayor he had to check his lake house
+10715 | K2 | He's got a lake house?
+10716 | K1 | That's the part that gets you? Not that he left?
+10717 | K2 | I heard you, I just never knew about any lake house, that's all
+
+##### s4_calls_clipboard_trooper_043 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=warm|world=vehicle
+10718 | K1 | Trooper at the county line had a clipboard, wrote down every car that got through before they shut it
+10719 | K2 | What's he want the names for?
+10720 | K1 | Said somebody's gonna come asking where their people went, he wants to have an answer
+10721 | K3 | That right there is a good trooper
+
+##### s4_calls_curfew_036 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|hour=4,9|mood=angry
+10722 | K1 | County judge signed a curfew, sundown to sunup
+10723 | K2 | Who's enforcing it?
+10724 | K1 | Who do you think?
+10725 | K3 | We gonna arrest folks for standing in their yard? Put them where? Jail's got sick ones in it
+10726 | K1 | We're gonna ask them real nice to go inside
+
+##### s4_calls_door_marks_019 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=calm|world=door
+10727 | K1 | I'm taping every door we clear, X for somebody dead inside, one slash for empty
+10728 | K2 | Who's gonna read tape?
+10729 | K1 | Whoever comes after, the Army, the coroner, us, next week, when we forget which ones we did
+
+##### s4_calls_drunk_tank_051 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=grim
+10730 | K1 | Drunk tank had four in it Friday night, three Saturday morning
+10731 | K2 | One made bail?
+10732 | K1 | One made breakfast out of another one
+10733 | K2 | Jesus, I wish I hadn't asked
+
+##### s4_calls_ems_wait_004 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=angry
+10734 | K1 | Forty minutes I waited on EMS at that trailer park, forty minutes holding pressure on a stranger's neck
+10735 | K2 | Every rig in the county's stacked up at the hospital
+10736 | K1 | Then say so on the air! Don't tell me they're en route when they're parked
+10737 | K2 | Nobody's saying anything on the air, that's the problem, right there
+
+##### s4_calls_failure_appear_009 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=grim
+10738 | K1 | Had a warrant in my shirt pocket Friday for Tommy Gaither, failure to appear
+10739 | K2 | You serve it?
+10740 | K1 | Found him in his front yard, down on top of his own beagle
+10741 | K2 | So he appeared
+· K1 | Don't
+
+##### s4_calls_feed_mill_paint_052 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,6|mood=warm
+10742 | K1 | Somebody spray-painted THANK YOU DEPUTIES across the side of the feed mill
+10743 | K2 | Spelled right?
+10744 | K1 | Spelled right, first thing all week that's come out right
+
+##### s4_calls_fellowship_hall_014 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,1|mood=grim
+10745 | K1 | Call at the Baptist fellowship hall, church supper, a deacon went down, then got back up
+· K2 | And?
+10746 | K1 | And the preacher went over to lay hands on him
+10747 | K2 | Did it take?
+· K1 | No
+
+##### s4_calls_gym_cots_022 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=warm|world=vehicle,door
+10748 | K1 | I once got sent to watch a high school gym full of cots
+10749 | K2 | Sounded better than clearing houses
+10750 | K3 | Kid in there asked me had I shot anybody, I said no, and he looked let down
+10751 | K2 | I wished I'd kept one of those plastic badges from the fair, something else for him to think about
+
+##### s4_calls_half_moon_050 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|hour=20,5|mood=funny
+10752 | K1 | Full moon Friday, dispatch said, every oddball in the county out at once
+10753 | K2 | Was it even full?
+10754 | K3 | Half, I went out and looked
+10755 | K1 | Well, then I got nothing left to blame it on

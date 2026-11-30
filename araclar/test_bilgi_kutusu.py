@@ -22,7 +22,7 @@ require = function() end
 UIFont = { Small = "Small" }
 LOG, DOSYA_ICERIK = {}, nil
 print = function(s) LOG[#LOG + 1] = tostring(s) end
-Clipboard = { setClipboard = function(url) PANO = url end }
+openUrl = function(url) ACILAN_ADRES = url end
 Translator = { getLanguage = function() return { name = function() return DIL end } end }
 getText = function(k) return METIN[k] or k end
 getTextManager = function() return {
@@ -148,8 +148,7 @@ class BilgiKutusuTesti(unittest.TestCase):
         dugme = kutu.cocuklar[2]
         dugme.tikla(dugme.hedef, dugme)
         self.assertEqual(len(o.menu.cocuklar), 0)
-        self.assertEqual(o.g.DOSYA_ICERIK, "2")  # eski okundu kaydına dokunulmaz
-
+        self.assertEqual(o.g.DOSYA_ICERIK, "2")
         o.gir()
         self.assertEqual(len(o.menu.cocuklar), 1)
 
@@ -173,22 +172,18 @@ class BilgiKutusuTesti(unittest.TestCase):
         o.lua.execute("TICK()")
         self.assertTrue(kutu.gorunur)
 
-    def test_site_dugmesi_yalnizca_tiklaninca_adresi_kopyalar(self):
+    def test_atolye_dugmesi_yalnizca_tiklaninca_yama_sayfasini_acar(self):
         o = Oyun()
         o.gir()
         kutu = o.menu.cocuklar[1]
-        yazi, kapat, site = [kutu.cocuklar[i] for i in (1, 2, 3)]
-        self.assertTrue(yazi.text.endswith("İyi oyunlar.\n\n" + METIN["UI_ALifeTR_Bilgi_SiteDavet"]))
-        self.assertEqual(site.baslik, "Adresi kopyala")
-        self.assertLessEqual(yazi.y + yazi.height, site.y)
-        self.assertLessEqual(site.y + site.height, kapat.y)
-        self.assertIsNone(o.g.PANO)
-        site.tikla(site.hedef, site)
-        self.assertEqual(o.g.PANO, "https://ozzer-yerellestirme.netlify.app/")
-        self.assertEqual(site.baslik, "Kopyalandı")
-        o.lua.execute("Clipboard.setClipboard = function() error('pano kullanilamiyor') end")
-        site.tikla(site.hedef, site)
-        self.assertEqual(site.baslik, "Adresi kopyala")
+        yazi, kapat, atolye = [kutu.cocuklar[i] for i in (1, 2, 3)]
+        self.assertEqual(yazi.text, METIN["UI_ALifeTR_Bilgi_Metin"])
+        self.assertEqual(atolye.baslik, "Steam’de Yamayı Aç")
+        self.assertLessEqual(yazi.y + yazi.height, atolye.y)
+        self.assertLessEqual(atolye.y + atolye.height, kapat.y)
+        self.assertIsNone(o.g.ACILAN_ADRES)
+        atolye.tikla(atolye.hedef, atolye)
+        self.assertEqual(o.g.ACILAN_ADRES, "https://steamcommunity.com/sharedfiles/filedetails/?id=3833513956")
         self.assertEqual(len(o.menu.cocuklar), 1)
 
     def test_kucuk_pencerede_metin_kayar_ve_dugmeler_sigar(self):
@@ -197,18 +192,21 @@ class BilgiKutusuTesti(unittest.TestCase):
         o.menu.reportBug.y, o.menu.modListDetail.y, o.menu.termsOfService.y = 185, 172, 156
         o.gir()
         kutu = o.menu.cocuklar[1]
-        yazi, kapat, site = [kutu.cocuklar[i] for i in (1, 2, 3)]
+        yazi, kapat, atolye = [kutu.cocuklar[i] for i in (1, 2, 3)]
         self.assertGreaterEqual(kutu.x, 0)
         self.assertLessEqual(kutu.x + kutu.width, o.menu.width)
         self.assertLess(kutu.y + kutu.height, 156)
         self.assertTrue(yazi.kaydirma)
         self.assertTrue(yazi.clip)
-        self.assertLessEqual(site.x + site.width, kutu.width)
+        self.assertLessEqual(yazi.y + yazi.height, atolye.y)
+        self.assertLessEqual(atolye.y + atolye.height, kapat.y)
+        self.assertLessEqual(yazi.x + yazi.width, kutu.width)
+        self.assertLessEqual(atolye.x + atolye.width, kutu.width)
         self.assertLessEqual(kapat.y + kapat.height, kutu.height)
 
-    def test_pano_islevi_yoksa_kutu_gosterilmeye_devam_eder(self):
+    def test_adres_acma_islevi_yoksa_kutu_gosterilmeye_devam_eder(self):
         o = Oyun()
-        o.g.Clipboard = None
+        o.g.openUrl = None
         o.gir()
         kutu = o.menu.cocuklar[1]
         self.assertEqual(len(kutu.cocuklar), 2)
@@ -240,7 +238,11 @@ class BilgiKutusuTesti(unittest.TestCase):
             "A Life Yamasını kullandığın için teşekkür ederim. Yamayı daima güncel tutacağım; "
             "senin desteğin de bu emeğin önemli bir parçası.\n"
             "Steam'de bırakacağın bir beğeni, yamanın yıldız almasına katkıda bulunuyor. "
-            "Birkaç saniyeni ayırıp beğeni bırakırsan sevinirim.\n\nİyi oyunlar.",
+            "Birkaç saniyeni ayırıp beğeni bırakırsan sevinirim.\n\n"
+            "<PUSHRGB:0.45,0.76,1> Diğer A-Life modlarım <POPRGB>\n"
+            "- Jeem Extension Türkçe Yaması\n"
+            "- A-Life Türkçe Seslendirme\n"
+            "Bunlara da göz atmayı unutma!",
         )
         self.assertNotIn("UI_ALifeTR_Bilgi_Surum", METIN)
 

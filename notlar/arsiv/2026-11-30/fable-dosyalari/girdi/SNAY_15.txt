@@ -1,0 +1,712 @@
+# SNAY · Genel NPC sohbetleri · 15/47 · 360 replik
+# Çıktıyı SNAY_15.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 5022–5381 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### fw_ld4_quick_j_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5022 | K1 | Can I tell you something?
+5023 | K2 | Anything
+5024 | K1 | I'm glad it was you who found me
+5025 | K2 | I'm glad too
+
+##### fw_ld4_quick_j_0023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5026 | K1 | Does it ever stop?
+· K2 | What?
+5027 | K1 | The fear
+5028 | K2 | It gets quieter, it never stops
+
+##### fw_ld4_quick_j_0024 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5029 | K1 | I don't want to die
+5030 | K2 | Nobody does
+5031 | K1 | I'm too young
+5032 | K2 | That's what makes it so unfair
+
+##### fw_ld4_quick_j_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5033 | K1 | Same tired faces every morning
+5034 | K2 | Same tired faces, different tired hearts
+5035 | K1 | Poetic
+5036 | K2 | I'm just hungry
+
+##### fw_ld4_quick_j_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5037 | K1 | Remember when we complained about traffic?
+5038 | K2 | I'd love a traffic jam
+5039 | K1 | Me too, honking and all
+5040 | K2 | Honk for me, I'll pretend
+
+##### fw_ld4_quick_k_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5041 | K1 | You're awfully quiet today
+5042 | K2 | Just tired
+5043 | K1 | Tired, or sad?
+5044 | K2 | Both, can they share a room?
+
+##### fw_ld4_quick_k_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5045 | K1 | I wanna cry and eat a cheeseburger
+5046 | K2 | At the same time?
+5047 | K1 | Preferably
+5048 | K2 | I'd watch that movie
+
+##### fw_ld4_quick_k_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5049 | K1 | Check my back, any bites?
+· K2 | Turn around
+5050 | K1 | Well?
+5051 | K2 | Clean, a mole, a big mole, and a lot of sweat
+
+##### fw_ld4_quick_k_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5052 | K1 | Look at me
+· K2 | I'm looking
+5053 | K1 | Do I look different?
+5054 | K2 | You look tired, and brave, and a little green
+
+##### fw_ld4_quick_k_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5055 | K1 | Hold my hand, I'm going in
+· K2 | Where?
+5056 | K1 | Into the dark
+5057 | K2 | Then I'm going in with you
+
+##### fw_ld4_quick_k_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5058 | K1 | I made soup out of nothing
+5059 | K2 | Out of nothing?
+5060 | K1 | Salt, water, and a prayer
+5061 | K2 | It's better than the real thing
+
+##### fw_ld4_quick_k_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=16,5
+5062 | K1 | Do you think about tomorrow?
+· K2 | Never
+· K1 | Why not?
+5063 | K2 | Because tomorrow is a lie we tell to get through tonight
+
+##### fw_ld4_quick_k_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5064 | K1 | I can hear my heart
+5065 | K2 | It's beating
+5066 | K1 | It's pounding
+5067 | K2 | It's alive, and that is the entire point
+
+##### fw_ld4_quick_k_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5068 | K1 | Did you bring a spare?
+5069 | K2 | Spare what?
+5070 | K1 | Anything, socks, bullets, courage
+5071 | K2 | I brought a spare joke, it's terrible
+
+##### fw_ld4_quick_k_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5072 | K1 | Sorry about earlier
+5073 | K2 | What about it?
+5074 | K1 | I was a jerk
+5075 | K2 | You were scared, we're all jerks when we're scared
+
+##### fw_ld4_quick_k_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5076 | K1 | You look like your father
+5077 | K2 | Do I?
+5078 | K1 | Around the eyes
+5079 | K2 | He had sad eyes, but kind ones
+
+##### fw_ld4_quick_k_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5080 | K1 | Do you think we'll be remembered?
+· K2 | By who?
+5081 | K1 | By whoever's left
+5082 | K2 | Then let's do something worth remembering
+
+##### fw_ld4_quick_k_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5083 | K1 | I'm so thirsty I could cry
+5084 | K2 | Cry, then, it's water
+5085 | K1 | Ha ha
+5086 | K2 | I'm serious, drink your tears
+
+##### fw_ld4_quick_k_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5087 | K1 | Wait, I forgot something
+· K2 | What?
+5088 | K1 | My name
+5089 | K2 | It's Carol
+5090 | K1 | Carol, right... sorry, I hit my head earlier
+
+##### fw_ld4_quick_k_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5091 | K1 | Why do you wear your hair like that?
+5092 | K2 | It hides my face
+5093 | K1 | Why hide?
+5094 | K2 | Because I'm not who I used to be
+
+##### fw_ld4_quick_k_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5095 | K1 | You want me to carry that?
+· K2 | I'm fine
+5096 | K1 | You're limping
+5097 | K2 | I'm limping with dignity
+
+##### fw_ld4_quick_k_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5098 | K1 | Did you hear what he said?
+5099 | K2 | I did
+5100 | K1 | Do you believe it?
+5101 | K2 | I want to, which is almost the same thing
+
+##### fw_ld4_quick_k_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | I hate waiting
+· K2 | Same
+· K1 | Let's play a game
+5102 | K2 | Name one fruit for every letter
+5103 | K1 | Apple
+5104 | K2 | Banana
+
+##### fw_ld4_quick_k_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5105 | K1 | What's the longest you've gone without talking?
+5106 | K2 | Three days
+· K1 | And?
+5107 | K2 | And I forgot how my voice sounded
+
+##### fw_ld4_quick_k_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5108 | K1 | Your hands are cold
+· K2 | Always
+5109 | K1 | Put them in my pockets
+5110 | K2 | Thanks, that's the nicest thing today
+
+##### fw_ld4_quick_k_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5111 | K1 | Do you believe in ghosts?
+5112 | K2 | Now I do
+5113 | K1 | I saw one last night
+· K2 | Where?
+5114 | K1 | In the mirror
+
+##### fw_ld4_quick_k_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | What's your earliest memory?
+5115 | K2 | My mother singing
+5116 | K1 | What song?
+5117 | K2 | I don't remember the words, just the sound
+
+##### fw_ld4_quick_k_0023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | Don't look back
+· K2 | I won't
+· K1 | Promise?
+5118 | K2 | I'll try, honestly, I'll try
+
+##### fw_ld4_quick_k_0024 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5119 | K1 | Sit with me
+· K2 | For how long?
+5120 | K1 | As long as it takes
+5121 | K2 | Until the sun comes up?
+5122 | K1 | Until you feel better
+
+##### fw_ld4_quick_k_0025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5123 | K1 | I could eat a horse
+· K2 | Don't say that
+5124 | K1 | A figure of speech
+5125 | K2 | Hah, not these days
+
+##### fw_ld4_quick_k_0026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5126 | K1 | Is it going to be okay?
+5127 | K2 | Honestly?
+5128 | K1 | Honestly
+5129 | K2 | I don't know, but I'll be here, whatever happens
+
+##### fw_ld4_quick_k_0027 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5130 | K1 | I'm never going to see my house again
+5131 | K2 | Maybe you will
+5132 | K1 | Do you think so?
+5133 | K2 | I think the house is waiting, houses are patient
+
+##### fw_ld4_quick_k_0028 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5134 | K1 | Do you ever feel like a little kid?
+5135 | K2 | Right now
+· K1 | Me too
+5136 | K2 | Let's hold hands, and pretend we're not scared
+
+##### fw_ld4_quick_k_0029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5137 | K1 | How are you not tired?
+5138 | K2 | I'm exhausted
+5139 | K1 | You hide it well
+5140 | K2 | I've had practice hiding everything
+
+##### fw_ld4_quick_k_0030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5141 | K1 | Anything good in the bag?
+5142 | K2 | A sock, a spoon, a promise
+5143 | K1 | A promise?
+5144 | K2 | I promised to bring it home
+
+##### fw_ld4_quick_l_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5145 | K1 | Whatever you do, don't look down
+· K2 | Why not?
+5146 | K1 | Because I just did, and I regret it
+5147 | K2 | Thanks for the warning, now I definitely will
+
+##### fw_ld4_quick_l_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5148 | K1 | Hey, you want some of my tobacco?
+5149 | K2 | I don't smoke
+5150 | K1 | Chew?
+5151 | K2 | I don't chew
+5152 | K1 | Then what do you do?
+5153 | K2 | Mostly I worry
+
+##### fw_ld4_quick_l_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5154 | K1 | I took a nap and dreamed we were at a barbecue
+5155 | K2 | Who was grilling?
+5156 | K1 | You were, with a spatula in one hand and a rifle in the other
+5157 | K2 | Sounds like me
+
+##### fw_ld4_quick_l_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building
+5158 | K1 | What if the Army comes back?
+· K2 | Good
+5159 | K1 | What if they take us away?
+5160 | K2 | Even better, somewhere with walls
+5161 | K1 | And food?
+5162 | K2 | And food, God willing
+
+##### fw_ld4_quick_l_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5163 | K1 | You okay? You look pale
+· K2 | I'm fine
+5164 | K1 | You look green
+5165 | K2 | I'm fine-green, it's a color
+
+##### fw_ld4_quick_l_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5166 | K1 | Are you a morning person?
+5167 | K2 | I used to be
+· K1 | And now?
+5168 | K2 | Now I'm a survive-until-noon person
+
+##### fw_ld4_quick_l_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5169 | K1 | Sorry, I stepped on your foot
+· K2 | It's fine
+5170 | K1 | It's not, I'm a klutz
+5171 | K2 | Everyone's a klutz in the dark
+
+##### fw_ld4_quick_l_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5172 | K1 | Do you want to know a secret?
+· K2 | Always
+5173 | K1 | I'm not as old as I look
+5174 | K2 | How old are you?
+5175 | K1 | Forty-one, the apocalypse ages you in dog years
+
+##### fw_ld4_quick_l_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5176 | K1 | Don't let go
+5177 | K2 | I'm not going to
+· K1 | Promise
+5178 | K2 | Promise, now step, one foot, there
+
+##### fw_ld4_quick_l_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5179 | K1 | I made a vow
+· K2 | To who?
+5180 | K1 | To myself, if I live through this, I'll call my brother
+5181 | K2 | Then you'll live
+
+##### fw_ld4_quick_l_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5182 | K1 | I miss silly things
+5183 | K2 | Like?
+5184 | K1 | Commercials, junk mail, bad radio hosts
+5185 | K2 | I miss traffic reports
+
+##### fw_ld4_quick_l_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5186 | K1 | Is it wrong to want a hot shower more than world peace?
+· K2 | Not at all
+5187 | K1 | I'd trade world peace for a hot shower
+5188 | K2 | Don't tell the Army that
+
+##### fw_ld4_quick_l_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5189 | K1 | You think that guy has a plan?
+5190 | K2 | Which guy?
+5191 | K1 | The one in charge
+5192 | K2 | He has a plan, it's called 'wing it'
+
+##### fw_ld4_quick_l_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=water
+5193 | K1 | I wish we had a map
+5194 | K2 | We have a map
+5195 | K1 | That's a paper placemat
+5196 | K2 | It's got a drawing of a river on it
+
+##### fw_ld4_quick_l_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5197 | K1 | What a mess
+5198 | K2 | What a beautiful mess
+5199 | K1 | You're getting poetic in your old age
+5200 | K2 | Hunger does that
+
+##### fw_ld4_quick_l_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5201 | K1 | Why is it so hard to be nice?
+5202 | K2 | Because it costs energy
+5203 | K1 | And being mean?
+5204 | K2 | Costs more, but it feels cheaper
+
+##### fw_ld4_quick_l_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5205 | K1 | My brother used to say: when in doubt, nap
+5206 | K2 | Smart man
+5207 | K1 | He's dead
+5208 | K2 | Still smart, still correct
+
+##### fw_ld4_quick_l_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | Guess what I found?
+5209 | K2 | Not another can of beets
+5210 | K1 | A can of beets
+5211 | K2 | I'd rather starve, honestly
+5212 | K1 | No you wouldn't
+
+##### fw_ld4_quick_l_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5213 | K1 | I messed up my stitches
+· K2 | Let me see
+5214 | K1 | They're crooked
+5215 | K2 | Crooked works, crooked holds, crooked is fine
+
+##### fw_ld4_quick_l_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5216 | K1 | Is it normal to feel nothing?
+5217 | K2 | It happens
+5218 | K1 | How long does it last?
+5219 | K2 | Until it doesn't
+
+##### fw_ld4_quick_l_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5220 | K1 | How'd you get that scar?
+5221 | K2 | A dog, in 1982
+5222 | K1 | Big dog?
+5223 | K2 | Small dog, big opinion
+
+##### fw_ld4_quick_l_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5224 | K1 | Same time tomorrow?
+5225 | K2 | Same time tomorrow
+5226 | K1 | Same place?
+5227 | K2 | Same everything, it's the only schedule we've got
+
+##### fw_ld4_quick_m_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5228 | K1 | Come sit by me
+5229 | K2 | I'm fine over here
+· K1 | Please
+5230 | K2 | Fine, scoot over
+
+##### fw_ld4_quick_m_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5231 | K1 | You asleep?
+· K2 | No
+· K1 | Me neither
+5232 | K2 | Want to talk?
+5233 | K1 | Just keep breathing loud, so I know you're there
+
+##### fw_ld4_quick_m_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5234 | K1 | How's your stomach?
+· K2 | Empty
+· K1 | Mine too
+5235 | K2 | Want to sit and be empty together?
+
+##### fw_ld4_quick_m_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5236 | K1 | Think they miss us?
+· K2 | Who?
+5237 | K1 | Everyone, all the people we left
+5238 | K2 | Every minute
+
+##### fw_ld4_quick_m_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5239 | K1 | Did I ever say thank you?
+· K2 | For what?
+5240 | K1 | For pulling me out
+5241 | K2 | You said it twice, stop
+
+##### fw_ld4_quick_m_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5242 | K1 | You sure you're alright?
+· K2 | I'm alive
+5243 | K1 | I meant how are you really
+5244 | K2 | It's what I've got
+
+##### fw_ld4_quick_m_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5245 | K1 | I think I'm losing my mind
+· K2 | Not yet
+5246 | K1 | And how would I know?
+5247 | K2 | You're still asking
+
+##### fw_ld4_quick_m_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5248 | K1 | Hey, I love you guys
+5249 | K2 | Where's that coming from?
+5250 | K1 | Nowhere, everywhere, I just wanted to say it
+5251 | K2 | We love you too, you idiot
+
+##### fw_ld4_quick_m_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building
+5252 | K1 | Know what I miss?
+· K2 | What?
+5253 | K1 | Doing nothing, absolutely nothing, on a couch
+5254 | K2 | With a remote
+5255 | K1 | With a remote and a bag of chips
+
+##### fw_ld4_quick_m_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5256 | K1 | Whose shoes are those?
+· K2 | Mine
+5257 | K1 | They're too small
+5258 | K2 | They're a size and a half too small, I'm aware
+
+##### fw_ld4_quick_m_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5259 | K1 | What's the first thing you'll do if we find a phone?
+5260 | K2 | Call my mother
+5261 | K1 | What will you say?
+5262 | K2 | I'll say 'I'm okay', and then I'll say it again, and again
+
+##### fw_ld4_quick_m_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5263 | K1 | Are we the last ones?
+5264 | K2 | Don't think so
+5265 | K1 | Why'd you say that?
+5266 | K2 | Because people like us don't give up quietly
+
+##### fw_ld4_quick_m_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5267 | K1 | Say something funny
+· K2 | I'm hungry
+· K1 | That's not funny
+5268 | K2 | It's funny to my stomach
+
+##### fw_ld4_quick_m_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5269 | K1 | Be careful with that
+5270 | K2 | It's just a spoon
+5271 | K1 | It's our only spoon
+5272 | K2 | Then I'll treat it like a baby
+
+##### fw_ld4_quick_m_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5273 | K1 | It's weird how quiet it is
+5274 | K2 | Quiet like a held breath
+5275 | K1 | How long can the world hold its breath?
+5276 | K2 | Hopefully until the end of the day
+
+##### fw_ld4_quick_m_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5277 | K1 | I'm too tired to be sad
+5278 | K2 | That's a blessing
+· K1 | Is it?
+5279 | K2 | It's a break
+
+##### fw_ld4_quick_m_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5280 | K1 | Are you afraid of dying?
+5281 | K2 | Of dying alone
+5282 | K1 | Then you won't die alone
+5283 | K2 | Is that a promise?
+5284 | K1 | It's the only one I can make
+
+##### fw_ld4_quick_m_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5285 | K1 | Eat something
+· K2 | I'm not hungry
+· K1 | Eat anyway
+5286 | K2 | Fine, a bite
+5287 | K1 | Two bites
+
+##### fw_ld4_quick_m_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5288 | K1 | What do you want for your birthday?
+5289 | K2 | A cake
+· K1 | What kind?
+5290 | K2 | Any kind, with any frosting, even bad frosting
+
+##### fw_ld4_quick_m_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5291 | K1 | Will you tell me when it's safe?
+5292 | K2 | I will
+5293 | K1 | Even if I'm sleeping?
+5294 | K2 | Especially if you're sleeping
+
+##### fw_ld4_quick_m_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh
+5295 | K1 | I don't think I'm cut out for this
+5296 | K2 | Nobody is
+5297 | K1 | But you seem to be
+5298 | K2 | I'm cut out for pretending
+
+##### fw_ld4_quick_m_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5299 | K1 | How many more nights?
+5300 | K2 | As many as it takes
+5301 | K1 | That's no answer
+5302 | K2 | It's the only honest one
+
+##### fw_ld4_quick_m_0023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=seasoned
+5303 | K1 | I got you a present
+· K2 | What is it?
+5304 | K1 | Nothing, I'm broke
+5305 | K2 | That is the best present, thank you
+
+##### fw_ld4_smalltalk_a_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5306 | K1 | What's the first thing you're gonna do when this is over?
+5307 | K2 | Hot shower, hands down, a long one
+5308 | K1 | I'd go straight to Dairy Queen, a Blizzard, the big size
+5309 | K2 | Oh my God, don't, I can almost taste it
+5310 | K1 | Reese's, with the cookie dough on top...
+5311 | K2 | Stop it, stop it, I'm gonna cry
+
+##### fw_ld4_smalltalk_a_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5312 | K1 | Do you remember your phone number?
+5313 | K2 | At the old house? 502-555-0143, why?
+5314 | K1 | Just checking if I still remember mine, I do, 502-555-0188
+5315 | K2 | Nobody to call, though, is there
+5316 | K1 | Nope, but it's nice to know the number
+
+##### fw_ld4_smalltalk_a_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5317 | K1 | You ever think about the Derby?
+5318 | K2 | First Saturday in May, my daddy used to bet a dollar on the gray horse
+5319 | K1 | Every year?
+5320 | K2 | Every year, never won once, kept betting anyway
+5321 | K1 | God, I miss silly stuff like that
+
+##### fw_ld4_smalltalk_a_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5322 | K1 | I found a pack of gum in my coat, still sealed
+5323 | K2 | You're kidding, give me one
+5324 | K1 | Split it? Two sticks each?
+5325 | K2 | Sure... oh wow, Juicy Fruit, it's like being a kid again
+5326 | K1 | Chew it slow, it's all we've got
+
+##### fw_ld4_smalltalk_a_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5327 | K1 | Mama used to say, 'Don't go out looking for trouble'
+5328 | K2 | Mine said, 'Don't come home crying'
+5329 | K1 | Did you listen?
+5330 | K2 | Not once, not one single time, and look where it got me
+5331 | K1 | Same, honey, same
+
+##### fw_ld4_smalltalk_a_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5332 | K1 | What's your name, by the way?
+5333 | K2 | Dale, you?
+5334 | K1 | Brenda, we've been walking together two days, and I never asked
+5335 | K2 | I never asked either, funny, huh?
+5336 | K1 | Yeah, funny what you notice when everything else is gone
+
+##### fw_ld4_smalltalk_a_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle
+5337 | K1 | I keep dreaming about the school bus
+· K2 | What about it?
+5338 | K1 | It stops in front of my house, and all the kids get off, and they're fine, they're all fine
+5339 | K2 | ...that's a nice dream
+5340 | K1 | Yeah, then I wake up
+
+##### fw_ld4_smalltalk_a_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5341 | K1 | Is it just me, or do your feet hurt more than anything else?
+5342 | K2 | My feet, my back, my knees, my head, everything
+5343 | K1 | But mostly the feet
+5344 | K2 | Mostly the feet, yeah, I'd trade a kidney for new socks
+
+##### fw_ld4_smalltalk_a_0009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5345 | K1 | What was the last movie you saw?
+5346 | K2 | Jurassic Park, with my son, in June
+5347 | K1 | Oh, I wanted to see that, was it good?
+5348 | K2 | He covered his eyes the whole time, and loved it, made me promise to take him again
+5349 | K1 | ...did you?
+5350 | K2 | No, we didn't get the chance
+
+##### fw_ld4_smalltalk_a_0010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building
+5351 | K1 | You think they'll ever get the lights back on?
+5352 | K2 | Somebody will, someday
+5353 | K1 | I used to complain about the electric bill
+5354 | K2 | I'd pay triple, right now, just to see a refrigerator light up
+
+##### fw_ld4_smalltalk_a_0011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5355 | K1 | Say something nice, I need it
+5356 | K2 | Your hair doesn't look that bad
+5357 | K1 | Gee, thanks, that's insulting
+5358 | K2 | Fine- you're good company and you carry cans real well
+· K1 | Better, thanks
+
+##### fw_ld4_smalltalk_a_0012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5359 | K1 | How long have you been alone?
+5360 | K2 | Since the second day
+5361 | K1 | That's a long time
+5362 | K2 | It's long when you can't sleep, and shorter when you can't stop running
+5363 | K1 | Well, you're not alone now
+
+##### fw_ld4_smalltalk_a_0013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=rain
+5364 | K1 | I used to hate Mondays
+5365 | K2 | Everybody hated Mondays
+5366 | K1 | Now I'd give anything for a Monday, a boring, rainy, traffic-jam Monday
+5367 | K2 | With a boss yelling at me about a spreadsheet
+5368 | K1 | God, yes, yell at me about the spreadsheet
+
+##### fw_ld4_smalltalk_a_0014 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+· K1 | Can I tell you a secret?
+· K2 | Sure
+5369 | K1 | I'm not as brave as I look
+5370 | K2 | You look terrified, actually
+5371 | K1 | ...oh, good, so it's working then
+
+##### fw_ld4_smalltalk_a_0015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5372 | K1 | Everyone in this group has a nickname except me
+5373 | K2 | That's not true, we call you 'Mom'
+5374 | K1 | I'm 26!
+5375 | K2 | And you make us wash our hands before eating, so, Mom
+
+##### fw_ld4_smalltalk_a_0016 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5376 | K1 | Don't look now, but that guy has been following us all day
+5377 | K2 | The one with the limp?
+5378 | K1 | Yeah, what do we do?
+5379 | K2 | ...ask him if he wants some beans?
+5380 | K1 | Are you serious?
+5381 | K2 | Look at him, he's more scared than we are

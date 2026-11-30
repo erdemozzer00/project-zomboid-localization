@@ -1,0 +1,233 @@
+# SND3Y · Parça 1/3 · 113 replik
+# Çıktıyı SND3Y_1.txt adıyla kaydet. Yalnızca N | Türkçe satırlarını yaz. 1–113 numaralarını sırayla ve birer kez kullan.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky, salgın sonrası. Oyuncu yakındaki NPC’lerin kendi aralarındaki kısa ortam sohbetine tanık olur.
+# Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC’leri gösterir. · ile başlayan İngilizce replikleri bağlam olarak oku ve çıktıya alma.
+# panic_days salgının ilk günlerindeki NPC sohbetlerini gösterir. Haber, söylenti ve panik iç içedir. Karakterlerin o anda bildiğiyle sınırlı kal.
+# Sahne başındaki kodlar oyunun sahne seçim koşullarıdır. reg NPC profili, tmp deneyim, mood ruh hali, day salgından beri geçen gün aralığı, hour saat aralığı, world ortamdır. civilian sivil, family aile profili, worker işçi, rescue kurtarma görevlisi, fresh acemi, seasoned tecrübeli, veteran kıdemli. Birden çok profil, sahnenin farklı NPC’lerle oynanabileceğini gösterir.
+# Doğal Türkçe konuşma ritmini kullan. Kimliği ve yakınlığı kaynak desteklediği ölçüde yansıt. Tek kişiye sen de. Grup hitabında çoğulu koru. Olayı, sayıları, güvenlik durumunu ve kimin ne yaptığını koru.
+# Sabit karşılıklar ilgili bağlamda outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Numaralı repliklerde yer tutucu, yüzde biçim kodu, biçim etiketi veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld7_pwa_0007 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=cars,road
+1 | K1 | There's glass all over the road
+· K2 | From what?
+2 | K1 | From the cars, from the stores, everybody broke everything, look at it
+3 | K2 | Then be careful, shoes, check your shoes, one cut and you're slow
+
+##### fw_ld7_pwa_0008 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear|world=road
+4 | K1 | Is the alley clear?
+· K2 | I think so
+5 | K1 | You THINK?
+6 | K2 | I can't see around the dumpster, you go look, I'll wait here, I'll hold your bag
+
+##### fw_ld7_pwa_0009 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=sad|world=road
+7 | K1 | I keep thinking of the cars people left behind
+8 | K2 | And the child seats.. lunchboxes
+9 | K1 | I try not to think about the lunchboxes
+10 | K2 | I can't stop
+
+##### fw_ld7_pwa_0010 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=vehicle
+11 | K1 | Get in the car! GET IN THE CAR!
+12 | K2 | I'm in, I'm in, GO!
+13 | K1 | It won't start, why won't it start?!
+14 | K2 | Try again, try again, try again, TURN IT!
+
+##### fw_ld7_pwa_0011 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+15 | K1 | We're out of gas
+16 | K2 | We can't be out of gas
+17 | K1 | The needle's been on E for ten miles, I kept saying it'd make it
+18 | K2 | Then we're walking, grab what you can, we're walking from here
+
+##### fw_ld7_pwa_0012 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+19 | K1 | Who's got the keys? WHO HAS THE KEYS?
+20 | K2 | I thought you had them
+21 | K1 | I gave them to YOU!
+22 | K2 | They're in the ignition, they're in the- they've been in the ignition the whole time
+
+##### fw_ld7_pwa_0013 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=vehicle
+23 | K1 | I keep picturing hiding under a truck
+24 | K2 | What if there wasn't room?
+25 | K1 | I know. Panic keeps telling me hide before I even see a place
+· K2 | I'd worry about getting stuck, let's look at what we can actually use
+
+##### fw_ld7_pwa_0014 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=angry
+26 | K1 | Somebody's horn is stuck, it's been going for twenty minutes
+27 | K2 | It's bringing them all in
+28 | K1 | Then somebody go smash it!
+29 | K2 | You go smash it, go ahead, be my guest
+
+##### fw_ld7_pwa_0015 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim|world=vehicle
+30 | K1 | That car alarm's been going for an hour, I can't stand it
+31 | K2 | It'll stop when the battery dies
+32 | K1 | It's drawing them like flies!
+33 | K2 | Then let's go the other way, away from the alarm, it's all we can do
+
+##### fw_ld7_pwa_0016 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=sad|world=vehicle,door,road
+34 | K1 | Every car on the highway's empty, doors open, keys still in them
+35 | K2 | Where did everybody go?
+36 | K1 | I don't know, they just got out and walked off
+37 | K2 | Or got pulled off, I don't want to think about it
+
+##### fw_ld7_pwa_0017 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim|world=vehicle,cars
+38 | K1 | Check the trunks, there's gotta be something
+· K2 | Like what?
+39 | K1 | Water, a spare jacket, a tire iron, anything
+40 | K2 | Okay, but quick, quick, I don't like being out here with all these empty cars
+
+##### fw_ld7_pwa_0018 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+41 | K1 | Somebody's knocking, don't open it
+42 | K2 | What if it's a neighbor?
+43 | K1 | What if it isn't?! DON'T OPEN IT!
+44 | K2 | Who is it? Say your name! Say your NAME!
+
+##### fw_ld7_pwa_0019 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear|world=door
+45 | K1 | Lock the door, LOCK IT!
+46 | K2 | It is locked!
+47 | K1 | Put something against it, the chair, the table, anything!
+48 | K2 | It's moving, the whole door's moving, oh God, oh God
+
+##### fw_ld7_pwa_0020 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=door
+49 | K1 | Check the back door, did anybody check the back door?
+· K2 | I thought you did
+50 | K1 | I thought YOU did!
+51 | K2 | Go, go, go, both of you, now, if it's open we're- GO!
+
+##### fw_ld7_pwa_0021 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=window
+52 | K1 | Stay away from the window
+53 | K2 | I just want to look
+54 | K1 | Don't look, don't even stand near it, they see movement
+55 | K2 | Okay, okay, I'm crawling, I'm crawling to the other room
+
+##### fw_ld7_pwa_0022 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear|world=window
+56 | K1 | There's a face at the window, there's a face at the WINDOW!
+· K2 | Where?
+57 | K1 | Right there, right there, he's pressing his- he's just standing there, looking at me!
+58 | K2 | Get away from the glass, get away, get AWAY
+
+##### fw_ld7_pwa_0023 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim|world=window
+59 | K1 | Could we cover that window? I'd feel less exposed
+60 | K2 | We don't have a blanket
+· K1 | A coat might do, we can look for something
+· K2 | All right, let's see what we've actually got
+
+##### fw_ld7_pwa_0024 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+61 | K1 | Glass just broke, something broke glass in the back!
+62 | K2 | Was it a bird?
+63 | K1 | Birds don't break glass at three miles an hour, something's inside!
+64 | K2 | Stay together, stay behind me, get the poker, get anything
+
+##### fw_ld7_pwa_0025 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=window
+65 | K1 | Don't look out the window, don't look
+66 | K2 | Why? What's there?
+67 | K1 | Just don't, I'm serious, don't look
+68 | K2 | Now I HAVE to look
+
+##### fw_ld7_pwa_0026 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=stairs,building
+69 | K1 | Upstairs, go upstairs, everybody upstairs
+70 | K2 | They can climb stairs, can't they?
+71 | K1 | Don't ask me that, I don't want to know, go go go
+72 | K2 | Barricade the top, push the dresser, push it
+
+##### fw_ld7_pwa_0027 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear|world=inside
+73 | K1 | I once tried to hide in a closet. Kept waving everybody in
+74 | K2 | Room for how many?
+· K1 | Not enough, I was so scared I just kept saying squeeze
+· K2 | You'd want a way out too, not just a door you could shut
+
+##### fw_ld7_pwa_0028 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=building
+75 | K1 | I keep worrying our voices will carry outside
+76 | K2 | Then take a breath. You're scaring me more than the talking
+· K1 | What?
+77 | K2 | Just talk low, normal, like we're watching TV. I miss that
+
+##### fw_ld7_pwa_0029 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=sad|world=building
+78 | K1 | It's too quiet in this house, listen to it
+79 | K2 | I'll turn on the radio
+80 | K1 | No, no radio, there's nothing on the radio
+81 | K2 | Then hum something, I don't care, just fill it up
+
+##### fw_ld7_pwa_0030 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=building
+82 | K1 | Check every room, check the kitchen, check the closets
+· K2 | Why?
+83 | K1 | Because I heard something, I know I heard something
+84 | K2 | I'll start with the bedrooms, you take the hall, keep talking to me
+
+##### fw_ld7_pwa_0031 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=stairs,building
+85 | K1 | Do they climb stairs? Does anybody know?
+86 | K2 | I saw one on the porch steps
+87 | K1 | Steps aren't stairs!
+88 | K2 | They're all the same to somebody who's trying to eat you, I'd barricade it
+
+##### fw_ld7_pwa_0032 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=fence
+89 | K1 | The fence won't hold, it's just chain-link, it's already bending
+90 | K2 | We've got the other one, the back one
+91 | K1 | How long before they find the back one?
+92 | K2 | Stop, stop, I can't, I can't do that math
+
+##### fw_ld7_pwa_0033 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=fence
+93 | K1 | Climb the fence, CLIMB, GO GO GO!
+94 | K2 | I can't, I've got the baby, I can't climb!
+95 | K1 | Hand her to me, hand her up, I've got her, I've got her!
+96 | K2 | Don't drop her, DON'T DROP HER
+
+##### fw_ld7_pwa_0034 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear|world=fence
+97 | K1 | They're at the fence, they're all at the fence, there's like twelve of them
+98 | K2 | Are they getting through?
+99 | K1 | They're just pushing, they're all pushing, I think it's gonna go
+100 | K2 | Then we go NOW, out the back, don't wait to see
+
+##### fw_ld7_pwa_0035 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=trees
+101 | K1 | Something moved in the trees
+102 | K2 | A deer
+103 | K1 | It stood up, it stood up like a man
+104 | K2 | Stop, stop talking, back away slowly, back away
+
+##### fw_ld7_pwa_0036 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=trees,road
+105 | K1 | We should cut through the woods, stay off the road
+106 | K2 | Are you crazy? You can't see anything in the woods!
+107 | K1 | I don't know! I just want to get out of the open!
+· K2 | And walk into something we can't see? Slow down, think for a second
+
+##### fw_ld7_pwa_0037 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear|world=trees
+108 | K1 | A man just walked out of the tree line, he's carrying something
+· K2 | What is it?
+109 | K1 | Don't know, it's big, it's wrapped in a sheet, he's coming this way
+110 | K2 | Don't let him close, tell him to stop, tell him to STOP
+
+##### fw_ld7_pwa_0038 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim|world=trees
+111 | K1 | The woods are quiet, no birds
+· K2 | I noticed
+112 | K1 | Where'd the birds go? Why are the birds gone?
+113 | K2 | They left, everything with sense left, we're the idiots still standing here

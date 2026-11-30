@@ -1,0 +1,697 @@
+# SNAY · Genel NPC sohbetleri · 31/47 · 360 replik
+# Çıktıyı SNAY_31.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 10756–11115 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s4_calls_hat_off_028 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=grim
+10756 | K1 | Sheriff says if they're up and biting, it's a head shot, and we sort the law out after
+10757 | K2 | He put that on paper?
+10758 | K1 | He said it with his hat in his hands, that's as close to paper as he gets
+· K3 | Good enough for me
+10759 | K2 | Good enough till somebody's lawyer shows up
+
+##### s4_calls_hazmat_rumor_054 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=fear
+10760 | K1 | Trooper told me a tanker flipped on the interstate Thursday, chemical of some kind
+10761 | K2 | I heard it was something they were testing on the base
+10762 | K3 | Heard rabies from a bat colony at the caves
+10763 | K1 | So we got three answers and zero of them from anybody who'd know
+10764 | K2 | Pick the one that lets you sleep
+
+##### s4_calls_hospital_lot_008 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=fear|world=vehicle
+10765 | K1 | They want a car on the hospital lot around the clock, crowd control
+10766 | K2 | Crowd of what? Sick folks, or the families of sick folks?
+10767 | K3 | Both, and some of the sick ones don't stay in the beds
+10768 | K1 | We draw straws, I had it last night and I'm not going back without the shotgun
+
+##### s4_calls_ink_pad_020 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=grim|world=building
+10769 | K1 | Booked a man Friday for assault on a nurse, rolling his prints, he went for my fingers
+10770 | K2 | You get a full card on him?
+10771 | K1 | Got a left thumb, he's still in holding, nobody wants to walk that hallway anymore
+10772 | K2 | Put the thumb in the file, somebody might want it
+
+##### s4_calls_k9_bosco_035 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,6|mood=sad
+10773 | K1 | Bosco wouldn't get out of the unit on the Rosewood call, first time in six years he didn't want to work
+10774 | K2 | Dogs know things
+10775 | K1 | He's still back there, won't come out for me, won't come out for his food
+
+##### s4_calls_lawnmower_007 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=0,1|mood=funny
+10776 | K1 | Know what I did Friday afternoon? Took a report on a stolen lawnmower
+10777 | K2 | Riding or push?
+10778 | K1 | Push, man was real tore up about it
+10779 | K3 | Bet he's gotten over it
+
+##### s4_calls_lights_no_siren_055 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,5|mood=calm
+10780 | K1 | New rule, lights only, no siren
+10781 | K2 | Code 3 without the three?
+10782 | K1 | I'd keep the siren off unless we need it, quiet gives us a chance to listen
+10783 | K2 | Code two and a half, then
+
+##### s4_calls_loretta_console_005 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,3|mood=warm
+10784 | K1 | Loretta's been on the console since six Friday morning, won't go home
+10785 | K2 | Her place is out past Ekron, maybe she knows something we don't
+10786 | K1 | Brought her a honey bun from the machine, she said thank you, baby, and keyed right back up
+
+##### s4_calls_mayor_time_042 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=funny
+10787 | K1 | Mayor came by and asked when we'd have the situation under control
+· K2 | What'd you say?
+10788 | K1 | Said I'd get back to him, he wanted a time, so I gave him one
+10789 | K2 | What time?
+10790 | K1 | Four-fifteen, I didn't say which day
+
+##### s4_calls_mutter_boat_ramp_029 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=1,5|mood=grim
+10791 | K1 | Friday, twenty-one forty, Responded to the Fallas Lake boat ramp
+10792 | K1 | Saturday, oh-three-fifteen, same boat ramp, same man
+10793 | K1 | Same man, still wearing my handcuffs
+
+##### s4_calls_mutter_feed_store_021 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=0,3|hour=21,4|mood=fear
+10794 | K1 | 10-33, 10-33, any unit near the feed store on Main
+10795 | K1 | Anybody, come on now, somebody pick up
+10796 | K1 | Well... show me 10-8, alone, I guess
+
+##### s4_calls_mutter_report_003 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=0,3|mood=grim
+10797 | K1 | Subject was unresponsive to verbal commands, subject was unresponsive to the baton
+10798 | K1 | Subject was unresponsive to a whole lot of things, Lord
+10799 | K1 | How in the world am I supposed to word the rest of this?
+
+##### s4_calls_mutter_ticket_book_053 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=0,4|hour=16,5|mood=calm
+10800 | K1 | Citation book's still got eleven blank pages
+10801 | K1 | Old me would've filled them by Tuesday
+10802 | K1 | Using 'em to start the grill tonight, is what new me is doing
+
+##### s4_calls_nine_dogs_018 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=funny
+# Bağlam satırında {town} = konuşana en yakın kasaba (bulunamazsa bu ilçe).
+· K1 | You notice every dog in {town} has been barking since Thursday night?
+10803 | K2 | I took nine noise complaints about it Friday, nine
+10804 | K1 | Should've taken the dog's statement
+
+##### s4_calls_nursing_home_017 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=grim
+10805 | K1 | Rosewood nursing home called, three residents are up and walking that shouldn't be able to
+10806 | K2 | Shouldn't be able to how?
+10807 | K1 | The nurse wouldn't say it on the phone
+10808 | K3 | I'll take it, my granny was in there eight years, I know every hall in that place
+
+##### s4_calls_one_bell_048 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,3|mood=grim
+10809 | K1 | Sunday morning, and not one church bell in this whole town
+10810 | K2 | Pastor Heflin rang his at six, I heard it
+10811 | K1 | Then why'd you let me say that?
+10812 | K2 | Because he rang it once, and then he stopped
+
+##### s4_calls_overtime_math_030 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,5|mood=funny|world=building
+10813 | K1 | By my figuring I'm owed sixty-two hours of overtime since Friday
+10814 | K2 | So put in for it
+10815 | K1 | With who? The county clerk is up on the courthouse roof with a deer rifle
+10816 | K2 | Leave the slip under her door, then, she'll come down eventually
+
+##### s4_calls_prayed_maple_038 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=sad|world=vehicle
+10817 | K1 | I prayed in the car before I went in on Maple Street, haven't done that since I was a rookie
+10818 | K2 | Did it do any good?
+10819 | K1 | I walked back out
+
+##### s4_calls_public_pool_037 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=grim
+10820 | K1 | Call at the public pool, Lifeguard pulled a boy off the bottom and the boy bit him
+10821 | K2 | The boy was drowned?
+10822 | K1 | Was, then he wasn't
+
+##### s4_calls_raw_hands_047 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,3|mood=fear
+10823 | K1 | I've washed my hands eleven times since that call, they're raw
+10824 | K2 | It never touched your skin
+10825 | K1 | It got my sleeve, I threw the shirt in a dumpster, I keep thinking about the sleeve
+
+##### s4_calls_ray_hand_026 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=fear
+10826 | K1 | Ray took a bite on the web of his hand at the gas station on 31W
+10827 | K2 | He's fine, he went to the ER and they cleaned it out
+10828 | K3 | He called me from the ER at two in the morning, said his hand felt like it belonged to somebody else
+10829 | K1 | And you went back to sleep?
+10830 | K3 | I did not go back to sleep
+
+##### s4_calls_red_bike_044 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,5|hour=4,11|mood=sad
+10831 | K1 | Took a runaway report Friday afternoon, twelve-year-old girl, red bike, pink streamers
+10832 | K2 | She turn up?
+10833 | K1 | Saw the bike this morning outside the ice cream stand in Riverside, kickstand down
+
+##### s4_calls_riot_helmets_041 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=calm
+10834 | K1 | Found the riot helmets in the back of evidence, nineteen seventy-eight issue
+10835 | K2 | Visors work?
+10836 | K1 | They go up fine, I haven't got one to come back down
+10837 | K3 | Wear it up, then, beats your bare face
+
+##### s4_calls_scanner_crowd_010 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,3|mood=angry|world=vehicle,cars
+10838 | K1 | I remember every time we keyed up it felt like half the county came to watch
+10839 | K2 | Even on car-to-car?
+10840 | K1 | Even there.. a kid at a gas station read back my plate number
+
+##### s4_calls_seatbelt_033 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=0,3|mood=calm|world=vehicle,window
+10841 | K1 | One-car wreck on 31W, driver's still buckled in, and he's reaching for me through the window
+10842 | K2 | You cut the belt?
+10843 | K1 | I did not cut the belt
+10844 | K3 | Good, that seatbelt is doing the Lord's work
+
+##### s4_calls_shade_024 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=grim
+10845 | K1 | Coroner quit answering, what do we do with the ones we put down?
+10846 | K2 | Tag the toe, write the address on the tag, lay 'em in the shade
+10847 | K1 | There's no shade left on Elm Street
+
+##### s4_calls_six_rounds_006 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=fear|world=road
+10848 | K1 | Twelve years on the road and I never drew on anything but a sick dog
+10849 | K2 | How many times did you fire?
+10850 | K1 | Six, he kept coming, I counted every one, 'cause I figured there'd be a review board
+10851 | K2 | There's gonna be one, right? There's still gonna be a board
+10852 | K1 | Sure there is
+
+##### s4_calls_stand_by_049 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,7|mood=grim
+10853 | K1 | Last line in the dispatch log is Loretta's handwriting, all units, all units, stand by
+10854 | K2 | Stand by for what?
+10855 | K1 | Doesn't say, her pen's still lying in the crack of the book
+
+##### s4_calls_station_wagon_025 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,2|mood=funny
+10856 | K1 | Clocked a station wagon doing ninety-one on Dixie Highway and let it go
+· K2 | Why?
+10857 | K1 | Grandmother driving, six kids in the back hollering that the neighbors were eating people
+10858 | K2 | Should've written her anyway
+10859 | K1 | I thought about it, honestly, she was doing ninety-one
+
+##### s4_calls_swear_him_in_046 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=funny|world=vehicle
+10860 | K1 | Fella in a pickup's been tailing my car all day, wants to help
+10861 | K2 | He armed?
+10862 | K1 | Thirty-thirty and a cooler full of pop
+10863 | K3 | Swear him in
+10864 | K1 | We can do that?
+10865 | K3 | Sheriff can, Sheriff ain't here, raise your right hand is about all I remember of it
+
+##### s4_calls_tv_truck_027 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=angry|world=vehicle
+10866 | K1 | TV truck from Louisville was at the roadblock filming us
+10867 | K2 | What'd you tell them?
+10868 | K1 | Told them to turn around, cameraman asked me to say it again, he'd missed it
+· K2 | Did you?
+10869 | K1 | Louder
+
+##### s4_calls_twenty_one_feet_034 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,5|mood=calm
+10870 | K1 | Academy spent a week on edged weapons and not one hour on anything like this
+10871 | K2 | Twenty-one feet, man with a knife closes twenty-one feet before you clear leather
+10872 | K1 | These don't carry knives
+10873 | K2 | Rule still holds, you keep your twenty-one feet
+
+##### s4_calls_two_clicks_031 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,4|mood=warm
+10874 | K1 | My mama sits up with the scanner every night, she knows my unit number
+10875 | K2 | So key up and tell her you're alright
+10876 | K1 | Can't say that on county air, I click the mic twice, that's our thing
+10877 | K2 | She click back?
+10878 | K1 | She don't have a radio, she just listens
+
+##### s4_calls_two_to_car_013 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,3|mood=calm|world=vehicle,cars
+10879 | K1 | Sheriff's orders, nobody rides alone, two to a car, and the passenger carries the long gun
+10880 | K2 | We got fourteen cars and nine people who showed up for shift
+10881 | K1 | Then it's two to a car and five cars sit in the lot
+10882 | K3 | And the calls those five would've taken?
+10883 | K1 | They ring, you want that in writing, I'll put it in writing
+
+##### s4_calls_vest_arms_039 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,4|mood=fear
+10884 | K1 | Vest don't cover your arms, vest don't cover your neck, what's the vest even for?
+10885 | K2 | Keeps you from getting shot by a scared deputy
+10886 | K1 | That's a lot of us this week
+
+##### s4_jail_asked_to_stay_035 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,30|mood=funny|world=door
+10887 | K1 | Four inmates asked to stay locked up when we opened the doors
+10888 | K2 | Four sensible men
+10889 | K1 | Three sensible, the fourth just owed money to somebody in Irvington
+
+##### s4_jail_b_pod_vote_001 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=angry
+10890 | K1 | Jailer says we open B pod, let 'em take their chances out there
+10891 | K2 | B pod's got Darnell Hayes, he beat a store clerk half to death with a register drawer
+10892 | K3 | B pod's also got thirty men in for child support and hot checks
+10893 | K1 | So pick, pick right now which thirty-one of 'em sit in a locked box
+10894 | K2 | I'm not picking, I'm saying Hayes stays put
+
+##### s4_jail_block_walls_040 · 2 konuşmacı #####
+# Oyun koşulları reg=law|tmp=veteran|day=10,120|mood=calm|world=fence
+10895 | K1 | Eighteen inches of block, razor wire on the yard, one way in
+10896 | K2 | Built to keep people in
+10897 | K1 | Concrete don't know which side of it you're standing on
+
+##### s4_jail_blue_mattress_037 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=4,90|hour=4,11|mood=funny
+10898 | K1 | Slept on an inmate mattress last night, blue vinyl, two inches thick
+10899 | K2 | How was it?
+10900 | K1 | I understand the inmates a whole lot better this morning
+10901 | K3 | You were always mean before your coffee, don't blame the mattress
+
+##### s4_jail_bondsman_receipt_019 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,5|mood=funny
+10902 | K1 | Bail bondsman showed up Saturday to post bond on a client
+10903 | K2 | In the middle of all this?
+10904 | K1 | Said a deal's a deal, paid cash, I wrote him a receipt
+10905 | K2 | You wrote him a receipt
+10906 | K1 | It's procedure
+
+##### s4_jail_booking_binder_028 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=10,120|mood=grim|world=road
+10907 | K1 | I kept the booking photo binder, everybody we released
+10908 | K2 | Why haul that around?
+10909 | K1 | So when one of them's standing in the road with a rifle, I know if I'm talking to a check kiter or a Hayes
+
+##### s4_jail_brights_three_051 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=5,90|hour=22,4|mood=fear|world=vehicle
+10910 | K1 | Car pulled up to the sally port gate at midnight, flashed its brights three times
+10911 | K2 | One of ours?
+10912 | K1 | Ours used to flash three, nobody got out, by dawn it was gone
+
+##### s4_jail_broom_handle_018 · 2 konuşmacı #####
+# Oyun koşulları reg=law|role=law_corrections|day=1,6|mood=fear
+10913 | K1 | Walked the tier with a flashlight and a broom handle, that's what the Commonwealth issued me
+10914 | K2 | A broom handle?
+10915 | K1 | No guns past the sally port, they stay in the lockbox, ours too
+10916 | K2 | Right, wouldn't want to break that one
+
+##### s4_jail_camera_four_025 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,20|hour=22,5|mood=fear|world=building
+10917 | K1 | Camera four's showing movement in the kitchen
+10918 | K2 | Camera four's been broke since May
+10919 | K1 | Then you tell me what I'm looking at
+
+##### s4_jail_cellie_fourteen_010 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,6|mood=fear
+10920 | K1 | Man in fourteen started screaming Saturday about his cellie, screamed for an hour straight
+· K2 | And then?
+10921 | K1 | Then he quit, now there's two of them in fourteen with their arms through the bars
+
+##### s4_jail_commissary_audit_029 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=4,60|mood=funny
+10922 | K1 | Commissary had three cases of peanut butter crackers and a case of noodle cups
+10923 | K2 | Had?
+10924 | K1 | I signed for every box, I want that on the record, somebody's gonna audit me
+
+##### s4_jail_count_again_042 · 2 konuşmacı #####
+# Oyun koşulları reg=law|role=law_corrections,law_deputy|day=2,60|mood=fear
+10925 | K1 | Count again
+10926 | K2 | I counted twice, nine
+10927 | K1 | We had ten in the dayroom at noon
+10928 | K2 | Counting again
+
+##### s4_jail_county_orange_015 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=5,120|mood=grim
+10929 | K1 | Saw three of 'em in county orange out on 31W today
+· K2 | Ours?
+10930 | K1 | Didn't get close enough to read the stencil on the back, didn't want to
+
+##### s4_jail_crank_doors_009 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,8|mood=fear|world=door
+10931 | K1 | Power's out, so the pod doors are on manual, crank handle, one door at a time
+10932 | K2 | How long a door?
+10933 | K1 | Ninety seconds of cranking with your back to the tier
+10934 | K2 | I'll crank, you watch my back, and don't you blink
+
+##### s4_jail_d_pod_rattle_031 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,40|hour=21,4|mood=fear
+10935 | K1 | You hear that? Bars rattling in D pod
+10936 | K2 | D pod's empty, we cleared D pod on Sunday
+10937 | K1 | Then who's rattling?
+10938 | K2 | Get a flashlight, not the big one, the one that has batteries
+
+##### s4_jail_eddyville_017 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=3,40|mood=funny
+10939 | K1 | Old man in cell four did twenty years at Eddyville, he asked me was it safe to go out
+· K2 | What'd you tell him?
+10940 | K1 | Told him no, he said, well then, I'll stay, like I'd offered him a ride someplace
+10941 | K3 | Smartest man in the building
+
+##### s4_jail_elected_jailer_008 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=2,12|mood=funny|world=vehicle
+10942 | K1 | Jailer's an elected office in this Commonwealth, we voted for that man, twice
+10943 | K2 | Where'd he go?
+10944 | K3 | Took the transport van and his wife's piano
+10945 | K1 | He's lost my vote
+
+##### s4_jail_fort_desk_050 · 2 konuşmacı #####
+# Oyun koşulları reg=law|tmp=veteran|day=20,200|mood=grim
+10946 | K1 | We're not a jail anymore, we're a fort with a booking desk
+10947 | K2 | Somebody still sits at that desk every morning
+10948 | K1 | That's the part I can't let go of
+
+##### s4_jail_free_men_033 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=8,120|mood=angry
+10949 | K1 | Heard the ones that busted out of the prison are calling themselves free men now
+10950 | K2 | Free men carrying our shotguns
+10951 | K3 | They can call themselves the Baptist choir, I still got their numbers memorized
+
+##### s4_jail_generator_days_026 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,60|mood=calm|world=generator
+10952 | K1 | Generator's got fuel for nine days if we run the walk-in cooler and the control room, nothing else
+10953 | K2 | Cameras?
+10954 | K1 | Cameras go, we got eyes
+
+##### s4_jail_gentry_den_006 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=10,120|mood=angry|world=door
+# Bağlam satırında {den} = in veya saklanılan yer, özel bilgi yoksa dönmek istemediği bir yer.
+· K1 | Saw Tyler Gentry with that crowd hitting houses out by {den}, I let him out of C pod my own self
+10955 | K2 | You didn't know how he'd turn out
+10956 | K1 | I read his jacket, I knew, I opened the door anyway
+
+##### s4_jail_gray_shirt_021 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=8,120|mood=funny
+10957 | K1 | Quit wearing the jail uniform, gray shirt, dark pants, from ten feet it looks like a jumpsuit
+10958 | K2 | Folks shooting at you?
+10959 | K1 | A deputy did, took me for an escapee, hand to God
+10960 | K2 | Which deputy?
+10961 | K1 | Not saying, but he's sitting real close to you
+
+##### s4_jail_hayes_still_020 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=6,60|mood=grim
+10962 | K1 | Darnell Hayes is still in B pod
+10963 | K2 | Still? Nobody's fed B pod in a week
+10964 | K1 | I didn't say he was still eating
+
+##### s4_jail_he_wasnt_sick_044 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,30|mood=angry
+10965 | K1 | You locked a man in a cage and walked off, say it like it is
+10966 | K2 | I locked a sick man in a cage so he couldn't bite the well ones
+10967 | K1 | He wasn't sick when you turned the key
+10968 | K2 | He was by the time I got it back out of the lock
+
+##### s4_jail_intake_wall_043 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,40|mood=sad|world=building
+10969 | K1 | Somebody scratched words into the intake cell wall, fresh, tell my mom it wasn't the drugs
+10970 | K2 | Who was in intake?
+10971 | K1 | Three different men this week, none of 'em around to ask
+
+##### s4_jail_juvenile_hold_047 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,20|mood=sad
+10972 | K1 | Juvenile hold had one kid, fourteen, lifted a cassette from the Rosewood pharmacy
+10973 | K2 | Did somebody come for him?
+10974 | K1 | He kept sleeping in the break room.. asked every hour whether his mom had called, I don't know where he went after
+
+##### s4_jail_last_booking_dui_005 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,4|mood=grim|world=road
+10975 | K1 | Last man we booked Friday was a DUI off the Riverside road, blew a point one six
+10976 | K2 | He still in holding?
+10977 | K1 | Turned him loose Saturday, figured he'd sobered up enough for whatever this is
+
+##### s4_jail_lock_myself_in_013 · 2 konuşmacı #####
+# Oyun koşulları reg=law|role=law_corrections,law_deputy,law_sergeant|day=5,120|mood=grim|world=building
+10978 | K1 | Eleven years I spent counting the hours till I got out of this building
+· K2 | And now?
+10979 | K1 | Now I lock myself in it every night and say thank you
+
+##### s4_jail_marcus_polite_027 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,40|mood=warm|world=door
+10980 | K1 | Kid named Marcus pulled me up off the floor in C pod, door was wide open, he could've run
+· K2 | Did he?
+10981 | K1 | He helped me crank it shut first, then he asked could he go now, real polite, Sir, can I go now
+
+##### s4_jail_monday_docket_016 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,12|mood=funny
+10982 | K1 | Monday's docket had forty-one cases on it
+10983 | K2 | Continuance?
+10984 | K1 | Indefinite, I'd say the motion's granted
+
+##### s4_jail_mother_at_glass_014 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,20|mood=sad
+10985 | K1 | Woman at the front glass asking after her boy, Kevin Ashby, Possession
+10986 | K2 | Was he one we let walk?
+10987 | K1 | Walked out Saturday with his property bag
+10988 | K2 | Did you tell her?
+10989 | K1 | She asked which way he went, I said north, she looked like she needed a direction
+
+##### s4_jail_mutter_booking_number_053 · 1 konuşmacı #####
+# Oyun koşulları reg=law|role=law_corrections|day=10,200|mood=angry
+10990 | K1 | Nine three oh seven one four, that's the number I gave him
+10991 | K1 | Now he's out there with a deer rifle robbing folks on 31W
+10992 | K1 | I'll see that number again, I'll see it
+
+##### s4_jail_mutter_collect_phone_007 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=3,40|hour=23,4|mood=fear
+10993 | K1 | Dayroom phone rang at two in the morning, the collect phone, it only dials out
+10994 | K1 | It doesn't ring, it can't ring
+10995 | K1 | Didn't pick it up, not going down there to look, either
+
+##### s4_jail_mutter_count_clear_002 · 1 konuşmacı #####
+# Oyun koşulları reg=law|role=law_corrections|day=5,120|hour=5,9|mood=calm
+10996 | K1 | Count time, a pod, zero, B pod, zero, C pod, zero
+10997 | K1 | Count clear
+10998 | K1 | Still got to say it, day don't start till somebody says it
+
+##### s4_jail_mutter_crayon_023 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=3,90|mood=sad|world=window
+10999 | K1 | Visitation room still has the little plastic kid chairs
+11000 | K1 | Crayon picture taped to window three, purple house, a dog, says DADDY across the top
+
+##### s4_jail_mutter_key_ring_030 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=2,90|mood=calm|world=door
+11001 | K1 | Forty-two keys on this ring, I know every one of 'em by feel in the dark
+11002 | K1 | Only need the front door key anymore
+11003 | K1 | Still carry all forty-two
+
+##### s4_jail_mutter_mail_bin_039 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=4,90|mood=sad
+11004 | K1 | Outgoing mail bin's still full, inmate letters, stamped and sealed
+11005 | K1 | Put 'em in my duffel, post office don't open back up, I'll walk 'em around myself
+
+##### s4_jail_mutter_tap_bars_045 · 1 konuşmacı #####
+# Oyun koşulları reg=law|day=2,40|mood=grim
+11006 | K1 | Tap the bars on every cell going by, habit, tap, tap, tap
+11007 | K1 | Nine grabbed my baton
+11008 | K1 | Not tapping nine anymore
+
+##### s4_jail_nurse_insulin_012 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,30|mood=warm|world=fence
+11009 | K1 | Nurse Abernathy stayed, jail nurse, fifty-nine years old, everybody else went over the fence
+11010 | K2 | Why'd she stay?
+11011 | K1 | Said her insulin patients weren't gonna give themselves their shots, now were they
+
+##### s4_jail_one_night_looter_049 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=14,150|mood=grim
+11012 | K1 | Caught one of the looters from the hardware store, what do we do with him?
+11013 | K2 | Put him in a cell
+11014 | K3 | And feed him what? We're down to commissary crackers ourselves
+11015 | K1 | One night in a cell, then we let him walk and tell everybody the jail's still open
+
+##### s4_jail_otis_menu_041 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=6,90|mood=funny
+11016 | K1 | Otis says if we're keeping him around, he wants his kitchen back
+11017 | K2 | He's not in custody anymore
+11018 | K1 | I told him that, he said then he's a volunteer, and volunteers pick the menu
+11019 | K3 | What's on the menu?
+11020 | K1 | Beans, he's real proud of it
+
+##### s4_jail_prison_bus_032 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,6|mood=fear|world=vehicle,door
+11021 | K1 | State transport bus broke down outside Rosewood, fifty-two men aboard and two guards
+11022 | K2 | Where's it now?
+11023 | K1 | Still sitting on the shoulder, door's open, I drove past slow and I did not stop
+
+##### s4_jail_razor_wire_hands_052 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=4,60|mood=grim|world=fence
+11024 | K1 | One got hung up in razor wire in the east yard once
+11025 | K2 | Was it still moving?
+11026 | K1 | Moving and making noise, we worried about what else might hear
+11027 | K3 | I remember wishing we'd worked out how to handle that before it happened
+
+##### s4_jail_reds_losing_048 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=4,90|mood=warm
+11028 | K1 | C pod used to beg me for the Reds game on the radio, station out of Cincinnati
+11029 | K2 | You let 'em have it?
+11030 | K1 | Only when the Reds were losing, gave them something else to be mad at besides me
+
+##### s4_jail_relieve_window_046 · 2 konuşmacı #####
+# Oyun koşulları reg=law|role=law_corrections,law_deputy,law_officer|day=6,120|mood=funny
+11031 | K1 | Shift change, I'm relieving you
+11032 | K2 | Relieving me to go where, exactly?
+11033 | K1 | Other end of the hall, it's got a window
+11034 | K2 | Well, why didn't you say so, hot dog
+
+##### s4_jail_rolled_sleeves_038 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,4|mood=fear|world=vehicle
+11035 | K1 | Leg irons, belly chain, cuffs, man was trussed up like a Christmas ham and still got his teeth into Sergeant Lyle
+11036 | K2 | Through the uniform?
+11037 | K1 | Forearm, Lyle had his sleeves rolled, it was ninety-five degrees in that van
+
+##### s4_jail_sheriffs_decision_036 · 3 konuşmacı #####
+# Oyun koşulları reg=law|tmp=veteran,seasoned|day=2,20|mood=grim
+11038 | K1 | Sheriff's decision, Nonviolent go home, violent stay, with water and a week of food
+11039 | K2 | And after the week?
+11040 | K1 | After the week it's the sheriff's decision again
+11041 | K3 | The sheriff's dead
+· K1 | Then it's mine
+
+##### s4_jail_three_hots_011 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=6,120|mood=funny|world=inside
+11042 | K1 | Three hots and a cot, that's what the boys in here used to call it
+11043 | K2 | I miss when we could complain about that
+11044 | K3 | Never thought a hot meal and somewhere to lie down would sound so good
+
+##### s4_jail_through_bars_024 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=2,20|mood=angry
+11045 | K1 | We should've put the sick ones down through the bars the first night
+11046 | K2 | They were inmates, in our custody
+11047 | K1 | They were in custody, now they're loose in the pods and we're the ones locked in control
+11048 | K3 | Keep it down, control room ain't soundproof
+
+##### s4_jail_tray_slots_003 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,6|mood=grim|world=building
+11049 | K1 | Kitchen's down to peanut butter and white bread, I'm feeding it through the tray slots
+11050 | K2 | All of 'em eating?
+11051 | K1 | All the living ones, twelve grabs at the slot, so I skip twelve
+11052 | K2 | Somebody needs to deal with twelve
+11053 | K1 | Keys are on the hook, go right ahead
+
+##### s4_jail_trustee_mop_004 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,40|mood=warm|world=door,building
+11054 | K1 | Trustee named Otis held the kitchen door with a mop handle while I got the nurse out
+11055 | K2 | What's he in for?
+11056 | K1 | Was in for, stripping copper off a church roof
+11057 | K2 | Well, I'd say he's square with the church now
+
+##### s4_jail_walkman_batteries_034 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,40|mood=sad
+11058 | K1 | Nineteen-year-old in cell two for missing court on a speeding ticket, a speeding ticket
+· K2 | You let him go?
+11059 | K1 | Sunday, gave him back his belt and his shoelaces and his Walkman, he asked me did I have batteries
+
+##### s4_jail_work_crew_022 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,5|mood=sad|world=trees
+11060 | K1 | Friday morning I had a work crew picking trash on the shoulder of 31W, six men in vests
+11061 | K2 | They all come back?
+11062 | K1 | Five, the sixth took off into the trees at lunch
+11063 | K3 | Smartest one of the six
+11064 | K1 | That's all I think about
+
+##### s4_partner_bag_of_ice_015 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,30|mood=sad
+11065 | K1 | Last thing Hollis ever put out on the air was, grab a bag of ice on your way back in
+· K2 | Did you?
+11066 | K1 | It's still in my trunk, water now
+
+##### s4_partner_bass_boat_013 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=5,60|mood=sad
+11067 | K1 | Tolliver was two payments from owning that bass boat free and clear
+11068 | K2 | It's still on the trailer behind his place
+11069 | K1 | Checked the tarp yesterday, wind had it loose, I tied it back down
+
+##### s4_partner_blood_draw_028 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,6|mood=fear
+11070 | K1 | Doctor at the ER drew blood off Kenny, said she'd call with the results
+11071 | K2 | Phones are down
+11072 | K3 | She said she'd call
+11073 | K1 | That's what I'm saying, she said it like she meant it
+
+##### s4_partner_bologna_049 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=4,60|mood=warm
+11074 | K1 | Didn't eat for two days after Denny, nobody said one word about it
+11075 | K2 | We noticed
+11076 | K1 | I know you did, half a bologna sandwich on my clipboard every morning
+· K2 | Don't look at me
+
+##### s4_partner_chihuahua_021 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=3,40|mood=funny
+11077 | K1 | Pruitt was the only deputy in this county ever bit by a suspect twice, before all this
+11078 | K2 | Once was nineteen eighty-eight, and it was a woman in a bathrobe
+11079 | K3 | And the other time?
+11080 | K2 | A Chihuahua... a witness, I'll have you know, not a suspect
+11081 | K1 | Hostile witness
+
+##### s4_partner_church_lot_029 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,20|mood=grim
+11082 | K1 | Jimmy turned in the back of my car on Wednesday
+· K2 | What'd you do?
+11083 | K1 | What you do, pulled into the Methodist church lot so it'd at least be somewhere decent
+
+##### s4_partner_coffee_maker_001 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=1,10|mood=fear|world=vehicle
+11084 | K1 | Danny kept his left hand in his jacket pocket the whole shift, in July
+11085 | K2 | Said he burned it on the coffee maker
+11086 | K1 | We don't have a coffee maker in that car
+11087 | K2 | I know we don't
+
+##### s4_partner_collins_plaque_011 · 3 konuşmacı #####
+# Oyun koşulları reg=law|day=1,12|mood=grim
+11088 | K1 | The Collins kid was on the job nineteen days
+11089 | K2 | Eighteen, his first shift was the twenty-first of June
+· K3 | Does it matter?
+11090 | K2 | It matters to his mama, it'll go on the plaque
+11091 | K1 | There's no plaque
+11092 | K2 | There's gonna be one
+
+##### s4_partner_crossed_notes_020 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,20|mood=sad|world=road
+11093 | K1 | Luanne drove to the West Point station to find me, I drove to Muldraugh looking for her
+11094 | K2 | You passed each other on the road?
+11095 | K1 | Found her note taped to my desk, waited an hour, going to yours
+
+##### s4_partner_debs_car_014 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=3,60|mood=warm
+11096 | K1 | You'd have liked Deb, she'd have made you peel off those wet socks before you sat in her car
+11097 | K2 | Her car?
+11098 | K1 | Unit 9 was her car, I just got to drive it some
+
+##### s4_partner_ditch_radio_009 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=0,6|mood=fear
+11099 | K1 | I called officer down on every channel we have, nobody came
+11100 | K2 | There was nobody left to come, that's not on you
+11101 | K1 | Sat with him in the ditch forty minutes, held his radio up by his ear so he could hear somebody trying
+
+##### s4_partner_dottie_channel_046 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=2,30|mood=warm
+11102 | K1 | When Dottie's voice came over the Rosewood channel I pulled onto the shoulder and just sat there
+11103 | K2 | She was at the firehouse the whole time?
+11104 | K1 | The whole time, I had the mic in both hands and couldn't make my thumb key it
+
+##### s4_partner_dunk_tank_031 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=5,90|mood=sad|world=rain
+11105 | K1 | Only picture I got of me and Bud is at the county fair dunk tank, I'm soaked and he's laughing so hard he's a blur
+11106 | K2 | That's a good picture
+11107 | K1 | I hated that picture for three years
+
+##### s4_partner_earl_pike_010 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=5,90|mood=sad
+11108 | K1 | His name was Earl Pike, badge two-eleven
+11109 | K2 | Earl Pike
+11110 | K1 | Somebody besides me needed to say it, that's all
+11111 | K2 | Earl Pike, two-eleven, I've got it now
+
+##### s4_partner_fifteen_wide_024 · 2 konuşmacı #####
+# Oyun koşulları reg=law|day=4,60|mood=sad
+11112 | K1 | Big Tom's duty boots are still under the bench, fifteen wide
+11113 | K2 | Somebody could use those
+11114 | K1 | Name me somebody
+11115 | K2 | Yeah, alright

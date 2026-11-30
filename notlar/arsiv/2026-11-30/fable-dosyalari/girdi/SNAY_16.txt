@@ -1,0 +1,675 @@
+# SNAY · Genel NPC sohbetleri · 16/47 · 357 replik
+# Çıktıyı SNAY_16.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 5382–5738 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### fw_ld4_smalltalk_a_0017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=6,11
+· K1 | Did you sleep?
+5382 | K2 | A little, you?
+5383 | K1 | Not a wink, I counted every noise
+5384 | K2 | Next time wake me, I'll count the second half
+5385 | K1 | Deal, shake on it, no, wait, germs, nod on it
+
+##### fw_ld4_smalltalk_a_0018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=6,11
+5386 | K1 | Smells like coffee, am I dreaming?
+5387 | K2 | Nope, I found a jar of instant behind the shelves, one cup, we share
+5388 | K1 | You're an angel
+5389 | K2 | I'm a hoarder, but thanks
+
+##### fw_ld4_smalltalk_a_0019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=6,11
+5390 | K1 | Morning, sunshine
+5391 | K2 | Don't, I'm not ready, I'm not even awake
+5392 | K1 | It's the best part of the day, nobody's dead yet
+5393 | K2 | ...that's weirdly comforting, give me a minute
+
+##### fw_ld4_smalltalk_a_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=21,4
+5394 | K1 | You can't sleep either?
+5395 | K2 | Every time I close my eyes I hear scratching
+5396 | K1 | Same, let's just sit here, talk about nothing
+· K2 | Like what?
+5397 | K1 | Anything, tell me what you had for breakfast the day before all this
+5398 | K2 | Cinnamon toast, with too much butter, my mother's recipe
+
+##### fw_ld4_smalltalk_a_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=21,4
+5399 | K1 | Who's on watch?
+5400 | K2 | Me, go back to sleep
+5401 | K1 | I can't, I just keep thinking
+· K2 | About what?
+5402 | K1 | About the people I left behind
+5403 | K2 | ...yeah, me too, me too
+
+##### fw_ld4_smalltalk_a_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=21,4
+5404 | K1 | Shh, did you hear that?
+5405 | K2 | Hear what?
+5406 | K1 | Never mind, probably nothing
+5407 | K2 | 'Probably nothing', that's what everybody says right before it's something
+5408 | K1 | Sorry, sorry, I'll shut up
+
+##### fw_ld4_town_a_0001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5409 | K1 | I remember the people arriving at the edge of town
+5410 | K2 | Refugees.. we thought from Louisville
+5411 | K1 | How many were there?
+5412 | K2 | Maybe twenty.. some with kids carrying everything they owned
+5413 | K1 | We should've done something
+5414 | K2 | Like what?.. We could barely feed ourselves
+5415 | K1 | I know.. I know but they looked so tired
+
+##### fw_ld4_town_a_0002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=16,5
+5416 | K1 | Somebody should tell them about the curfew
+5417 | K2 | What curfew?
+5418 | K1 | The one the deputy keeps shouting about, after dark everyone stays in
+5419 | K2 | Does anybody follow it?
+5420 | K1 | The ones who want to stay alive do
+
+##### fw_ld4_town_a_0003 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5421 | K1 | Anybody want to trade? I've got batteries
+5422 | K2 | What do you need?
+5423 | K1 | Anything salty, I'm starving for salt
+5424 | K2 | I've got a jar of pickles
+5425 | K1 | Pickles?! Pickles are PERFECT
+
+##### fw_ld4_town_a_0004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5426 | K1 | The deputy says we need volunteers for a watch rotation
+· K2 | How many?
+5427 | K1 | Eight, four on, four off
+5428 | K2 | I'll do it, I'm not sleeping anyway
+5429 | K1 | Thank you, you're a lifesaver
+
+##### fw_ld4_town_a_0005 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5430 | K1 | What's the word from the Fort?
+5431 | K2 | Nothing, nobody's heard anything
+5432 | K1 | They were supposed to send help
+5433 | K2 | They were supposed to do a lot of things
+
+##### fw_ld4_town_a_0006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+5434 | K1 | I wonder how many people are left in the county
+5435 | K2 | A few thousand, maybe
+5436 | K1 | Out of how many?
+5437 | K2 | Forty-something, thousand, forty-something thousand
+5438 | K1 | ...that's not a number I want to think about
+
+##### fw_ld4_town_a_0007 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=6,11
+5439 | K1 | Roll call, everyone who's still here, say your name
+5440 | K2 | Dale
+5441 | K1 | Brenda
+5442 | K2 | Chuck, Linda, Mr. Haskins, Earl, little Tommy
+5443 | K1 | Seven, we're seven, one more than yesterday
+5444 | K2 | Welcome to the new guy, whoever he is
+
+##### fw_ld4_town_a_0008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=21,4
+5445 | K1 | Curfew's in an hour
+5446 | K2 | Who counts the hours?
+5447 | K1 | The deputy, he's got the only working watch
+5448 | K2 | Of course he does
+5449 | K1 | Don't be bitter, be grateful, at least he's keeping time
+
+##### s11_a02_name_in_the_prayer_029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=30,400|mood=fear
+5450 | K1 | I'd have stayed, I was going to stay, I had my bag off my shoulder
+5451 | K2 | What turned you?
+5452 | K1 | Woman said grace and she put his name in it, right between the Lord's and amen
+
+##### s11_a04_short_is_how_a_lynching_goes_002 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=grim|world=building
+5453 | K1 | We done it proper, two spoke for him, two against, no cross-talk
+· K2 | And then?
+5454 | K1 | Then Earl read off the paper what he done, and we took hands, took an hour
+5455 | K3 | An hour's a long while in a church basement
+5456 | K1 | It's meant to be long, short is how a lynching goes
+
+##### s11_a05_flinches_at_a_diesel_037 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=60,400|mood=sad
+5457 | K1 | They give Orbry back
+5458 | K2 | Alive?
+5459 | K1 | Alive, thin, won't talk about the four days and he flinches at a diesel motor
+
+##### s11_a05_hand_on_the_mic_048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|hour=4,11|mood=sad
+5460 | K1 | Roy answered Foxtrot this morning, somebody called it and he answered it
+5461 | K2 | Who called it?
+5462 | K1 | Don't know, he sat with his hand on that mic about a minute before he keyed it
+
+##### s11_a05_just_roy_now_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=veteran,seasoned|day=30,400|mood=sad
+5463 | K1 | I'm Foxtrot-11, was
+5464 | K2 | Was?
+5465 | K1 | Nobody's answered Foxtrot in eleven days, so I reckon I'm just Roy now
+
+##### s11_a05_then_they_shoot_you_005 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=20,200|mood=grim|world=road
+5466 | K1 | Army's got the road shut at Ekron, here's how it goes and you listen
+· K2 | I'm listening
+5467 | K1 | They wave you off first, then they shoot the road in front of you, then they shoot you
+5468 | K3 | That order every time?
+5469 | K1 | Every time I've seen it, which is twice, twice is plenty for me
+
+##### s11_a05_what_i_had_to_give_em_019 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=sad|world=building
+5470 | K1 | I told 'em there's a church at Little Bethel with a roof and a stove in it
+5471 | K2 | Is there?
+5472 | K1 | There's a roof, I don't know about the stove, it's what I had to give 'em
+
+##### s11_a06_at_the_mailbox_not_the_house_017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=60,400|mood=grim|world=building
+5473 | K1 | That's twice now, we patch somebody up and they come back with friends
+5474 | K2 | So we quit patching people up?
+5475 | K1 | No, we patch 'em at the mailbox, not at the house, that's the change, that's all
+
+##### s11_a06_dont_ask_me_to_pick_001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=grim
+5476 | K1 | He's the only man in this county that can stitch you
+5477 | K2 | And he's the reason the Pruitt girl's buried out back of the shed
+5478 | K1 | Both, at once, that's just how it is, and don't ask me to pick one
+
+##### s11_a06_dont_say_why_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=grim
+5479 | K1 | Put it out on nineteen, say what we need and say what we'll pay for it
+5480 | K2 | That tells everybody with a rifle we got a sick woman and something to pay with
+5481 | K1 | Yeah, then write it careful, ask for a doctor and don't say why
+
+##### s11_a06_go_boil_the_water_005 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=grim|world=building
+5482 | K1 | It's got to come out of her and his are the only hands we've got
+5483 | K2 | Then he does it
+5484 | K3 | He does it, and if it goes bad, nobody in this house says one word to him, agreed?
+5485 | K4 | Nobody says a word out loud, that's the most you'll get and you know it
+5486 | K1 | That's what I'm asking for, out loud, go boil the water
+
+##### s11_a06_he_aint_said_no_again_045 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=grim
+5487 | K1 | He asked the doctor to do it, not one of us, the doctor
+5488 | K2 | That ain't a doctor's job
+5489 | K3 | Says he trusts him, don't want a friend doing it, he wants a professional
+5490 | K4 | And what'd the doctor say to that?
+5491 | K1 | Said no, then he sat down out there, and he's still sat there, and he ain't said it again
+
+##### s11_a06_over_a_rusty_nail_040 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=30,400|mood=grim|world=fence
+5492 | K1 | It was a scratch off a nail, a nail in the fence post
+5493 | K2 | You're sure of that
+5494 | K1 | Four days and he's fine, we near about did something to a man over a rusty nail
+
+##### s11_a06_somebody_sat_outside_with_a_lamp_030 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=30,400|mood=grim|world=door,building,water,road
+5495 | K1 | We once had two people bitten within an hour of each other.. on the creek road
+5496 | K2 | So it's the same clock twice
+5497 | K3 | Or one of 'em's a scratch, and a scratch ain't always it, you don't know that
+5498 | K4 | And somebody wanted them under the same roof as children
+5499 | K1 | We put them in a barn.. somebody sat outside all night with a lamp, I still don't know what was right
+
+##### s11_a06_still_reads_em_all_037 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=sad
+5500 | K1 | He reads the names out every night at nine, anybody looking for anybody
+5501 | K2 | That ever work?
+5502 | K1 | Twice, twice out of four hundred names, and he still reads 'em all every night
+
+##### s11_a06_wont_take_a_piss_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=funny|world=road
+5503 | K1 | Brother Stiles said back in July that road would shut, and it shut
+5504 | K2 | That was a guess
+5505 | K1 | A guess that come true, now folks won't take a piss without asking him first
+
+##### s11_a07_first_middle_and_last_004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|day=40,400|mood=grim
+5506 | K1 | Anybody dies, they go in the ground inside a day and somebody says their name out loud
+5507 | K2 | Their whole name?
+5508 | K1 | First, middle and last, takes two seconds, costs nothing, and it's what we've got
+
+##### s12_bell_two_bells_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|hour=5,9|mood=fear
+5509 | K1 | There's two bells going now, Cedar Grove and something further off answering it
+5510 | K2 | Another church
+5511 | K1 | I've lived here fifty one years and I can name every church with a bell, there's one
+
+##### s12_mon_broadcast_repeats_028 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,rescue|tmp=seasoned|hour=5,9|mood=grim
+5512 | K1 | The emergency thing on the AM dial's been playing the same forty seconds since the ninth
+5513 | K2 | Tape on a loop, somebody set it and left
+5514 | K1 | Yesterday it skipped, you could hear a room behind it for about two seconds, then it got fixed
+
+##### s11_a01_counts_the_cans_004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=grim|world=vehicle
+5515 | K1 | He let Sowder stay on after the truck business, everybody said that was decent of him
+5516 | K2 | It was decent
+5517 | K1 | Now Sowder counts the cans and reads the list out, funny how that landed
+
+##### s11_a01_he_asked_me_029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=grim|world=fence
+5518 | K1 | He asked me, asked, not told, said would I mind taking the back fence Sunday
+5519 | K2 | What'd you say?
+5520 | K1 | Said yes before he finished, then stood there feeling like I'd been robbed
+
+##### s11_a01_three_days_in_it_034 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=80,400|mood=grim|world=building,rain
+5521 | K1 | If he goes, this place has got about three days in it
+5522 | K2 | Three?
+5523 | K1 | Two if it rains, the wall don't hold a place together, he does, I hate saying it
+
+##### s11_a01_three_rifles_017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=grim
+5524 | K1 | Only three rifles go out the gate and he picks who carries 'em
+5525 | K2 | He picks the three that won't turn one on him
+5526 | K1 | That's what I said, you said it plainer
+
+##### s11_a01_watch_his_hands_009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=fear
+5527 | K1 | Watch his hands next time he reads the watch list out
+5528 | K2 | His hands?
+5529 | K1 | That's all I'm saying, watch his hands, then tell me that man's calm
+
+##### s11_a02_actual_bacon_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=60,400|mood=grim
+5530 | K1 | They had greens with bacon in 'em, actual bacon, and not the last of it either
+5531 | K2 | Where's a town get bacon this time of year?
+5532 | K1 | That's what I chewed on, and I do mean chewed, I cleaned the plate
+
+##### s11_a02_eleven_minutes_033 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=grim
+5533 | K1 | Getting in was easy, real easy, should've told me something
+5534 | K2 | How hard was getting out?
+5535 | K1 | Man at the gate had to go ask, walked off, asked, walked back, eleven minutes
+5536 | K3 | You timed it?
+5537 | K1 | I had a watch and nothing else to do, eleven minutes to let a man leave
+
+##### s11_a02_eleven_tickets_004 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=grim
+5538 | K1 | At that gate they kept your long gun, awful polite about it
+5539 | K2 | Did you get it back?
+5540 | K1 | They gave you a paper ticket. Mine read forty-one
+5541 | K3 | Forty-one tickets, how many folks had you seen in there?
+5542 | K1 | About thirty. Made me wonder who hadn't come back for theirs, couldn't know just by subtracting
+
+##### s11_a02_looking_down_at_the_square_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=grim|world=stairs,fence
+5543 | K1 | Man up that water tower with a rifle, day and night, two shifts
+5544 | K2 | That's a watch, we'd do the same thing
+5545 | K1 | Ours would face out, that ladder's inside the fence and he was looking down at the square
+
+##### s11_a02_ran_the_school_board_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=grim
+5546 | K1 | They call him the administrator, not mayor, not boss, administrator
+5547 | K2 | What was he before?
+5548 | K1 | Ran the school board, he says, and he says it like it settles something
+
+##### s11_a02_say_your_wifes_name_045 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=warm
+5549 | K1 | That you, Weldon?
+5550 | K2 | It's me, get that light out of my eyes
+5551 | K1 | Say your wife's name
+5552 | K2 | Odessa, same as Tuesday, same as it'll be Thursday
+5553 | K1 | Come on in, rules are rules, and you wrote half of 'em
+
+##### s11_a02_walked_them_fields_042 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=fear|world=door
+5554 | K1 | Boarding kennel on the edge of that town, twelve runs, doors stood open
+5555 | K2 | Somebody turned 'em loose
+5556 | K1 | Then they'd be out in them fields, I walked them fields, no dogs, no mess, no smell
+
+##### s11_a03_beat_us_by_a_week_038 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=grim
+5557 | K1 | Sav Rite's stripped, shelves, back room, loading dock, somebody beat us by a week
+5558 | K2 | Beat us by who?
+5559 | K3 | Whoever's got that backhoe running, is my guess
+5560 | K4 | So it's Friday cuts and no run Monday, say it plain to the house
+5561 | K1 | I'll say it after supper, bad news goes down easier on a full belly, that's just how it is
+
+##### s11_a03_coffee_for_lids_027 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=calm
+5562 | K1 | Half a pound of coffee bought us eight dozen canning lids
+5563 | K2 | Coffee for lids
+5564 | K1 | Coffee's a want, lids is a winter, you take that trade every time it's offered
+
+##### s11_a03_holding_em_out_at_me_041 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=funny
+5565 | K1 | Wickham's will take eggs, liquor, twenty-two shells and shoes, they won't take cash
+5566 | K2 | Nobody takes cash
+5567 | K1 | Fella tried to pay me in twenties last month, stood there holding 'em out at me
+
+##### s11_a03_list_of_the_polite_044 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=angry|world=fence
+5568 | K1 | I've asked you four times to sign that book
+5569 | K2 | I been here since June, I put this fence up with my hands
+5570 | K1 | I know you did, sign it anyway, else the book's just a list of the polite
+
+##### s11_a03_nobody_gets_two_portions_032 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=angry|world=door,building,inside
+5571 | K1 | Men on the wall should eat more, we're the ones out there carrying it
+5572 | K2 | Men on the wall do eat more, it's wrote on the door
+5573 | K3 | Not enough more, I've come in two notches on my belt since the fourth
+5574 | K4 | So has the woman doing the wash, and she ain't in here asking
+5575 | K1 | Half a cup more for wall shifts, nobody takes two portions, that's the ruling
+
+##### s11_a03_smart_man_his_daddy_035 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=calm
+5576 | K1 | The Sowder boy used to trade honest.. fourteen years old
+5577 | K2 | Fourteen and honest
+5578 | K1 | His daddy sent him thinking nobody'd shoot a kid.. I hated how he called that smart
+
+##### s11_a03_tell_me_days_010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=calm
+5579 | K1 | Quit telling me cans, tell me days
+5580 | K2 | Nine days, eleven if nobody works hard
+5581 | K1 | Nine days, hear how different that sits in your mouth than sixty-two cans?
+
+##### s11_a04_ask_the_first_one_first_006 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=grim
+5582 | K1 | I wrote that rule, nobody goes out alone
+· K2 | And?
+5583 | K1 | And I went out Tanner Road by myself Tuesday morning, so go on, say it
+5584 | K3 | What were you after out there?
+5585 | K1 | That's the second question, ask the first one first
+
+##### s11_a04_before_anybody_leaves_012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=calm|world=door
+5586 | K1 | Vote's done, now somebody says who does it, before anybody walks out that door
+5587 | K2 | Why before?
+5588 | K1 | 'Cause once we're all outside, the doing gets handed to whoever's slowest to leave
+
+##### s11_a04_came_in_here_instead_023 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=sad|world=inside
+5589 | K1 | Before anybody starts, I took the lard, two pound of it, Thursday night
+5590 | K2 | You could've put it back in the dark and nobody'd have counted
+5591 | K1 | I know, sat up thinking on that till about three, then I come in here instead
+
+##### s11_a04_counting_hands_008 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=fear
+5592 | K1 | We all put our hands up and said the words
+· K2 | So?
+5593 | K1 | He weren't listening to the words, he was counting hands, I watched his lips move
+
+##### s11_a04_everybody_seeing_him_in_it_032 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=grim
+5594 | K1 | Two weeks on the ditch
+5595 | K2 | He's sixty-one years old
+5596 | K1 | Then he digs slow, the ditch ain't the point, everybody seeing him in it is the point
+
+##### s11_a04_everybodyll_vote_different_047 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=funny|world=road
+5597 | K1 | We voted to move Sunday, then it come a gullywasher and took the low road out
+5598 | K2 | So the vote's dead
+5599 | K1 | Vote ain't dead, the road is, we'll vote again dry and everybody'll vote different
+
+##### s11_a04_id_like_it_done_decent_018 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=sad
+5600 | K1 | Who walks him to the gate
+· K2 | I will
+5601 | K1 | You? You're the one he hit with the pipe
+5602 | K2 | I know what he done, somebody's got to do it decent and I'd like it done decent
+
+##### s11_a04_ive_been_trapped_before_043 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=calm
+5603 | K1 | New rule, any rule we make gets read out on Sunday for a month after
+5604 | K2 | Why a month?
+5605 | K1 | 'Cause a rule nobody remembers is a snare, and I've been snared before
+
+##### s11_a04_put_it_in_your_book_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=angry
+5606 | K1 | I ain't sitting on that, I'll pull a double watch instead, all week, if you want
+5607 | K2 | Everybody wants the watch instead
+5608 | K1 | Then you've learned something about people and you can put it in your book
+
+##### s11_a04_see_how_long_it_takes_025 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=calm|world=door
+5609 | K1 | Nine rules on that door and seven of 'em are in his handwriting
+5610 | K2 | He wrote 'em 'cause nobody else would
+5611 | K1 | Then let's write the last two together, in front of everybody, and see how long that takes
+
+##### s11_a04_the_hour_and_the_paper_048 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=angry|world=building
+5612 | K1 | I want it read out, all of it, in the basement, with the paper and the hands
+5613 | K2 | Nobody's accusing you of anything, Roy
+5614 | K1 | Everybody's accusing me of everything and not saying it, I'd rather have the hour
+
+##### s11_a05_dont_go_find_out_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,300|mood=grim|world=cars
+5615 | K1 | Word is the line's thinning, fewer trucks up at the bridge than there was
+5616 | K2 | Thinning 'cause they won or thinning 'cause they left?
+5617 | K1 | Nobody's got an answer to that, and that's the truth of it, so don't go find out
+
+##### s11_a05_nobody_coughs_002 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned,veteran|day=20,400|mood=grim|world=vehicle
+5618 | K1 | They're on 31W walking south, both lanes full of 'em
+· K2 | How many?
+5619 | K1 | Don't matter how many, nobody shoots, nobody cranks a truck, nobody coughs, sit down
+
+##### s11_a05_quit_arguing_with_him_030 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|mood=sad
+5620 | K1 | That sergeant's still on the roadblock with two men and no orders since August
+5621 | K2 | Why don't he just leave?
+5622 | K1 | Says his relief's coming, says it flat, every time, I've quit arguing with him
+
+##### s11_a05_stop_where_you_stand_026 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=grim
+5623 | K1 | Fella on that bridge hollers at you from a long way off, real long way
+· K2 | And then?
+5624 | K1 | And then he don't holler twice, you hear a voice out there, you stop where you stand
+
+##### s11_a06_before_you_hand_it_to_ray_010 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=grim
+5625 | K1 | Whoever's holding that microphone writes down what happened here
+5626 | K2 | It's a radio, not a book
+5627 | K1 | It's the only book there is now, think on that before you hand it to Ray
+
+##### s11_a06_give_it_to_whoever_groans_050 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=60,400|mood=funny
+5628 | K1 | I'm done with it, somebody else can have the microphone
+5629 | K2 | Nobody wants it
+5630 | K1 | Somebody will want it, and that's the one you don't give it to, give it to whoever groans
+
+##### s11_a06_he_was_a_veterinarian_004 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=30,400|mood=calm
+5631 | K1 | He ain't a doctor, y'all know that, right? Man's a veterinarian
+5632 | K2 | He put my shoulder back in
+5633 | K1 | I ain't saying he's no good, I'm saying we call him doctor 'cause it's easier on us
+
+##### s11_a06_two_already_have_006 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,300|mood=grim|world=fence
+5634 | K1 | Corn's knee high inside that fence, prettiest thing in the county right now
+5635 | K2 | So we trade 'em for some
+5636 | K1 | A man will die over six ears of that corn, two already have
+
+##### s11_a07_dont_undo_it_in_one_031 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=150,400|mood=calm
+5637 | K1 | Everybody carries now, new ones too, after their thirty
+5638 | K2 | That's a change from a year ago
+5639 | K1 | Took us eight months and three arguments to get there, don't undo it in one
+
+##### s11_a07_everything_else_is_just_people_044 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=100,400|mood=calm
+5640 | K1 | Fella asked me what it takes to live here
+5641 | K2 | So what did he hear from you?
+5642 | K1 | Sign the book, take your turn, say what you took, everything else is just people
+
+##### s11_a07_i_got_no_rule_for_quit_035 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=80,400|mood=sad|world=building
+5643 | K1 | He ain't pulled a shift in eleven days
+5644 | K2 | Is he sick?
+5645 | K1 | He ain't sick, he's sat on that porch and he's quit, I got no rule for quit
+
+##### s11_a07_next_week_be_awake_001 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=60,400|mood=funny
+5646 | K1 | Board's up, names down the left, jobs down the right, it changes Sunday
+5647 | K2 | Who decided I'm on the wash?
+5648 | K1 | Everybody did, Sunday, while you was asleep in the hayloft, next week be awake
+
+##### s11_a07_post_the_chairs_in_sight_020 · 4 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=40,400|hour=7,18|mood=calm
+5649 | K1 | Four on, eight off, three shifts, that's six people tied up every day
+5650 | K2 | Out of thirteen that work, that's near half of us
+5651 | K3 | Then two-man posts at night, one in the daylight
+5652 | K1 | One man alone in daylight is how you lose a man in daylight
+5653 | K4 | So the daylight posts sit where they can see each other, set the chairs in sight
+
+##### s11_a07_talks_about_it_instead_038 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|day=60,400|mood=warm
+5654 | K1 | Fella at Ekron does an hour Thursday nights, weather, who's dead, who's looking
+5655 | K2 | Any music on it?
+5656 | K1 | He talks about music, won't spend the batteries on a record, so he talks about it instead
+
+##### s12_bell_apology_036 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=1,5|mood=fear
+5657 | K1 | Sorry, I know it's the middle of the night, I couldn't sit in there with it anymore
+5658 | K2 | Sit down, coffee's cold but it's coffee
+5659 | K1 | It's gone to ringing between the hours now, twenty after, ten till, no pattern I can find
+
+##### s12_bell_bell_answers_009 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,2|mood=fear
+5660 | K1 | Hoyt rang our dinner bell twice as a joke, back at the bell business
+5661 | K2 | He would
+5662 | K1 | Cedar Grove rang twice back, about a minute later
+5663 | K3 | Come on
+5664 | K1 | He ain't rung it since, he took the clapper out and put it in a drawer
+
+##### s12_bell_flat_close_050 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=5,8|mood=calm
+5665 | K1 | So it rang, and we sat up with the lamp off, and then it got light out
+5666 | K2 | And nothing came
+5667 | K1 | Nothing came, that's it, plain as that, I told it right, that's how it went
+
+##### s12_bell_hedge_then_commit_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=23,4|mood=fear
+5668 | K1 | Eight times it went, nine, I'd say nine
+5669 | K2 | Which is it?
+5670 | K1 | Nine, I counted on my fingers like a child and it was nine
+
+##### s12_bell_i_went_up_047 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=19,23|mood=grim|world=stairs
+5671 | K1 | I went up them steeple stairs Thursday in the daylight, all the way up
+· K2 | And?
+5672 | K1 | Bell's there, Rope's there, floor's got about an inch of pigeon mess on it, undisturbed
+5673 | K3 | So nobody's been up there
+5674 | K1 | Nobody's been up there, now you know exactly as much as I do and I'd like to talk about something else
+
+##### s12_bell_mower_running_021 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=19,23|mood=grim
+5675 | K1 | Somebody's mowing out past the bins, you can hear it of an evening
+5676 | K2 | Good, somebody's keeping their yard
+5677 | K1 | That's a hayfield, Wanda, there ain't a yard within a mile of there
+
+##### s12_bell_music_in_trees_012 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=22,3|mood=fear|world=trees,wind
+5678 | K1 | Something's playing out in them woods, little tinkly thing, like a jewelry box
+5679 | K2 | Wind chimes on somebody's porch
+5680 | K1 | It quits when the wind quits, so you tell me what that means, 'cause I've got nothing
+
+##### s12_bell_phone_ringing_015 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=0,5|mood=grim
+5681 | K1 | Payphone outside the feed store rang last night, rang a long time
+5682 | K2 | Lines are dead, been dead since the eighth
+5683 | K1 | I know the lines are dead, I stood in the lot listening to it ring and I never picked it up
+
+##### s12_bell_radio_repeats_023 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=0,5|mood=fear
+5684 | K1 | I said anybody out there on nineteen, nineteen said it back to me
+5685 | K2 | That's your own signal bouncing
+5686 | K1 | It ain't an echo, he got the pauses wrong
+5687 | K3 | Meaning what?
+5688 | K1 | Meaning he put the breath in a different place than I put it, that's all I can tell you
+
+##### s12_bell_recorded_it_042 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,2|mood=fear|world=window
+5689 | K1 | I put a tape recorder in the window to catch it, cheap one, but it works
+5690 | K2 | Get it?
+5691 | K1 | Got the crickets, got the fan, got nothing at two forty, I heard it with my own ears at two forty
+
+##### s12_bell_stops_when_i_stop_013 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,3|mood=fear
+5692 | K1 | I quit walking and it quit, I walked, it walked
+5693 | K2 | Echo off the bank
+5694 | K1 | I done it four times to be sure, fourth time I didn't walk, I run
+
+##### s12_bell_trade_warning_043 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|mood=calm
+5695 | K1 | If you're going through Cane Run, go in the morning and be out by four
+5696 | K2 | On account of the bell
+5697 | K1 | On account of what comes when it rings, the bell itself never hurt anybody that I know of
+
+##### s12_house_answer_wrong_q_046 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=22,4|mood=fear|world=vehicle,window
+5698 | K1 | Did it see you, is what I'm asking
+5699 | K2 | It was hot that night, real hot, I had the truck window down, is the thing
+5700 | K1 | That ain't an answer
+5701 | K2 | No, it ain't
+
+##### s12_house_answering_loop_011 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=22,3|mood=grim
+5702 | K1 | The answering machine in that house was still on the power and it kept playing the same four seconds
+5703 | K2 | Somebody's message
+5704 | K1 | No voice, just a glass getting set down on wood, over and over
+5705 | K2 | Battery backup thing
+5706 | K1 | I'd like that to be it, I pulled the cord and left anyway
+
+##### s12_house_cassette_hiss_022 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=22,4|mood=fear
+5707 | K1 | There was a tape in the boombox on the counter, I pushed play, which was stupid
+5708 | K2 | What was on it?
+5709 | K1 | Somebody breathing and a floor fan, forty five minutes a side of that
+5710 | K2 | How do you know how long it went?
+5711 | K1 | 'Cause I sat there and listened to the whole thing, don't ask me why, I don't know why
+
+##### s12_house_coffee_warm_009 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|mood=fear|world=vehicle
+5712 | K1 | I got in that farmhouse out Echo Creek Road and there was coffee in the pot
+5713 | K2 | Old coffee
+5714 | K1 | Warm coffee, that's all, that's why I slept in the bed of the truck that night
+
+##### s12_house_cold_room_033 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=fresh,seasoned|hour=13,19|mood=fear|world=building
+5715 | K1 | Ninety six degrees out and the back room of that house was cold, not cool, cold
+5716 | K2 | Basement under it?
+5717 | K1 | Slab, I put my hand flat on the floor like a fool and I still don't know why I done that
+
+##### s12_house_friend_of_friend_042 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=19,1|mood=fear
+5718 | K1 | This ain't mine, so take it how you want, fella that fixed our well told me
+5719 | K2 | Otho? Otho don't talk
+5720 | K1 | That's my point, he said he found a house where somebody'd set the table for him, plate, fork, glass of tea
+5721 | K2 | For him
+5722 | K1 | His initials on a napkin, he didn't finish telling it and I didn't make him
+
+##### s12_house_mirrors_down_017 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,2|mood=grim|world=building
+5723 | K1 | Every mirror in the house was took down and set against the wall facing in
+5724 | K2 | That's a church thing, my mamaw done that when her sister passed
+5725 | K1 | Then somebody in that house was grieving real careful, there's nine mirrors in a house?
+5726 | K2 | There is if you count the bathroom cabinets
+5727 | K1 | I counted the cabinets, I got eleven
+
+##### s12_house_no_photographs_029 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|mood=grim
+5728 | K1 | Somebody had took every photograph out of the frames and left the frames hung up
+5729 | K2 | Folks take pictures when they run
+5730 | K1 | They don't rehang the frames, they don't get 'em level, either, those were level
+
+##### s12_house_nobody_lived_050 · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|mood=grim|world=door,window,building
+5731 | K1 | I once found a house with the realtor sign still in the yard, had been empty for months
+5732 | K2 | Empty house must've looked like a good find
+5733 | K1 | Until I saw the worn path between the front window and the kitchen door. Somebody had been using it
+
+##### s12_house_refuse_last_bit_037 · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,worker|tmp=seasoned|hour=21,3|mood=fear|world=door,building
+5734 | K1 | So we get in the Kelso place through the side door, 'cause the back was chained
+5735 | K2 | Chained from outside?
+5736 | K1 | Chained from outside, and there's a chair pulled up to the cellar door with a plate on it
+5737 | K3 | A plate of what?
+5738 | K1 | I ain't telling that part, Earl was stood right there, ask Earl

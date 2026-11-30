@@ -6,6 +6,6 @@
 - **Onaylı Türkçe.** Erdem'in kendi düzeltmeleri korunur. Üslup değişikliği önerilebilir ve Erdem'in isteğiyle uygulanır. Gerçek grup hitabı ve doğal dil kullanımı için gerekçeli teknik istisna kaydedilebilir. Türkçe üslup ve terimler için [rehber](YERELLESTIRME_REHBERI.md) ve [sözlük](SOZLUK.md) kullanılır.
 - **Arayüz.** Etiket kısa, ipucu sade ve doğrudan. Oyuncuya tekil hitapta “sen” kullanılır. İpucunun atıf yaptığı düğme, sekme veya varsayılan seçenek ekrandaki onaylı adla eşleşir.
 - **Workshop.** Yama ana A-Life modunu gerektirir ve minimum oyun sürümü ana modla eşlenir. Oyun kartının posteri ve sol simgesi için mevcut Steam bannerı kullanılır. Başlık, açıklama ve katkı atfı `araclar/workshop_kur.py` içindeki metaveriden gelir. Mevcut Workshop ID'si ve görünürlük korunur.
-- **Yerel çalışma.** Eski çevirmen sitesi ve eşitleme adımı kapandı. İşleme sırası [AGENTS.md](../AGENTS.md), güncel iş [İlerleme](ILERLEME.md) dosyasında.
+- **Yerel çalışma.** A-Life Lokalizasyon sitesi çevirmen önerilerini toplar. Katalog yenileme ve yayın adımları [site bakım notunda](../ceviri-masasi/KURULUM.md) bulunur. İşleme sırası [AGENTS.md](../AGENTS.md), güncel iş [İlerleme](ILERLEME.md) dosyasında.
 
 Önceki kararlar ve denemeler [tarih arşivinde](arsiv/2026-11-19/KARARLAR.md).

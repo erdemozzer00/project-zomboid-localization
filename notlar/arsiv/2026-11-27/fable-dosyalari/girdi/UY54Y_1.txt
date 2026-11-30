@@ -1,0 +1,95 @@
+# UY54Y · Zombi temas uyarıları ve oyuncu selamları · 54 replik
+# Çıktıyı UY54Y_1.txt adıyla kaydet. Yalnızca N | Türkçe satırlarını yaz. 1–54 numaralarını sırayla ve birer kez kullan.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky, salgın sonrası. Bunlar NPC’nin kendiliğinden söylediği tek seferlik sözler.
+# Her koşul bloğu aynı olay için bir alternatif havuzudur. Oyun uygun repliklerden birini seçer. Satırlar sırayla söylenmez. Etiketler ve başlıklar çıktı dışıdır.
+# reg genel NPC profili, role konuşanın daha dar rolü, tmp deneyim (fresh acemi, seasoned tecrübeli), st oyuncuya karşı tutum (friendly dost, neutral tarafsız), rep oyuncunun itibarı, sex konuşanın cinsiyeti, mood ruh hali, day salgından beri gün, hour saat, world ortam. Virgüller profil ve tutum alanlarında seçenekleri ayırır.
+# law kolluk, swat özel harekat, military asker, civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi. Uyarıdaki grup emrini çoğul, oyuncuya doğrudan tekil hitabı sen ile ver.
+# İlgili sabit terimler: zed → zombi, survivor → hayatta kalan, squad → tim. Konuşan “infected” diye teşhis koyuyorsa bu ayrımı koru. Telsiz kodu 10-96 aynen kalır.
+# Numaralı satırlarda yer tutucu, biçim kodu, kaçış dizisi veya literal yüzde yok. Her çeviri tek satır.
+
+##### Zombi temas uyarısı · reg=law #####
+# NPC bir zombi tehdidi fark eder. Uyarı yakındaki ekibe veya yanındaki kişiye yönelir. Replik telsiz hitabı içeriyorsa konuşan bunu kendi sözü olarak söylüyor.
+1 | CONTACT_INFECTED | Infected ahead, deal with it quietly
+2 | CONTACT_INFECTED | Got an infected, one, straight ahead
+3 | CONTACT_INFECTED | Dispatch, I've got a 10-96 walking right at me, over
+4 | CONTACT_INFECTED | Infected, let's not make any noise yet
+5 | CONTACT_INFECTED | Hell, there goes another one
+6 | CONTACT_INFECTED | One of the dead, no point talking to it
+7 | CONTACT_INFECTED | I see one of the dead, don't let it get close
+8 | CONTACT_INFECTED | One of them, hold your positions, I'll look at him
+9 | CONTACT_INFECTED | Sheriff's office, STOP- no, no, he won't stop, he never stops
+10 | CONTACT_INFECTED | Easy, easy, I see him, let him come to us
+11 | CONTACT_INFECTED | One infected, deputies fall back and let him come
+12 | CONTACT_INFECTED | Watch that one, he's quick... no, slow, never mind
+13 | CONTACT_INFECTED | Don't fight them unless he closes, we don't need the noise
+14 | CONTACT_INFECTED | Damn it, I hate when they stand there swaying like that
+15 | CONTACT_INFECTED | One coming from the east, someone call it in, over
+16 | CONTACT_INFECTED | That one's dead, no question, hold your fire until we need it
+17 | CONTACT_INFECTED | Dead one, don't let it grab you
+18 | CONTACT_INFECTED | I see it, I see it, hold on, I need a clear shot
+
+##### Zombi temas uyarısı · reg=swat #####
+# NPC bir zombi tehdidi fark eder. Uyarı yakındaki ekibe veya yanındaki kişiye yönelir. Replik telsiz hitabı içeriyorsa konuşan bunu kendi sözü olarak söylüyor.
+19 | CONTACT_INFECTED | I see one of the dead, stay back from it
+20 | CONTACT_INFECTED | Target ahead, dead, moving, hold fire
+21 | CONTACT_INFECTED | Mover at the end of the line, single
+22 | CONTACT_INFECTED | Infected spotted, one, awaiting call
+23 | CONTACT_INFECTED | Watch out, one body, slow
+24 | CONTACT_INFECTED | I see one of the dead, stay careful
+25 | CONTACT_INFECTED | It's one of the dead, what do we do?
+26 | CONTACT_INFECTED | Visual on one, hold, hold, hold
+27 | CONTACT_INFECTED | One of them... keep quiet don't draw more in
+28 | CONTACT_INFECTED | Infected in the open, I have a shot
+29 | CONTACT_INFECTED | I've got one at three o'clock, closing slowly
+30 | CONTACT_INFECTED | One of them! Don't lose your head!
+
+##### Zombi temas uyarısı · reg=military #####
+# NPC bir zombi tehdidi fark eder. Uyarı yakındaki ekibe veya yanındaki kişiye yönelir. Replik telsiz hitabı içeriyorsa konuşan bunu kendi sözü olarak söylüyor.
+31 | CONTACT_INFECTED | One of the dead out there, keep watching it
+32 | CONTACT_INFECTED | One of the infected. Should we leave it alone?
+33 | CONTACT_INFECTED | One hostile, bearing zero-two-zero, moving toward us
+34 | CONTACT_INFECTED | Sergeant, I've got an infected on the left
+35 | CONTACT_INFECTED | Visual, one dead, sir, shambling, closing
+36 | CONTACT_INFECTED | One of the dead, wait a moment
+37 | CONTACT_INFECTED | Hold fire! One infected, no more than that
+38 | CONTACT_INFECTED | One of the dead... no, no, I'm not saying that, one infected
+39 | CONTACT_INFECTED | Dead ones, front, hold the line
+40 | CONTACT_INFECTED | Infected sighted, small arms only, don't waste the heavy stuff
+
+##### Yaklaşınca selam · reg=civilian,family|tmp=fresh #####
+# NPC yakındaki oyuncuya doğrudan seslenir. Bir cümledeki soru ve hemen ardından gelen kendi cevabı aynı NPC’nin sözüdür.
+41 | GREET_PLAYER | Oh! You scared me half to death, I thought you were one of them, sorry, I'm jumpy
+42 | GREET_PLAYER | You're not bit, are you? No? Okay, good, stay away from the church, there's a bunch of them inside
+43 | GREET_PLAYER | I can't stop long, don't let one of those things get close, okay?
+44 | GREET_PLAYER | Is it true they're shooting people at the roadblock? No, don't tell me, I don't want to know
+45 | GREET_PLAYER | Oh thank God, you talk, the last three people I saw didn't, please be careful
+46 | GREET_PLAYER | You're real, right? Say something else, okay, okay, good
+47 | GREET_PLAYER | I had a whole speech ready for the first person I met, can't remember a word of it
+
+##### Yaklaşınca selam · reg=civilian,family|tmp=fresh|day=0,14 #####
+# NPC yakındaki oyuncuya doğrudan seslenir. Bir cümledeki soru ve hemen ardından gelen kendi cevabı aynı NPC’nin sözüdür.
+48 | GREET_PLAYER | Please tell me the Army's finally coming, no? Alright, stay safe, I've got to get home
+
+##### Yaklaşınca selam · reg=civilian,family|tmp=fresh|st=friendly,neutral #####
+# NPC yakındaki oyuncuya doğrudan seslenir. Bir cümledeki soru ve hemen ardından gelen kendi cevabı aynı NPC’nin sözüdür.
+49 | GREET_PLAYER | Good Lord, a real person, take care out there
+
+##### Yaklaşınca selam · reg=civilian,family|tmp=fresh|sex=f|day=0,10|world=road #####
+# NPC yakındaki oyuncuya doğrudan seslenir. Bir cümledeki soru ve hemen ardından gelen kendi cevabı aynı NPC’nin sözüdür.
+50 | GREET_PLAYER | I lost my husband Friday, sorry, I don't know why I told you that, mind the dogs up the road, okay?
+
+##### Yaklaşınca selam · reg=civilian,family|tmp=fresh|st=friendly #####
+# NPC yakındaki oyuncuya doğrudan seslenir. Bir cümledeki soru ve hemen ardından gelen kendi cevabı aynı NPC’nin sözüdür.
+51 | GREET_PLAYER | Hi there, just you? Me too, I keep talking to myself, so it's nice to have somebody answer
+
+##### Yaklaşınca selam · reg=family|tmp=fresh|hour=16,5 #####
+# NPC yakındaki oyuncuya doğrudan seslenir. Bir cümledeki soru ve hemen ardından gelen kendi cevabı aynı NPC’nin sözüdür.
+52 | GREET_PLAYER | We're holed up with my in-laws, God help me, don't knock after dark, my father-in-law shoots first
+
+##### Yoldan geçerken selam · reg=family|st=friendly,neutral #####
+# Hareket halindeki NPC, yakındaki oyuncuya geçerken seslenir. Yanındakilere döndüğü satırlarda kaynak hitabını izle.
+53 | PASSING_PLAYER | Hello... just a wave no need to come closer
+
+##### Yoldan geçerken selam · reg=civilian,family,worker,rescue|rep=good #####
+# Hareket halindeki NPC, yakındaki oyuncuya geçerken seslenir. Yanındakilere döndüğü satırlarda kaynak hitabını izle.
+54 | PASSING_PLAYER | Hey, it's you, I've been hearing good things

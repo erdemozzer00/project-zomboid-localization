@@ -1,0 +1,655 @@
+# SNAY · Genel NPC sohbetleri · 27/47 · 359 replik
+# Çıktıyı SNAY_27.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 9320–9678 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s1_door_pastor_peephole_015 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,10|mood=fear
+9320 | K1 | It's Pastor Reed out there
+9321 | K2 | Is he, is he one of them?
+9322 | K1 | Hard to tell through a peephole, he's still got his collar on
+9323 | K2 | Ask him the name of your first dog, he buried it with you
+
+##### s1_door_piano_022 · 4 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,10|mood=funny|world=door
+9324 | K1 | On three, we push the piano against the front door
+9325 | K2 | That piano hasn't moved since nineteen sixty-one
+9326 | K3 | Nobody's played it since then either
+9327 | K4 | Finally gonna earn its keep
+9328 | K1 | One, two, mind your toes
+
+##### s1_door_porch_shotgun_028 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=warm|world=road
+9329 | K1 | Mr. Kincaid's out on his porch again with his shotgun across his knees
+9330 | K2 | He's eighty-three
+9331 | K1 | He waved at me with it, then he pointed at our house and gave me a thumbs up
+9332 | K2 | He's watching our side of the street for us, that old goat
+
+##### s1_door_rusty_road_013 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|hour=4,11|mood=sad|world=road
+9333 | K1 | Rusty got loose and ran down to the road, barking his head off, they all went to him
+9334 | K2 | Instead of the house
+9335 | K1 | I found his collar out by the ditch this morning, the tag still says call Wanda, and our old number
+
+##### s1_door_secret_knock_003 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=calm|world=door
+9336 | K1 | Three slow, two quick, that's the knock, anything else, nobody touches the door
+9337 | K2 | What if they learn it?
+9338 | K3 | They can't work a doorknob, Kyle
+9339 | K2 | Mrs. Fenton couldn't work a doorknob before either, and she got in our garage twice
+
+##### s1_door_shed_lockout_019 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=funny|world=vehicle
+9340 | K1 | Who locked me in the shed? I was in there forty minutes hollering in a whisper
+9341 | K2 | How do you holler in a whisper?
+9342 | K1 | Very, very carefully, while one of 'em's reading the license plates on the car
+
+##### s1_door_storm_door_042 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|hour=20,5|mood=calm|world=door
+9343 | K1 | The storm door's rattling
+9344 | K2 | Wind's picked up, coming a gullywasher tonight, you can smell it
+9345 | K1 | I'm going to check it anyway
+9346 | K2 | I know you are, take the flashlight
+
+##### s1_door_table_leaves_005 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,10|mood=calm
+9347 | K1 | We're out of plywood, out of nails too, near about
+9348 | K2 | Use the leaves out of the dining table, the good oak ones
+9349 | K1 | Your mother gave us that table
+9350 | K2 | And she'd be the first one holding the hammer, go get 'em
+
+##### s1_door_welcome_sign_051 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=funny|world=door
+9351 | K1 | We should probably take down the sign on the gate
+9352 | K2 | Which one, beware of dog?
+9353 | K1 | No, the painted one your mother made, y'all come on in, the door's always open
+
+##### s1_door_window_face_011 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|hour=0,5|mood=fear|world=window,building
+9354 | K1 | There was a face at the kitchen window, right up to the glass
+9355 | K2 | Whose face?
+9356 | K1 | The Morrow boy, the one that mowed our yard, he had his Walkman headphones still around his neck
+
+##### s1_door_wipe_feet_026 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=funny|world=window
+9357 | K1 | Come on, come on, through the window! Grab my hand!
+9358 | K2 | I'm in, I'm in, my shoe's still out there
+9359 | K3 | Wipe your feet, I mopped
+9360 | K2 | She mopped! We're under siege and she mopped!
+
+##### s1_kids_army_today_034 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|hour=6,10|mood=sad|world=window
+9361 | K1 | First thing out of her mouth every morning: Is the Army coming today?
+9362 | K2 | What do you tell her?
+9363 | K1 | Maybe today, and she goes and sits by the front window with her juice
+
+##### s1_kids_bedwet_032 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=warm
+9364 | K1 | Noah wet the bed again, first time since he was four, he's so embarrassed
+9365 | K2 | Tell him I spilled a whole glass of water on mine
+9366 | K1 | You did?
+9367 | K2 | I will in about five minutes
+
+##### s1_kids_bike_roads_002 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,12|mood=angry|world=road
+9368 | K1 | Dad's truck could be anywhere between here and the base, I could take the ten-speed and check the back roads
+· K2 | No
+9369 | K1 | You didn't even let me finish!
+9370 | K2 | I let you finish yesterday, and Tuesday, it's still no
+
+##### s1_kids_braces_049 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=funny
+9371 | K1 | I was supposed to get my braces off on the fifteenth
+9372 | K2 | Sorry, kiddo, Dr. Hale's office is closed till further notice
+9373 | K1 | So I'm gonna survive the end of the world with a mouth full of rubber bands
+9374 | K2 | Straightest teeth in the county, though
+
+##### s1_kids_camcorder_027 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|hour=19,23|mood=sad
+9375 | K1 | She wants to watch the Fourth of July tape again
+9376 | K2 | That's the eighth time today, the VCR's gonna eat it
+9377 | K3 | Let her watch, it's the only part where he talks, he's the one holding the camera
+9378 | K2 | Fine, Rewind it slow, then
+
+##### s1_kids_count_heads_045 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=0,14|mood=fear|world=building
+9379 | K1 | One, two, three, where's four?
+9380 | K2 | She's in the bathroom!
+9381 | K1 | You tell me when anybody leaves this room, anybody, even the bathroom
+9382 | K2 | I'm sorry, Mama, I'll tell you, I promise
+
+##### s1_kids_crayon_box_004 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=sad
+9383 | K1 | She drew the family for me, me, her, the dog, the house with smoke out the chimney
+9384 | K2 | Where's Mike in it?
+9385 | K1 | Little box way off in the corner, I asked what the box was
+9386 | K1 | She said it's his truck, he's still driving home
+
+##### s1_kids_deputy_dad_017 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=0,8|mood=fear|world=vehicle,road
+9387 | K1 | My dad's a deputy, he'll be out on the roads helping people, that's why he's late
+9388 | K2 | Yeah, yeah, that makes sense
+9389 | K1 | You believe me, right?
+9390 | K2 | He gave me a ride home from the pool once, in the back of the cruiser, he's the kind who'd be helping
+
+##### s1_kids_dorm_phone_005 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=0,4|mood=fear
+9391 | K1 | Kevin's dorm phone was busy all Friday night. Busy, not ringing. Somebody had to be using it
+9392 | K2 | Or it's off the hook
+9393 | K3 | Why would you say that to her?
+9394 | K2 | I'm scared too, okay? I shouldn't have said it like that. It's probably just busy
+
+##### s1_kids_echo_creek_farm_037 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14
+9395 | K1 | Papaw and Mamaw's place out at Echo Creek has the well and the chickens, we ought to be there
+9396 | K2 | Nobody's heard from them since Thursday
+9397 | K3 | Mamaw never picks up anyhow, she thinks the phone's for emergencies
+9398 | K1 | Well, it's an emergency
+
+##### s1_kids_eggless_cake_011 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=4,8|mood=warm
+9399 | K1 | Maddie's birthday is the seventeenth, she's turning seven
+9400 | K2 | We've got a box of cake mix, no eggs, no oil
+9401 | K1 | Mamaw used to do mayonnaise instead of eggs, swore by it
+9402 | K2 | Then we're making a mayonnaise cake, don't tell her what's in it
+
+##### s1_kids_formula_025 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|hour=4,9|mood=fear
+9403 | K1 | We've got four days of formula, five if I water it down
+9404 | K2 | Don't water it down
+9405 | K1 | Then four
+9406 | K2 | The pharmacy on Main has a baby aisle, I'll go at first light
+
+##### s1_kids_go_fish_023 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=4,14|mood=funny
+9407 | K1 | Go Fish again?
+9408 | K2 | We've played Go Fish forty times, I've counted
+9409 | K3 | The deck's missing the three of hearts anyway
+9410 | K1 | So we play Go Fish and nobody asks for threes, see? Problem solved
+
+##### s1_kids_goldfish_018 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=warm
+9411 | K1 | Bubbles died, the goldfish, tank filter quit
+9412 | K2 | Does Tyler know?
+9413 | K1 | He wants a funeral, in the flower bed, with a prayer
+9414 | K2 | Then we give that fish the best funeral in Knox County
+
+##### s1_kids_grown_up_word_050 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=funny
+9415 | K1 | Who taught Jesse that word? He said it at the thing in the yard
+· K2 | Wasn't me
+9416 | K3 | It was a little bit you
+9417 | K2 | He used it right, though, you got to give him that
+
+##### s1_kids_his_chair_006 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=sad|world=window
+9418 | K1 | Jacob won't let anybody sit in his daddy's chair, pitched a fit when I moved it to reach the window
+9419 | K2 | Let him have the chair
+9420 | K1 | I did, I put it back, I put the crossword back on the arm too
+
+##### s1_kids_irvington_girl_008 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=sad|world=building
+9421 | K1 | Stacy lives out past Irvington, we were supposed to go to the fair together
+9422 | K2 | Her daddy's a hunter, they've got guns in that house, and a cellar
+9423 | K1 | I still have her class ring, she made me wear it on my pinky 'cause it was too small
+
+##### s1_kids_jacket_029 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=4,14|hour=16,5|mood=angry|world=cold
+9424 | K1 | That's Dad's jacket, take it off
+9425 | K2 | It's cold at night and he isn't using it
+9426 | K1 | Take, it, off
+9427 | K3 | Both of you knock it off, you each get it every other night, starting with nobody tonight
+
+##### s1_kids_laser_photo_040 · 1 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=sad
+9428 | K1 | Best picture of Ray I've got is his work badge, from the plant
+9429 | K1 | Worst haircut of his life, he hid that badge from me for a year
+9430 | K1 | Now it's in the frame by the bed, he'd be so mad
+
+##### s1_kids_letter_taped_036 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=sad|world=door
+9431 | K1 | She wrote her daddy a letter and taped it to the front door, facing out
+· K2 | What's it say?
+9432 | K1 | Dear Daddy, the key is under the frog, love, Hannah, and then about fifteen X's
+
+##### s1_kids_library_game_010 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=warm
+9433 | K1 | We're playing the library game again, quietest one by supper gets the last pack of peanut butter crackers
+9434 | K2 | How long's that going to hold 'em?
+9435 | K1 | Longer than it holds me, I've been dying to talk since lunch
+
+##### s1_kids_mixtape_031 · 1 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=sad
+9436 | K1 | Dad made this tape for our trip to Gatlinburg, he talks between the songs like a radio man
+9437 | K1 | Side B he says, next one's for the lady in the passenger seat, and Mom always hit him
+9438 | K1 | I only play side B when the batteries are fresh, so it doesn't go slow
+
+##### s1_kids_monster_game_026 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=fear|world=building
+9439 | K1 | The boys were playing monsters in the hallway, arms out, moaning, chasing each other
+9440 | K2 | Oh, no
+9441 | K1 | I yelled harder than I ever had, they hid in their room, I still hate remembering it
+9442 | K2 | You were frightened, I hope you got to tell them that instead of leaving them guessing
+
+##### s1_kids_monster_question_009 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=grim
+9443 | K1 | Sarah asked me straight out if her daddy's one of the monsters now
+9444 | K2 | Lord, what did you say?
+9445 | K1 | I said I didn't know, she said okay and went back to her coloring
+9446 | K1 | She took it better than I did, hon, that's what scares me
+
+##### s1_kids_mower_028 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=funny
+9447 | K1 | When Dad gets back I'm gonna tell him I wrecked the riding mower into the shed
+9448 | K2 | You wrecked the mower?
+9449 | K1 | In June, hid it with a tarp, I figure now's the time, he'll be too happy to yell
+
+##### s1_kids_muldraugh_dad_042 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=sad
+9450 | K1 | It was his weekend, I was supposed to drop them off at his apartment in Muldraugh on Friday
+9451 | K2 | And you didn't
+9452 | K1 | I was running late, I was always running late on his weekends, he used to get so mad about it
+
+##### s1_kids_mutter_husband_014 · 1 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|hour=21,4|mood=sad
+9453 | K1 | I keep remembering the kids asleep Jim.. Katie finally quit asking
+9454 | K1 | I put your flannel on her pillow.. don't know why it helped
+9455 | K1 | I kept asking you to come home soon.. running out of things to say to her
+
+##### s1_kids_note_on_door_015 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=grim|world=door,road
+9456 | K1 | If we leave, he comes home to an empty house
+9457 | K2 | We tape a note inside the storm door, where we went, what day, what road
+9458 | K1 | And if one of them tears the note down?
+9459 | K2 | Then we paint it on the garage door in letters a foot high, settled?
+9460 | K1 | Settled
+
+##### s1_kids_nursing_home_013 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=0,6|mood=fear
+9461 | K1 | Somebody needs to call the nursing home in Brandenburg about Grandma
+9462 | K2 | I called, it's a recording, due to the current situation, visiting hours are suspended
+9463 | K3 | Visiting hours, like we're just dropping by with a potted plant
+9464 | K1 | She hates potted plants, she'd tell you so to your face
+
+##### s1_kids_pager_code_003 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=0,3|hour=4,11|mood=fear
+9465 | K1 | His pager went off in the junk drawer this morning, he forgot it here Friday
+9466 | K2 | Who's paging him?
+9467 | K1 | It was our code, four-one-one, call home, the one we made up, I didn't send it
+9468 | K2 | Then he's alive, he's somewhere with a phone
+9469 | K1 | Or somebody's pushing buttons on his, I don't know which one to pray on
+
+##### s1_kids_quiet_bedtime_044 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|hour=20,23|mood=warm
+9470 | K1 | Story time, but whisper voices only
+9471 | K2 | Can it be the one about the bear who ate the pancakes?
+9472 | K3 | That one's got a roaring part
+9473 | K1 | The bear's got a sore throat tonight, he roars real quiet
+
+##### s1_kids_rosewood_friends_024 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=sad
+9474 | K1 | The whole team lives in Rosewood, Brandon, Luis, the Keller twins
+9475 | K2 | Rosewood's got a fire station, and the school gym, people would go there
+9476 | K1 | We had a game on the tenth, against March Ridge
+9477 | K2 | I know, bud
+
+##### s1_kids_rubbed_back_022 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=warm|world=stairs
+9478 | K1 | I sat down on the stairs and just lost it, couldn't help it
+9479 | K2 | Did the boys see?
+9480 | K1 | Little one came and sat one step up and rubbed my shoulder, said, deep breaths, like at the dentist
+9481 | K1 | That's what I tell him at the dentist
+
+##### s1_kids_saw_crying_012 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|hour=20,3|mood=sad|world=door,building
+9482 | K1 | I saw you in the pantry, with the door shut
+9483 | K2 | I was counting the cans
+9484 | K1 | In the dark?
+9485 | K2 | Go to bed, sweetheart, mama's fine
+
+##### s1_kids_scared_ashamed_039 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=warm|world=stairs,building
+9486 | K1 | I froze on the stairs when it came in the kitchen, you had to do everything
+9487 | K2 | You're seventeen
+9488 | K1 | That's supposed to be old enough
+9489 | K2 | I'm forty-one and my knees were knocking so loud I thought it'd hear 'em, we're square
+
+##### s1_kids_school_clothes_047 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=6,14|mood=sad|world=building
+9490 | K1 | We bought her school clothes last weekend, sale at the mall in Louisville
+9491 | K2 | The purple overalls?
+9492 | K1 | Tags are still on, she tried them on in the living room and wouldn't take them off till bath
+
+##### s1_kids_scout_camp_038 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=0,6|mood=fear
+9493 | K1 | Danny's at Scout camp till Sunday, there's forty boys out there and three dads
+9494 | K2 | Scoutmaster Lewis is a good man, he was a Marine
+9495 | K1 | He sells insurance!
+9496 | K2 | He was a Marine before that, he'll keep 'em together, I know he will
+
+##### s1_kids_shell_casings_041 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=grim
+9497 | K1 | Luke's got a jar of shell casings from the yard, he counts them before bed
+9498 | K2 | Take the jar away
+9499 | K1 | I tried, he said every one of them is a monster that didn't get us, so I gave it back
+
+##### s1_kids_six_times_001 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,10|mood=sad
+9500 | K1 | Emily asked about her daddy again, that's six times since breakfast
+9501 | K2 | What'd you tell her this time?
+9502 | K1 | That he's working a double at the plant, same as the other five
+9503 | K2 | She'll quit believing it one of these days
+9504 | K1 | I know, I'm just counting on her staying four a little bit longer
+
+##### s1_kids_sneaking_out_033 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|hour=0,5|mood=angry
+9505 | K1 | Where were you? Your bed's been empty an hour
+9506 | K2 | Just over at the Dawsons', Jess is scared by herself
+9507 | K1 | Her whole family's in that house
+9508 | K2 | Her whole family's not the same as me, Mom
+
+##### s1_kids_stepdad_043 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=warm
+9509 | K1 | I never called you Dad, not once in three years
+9510 | K2 | I noticed
+9511 | K1 | You still went back out for me, to the pool house
+9512 | K2 | Well, you still don't have to call me anything, pass the peaches
+
+##### s1_kids_summer_school_016 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=funny
+9513 | K1 | Look on the bright side, no summer school for algebra
+9514 | K2 | You'd rather have monsters than Mr. Hubbard?
+9515 | K1 | Mr. Hubbard gave me a D. The monsters haven't graded me yet
+· K3 | Don't jinx it
+
+##### s1_kids_supposed_to_021 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=sad|world=building
+9516 | K1 | When the tornado siren went off last spring, I had everybody in the basement in two minutes flat
+9517 | K2 | I remember
+9518 | K1 | I'm supposed to be the one that knows what to do when the siren goes, there's no siren for this
+
+##### s1_kids_tell_her_019 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=angry|world=building
+9519 | K1 | If Lily asks me where Dad is one more time I'm just gonna tell her
+9520 | K2 | Tell her what? You don't know anything
+9521 | K1 | I know he's not coming, everybody in this house knows it but her
+9522 | K2 | You don't know that, and you'll keep your mouth shut, because she's six
+
+##### s1_kids_telling_older_048 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=4,14|hour=21,2|mood=grim|world=vehicle
+9523 | K1 | You're old enough, so I'm telling you and not your brother, your uncle's not in the hospital
+· K2 | I know
+9524 | K1 | How long have you known?
+9525 | K2 | I saw the car in the side yard, I just didn't want you to have to say it
+
+##### s1_kids_tired_teen_052 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=5,14|hour=16,5|mood=calm
+9526 | K1 | You can sleep in your own room tonight, you don't have to sleep on our floor anymore
+9527 | K2 | Can I sleep on the floor anyway?
+9528 | K1 | Grab your pillow
+
+##### s1_kids_toilet_035 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=5,14|mood=funny
+9529 | K1 | Why can't we flush anymore?
+9530 | K2 | We're saving water, sweetie, remember?
+9531 | K1 | Grandpa's saving a lot of water in there
+9532 | K3 | Well, she ain't wrong, Daddy
+
+##### s1_kids_twentytwo_020 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=2,14|mood=calm|world=fence
+9533 | K1 | Breathe out slow, squeeze, don't pull, your grandpa taught me on this same rifle
+9534 | K2 | What were you shooting at?
+9535 | K1 | Pop cans on a fence post out in Ekron
+9536 | K2 | Did you hit any?
+9537 | K1 | We're not talking about me, squeeze
+
+##### s1_kids_two_kinds_bread_051 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=sad
+9538 | K1 | I cut the crusts off Abby's sandwich like her dad does, she wouldn't eat it
+· K2 | Why not?
+9539 | K1 | I cut them wrong, he does triangles, I did squares
+
+##### s1_kids_valley_station_030 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=1,14|mood=grim|world=vehicle,building
+9540 | K1 | Listen close, if I get bit, you take your sister to Aunt Linda's in Valley Station
+9541 | K2 | I don't know the way
+9542 | K1 | Dixie Highway north, left at the car wash, blue house with the ugly geese on the porch
+· K2 | Say it again, slower
+
+##### s1_kids_walkman_batteries_007 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=3,14|mood=angry
+9543 | K1 | Can I have two double-As? Just two, for my Walkman
+9544 | K2 | Those are flashlight batteries now
+9545 | K1 | I've been listening to the same tape in my head for three days, it's making me crazy
+9546 | K2 | Two, and you're taking the late watch for them
+
+##### s1_kids_weekday_confusion_046 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=fresh|day=5,14|mood=calm
+# Bağlam satırında {weekday} = oyun takvimindeki haftanın günü.
+9547 | K1 | Is it Sunday? Should we have church?
+· K2 | It's {weekday}, baby
+9548 | K1 | Can we have church anyway?
+9549 | K2 | Sure, go get the Bible and pick us a short one
+
+##### s2_c01_cedar_tree_040 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=158,170|mood=warm|world=fence
+9550 | K1 | Cut a cedar out of the fence row, it's crooked
+9551 | K2 | Every cedar in Kentucky's crooked, stand it in the bucket
+9552 | K3 | What do we hang on it?
+9553 | K1 | Can lids, punch a hole, run a string through, they'll catch the lamplight
+9554 | K3 | Can I do the top one?
+9555 | K1 | You can do the top one
+
+##### s2_c01_outgrown_boots_032 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=100,400|mood=calm
+9556 | K1 | Toby used to outgrow boots before we'd paid for them
+9557 | K2 | Feet don't know about any of this, they just keep on growing
+9558 | K1 | I remember looking for kid sizes on the top shelf of a shoe store
+9559 | K2 | I'd buy two sizes up now, if I ever had the choice, never appreciated having a choice
+
+##### s2_c01_santa_fence_041 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=150,168|mood=warm|world=fence,road
+9560 | K1 | Missy asked me can Santa get through the Army fence
+9561 | K2 | Lord, and you said?
+9562 | K1 | Said Santa don't need a road, said he goes right over the top
+9563 | K2 | Then Santa and me are going to the Rosewood drugstore Thursday, early
+
+##### s2_c01_snow_cream_025 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=182,235|hour=16,5|mood=warm|world=snow
+9564 | K1 | Snow cream! Mama made it every winter, snow, sugar, a can of milk, a little vanilla
+9565 | K2 | Not off the first snow, first snow's dirty, it cleans the air on the way down
+9566 | K3 | When's the second snow?
+9567 | K2 | Tonight, maybe, if you go to sleep real fast
+9568 | K3 | I'm asleep, I'm already asleep
+
+##### s2_c02_birthday_pancakes_010 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=warm
+9569 | K1 | Sadie's eight today, pancakes, flour, water, the last of the sorghum
+9570 | K2 | Candle?
+9571 | K1 | Found a birthday candle in the junk drawer, half of one, it's blue
+9572 | K3 | Do we sing?
+9573 | K2 | Whisper-sing, all of us, real close around her so she can hear it
+
+##### s2_c02_brass_button_031 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=warm
+9574 | K1 | Josie lost her front tooth, it's under her pillow in a matchbox
+9575 | K2 | What's the tooth fairy got? There's no quarters that mean anything
+9576 | K1 | Cut the brass button off my church coat, it's shinier than a quarter
+9577 | K2 | She'll know
+9578 | K1 | She knows already, she's letting me have it
+
+##### s2_c02_creek_rocks_007 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=25,400|mood=sad|world=water
+9579 | K1 | Why does Caleb keep putting creek rocks on his sister's grave?
+9580 | K2 | Says he saw it in a library book once
+9581 | K1 | There's forty rocks on there now
+9582 | K2 | Then he's been out there forty times, leave him his rocks
+
+##### s2_c02_dress_up_as_us_043 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=110,115|mood=funny|world=door
+9583 | K1 | I remember the kids wanting to go trick-or-treating
+9584 | K2 | We were going door to door every day.. you said it was the same thing
+9585 | K1 | They still wanted costumes
+9586 | K2 | I told them dress up as us.. muddy boots a crowbar and a bad attitude
+
+##### s2_c02_ear_fever_033 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=fear
+9587 | K1 | Ben's running a fever, a hundred and one
+9588 | K2 | Check him
+9589 | K1 | Checked him head to toe, twice, no marks, he keeps pulling at his left ear
+9590 | K2 | Ear infection, warm sock of salt against it, like your mama did
+9591 | K1 | I know it's his ear, I just needed you to be the one that said it
+
+##### s2_c02_four_eggs_easter_042 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=265,272|mood=warm|world=fence
+9592 | K1 | Easter, the hens gave us four eggs this week
+9593 | K2 | Hide 'em?
+9594 | K3 | If we hide 'em, somebody's got to find 'em, Grandpa found one in the gutter in June once
+9595 | K1 | Inside the fence only, and we count them back in before anybody eats anything
+
+##### s2_c02_lice_lard_032 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,300|mood=funny
+9596 | K1 | I remember the kids getting lice
+· K2 | All of them?
+9597 | K3 | All.. I itch remembering it
+9598 | K1 | Everybody had a different home remedy.. every one sounded worse than the last
+9599 | K2 | What worked?
+9600 | K1 | I remember all the combing.. don't ask me to swear by anybody's recipe
+
+##### s2_c02_pecan_stocking_039 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=158,170|mood=sad
+9601 | K1 | I remember not knowing whether to hang Luke's stocking
+9602 | K2 | The kids would've asked
+9603 | K1 | They would've asked either way
+9604 | K2 | You hung it.. put a pecan in he always went for those first
+
+##### s2_c02_road_map_wrapping_011 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=warm
+9605 | K1 | Wrapped his present in a road map, the Kentucky one
+9606 | K2 | What's under all that Kentucky?
+9607 | K1 | His daddy's pocketknife, the one with the bone handle
+9608 | K2 | He's thirteen, that's the right year for it
+9609 | K1 | I folded it so Muldraugh's on top, where he was born
+
+##### s2_c02_sixteen_field_016 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=funny|world=road
+9610 | K1 | I remember turning sixteen and expecting somebody to hand me car keys
+9611 | K2 | Did you get to drive?
+9612 | K1 | In the bottom field, first gear, stopping whenever Dad hollered
+9613 | K2 | When did you get to take it on the road?
+9614 | K1 | After a lot more hollering. First lesson was putting the belt on, not finding the gas
+
+##### s2_c03_amber_walked_off_003 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=angry|world=vehicle
+9615 | K1 | Amber won't shoot, she laid the rifle down on the tailgate and walked off
+9616 | K2 | Then let her walk off
+9617 | K3 | She has to learn, it's not a hobby anymore
+9618 | K2 | She's the one who sat up with Mama at the end, she's done her share of hard things
+9619 | K3 | Hard things don't wait on anybody's schedule
+
+##### s2_c03_band_teacher_036 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=sad|world=fence
+9620 | K1 | That one at the fence is Mr. Farris, he ran the band at school
+· K2 | I know, baby
+9621 | K1 | He let me play the big drum at the Christmas concert, nobody else got to
+9622 | K2 | Then let me do this one, you go wash up
+
+##### s2_c03_creek_swim_027 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=330,400|hour=12,18|mood=warm|world=water
+9623 | K1 | Creek swim, twenty minutes, two on the bank with rifles, facing out
+9624 | K2 | Can I swim instead of guard?
+9625 | K3 | Everybody swims, everybody guards, you just don't do both at once
+9626 | K1 | In, go, before I change my mind about the whole thing
+
+##### s2_c03_eyes_open_001 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|hour=8,18|mood=calm
+9627 | K1 | You're shutting your eyes before it goes off
+9628 | K2 | No I'm not
+9629 | K1 | You're shutting your eyes and turning your whole face away, that can's safe as a baby
+9630 | K2 | It's loud!
+9631 | K1 | It's loud for me too, eyes open, the can's not gonna shoot back
+
+##### s2_c03_fifteen_run_016 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=angry
+9632 | K1 | I'm fifteen, I can go on the Rosewood run
+9633 | K2 | You can go when you can carry fifty pounds a mile and not talk the whole way
+9634 | K1 | I don't talk the whole way
+9635 | K2 | You've talked this whole time
+
+##### s2_c03_first_watch_jacket_038 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|hour=4,9|mood=warm
+9636 | K1 | Put Eli on watch with me last night, first time
+9637 | K2 | How'd he do?
+9638 | K1 | Counted stars over the barn out loud, asleep somewhere in the forties
+9639 | K2 | You let him sleep?
+9640 | K1 | Put my jacket on him and did his half, he'll tell everybody he made it to dawn, let him
+
+##### s2_c03_five_for_five_004 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=funny
+9641 | K1 | Five for five, at fifty yards
+9642 | K2 | That's better than your daddy
+9643 | K3 | That's better than your daddy on a good day with his glasses on
+9644 | K1 | Can I tell him?
+9645 | K3 | Tell him at supper, loud, I want to watch his face
+
+##### s2_c03_hairbrush_draw_042 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=warm|world=building
+9646 | K1 | Caught Tyler in front of the bathroom mirror practicing a quick draw
+9647 | K2 | With a loaded gun?
+9648 | K1 | With a hairbrush, saying tough things at himself
+9649 | K2 | Let him have the hairbrush a while longer
+
+##### s2_c03_half_a_vote_024 · 3 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=funny
+9650 | K1 | Does Callie get a vote?
+9651 | K2 | She's ten
+9652 | K3 | I do the hens every single morning, hens is a job
+9653 | K1 | Hens is a job, half a vote
+9654 | K3 | Which half?
+
+##### s2_c03_history_books_013 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=warm
+9655 | K1 | Rachel wants to know if this is gonna be in the history books
+9656 | K2 | Tell her yes
+9657 | K1 | She wants to know if we'll be in it, our actual names
+9658 | K2 | Tell her to write it down herself, then, that's how anybody ever got in one
+
+##### s2_c03_micah_rules_037 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=funny
+9659 | K1 | Heard Micah teaching his little sister the gun rules
+9660 | K2 | Good, which ones?
+9661 | K1 | Never point it at anything you don't want to eat
+9662 | K2 | That's close, honestly, that's close enough
+
+##### s2_c03_mutter_before_lesson_031 · 1 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=fear
+9663 | K1 | I'll show her the safety, the sights... just don't let her see my hands shaking
+9664 | K1 | I taught her to ride a bike, it's the same thing, sort of the same thing
+9665 | K1 | It's nothing like a bike, okay, okay
+
+##### s2_c03_pantry_door_rules_046 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=30,400|mood=warm|world=door,building
+9666 | K1 | Who wrote rules on the pantry door?
+9667 | K2 | Abby, in crayon, one, shut the gate, two, no crying at supper
+9668 | K1 | Rule two's gonna get broke
+9669 | K2 | Read rule three, rule two is only on Tuesdays
+
+##### s2_c03_papaw_hoe_035 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=330,400|hour=12,17|mood=funny
+9670 | K1 | Papaw used to hoe the garden through the worst heat
+9671 | K2 | Said he'd done it since forty-eight
+9672 | K1 | He was thirty in forty-eight
+9673 | K2 | And said the weeds were the same age they always were, wouldn't stop till somebody brought him water
+
+##### s2_c03_pellet_pinecones_002 · 2 konuşmacı #####
+# Oyun koşulları reg=family|tmp=seasoned|day=20,400|mood=calm
+9674 | K1 | No more real rounds for practice, pellet gun and pinecones
+9675 | K2 | That's a toy
+9676 | K1 | Knock twenty pinecones off the rail in a row with that toy and you get five real rounds
+9677 | K2 | Twenty in a row?
+9678 | K1 | Nineteen and you start over, go on

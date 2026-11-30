@@ -1,0 +1,651 @@
+# SNAY · Genel NPC sohbetleri · 36/47 · 360 replik
+# Çıktıyı SNAY_36.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 12551–12910 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s5_cordon_bluegill_019 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,8|mood=calm
+12551 | K1 | Guy showed me a Jefferson County license, said he don't even live here, he only came down for the fishing
+12552 | K2 | Don't matter where he lives
+12553 | K3 | He had a whole cooler of bluegill on ice, tried to give me the bluegill
+12554 | K1 | Everybody out there is trying to hand us something
+
+##### s5_cordon_bridge_tally_010 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,8|hour=4,9|mood=grim|world=cars
+12555 | K1 | Tallied cars on the bridge approach since dawn, two hundred and eleven
+12556 | K2 | How many got across?
+12557 | K1 | None, that's sort of the point of the tally
+12558 | K2 | Then what's the number for?
+12559 | K1 | Captain wanted a figure for the net, and I needed something to do with my hands
+
+##### s5_cordon_camcorder_040 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,8|mood=angry
+12560 | K1 | Fella with a camcorder was taping us from the Dairy Queen lot
+12561 | K2 | MPs grab it?
+12562 | K1 | Took the tape, gave him back the camera, he asked for a receipt
+12563 | K2 | He get one?
+12564 | K1 | Sergeant wrote it on the flap of an MRE box, one tape, property of the Army
+
+##### s5_cordon_car_seat_042 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|mood=sad|world=vehicle
+12565 | K1 | She walked right up to the line with a car seat, held it up high so we could see
+12566 | K2 | Was there a baby in it?
+12567 | K1 | Never got close enough to look, Sergeant said step back and she stepped back
+· K2 | Okay
+12568 | K1 | She left it, the car seat's still out there sitting on the orange line
+
+##### s5_cordon_chinooks_044 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,10|mood=fear
+12569 | K1 | Heard they're airlifting the civilians out of Rosewood, Chinooks up from Campbell
+12570 | K2 | Who told you?
+12571 | K1 | Guy in the chow line
+12572 | K2 | Guy in the chow line also said we rotate home Sunday
+12573 | K1 | Well, I liked that one better
+
+##### s5_cordon_county_fair_heat_038 · 3 konuşmacı #####
+# Oyun koşulları reg=military|hour=12,17|mood=funny
+12574 | K1 | Ninety-seven degrees and the dead still come up to the wire like it's opening night at the county fair
+12575 | K2 | They don't sweat, Unfair advantage
+12576 | K3 | They stink, though, Stink's just sweat that gave up
+12577 | K1 | Thank you, Doctor, real scientific
+
+##### s5_cordon_curb_man_055 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|mood=sad|world=vehicle
+12578 | K1 | Man at the barrier said his wife's gone and his girl's gone, then asked real polite could he just go on through
+12579 | K2 | And we said no
+12580 | K1 | He said alright then, thank you, and went and sat in his truck, truck hasn't moved
+
+##### s5_cordon_cwire_gloves_007 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=1,15|mood=funny
+12581 | K1 | Three pairs of leather gloves on that concertina and my hands still look like I lost a fight with a bobcat
+12582 | K2 | Engineers strung ten miles of it in two days, go look at their hands
+12583 | K1 | Engineers don't have hands no more, just wire with thumbs
+
+##### s5_cordon_deel_sick_050 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,25|mood=calm
+12584 | K1 | Private Deel's been sick behind the conex since relief
+12585 | K2 | First time he saw one up close in the wire
+12586 | K3 | I'm fine, I'm okay now, Sergeant, it was the chili mac
+12587 | K1 | It wasn't the chili mac, rinse out, get your helmet on, and come stand next to me
+
+##### s5_cordon_dozer_cab_016 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=11,17|mood=funny|world=door,road
+12588 | K1 | Remember Tate refusing to get out of that dozer?
+12589 | K2 | Only air-conditioned cab we'd found that day
+12590 | K1 | Thought he'd run it dry
+12591 | K2 | Said he was guarding it. Said it very firmly and wouldn't unlock the door
+
+##### s5_cordon_duck_bullhorn_025 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,25|mood=funny
+12592 | K1 | Bullhorn's dying, I sound like a duck asking folks to kindly return home
+12593 | K2 | People listen better to a duck
+12594 | K1 | They do not, a lady laughed right in my face
+12595 | K2 | First laugh on this line since Friday, keep the duck
+
+##### s5_cordon_elbow_wave_052 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,15|mood=warm|world=building
+12596 | K1 | There used to be two kids on a porch waving at every Humvee that passed
+12597 | K2 | Did you wave back?
+12598 | K1 | Wasn't allowed.. waved with my elbow
+
+##### s5_cordon_expect_delays_051 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,30|mood=funny|world=road
+12599 | K1 | Sign behind our barrier still says Road Work Ahead, Expect Delays
+12600 | K2 | Well, they weren't lying
+12601 | K3 | Somebody at the highway department deserves a raise for that sign
+
+##### s5_cordon_followed_orders_004 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=3,60|mood=grim|world=fence
+12602 | K1 | Pruitt asked me about the fence again, about that night shift
+· K2 | And you said what?
+12603 | K1 | Said we followed orders and nobody got through
+12604 | K2 | That's what happened
+· K1 | Yeah
+
+##### s5_cordon_frogs_022 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=22,2|mood=funny
+12605 | K1 | Relief's here, anything to report?
+12606 | K2 | Frogs, about two thousand frogs, and the dead, but mainly the frogs
+12607 | K1 | Frogs are not a report
+12608 | K2 | Sit out there six hours in that ditch and tell me frogs aren't a report
+
+##### s5_cordon_gas_sign_059 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,40|mood=funny
+12609 | K1 | Sign at the station still says regular, a dollar and nine
+12610 | K2 | Pumps have been dry since Monday
+12611 | K3 | A dollar nine for nothing, best deal in Kentucky
+12612 | K1 | I'd still pay it, I'd pay it just to hear the pump click
+
+##### s5_cordon_goldfish_043 · 3 konuşmacı #####
+# Oyun koşulları reg=military|hour=18,22|mood=warm|world=cars
+12613 | K1 | Remember volunteering for the post by the rail crossing?
+12614 | K2 | People kept finding movement under the boxcars
+12615 | K3 | That's why I offered
+12616 | K1 | Why you?
+12617 | K3 | The other man had two kids, I had a goldfish and a roommate I hoped was feeding it
+
+##### s5_cordon_grandma_letter_012 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,40|mood=sad|world=rain
+12618 | K1 | Boy pushed a letter through the wire yesterday, addressed to his grandma in Elizabethtown, stamp and all
+12619 | K2 | You gonna do something with it?
+12620 | K1 | Mail don't run, it's in my helmet band
+12621 | K2 | Better take it out before it rains, then
+
+##### s5_cordon_halt_practice_029 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_nco,soldier_green|day=0,20|mood=fear
+12622 | K1 | Private, somebody walks up to that line, what do you say?
+12623 | K2 | Halt, Sergeant, then, um, this area is closed
+12624 | K1 | Louder, your voice is shaking worse than your hands
+12625 | K2 | HALT! This area is closed!
+12626 | K1 | Better, now say it like you mean it and I'll quit asking
+
+##### s5_cordon_ham_biscuit_011 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|mood=funny
+12627 | K1 | Nobody on this line chats with civilians, you challenge 'em, point 'em, step back
+12628 | K2 | Sergeant, a lady over there just asked if I was hungry
+12629 | K1 | And what did you say?
+12630 | K2 | Said yes, Sergeant
+12631 | K3 | She gave him a ham biscuit wrapped in a napkin
+12632 | K1 | Split it three ways and quit talking
+
+##### s5_cordon_harp_brother_037 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,25|mood=sad
+12633 | K1 | Deputy on the far side of the wire asked if I knew a Sergeant Wendell Harp, said that's his brother
+12634 | K2 | Harp from Alpha?
+12635 | K1 | Yeah, I didn't have it in me
+12636 | K2 | So what'd you say to him?
+12637 | K1 | Said Harp was on another sector, it's near enough true
+
+##### s5_cordon_humvee_hood_058 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=11,17|mood=funny
+12638 | K1 | Put your hand flat on that Humvee hood
+12639 | K2 | Why in the world would I do that?
+12640 | K1 | Because I just did, and I don't want to be the only idiot
+
+##### s5_cordon_including_our_own_023 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|hour=0,5|mood=grim
+# Bağlam satırında {time} = oyun saatinin sözlü karşılığı.
+· K1 | Net traffic at {time} changed the orders again, nobody in or out, including our own
+12641 | K2 | Including our own? What's that supposed to mean?
+12642 | K3 | It means you walk out past the line, you don't walk back in
+12643 | K2 | Even us?
+12644 | K1 | Us most of all
+
+##### s5_cordon_johnboats_028 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|hour=19,23|mood=grim|world=cars
+12645 | K1 | Boat on the Ohio says there's johnboats trying to cross every night now
+12646 | K2 | We got a boat out there?
+12647 | K1 | Somebody with a searchlight is out there, says Coast Guard when they come up on the net
+12648 | K3 | What happens to the johnboats?
+12649 | K1 | They get told to turn around, same as the cars
+12650 | K3 | And if they don't?
+12651 | K1 | Same as the cars
+
+##### s5_cordon_knock_knock_057 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,30|mood=funny|world=door
+· K1 | Knock knock
+· K2 | Not now
+· K1 | Knock knock
+12652 | K3 | Fine, who's there?
+12653 | K1 | Quarantine
+12654 | K3 | Quarantine who?
+12655 | K1 | Doesn't matter who, you're not coming in
+12656 | K2 | Ain't a joke, just the job with a door in the way
+
+##### s5_cordon_light_tower_054 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=20,23|mood=funny|world=generator
+12657 | K1 | Light towers are up, generator drinks a can of diesel every six hours
+12658 | K2 | And the bugs drink a pint of me every six minutes
+12659 | K1 | Then step out of the light, genius
+
+##### s5_cordon_long_pole_021 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=5,9|mood=grim|world=road
+12660 | K1 | Six hung up on the concertina between post two and post three this morning
+12661 | K2 | Moving?
+12662 | K1 | Four of them moving
+12663 | K2 | Get the pole team, nobody fires until the civilians are off that road
+
+##### s5_cordon_loudspeaker_mutter_005 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier,soldier_green|day=1,20|mood=fear
+12664 | K1 | This area is under federal quarantine, turn your vehicle around, return to your homes
+12665 | K1 | Said it four hundred times today, I say it in my sleep now, Ramirez told me so
+12666 | K1 | Return to your homes, like half of 'em still got a home to go back to
+
+##### s5_cordon_marlboro_carton_045 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,30|mood=funny
+12667 | K1 | Civilian offered me a whole carton of Marlboros for one look at our map
+12668 | K2 | Did you show him?
+· K1 | I don't smoke
+12669 | K2 | I didn't ask about that!
+12670 | K1 | And that's all I'm saying about it
+
+##### s5_cordon_moon_pies_030 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|mood=warm
+12671 | K1 | Somebody once left Moon Pies by the barrier. Note said, for the boys, God bless
+12672 | K2 | You didn't worry about what was in them?
+12673 | K3 | I worried. Hated that my first thought about a kindness was being scared of it
+12674 | K2 | I'd have wanted a banana one, wouldn't have wanted to be the first to say so
+
+##### s5_cordon_mopp_four_008 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=0,6|hour=10,18|mood=angry
+12675 | K1 | Somebody up the chain decided it was a gas, so we stood the line in MOPP Four, in July, in Kentucky
+12676 | K2 | Harris went down in forty minutes, face red as a beet
+12677 | K3 | They pulled the order at noon, nobody said sorry
+12678 | K1 | Army don't say sorry, Army says drink water
+
+##### s5_cordon_museum_bus_031 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=1,10|mood=calm|world=vehicle
+12679 | K1 | Indiana, Ohio, Tennessee, two from Illinois, folks drove a long way to get stuck here
+12680 | K2 | There was a tour bus at the Patton Museum when it started, Retirees from Michigan
+12681 | K1 | They get turned back too?
+12682 | K2 | Bus is parked on the shoulder at Muldraugh, they're living in it, one of them keeps bringing us crossword puzzles
+
+##### s5_cordon_nco_list_047 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_nco|day=2,60|mood=grim
+12683 | K1 | I remember counting posts, men, radios. Waiting for relief at 0600
+12684 | K1 | Water runs and ammo counts, every change, another list
+12685 | K1 | Wrote it all down so there'd be no room left to think
+
+##### s5_cordon_news_van_049 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=0,4|mood=angry|world=vehicle
+12686 | K1 | TV van out of Louisville tried to come in on the Dixie Highway, MPs turned it around
+12687 | K2 | They get any pictures?
+12688 | K1 | Got a nice picture of my back, I made sure
+12689 | K2 | Your mama could've seen you on the six o'clock news
+12690 | K1 | My mama would've seen what was behind me
+
+##### s5_cordon_no_cars_060 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=5,40|mood=grim|world=cars
+12691 | K1 | No cars today, first whole day with no cars
+· K2 | Good
+· K3 | Is it?
+12692 | K1 | Means there's nobody out there with gas left, or nobody left to drive it
+12693 | K2 | I said good, let me keep it
+
+##### s5_cordon_orange_line_003 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,12|mood=calm|world=vehicle
+12694 | K1 | Who painted that orange stripe out past the barrier?
+12695 | K2 | Engineers, fifty meters out, anybody steps over it, you challenge
+12696 | K3 | Half of it's already wore off under the tires
+12697 | K2 | Then go paint it again
+12698 | K3 | With what, Sergeant? The paint truck went back to post Wednesday
+
+##### s5_cordon_password_mutter_036 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|day=0,29|hour=21,5|mood=fear
+12699 | K1 | Challenge, then password, challenge is lantern, password is cabin
+12700 | K1 | No, no, lantern, then harbor, cabin was yesterday
+12701 | K1 | Please don't anybody walk up on me tonight, I'll get it wrong
+
+##### s5_cordon_payphone_033 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,6|hour=4,11|mood=sad
+12702 | K1 | Payphone at the gas station on 31W still had a dial tone yesterday, civilians lined up forty deep
+12703 | K2 | And today?
+12704 | K3 | Cut this morning, signal guys did it
+12705 | K1 | Woman at the front of the line had her quarter in the slot when it went
+
+##### s5_cordon_police_call_032 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,30|hour=2,6|mood=grim|world=fence
+12706 | K1 | Police call on the fence line, Sergeant wants every piece of brass picked up
+12707 | K2 | What for? Who's counting brass now?
+12708 | K1 | Didn't say, wants it gone before daylight
+12709 | K2 | Before the families come back to look
+12710 | K1 | Just pick it up
+
+##### s5_cordon_post_four_027 · 1 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|day=5,60|mood=sad
+12711 | K1 | Keep telling myself I was on post four, post four was quiet that whole night
+12712 | K1 | I wasn't on post four
+12713 | K1 | Bootlace keeps coming undone, third time today, can't get the knot to hold
+
+##### s5_cordon_preacher_017 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|mood=calm
+12714 | K1 | Preacher from one of the churches in Muldraugh walked up to the barrier, asked could he pray over us
+12715 | K2 | Sergeant let him?
+12716 | K1 | Let him stand on his side of the paint and pray loud, took his own cover off for it
+12717 | K2 | Sergeant did?
+12718 | K1 | Sergeant did
+
+##### s5_cordon_private_biscuit_014 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,30|hour=4,11|mood=warm
+12719 | K1 | Beagle came under the wire at the culvert this morning, nobody shot it
+12720 | K2 | Nobody was ever told to shoot dogs
+12721 | K3 | Morales gave it half his crackers, it's asleep in the back of the Humvee
+12722 | K1 | It got a name yet?
+12723 | K3 | Private Crackers, he outranks you by lunch
+
+##### s5_cordon_roe_card_002 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=1,14|mood=angry
+12724 | K1 | ROE card says verbal warning, show the weapon, then a warning shot, it's printed right here in black and white
+12725 | K2 | Card was printed before Friday
+12726 | K1 | So the card's wrong now?
+12727 | K2 | The card is paper, Specialist, put it back in your pocket
+
+##### s5_cordon_saddled_horse_048 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|mood=sad|world=fence
+12728 | K1 | Somebody's horse is walking the fence on the Fallas Lake side, saddle and all
+12729 | K2 | Rider?
+12730 | K1 | Just the horse, keeps coming back to the gate right about feeding time
+12731 | K3 | I can't stand listening to it, somebody go catch it
+12732 | K2 | Catch it and put it where?
+
+##### s5_cordon_short_thirty_056 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=veteran,seasoned|day=3,60|mood=grim
+12733 | K1 | Ammo count at post two is short thirty rounds from yesterday
+12734 | K2 | Night shift fired on the wire
+12735 | K1 | Log says no shots fired
+12736 | K2 | Then the log's short thirty rounds, Sergeant
+
+##### s5_cordon_stationwagon_001 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,10|hour=4,11|mood=sad|world=window
+12737 | K1 | Blue station wagon this morning, Indiana plates, cat carrier in the back window
+12738 | K2 | We turned it around
+12739 | K1 | I know we turned it around, I was standing right there
+12740 | K3 | Cat hollered the whole time, you could hear it through the glass
+12741 | K2 | Drink your water
+
+##### s5_cordon_still_talking_053 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,20|hour=18,23|mood=fear
+12742 | K1 | Listen up, tonight they'll come to the wire and some of them will still be talking, you don't answer
+12743 | K2 | Still talking, Sergeant? The sick ones talk?
+12744 | K1 | The ones who aren't sick yet, you don't answer them either
+12745 | K3 | Then who do we answer?
+· K1 | Me
+
+##### s5_cordon_storm_river_041 · 3 konuşmacı #####
+# Oyun koşulları reg=military|hour=14,20|mood=calm|world=water,road
+12746 | K1 | Here it comes, look at that sky over the river
+12747 | K2 | Good, maybe it'll cool the asphalt
+12748 | K3 | And wash the paint line right off
+12749 | K1 | Get your poncho on, will you? Christ, you're making it sound worse
+
+##### s5_cordon_sunburn_015 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|mood=angry|world=road
+12750 | K1 | That family on the Brandenburg road wasn't sick, I looked at 'em
+12751 | K2 | You looked at 'em from sixty meters through a rear sight
+12752 | K1 | The little girl had a sunburn, that's all she had, a sunburn
+12753 | K3 | Both of you knock it off, it's done
+12754 | K1 | That's what I'm saying, it's done
+
+##### s5_cordon_tank_ditch_039 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|mood=calm|world=road
+12755 | K1 | Engineers used to talk about cutting a tank ditch across a road
+12756 | K2 | Tanks ain't what's coming
+12757 | K1 | No. And I wouldn't promise a ditch would stop them either
+12758 | K2 | Go tell the engineers, they'll want that in writing
+
+##### s5_cordon_throw_two_035 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=3,15|mood=warm|world=building
+12759 | K1 | I remember people at the barrier asking for food.. not to get through just food
+12760 | K2 | We had MREs stacked in a conex
+12761 | K3 | And orders not to pass anything over the wire.. contact risk
+12762 | K2 | Contact risk, from a sealed brown bag
+12763 | K1 | I threw one over, nobody saw
+12764 | K3 | I saw
+12765 | K1 | You told me to throw two next time
+12766 | K3 | Throw two next time
+
+##### s5_cordon_towel_026 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,10|mood=fear|world=vehicle
+12767 | K1 | Red pickup came at the barrier doing fifty, maybe sixty
+12768 | K2 | Jersey barriers held
+12769 | K3 | Driver didn't
+12770 | K1 | He was bit, had his forearm wrapped in a beach towel, that's why he tried it
+· K2 | You don't know that
+12771 | K1 | I found the towel
+
+##### s5_cordon_tree_line_046 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=veteran,seasoned|day=3,40|mood=grim|world=trees
+12772 | K1 | You keep staring at that tree line like it owes you money
+12773 | K2 | Same tree line they came out of that night
+12774 | K1 | Trees didn't do a thing, watch your sector
+
+##### s5_cordon_trooper_cruiser_020 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=0,5|mood=angry|world=vehicle,road
+12775 | K1 | State trooper at the Ekron junction told our LT this is a state road and he don't take orders from the Guard
+· K2 | And?
+12776 | K1 | LT got on the net, twenty minutes later that cruiser was on the wrong side of the wire
+12777 | K2 | Still sitting there, I bet
+12778 | K1 | Lights still going, battery's gonna die before his pride does
+
+##### s5_cordon_truck_title_006 · 3 konuşmacı #####
+# Oyun koşulları reg=military|day=1,10|mood=sad|world=vehicle
+12779 | K1 | Old man at the barrier had his truck title out, signed it over right there on the hood
+12780 | K2 | Signed it over to who?
+12781 | K1 | To me, I take the truck, he walks through, that was the deal he wanted
+12782 | K3 | What kind of truck?
+12783 | K1 | Does it matter what kind of truck?
+12784 | K3 | Guess not, sorry
+
+##### s5_cordon_twelve_names_024 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,40|mood=sad
+12785 | K1 | Woman handed me a list of names across the barrier, folks she's looking for, twelve names in pencil
+12786 | K2 | What'd you do with it?
+12787 | K1 | Read 'em, every one, out loud, so she'd know I did
+
+##### s5_cordon_water_tower_034 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=veteran,seasoned|mood=calm
+12788 | K1 | Overwatch on the water tower has eyes a mile down the pike, anybody walks in, we know in five minutes
+12789 | K2 | And anything walking in?
+12790 | K1 | Same five minutes, then they take a good while longer to actually get here
+12791 | K2 | Slow suits me fine
+
+##### s5_cordon_wire_singing_013 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=21,4|mood=fear
+12792 | K1 | You hear that? Out past the second strand
+12793 | K2 | Wire's singing, one of them walked into it
+12794 | K1 | How do you know it's one of them?
+12795 | K2 | Because a person would have quit pushing by now
+
+##### s5_cordon_yellow_umbrella_009 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=2,20|mood=sad
+12796 | K1 | Lady with the yellow umbrella came back, fourth day running
+12797 | K2 | Same question?
+12798 | K1 | Same one, her boy works nights at a hospital up in Louisville, wants to know if we heard anything
+12799 | K2 | Nobody's heard a thing out of Louisville
+12800 | K1 | I told her I'd ask around, she thanked me, she thanked me, man
+
+##### s9_c04_bug_spray_chaplain_006 · 2 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12801 | K1 | Good news, battalion's sending a resupply
+12802 | K2 | What's the bad news?
+12803 | K1 | It's a pallet of bug spray and a chaplain
+12804 | K2 | What's the chaplain for?
+12805 | K1 | For when the bug spray doesn't work
+
+##### s9_c04_camo_ammo_010 · 2 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12806 | K1 | I remember calling for more ammo.. over and over
+12807 | K2 | They kept asking us to say again
+12808 | K1 | AMMO.. I practically screamed it
+12809 | K2 | And they thought we said camo.. said they'd send more
+12810 | K1 | We joked they'd never see us die.. wasn't that funny then either
+
+##### s9_c04_captain_hand_004 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|mood=grim
+12811 | K1 | Captain asked who'd take post one at the school tomorrow, nobody put a hand up
+12812 | K2 | What'd he do?
+12813 | K1 | Put his own hand up
+12814 | K2 | The Captain did?
+12815 | K1 | The Captain did, then six more hands went up
+
+##### s9_c04_coffee_with_ideas_009 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|day=5,120|hour=5,9|mood=sad
+12816 | K1 | I remember hearing we'd lost Specialist Ruiz at the Salt River bridge
+12817 | K1 | I tried changing the subject. Asked if your coffee was hot water with ideas
+12818 | K2 | It was, we both knew what you didn't want to talk about
+
+##### s9_c04_departed_where_008 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|day=5,120|mood=grim
+12819 | K1 | Sergeant, what do I put on the sign-out sheet for Hollins?
+12820 | K2 | Write departed
+12821 | K1 | Departed where?
+12822 | K2 | Just departed, let whoever reads it next worry about where
+
+##### s9_c04_family_day_chicken_003 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier,soldier_green|day=3,60|mood=sad
+12823 | K1 | Family day was July third, Mom brought fried chicken in a cooler out to the parade field
+12824 | K2 | Your little brother come?
+12825 | K1 | Wore my patrol cap all day, down over his eyes, wouldn't give it back at the gate
+12826 | K1 | That was Saturday
+
+##### s9_c04_hollering_radio_002 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|day=2,60|mood=sad|world=water
+12827 | K1 | How'd you get those kids across the creek with forty of them in the yard?
+12828 | K2 | Lopez took the radio and walked out into the soybeans hollering into it, loud as he could
+12829 | K1 | And they followed the hollering
+12830 | K2 | I took the kids across the creek, like he told me
+
+##### s9_c04_late_formation_005 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|day=4,90|mood=sad
+12831 | K1 | Nobody saw what happened to Sergeant Vance after the bridge
+12832 | K2 | So he's missing, that's how it goes on the report
+12833 | K1 | I wrote him down late for formation
+12834 | K2 | That's a paperwork violation
+12835 | K1 | Then court-martial me, he's late
+
+##### s9_c04_loyal_goat_007 · 2 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12836 | K1 | Private, why is there a goat in my Humvee?
+12837 | K2 | She followed me, Sergeant
+12838 | K1 | Followed you from where?
+12839 | K2 | Brandenburg, Sergeant
+12840 | K1 | That's eleven miles
+12841 | K2 | She's very loyal, Sergeant
+
+##### s9_c04_mess_hall_birthday_012 · 2 konuşmacı #####
+# Oyun koşulları reg=military|day=3,90|mood=warm
+12842 | K1 | Cook found one can of frosting in the mess hall storeroom, chocolate
+· K2 | For what?
+12843 | K1 | Put it on crackers for Pruett's birthday, wrote a two and a zero on it with a knife
+12844 | K2 | He's twenty?
+12845 | K1 | Twenty today, cried in front of the whole platoon, nobody said one word to him about it
+
+##### s9_c04_mono_charge_of_cow_004 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier,soldier_green|hour=0,5|mood=funny|world=fence
+12846 | K1 | General order number one, take charge of this post and all government property in view
+12847 | K1 | Government property in view, one fence, one Humvee with a flat, one dead cow
+12848 | K1 | Cow's not government property, I'm taking charge of it anyway, nobody's touching my cow
+
+##### s9_c04_mono_college_money_009 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|mood=funny
+12849 | K1 | Recruiter said two years, see the world, money for college
+12850 | K1 | I've seen forty miles of the world, my mama's house in Radcliff is right over that ridge
+12851 | K1 | College better be real good
+
+##### s9_c04_mono_flare_name_tape_007 · 1 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned,veteran|hour=21,4|mood=grim
+12852 | K1 | Flare's up, count 'em, nine in the bean field
+12853 | K1 | Ten, eleven, the eleventh one's in a uniform like mine
+12854 | K1 | Don't look at the name tape, don't read it, front sight, and squeeze
+
+##### s9_c04_mono_front_latrine_002 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_nco|tmp=veteran|mood=funny|world=cold
+12855 | K1 | Twenty-two years, Panama, the Gulf, two winters in Germany freezing my tail off
+12856 | K1 | Always knew where the front was, you pointed your rifle at it and you went to sleep with your back to the other way
+12857 | K1 | Front's everywhere now, front's in the latrine, front was in the chow line Tuesday
+
+##### s9_c04_mono_half_for_cruz_005 · 1 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|day=7,90|hour=16,5|mood=sad
+12858 | K1 | Still break my crackers in two, half for Cruz
+12859 | K1 | Cruz hated the vegetable crackers, took his half every time anyhow, said it'd hurt my feelings
+12860 | K1 | Ate both halves tonight, tasted like cardboard, tasted like his half
+
+##### s9_c04_mono_mail_under_pillows_008 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier,soldier_nco|day=5,60|hour=16,5|mood=sad
+12861 | K1 | Mail sack from the Thursday before, sat in the orderly room this whole time, nobody sorted it
+12862 | K1 | Sorted it tonight, put everybody's letters on their cots
+12863 | K1 | Some cots, I put the letter up under the pillow, seemed more private
+
+##### s9_c04_mono_one_you_hear_010 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green,soldier|hour=22,4|mood=fear
+12864 | K1 | Sergeant says you never hear the one that gets you
+12865 | K1 | So every one I can hear out there is one that's not getting me
+12866 | K1 | That's a whole lot of good news out there tonight
+
+##### s9_c04_mono_powder_blue_011 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier,soldier_green|day=5,120|mood=funny
+12867 | K1 | Somebody pinned my prom picture on the orderly room bulletin board, powder blue tux, ruffles
+12868 | K1 | Building's half burned, that board's the only wall still standing
+12869 | K1 | Powder blue ruffles, outlasting the end of the world, course it did
+
+##### s9_c04_mono_private_dunn_006 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|day=2,20|mood=fear
+12870 | K1 | Any station, this is Private Dunn, I don't know my callsign, Sergeant had it written on his arm
+12871 | K1 | I'm at the Rosewood fire station with two civilians and one rifle, over
+12872 | K1 | Please somebody just say over back, over
+
+##### s9_c04_mono_quiet_prayer_003 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|hour=21,4|mood=fear
+12873 | K1 | Our Father, who art, who art in heaven
+12874 | K1 | Drill sergeant says prayer is a personal matter and to do it quietly
+12875 | K1 | This is me being quiet, God, I'm real scared, amen, I guess
+
+##### s9_c04_mono_sunday_call_001 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier,soldier_green|sex=m|day=3,45|hour=21,2|mood=sad
+12876 | K1 | Hey, Tina, I know I said I'd call Sunday
+12877 | K1 | Phones are down, that's the truth, you can ask anybody on this line
+12878 | K1 | You can't ask anybody, I know that, I'm just, I'm sorry about Sunday
+
+##### s9_c04_plan_a_faster_001 · 2 konuşmacı #####
+# Oyun koşulları reg=military|mood=funny
+12879 | K1 | Sergeant, what's the plan if the plan doesn't work?
+12880 | K2 | Plan B
+12881 | K1 | What's Plan B, Sergeant?
+12882 | K2 | Plan A. Faster
+
+##### s9_c04_shoe_polish_face_011 · 2 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green|mood=funny
+12883 | K1 | Why is your face black, Private?
+12884 | K2 | Camouflage, Sergeant, no face paint left, so I used boot polish
+12885 | K1 | You look like a raccoon that fell in a tar pit
+12886 | K2 | Invisible raccoon, Sergeant
+
+##### s9_c04_twenty_questions_013 · 2 konuşmacı #####
+# Oyun koşulları reg=military|hour=1,5|mood=fear
+12887 | K1 | Twenty questions, I'm thinking of something
+12888 | K2 | Is it bigger than a breadbox?
+· K1 | Yeah
+12889 | K2 | Is it out there past the wire right now?
+12890 | K1 | Don't do that, ask a regular question
+
+##### s9_c07_docs_glasses_020 · 2 konuşmacı #####
+# Oyun koşulları reg=military|tmp=seasoned|day=7,150|hour=20,2|mood=sad
+12891 | K1 | Those are Doc's glasses, thick as a pop bottle, nobody else can see a thing through 'em
+· K2 | I know
+12892 | K1 | Then why keep 'em?
+12893 | K2 | Put 'em on at night sometimes, whole world goes blurry, figure that's how he saw it, figure he did fine
+
+##### s9_c07_mono_ranking_man_007 · 1 konuşmacı #####
+# Oyun koşulları reg=military|role=soldier_green,soldier|day=10,200|mood=funny|world=fence
+12894 | K1 | Drill sergeant said I'd never amount to anything, said it to my face in front of the whole bay
+12895 | K1 | Well, Drill Sergeant, I'm the ranking man on this entire stretch of fence
+12896 | K1 | Ranking man out of one, private First Class, commanding
+
+##### fw_ld4_arguments_a_0020 · 2 konuşmacı #####
+# Oyun koşulları reg=military,elite
+12897 | K1 | Sir, permission to speak freely?
+12898 | K2 | Granted
+12899 | K1 | This is a clusterfuck
+12900 | K2 | ...yeah, it is, but keep it down, the men are listening
+12901 | K1 | Yes sir, sorry sir
+
+##### fw_ld4_arguments_a_0021 · 2 konuşmacı #####
+# Oyun koşulları reg=military,elite
+12902 | K1 | Who left their weapon unattended?
+12903 | K2 | Wasn't me, Sergeant
+· K1 | Wasn't me either
+12904 | K2 | Then it grew legs and walked away?! Find out, now!
+
+##### fw_ld4_arguments_a_0022 · 2 konuşmacı #####
+# Oyun koşulları reg=military,elite
+12905 | K1 | We're out of rations by Thursday
+12906 | K2 | Then we find more by Thursday
+12907 | K1 | Sir, with respect, find them WHERE?
+12908 | K2 | Figure it out, Private, that's what I pay you for
+12909 | K1 | You don't pay me, sir
+12910 | K2 | Then you're getting a bargain

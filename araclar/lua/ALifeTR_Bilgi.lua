@@ -1,12 +1,12 @@
 -- Project A-Life Turkce Ceviri: ana menu bilgi kutusu (K55, gosterim K64).
 --
--- Ana menuye her giriste, sag alttaki dugmelerin (Hata Bildir, Modlar...) ustune kucuk bir kutu ekler.
+-- Ana menuye her giriste sag alttaki dugmelerin ustune bilgi kutusunu ekler.
 -- Oyunun hicbir fonksiyonunu sarmaz ve degistirmez: OnMainMenuEnter'da kendi paneli MainScreen'e
 -- cocuk olarak eklenir. A-Life'a bagimli degildir (menude A-Life dosyalari yuklu olmayabilir).
 --
 -- Metinler TR UI.json'da (UI_ALifeTR_Bilgi_*), getText ile okunur; Lua'ya Turkce harf yazilmaz.
 -- Metin yoksa (getText anahtarin kendisini dondururse) kutu gosterilmez.
--- Kapat dugmesi yalnizca o anki kutuyu kaldirir; okundu bilgisi kalici olarak kaydedilmez.
+-- Kapat yalnizca o anki kutuyu kaldirir; kalici okundu kaydi tutulmaz.
 -- Oyun dili Turkce degilse hicbir sey yapmaz. Hata olursa kendini kapatir.
 
 require "ISUI/ISPanel"
@@ -18,10 +18,8 @@ ALifeTurkce_Bilgi = Ek
 
 local K_BASLIK, K_METIN, K_KAPAT =
     "UI_ALifeTR_Bilgi_Baslik", "UI_ALifeTR_Bilgi_Metin", "UI_ALifeTR_Bilgi_Kapat"
-local K_SITE_DAVET = "UI_ALifeTR_Bilgi_SiteDavet"
-local K_SITE_BAGLANTI = "UI_ALifeTR_Bilgi_SiteBaglanti"
-local K_SITE_KOPYALANDI = "UI_ALifeTR_Bilgi_SiteKopyalandi"
-local SITE_ADRESI = "https://ozzer-yerellestirme.netlify.app/"
+local K_ATOLYE = "UI_ALifeTR_Bilgi_Atolye"
+local ATOLYE_ADRESI = "https://steamcommunity.com/sharedfiles/filedetails/?id=3833513956"
 
 local function turkce()
     if Ek.turkce == nil then
@@ -51,8 +49,6 @@ function Kutu:prerender()
     self:drawText(self.baslik, self.kenar, self.kenar - 2, g.r, g.g, g.b, 1, UIFont.Small)
 end
 
--- Gorunmez eleman cizilmez ve prerender'i cagrilmaz; bu yuzden gorunurluk disaridan esitlenir.
--- Ana menunun alt paneli (Ayarlar, Mods, Solo...) acilinca kutu, oyunun kendi dugmeleri gibi gizlenir.
 local function esitle()
     local kutu = Ek.kutu
     if kutu == nil then
@@ -102,17 +98,13 @@ local function kur()
     local yaziBoySiniri = ust - yaziY - dugmeBoy - kenar * 4
     if icerikEn < dugmeEn or yaziBoySiniri < satir then return end
 
-    local davet, baglanti = metin(K_SITE_DAVET), metin(K_SITE_BAGLANTI)
-    local kopyalandi = metin(K_SITE_KOPYALANDI)
-    local baglantiEn = baglanti and kopyalandi and math.max(
-        tm:MeasureStringX(UIFont.Small, baglanti), tm:MeasureStringX(UIFont.Small, kopyalandi)
-    ) + kenar * 2
-    local baglantiBoy = dugmeBoy + kenar
-    local siteGorunur = Clipboard and Clipboard.setClipboard and davet and baglantiEn and baglantiEn <= icerikEn
-        and yaziBoySiniri - baglantiBoy >= satir
-    if siteGorunur then
-        govde = govde .. "\n\n" .. davet
-        yaziBoySiniri = yaziBoySiniri - baglantiBoy
+    local atolyeMetni = metin(K_ATOLYE)
+    local atolyeEn = atolyeMetni and tm:MeasureStringX(UIFont.Small, atolyeMetni) + kenar * 2
+    local atolyeBoy = dugmeBoy + kenar
+    local atolyeGorunur = type(openUrl) == "function" and atolyeEn and atolyeEn <= icerikEn
+        and yaziBoySiniri - atolyeBoy >= satir
+    if atolyeGorunur then
+        yaziBoySiniri = yaziBoySiniri - atolyeBoy
     end
 
     local yazi = ISRichTextPanel:new(kenar, yaziY, icerikEn, 10)
@@ -134,8 +126,8 @@ local function kur()
         yazi:paginate()
     end
 
-    local baglantiY = yaziY + yazi:getHeight() + kenar
-    local dugmeY = baglantiY + (siteGorunur and baglantiBoy or 0)
+    local atolyeY = yaziY + yazi:getHeight() + kenar
+    local dugmeY = atolyeY + (atolyeGorunur and atolyeBoy or 0)
     local yukseklik = dugmeY + dugmeBoy + kenar
     local x = sag - genislik
     local y = math.max(kenar, ust - kenar - yukseklik)
@@ -157,18 +149,17 @@ local function kur()
     dugme:initialise()
     kutu:addChild(dugme)
 
-    if siteGorunur then
-        local site = ISButton:new(kenar, baglantiY, baglantiEn, dugmeBoy, baglanti, kutu, function(_, dugme)
-            local ok = pcall(function() Clipboard.setClipboard(SITE_ADRESI) end)
-            dugme:setTitle(ok and kopyalandi or baglanti)
+    if atolyeGorunur then
+        local atolye = ISButton:new(kenar, atolyeY, atolyeEn, dugmeBoy, atolyeMetni, kutu, function()
+            openUrl(ATOLYE_ADRESI)
         end)
-        site.font = UIFont.Small
-        site.textColor = { r = 0.45, g = 0.76, b = 1, a = 1 }
-        site.borderColor = { r = 0.20, g = 0.62, b = 1.0, a = 0.9 }
-        site.backgroundColor = { r = 0.03, g = 0.035, b = 0.04, a = 1 }
-        site.backgroundColorMouseOver = { r = 0.06, g = 0.14, b = 0.22, a = 1 }
-        site:initialise()
-        kutu:addChild(site)
+        atolye.font = UIFont.Small
+        atolye.textColor = { r = 0.45, g = 0.76, b = 1, a = 1 }
+        atolye.borderColor = { r = 0.20, g = 0.62, b = 1.0, a = 0.9 }
+        atolye.backgroundColor = { r = 0.03, g = 0.035, b = 0.04, a = 1 }
+        atolye.backgroundColorMouseOver = { r = 0.06, g = 0.14, b = 0.22, a = 1 }
+        atolye:initialise()
+        kutu:addChild(atolye)
     end
 
     ana:addChild(kutu)

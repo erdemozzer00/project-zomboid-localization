@@ -1,0 +1,181 @@
+# SNE10Y · Yürüyüş, anılar ve karakol sahneleri · Parça 1/3 · 114 replik
+# Çıktıyı SNE10Y_1.txt adıyla kaydet. 1–114 numaralarını sırayla ve birer kez kullan. Yalnızca N | Türkçe satırlarını yaz.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky. Oyuncu yakındaki NPC'lerin ortam konuşmasına tanık olur.
+# Oyun koşullara uygun bir sahne seçer. Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC'leri gösterir. · ile başlayan replikler yalnızca bağlamdır.
+# walk yürüyüş sohbeti, story geçmişten anı anlatma, night_watch gece nöbeti, outpost_* karakol işleri, small_comforts küçük teselliler, crash_talk araç kazası sonrası, patrol_departure devriyeye çıkış.
+# reg uygun NPC profilleri, r1/r2/r3 K1/K2/K3 için uygun profiller, tmp deneyim, st tutum, mood ruh hali, day/hour gün ve saat aralığı, world çevre koşulları.
+# civilian sivil, family aile, worker işçi, rescue kurtarma görevlisi, law kolluk, swat özel harekat, military asker, elite seçkin asker, outlaw kanun kaçağı. fresh acemi, seasoned tecrübeli, veteran kıdemli.
+# İlgili sabit karşılıklar: outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Replikteki gerçek ölçüleri konuşma dilinde metrik ver. Art arda aynı ölçüden bahsediliyorsa tutarlılığı, abartı varsa abartıyı koru. Yer adlarını ve yol numaralarını koru.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### p_story_civ_lighthouse_story · story · 2 konuşmacı #####
+# Sekiz libre yeni doğan bebeğin ağırlığı, yaklaşık 3,6 kg.
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle
+1 | K1 | When I was a paramedic, I once delivered a baby in the back of an ambulance on the Dixie Highway
+2 | K2 | Boy or girl?
+3 | K1 | Girl, eight pounds, mother laughing and swearing at the same time
+4 | K2 | Did you hear from them after?
+5 | K1 | A card every Christmas, name was Hope, I promise you, Hope
+6 | K2 | Hard to believe a name could be that perfect
+7 | K1 | I'd like to believe she's somewhere warm, walking, a pair of little shoes
+
+##### p_story_civ_lost_cat · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+8 | K1 | I lost a cat named Pepper when I was seven, cried for a week
+9 | K2 | Did she come back?
+10 | K1 | Two years later, fat and happy, three blocks over, a family had been feeding her, she wouldn't look at me
+11 | K2 | Cats
+12 | K1 | I forgave her, I just never forgot
+13 | K2 | So what's that teach you, you reckon?
+14 | K1 | Something about hoping, I think, hoping and being let down and hoping anyway
+
+##### p_story_civ_louisville_trip · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+15 | K1 | We drove up to Louisville every Christmas to see the lights downtown, whole family in the station wagon
+16 | K2 | I remember the lights
+17 | K1 | My sister got carsick every year without fail, we kept a bucket under her seat
+18 | K2 | Poor thing
+19 | K1 | She's up there now, somewhere, I keep hoping she kept the bucket
+20 | K2 | Wherever she is, she's laughing about it
+21 | K1 | God, I hope so
+
+##### p_story_civ_mechanic_chevy · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+22 | K1 | I rebuilt a seventy-two Chevy once, took me six years of Saturdays
+23 | K2 | Did it run?
+24 | K1 | Like a dream, drove it to the county fair, won a ribbon, sold it to a man from Paducah
+25 | K2 | Why on earth would you sell it?
+26 | K1 | Needed the money for the baby, never regretted it, sometimes regretted it
+27 | K2 | Which?
+28 | K1 | Both, it depends on the weather
+
+##### p_story_civ_neighbor_garden · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+29 | K1 | My neighbor grew the best tomatoes in the county, never shared the secret
+30 | K2 | Secret?
+31 | K1 | Eggshells and coffee grounds, I found out, she told me in the hospital
+· K2 | I'm sorry
+32 | K1 | It was a long time before all this, Pancreatic, I buried the shells under my own plants every spring
+33 | K2 | Do they grow?
+34 | K1 | Somewhere, I haven't been back, but I'd like to think so
+
+##### p_story_civ_nurse_shift · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+35 | K1 | I worked nights at the hospital in Elizabethtown, twelve-hour shifts, three hours of sleep
+36 | K2 | How was it, those first days?
+37 | K1 | They came in bleeding and we called it the flu until the third bite, then there wasn't any more calling it anything
+38 | K2 | How many did you lose?
+39 | K1 | I stopped counting around sixty, I kept a little tally on my wrist, and then I ran out of wrist
+· K2 | I'm sorry
+40 | K1 | Everyone I knew in that building would've done the same, that's the only thing I hold onto
+
+##### p_story_civ_old_dog · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building
+41 | K1 | We had a beagle named Biscuit, fat, loud, ate a whole pie once
+42 | K2 | What happened to him?
+43 | K1 | He barked at the first one that came up the driveway, I let him out, I never saw him again
+44 | K2 | He was brave
+45 | K1 | He was stupid and brave, I loved him for both
+46 | K2 | Maybe he's still out there, eating pie
+47 | K1 | I'll let myself believe that, thanks
+
+##### p_story_civ_phone_call · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=16,5
+48 | K1 | I called my brother the second day, the line rang and rang
+49 | K2 | Did anybody pick up?
+50 | K1 | Somebody did, breathing, no words, I said his name three times
+· K2 | God
+51 | K1 | Then the line went dead, I've never been sure if it was him or something using his phone
+52 | K2 | Don't ask yourself that tonight
+53 | K1 | I won't, thank you
+
+##### p_story_civ_pie_contest · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+54 | K1 | Strawberry pie, county fair, nineteen ninety-one, I came in second
+55 | K2 | Second isn't bad
+56 | K1 | Second to a woman who used canned filling, I've never forgiven the judges
+57 | K2 | Did you fight them?
+58 | K1 | I wrote a letter, four pages, I never mailed it, it's in a drawer in Radcliff
+59 | K2 | You should go get it
+60 | K1 | That drawer is the last thing I'd go back for, which tells you something about me
+
+##### p_story_civ_prayer_walk · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+61 | K1 | Before this I was a chaplain for the county jail, prayed with men on their worst days
+62 | K2 | Did it help?
+63 | K1 | Sometimes, sometimes I just held the bucket
+64 | K2 | That's still help
+65 | K1 | That's what I told myself, I've held a lot of buckets since
+66 | K2 | I think they'd say thank you
+67 | K1 | A man in cell six said it once, I'm still carrying it
+
+##### p_story_civ_prom_night · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|hour=20,5|world=vehicle,door
+68 | K1 | Prom, nineteen eighty-eight, I wore my mother's dress and a corsage the size of a cabbage
+69 | K2 | Who took you?
+70 | K1 | Tommy Beasley, he cried when he saw me in the doorway, not for me, his date had cancelled and I was the backup
+· K2 | Ouch
+71 | K1 | He's the only boy who ever danced with me that whole night, I forgave him by midnight
+72 | K2 | Where's Tommy now?
+73 | K1 | Somewhere, trying to fix a tire, probably, he'd never ask for help
+
+##### p_story_civ_radio_shop · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle
+74 | K1 | Repaired radios at a shop on Main Street, cassette decks, car stereos, whatever
+75 | K2 | Handy now
+76 | K1 | You'd think, I can fix a deck in an hour but I can't get a signal to say anything but static
+77 | K2 | Nobody's left on the air
+78 | K1 | There's somebody, sometimes at night I catch a voice under the noise, always reading numbers
+79 | K2 | Numbers?
+80 | K1 | Digits, like a code, I wrote some down, haven't worked out the key yet
+
+##### p_story_civ_rain_porch · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=building,rain
+81 | K1 | Best thing about a Kentucky summer is a rain on the porch at four in the afternoon
+82 | K2 | Hot, then it breaks
+83 | K1 | The whole sky goes green, the dogs hide under the steps, and Grandpa says "that's just God doing the dishes"
+84 | K2 | Doing the dishes
+85 | K1 | He'd say it every time and every time we'd laugh like it was new
+86 | K2 | Funny how the small things stay
+87 | K1 | They're the only thing that does
+
+##### p_story_civ_school_bus · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle,window,water
+88 | K1 | Seven years driving a school bus, route fourteen, past the lake
+89 | K2 | Rowdy kids?
+90 | K1 | Terrible, Spitballs, shoes out the window, one boy who sang the same song every morning
+91 | K2 | Drove you crazy
+92 | K1 | Drove me crazy for seven years, I'd hear that song once more and cry like a baby
+93 | K2 | Which song?
+94 | K1 | Some country thing about a truck and a dog, I never learned the name
+
+##### p_story_civ_school_teacher · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue
+95 | K1 | I taught fifth grade for twenty-two years, math, mostly
+96 | K2 | Which means you can divide the cans fairly
+97 | K1 | Which means I got to watch ten-year-olds learn the thing they swore they'd never learn, fractions
+· K2 | Do you miss it?
+98 | K1 | Every day, mostly the ones who gave me trouble, they're the ones I remember
+99 | K2 | Any of them still around?
+100 | K1 | One, I think, found him in Muldraugh last week, bigger than me, and he still called me ma'am
+
+##### p_story_civ_snow_day · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=snow
+101 | K1 | Snow days were the best, whole school closed, no questions
+102 | K2 | Sled on the hill behind the school
+103 | K1 | Cardboard, mostly, a trash can lid if you were rich
+104 | K2 | I once went down on a baking sheet
+105 | K1 | And came back with all your teeth?
+106 | K2 | Mostly, we should do it again when the winter comes, just once
+107 | K1 | Let's, we could use one good fall
+
+##### p_story_civ_summer_camp · story · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|world=vehicle
+108 | K1 | I was a counselor at a camp on Rough River, Canoes, archery, a cook named Pearl
+109 | K2 | Pearl?
+110 | K1 | Six feet tall, hands like frying pans, she made pancakes the size of hubcaps and ruled the whole camp
+111 | K2 | I bet nobody misbehaved
+112 | K1 | Nobody dared, we were all terrified of her and all in love with her
+113 | K2 | What happened to Pearl?
+114 | K1 | She took the last boat out, with the little ones, singing, that's the last I saw of her

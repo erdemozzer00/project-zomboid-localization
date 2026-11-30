@@ -1,0 +1,212 @@
+# SND2Y · Parça 1/3 · 112 replik
+# Çıktıyı SND2Y_1.txt adıyla kaydet. Yalnızca N | Türkçe satırlarını yaz. 1–112 numaralarını sırayla ve birer kez kullan.
+# Project Zomboid Build 42 · Project A-Life 1.5.4 · 1993 Kentucky, salgın sonrası. Oyuncu yakındaki NPC’lerin kendi aralarındaki kısa ortam sohbetine tanık olur.
+# Her başlık ayrı bir sahnedir. Altındaki sözler sırayla söylenir. K1/K2/K3 o sahnedeki NPC’leri gösterir. · ile başlayan İngilizce replikleri bağlam olarak oku ve çıktıya alma.
+# panic_days salgının ilk günlerindeki NPC sohbetlerini gösterir. Haber, söylenti ve panik iç içedir. Karakterlerin o anda bildiğiyle sınırlı kal.
+# Sahne başındaki kodlar oyunun sahne seçim koşullarıdır. reg NPC profili, tmp deneyim, mood ruh hali, day salgından beri geçen gün aralığı, hour saat aralığı, world ortamdır. civilian sivil, family aile profili, worker işçi, rescue kurtarma görevlisi, fresh acemi, seasoned tecrübeli, veteran kıdemli. Birden çok profil, sahnenin farklı NPC’lerle oynanabileceğini gösterir.
+# Doğal Türkçe konuşma ritmini kullan. Kimliği ve yakınlığı kaynak desteklediği ölçüde yansıt. Tek kişiye sen de. Grup hitabında çoğulu koru. Olayı, sayıları, güvenlik durumunu ve kimin ne yaptığını koru.
+# Sabit karşılıklar ilgili bağlamda outpost → karakol, safehouse → güvenli ev, shelter → sığınak, squad → tim, group → grup, crew → ekip, faction → fraksiyon, zed → zombi.
+# Numaralı repliklerde yer tutucu, yüzde biçim kodu, biçim etiketi veya kaçış dizisi yok. Her repliğin Türkçesini tek satıra yaz.
+
+##### fw_ld7_pca_0085 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=sad
+1 | K1 | I told the kids we were camping
+2 | K2 | Camping, with no tent?
+3 | K1 | They like camping, it's the only word I could think of
+4 | K2 | I remember trying to play along.. couldn't even promise marshmallows
+
+##### fw_ld7_pca_0086 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+· K1 | I still remember worrying about that boombox, couldn't stop thinking who might hear it
+5 | K2 | It was the only music we'd found
+· K1 | I know, I hated asking you to turn it off
+6 | K2 | When we did, I hated how loud the quiet felt too
+
+##### fw_ld7_pca_0087 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=sad
+7 | K1 | He was a good dog, he was a real good dog
+· K2 | Don't
+8 | K1 | He barked and barked and they all went for him instead of the house
+9 | K2 | I know, I know he did, he did, that's why we're alive
+
+##### fw_ld7_pca_0088 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+10 | K1 | I saw my dad out in the pasture, standing real still
+11 | K2 | Your dad's in Georgia
+12 | K1 | Then who was that?? Who was that in his hat??
+13 | K2 | Come away from the glass, come away
+
+##### fw_ld7_pca_0089 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim
+14 | K1 | Kids' school picture day was Monday, I never even got the order form back
+15 | K2 | Why are you thinking about that?
+16 | K1 | Because it's something I can fix, because it's small
+17 | K2 | Go ahead.. find a pen fill it out I'll sit with you
+
+##### fw_ld7_pca_0090 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+18 | K1 | I hear scratching, something's scratching at the back
+· K2 | It's the dog
+19 | K1 | We don't HAVE a dog
+20 | K2 | ...then it's a branch, tell me it's a branch
+
+##### fw_ld7_pca_0091 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=angry
+21 | K1 | Why's it always the loud ones who survive? Look at Wade, hollering up and down the hall
+22 | K2 | Wade's keeping us awake
+23 | K1 | Wade's gonna bring every one of them down on us!
+24 | K2 | Then tell him yourself, I'm not touching that man
+
+##### fw_ld7_pca_0092 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+25 | K1 | Please, please tell me you locked it
+26 | K2 | I locked it
+27 | K1 | Check! Check again!
+28 | K2 | I checked four times, it's locked, it's locked, it's LOCKED
+
+##### fw_ld7_pca_0093 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=sad
+29 | K1 | Last thing I said to my sister was that she looked tired
+30 | K2 | Oh, honey
+31 | K1 | That's it, "you look tired," that's what I said, I didn't even hug her
+32 | K2 | You'll tell her to her face, you'll find her
+
+##### fw_ld7_pca_0094 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim
+33 | K1 | How many days of food do we have?
+34 | K2 | If we skip lunch, three
+35 | K1 | And if we skip dinner?
+36 | K2 | Then four, and then we're skipping everything, so let's not do math
+
+##### fw_ld7_pca_0095 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+37 | K1 | Did the baby stop crying?
+38 | K2 | Yeah, a minute ago
+39 | K1 | Is he breathing? Is HE BREATHING?
+40 | K2 | He's fine, he's asleep, he finally cried himself out, look
+
+##### fw_ld7_pca_0096 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+41 | K1 | Stop looking out the glass
+42 | K2 | I can't help it, somebody's out there
+43 | K1 | Somebody's always out there, that's why we're not looking!
+44 | K2 | But what if it's Rita, what if she needs us?
+
+##### fw_ld7_pca_0097 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=angry
+45 | K1 | My nerves are shot, I'm gonna scream, I'm telling you right now I'm gonna scream
+46 | K2 | You can't scream
+47 | K1 | Then give me something to hit, give me a pillow
+· K2 | I can't give you a pillow, I can stay here while you get through the next minute
+
+##### fw_ld7_pcb_0001 · panic_days · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+48 | K1 | I keep hearing that night over again. Somebody yelling they're in the yard
+49 | K2 | Telling everybody to get away from the glass?
+50 | K3 | All I could think was, where are the kids?
+51 | K1 | I kept telling you Rita was with them. Hoped saying it twice would get through
+· K3 | I needed somebody to say it twice, couldn't take in one word the first time
+
+##### fw_ld7_pcb_0002 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+52 | K1 | shh... listen...
+53 | K2 | I don't hear anything
+54 | K1 | exactly, that's what I don't like, it stopped
+55 | K2 | Maybe it left
+56 | K1 | don't say maybe, I can't take maybe right now
+
+##### fw_ld7_pcb_0003 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+57 | K1 | Nope nope nope, I am not doing this, take me home
+· K2 | Hey, hey, look at me
+58 | K1 | There's one in the- it's RIGHT THERE
+59 | K2 | I see it, it's not coming this way, breathe
+60 | K1 | I can't breathe, my chest- my chest is-
+61 | K2 | In through your nose, come on, slow, I got you
+
+##### fw_ld7_pcb_0004 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+62 | K1 | I remember losing my keys the night we took the baby to hospital
+63 | K2 | You thought she wasn't breathing right?
+· K1 | Couldn't think, found the keys in my own hand
+· K2 | You were scared, that doesn't make you a bad parent
+
+##### fw_ld7_pcb_0005 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+64 | K1 | Move! We have to MOVE!
+65 | K2 | I'm not leaving Mama
+66 | K1 | She's gone, she's gone, we saw it!
+67 | K2 | DON'T SAY THAT! Don't you say that!
+68 | K1 | Then carry her, I'll carry her, just MOVE
+
+##### fw_ld7_pcb_0006 · panic_days · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+69 | K1 | Heard they're handing out masks at the VFW
+70 | K2 | I heard it was shots, like vaccines
+71 | K3 | I heard they're piling bodies up at the VFW
+72 | K1 | Who told you that?!
+73 | K3 | A guy at the Citgo, he was white as a ghost, he wouldn't stop shaking
+
+##### fw_ld7_pcb_0007 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+74 | K1 | Go left, LEFT
+75 | K2 | Which left?!
+76 | K1 | My left- no, your- ugh, toward the church!
+77 | K2 | It's blocked, there's somebody in the way!
+78 | K1 | Then go around, GO AROUND, don't stop!
+
+##### fw_ld7_pcb_0008 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+79 | K1 | how many
+80 | K2 | two, I think, maybe three
+81 | K1 | are they looking?
+82 | K2 | one is, don't move, don't even blink
+83 | K1 | I'm gonna blink
+84 | K2 | ...okay, blink slow
+
+##### fw_ld7_pcb_0009 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear
+85 | K1 | We should leave while-
+86 | K2 | And go where, where would-
+87 | K1 | Anywhere, the school, the church, I don't-
+88 | K2 | The school's full, the church is-
+89 | K1 | Then the bridge, we could-
+90 | K2 | STOP, stop, stop talking, just stop
+
+##### fw_ld7_pcb_0010 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+91 | K1 | So I'm in the Kroger, right, getting milk, because we always get milk
+92 | K2 | Milk
+93 | K1 | And this lady comes running down the aisle, no shoes, screaming, and behind her this man-
+· K2 | Don't
+94 | K1 | -this man in a Kroger apron, I KNEW him, he used to bag my groceries
+95 | K2 | Stop, please, I can't hear the rest
+
+##### fw_ld7_pcb_0011 · panic_days · 3 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=fear
+96 | K1 | WHERE'S THE BABY
+97 | K2 | She's right where I put her, calm down
+98 | K1 | She is NOT where you put her!
+99 | K2 | Oh God, oh God, she was just- she was just-
+100 | K3 | Here! She's here, she crawled under the table, she's fine, she's laughing
+
+##### fw_ld7_pcb_0012 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=grim
+101 | K1 | How much food have we got?
+102 | K2 | Plenty
+103 | K1 | Define plenty
+104 | K2 | Two cans of green beans and a box of Triscuits, but I said it with confidence
+
+##### fw_ld7_pcb_0013 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=funny
+105 | K1 | When our phone quit, I said, bright side, no more phone bill
+106 | K2 | Your phone was dead and that was your first thought?
+107 | K1 | That's what I said, bright side
+108 | K2 | Hahaha- you're sick, I'm gonna stop laughing in a second, give me a second
+
+##### fw_ld7_pcb_0014 · panic_days · 2 konuşmacı #####
+# Oyun koşulları reg=civilian,family,worker,rescue|day=0,4|mood=angry
+109 | K1 | Turn the radio on, we need to hear something!
+110 | K2 | Noise brings them!
+111 | K1 | The radio's not noise, it's NEWS!
+112 | K2 | To them it's noise, they don't care what the weather is, turn it OFF

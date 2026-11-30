@@ -1,0 +1,593 @@
+# SNAY · Genel NPC sohbetleri · 19/47 · 356 replik
+# Çıktıyı SNAY_19.txt adıyla kaydet. Yalnızca N | Türkçe biçiminde 6453–6808 aralığını sırayla ve her numarayı bir kez yaz.
+# Project Zomboid Build 42, Project A-Life 1.5.4. Salgın sonrası 1993 Kentucky. Oyuncu yakındaki NPC’lerin yol, kamp ve sığınak gibi yerlerdeki konuşmalarına kulak misafiri olur.
+# Oyun koşullara uyan sahnelerden birini seçer. Her başlık ayrı sahnedir. Altındaki sözler sırayla söylenir. K1, K2 ve diğer K numaraları o sahnedeki konuşmacılardır. Tek konuşmacılı sahnede aynı kişi sözünü sürdürür. · ile başlayan satırlar yalnızca bağlamdır.
+# reg uygun NPC profilleri, role daha dar rol, tmp deneyim veya karakter profili, mood ruh hali, world ortam, day salgından beri geçen gün aralığı, hour saat aralığı, sex cinsiyet. Virgülle ayrılan profiller ve ortamlar olası seçeneklerdir.
+# civilian sivil, family aile, worker işçi, rescue kurtarma, law kolluk, swat özel harekat, military asker, elite seçkin birlik, outlaw kanun kaçağı, raider yağmacı, gang çete, club motosiklet kulübü, crime suç çevresi, prison hapishane profili. fresh acemi, seasoned tecrübeli, veteran kıdemli, predator yırtıcı profil.
+# Sahne içinde konuşan ve hitap edilen kişiyi takip et. Gerçek grup hitabını koru. Mesafe, ağırlık ve sıcaklığı doğal metrik karşılıkla söyle. Özel adları ve yol numaralarını koru.
+# Sabit karşılıklar: outpost → karakol, base → üs, safehouse → güvenli ev, shelter → sığınak, faction → fraksiyon, squad → tim, crew → ekip, survivor → hayatta kalan, reputation → itibar.
+# Numaralı repliklerde yer tutucu, biçim kodu veya kaçış dizisi yok. Her repliği tek satıra yaz.
+
+##### s8_club_stolen_vests_072 · 3 konuşmacı #####
+# Oyun koşulları reg=club|day=7,3650|mood=angry
+6453 | K1 | Man in Rosewood says a bunch wearing our colors robbed the Methodist church
+6454 | K2 | We ain't set foot in Rosewood in two weeks
+6455 | K3 | Somebody took the vests off our dead at the Muldraugh warehouse, that's who
+6456 | K1 | Wearing our brothers' names to rob old women
+6457 | K2 | Then we find 'em, and they give the vests back, one way or the other
+6458 | K3 | The other
+
+##### s8_club_stuck_horn_039 · 3 konuşmacı #####
+# Oyun koşulları reg=club|mood=fear
+6459 | K1 | Whose horn is that?
+6460 | K2 | Pilgrim's, wire shorted when he hit the rail crossing, been blowing ever since
+6461 | K3 | Tell him pull the fuse!
+6462 | K2 | He's trying, he's riding and trying, with about thirty of them behind him like a parade
+6463 | K1 | Nobody opens this gate, wave him past the water tower, he knows what to do
+
+##### s8_club_teeth_investment_071 · 3 konuşmacı #####
+# Oyun koşulları reg=club|mood=funny
+6464 | K1 | When I prospected, Dutch smacked me upside the head every time I talked at the table
+6465 | K2 | You still talk too much at the table
+6466 | K1 | So how come nobody's allowed to smack the new kid?
+6467 | K3 | New kid's the only one of us with all his teeth, we're protecting the investment
+
+##### s8_club_ten_gallon_patch_092 · 3 konuşmacı #####
+# Oyun koşulları reg=club|day=14,3650|mood=funny
+6468 | K1 | Heard the Irvington club's patching in anybody who shows up with ten gallons
+6469 | K2 | Ten gallons for a patch
+6470 | K3 | Ten gallons is a lot of gas right now
+6471 | K2 | My patch cost me two years, a wired jaw, and my first marriage
+6472 | K3 | Yeah, but did you have ten gallons?
+
+##### s8_club_texas_rocker_037 · 3 konuşmacı #####
+# Oyun koşulları reg=club|day=1,60|mood=calm|world=road
+6473 | K1 | Fella at the gate's wearing a Texas bottom rocker
+6474 | K2 | What's a Texas boy doing in Knox County?
+6475 | K3 | Passing through to see his sister, Army shut the road right behind him
+6476 | K1 | Says he's a nomad, says he'll pull his weight
+6477 | K2 | Nomads don't pull nobody's weight, that's why they're nomads
+6478 | K3 | He's got a toolbox on that bike the size of a coffin
+6479 | K2 | Well, let's see him pull some weight
+
+##### s8_club_tiny_carb_020 · 2 konuşmacı #####
+# Oyun koşulları reg=club|mood=grim
+6480 | K1 | Tiny always said bury him with his bike
+6481 | K2 | Tiny's bike has a rebuilt carb and a battery that holds a charge
+6482 | K1 | I know what it has
+6483 | K2 | So Tiny gets the pipes, he loved them pipes, the carb goes on yours
+6484 | K1 | He'd have called that fair, he'd have called you a thief first, then fair
+
+##### s8_club_tuesday_call_034 · 2 konuşmacı #####
+# Oyun koşulları reg=club|day=5,120|hour=20,23|mood=sad
+6485 | K1 | Mother chapter in Louisville ain't come back on the CB in nine days
+6486 | K2 | CB don't reach Louisville from here, it never did
+6487 | K1 | I know that
+6488 | K2 | Then why do you keep calling?
+6489 | K1 | Tuesday nights at nine, we called in, twelve years, it's Tuesday
+
+##### s8_club_two_brakes_063 · 3 konuşmacı #####
+# Oyun koşulları reg=club|mood=angry
+6490 | K1 | Why are you on Wishbone's bike?
+6491 | K2 | Because mine's got no front brake and his has two good ones
+6492 | K3 | You don't ride another man's scoot, you know that since you were a prospect
+6493 | K2 | Wishbone ain't coming back for it
+6494 | K1 | Rule don't say a word about coming back
+6495 | K2 | Then I'll push it to church and y'all can vote on my brakes
+
+##### s8_club_wall_patch_054 · 2 konuşmacı #####
+# Oyun koşulları reg=club|mood=grim|world=water
+6496 | K1 | That Brandenburg patch on our wall, took it off a man in a bar fight in eighty-six
+6497 | K2 | Pride of the clubhouse
+6498 | K1 | Saw him Monday, the man it came off of, walking circles down by the river landing
+6499 | K2 | You put him down?
+6500 | K1 | Yeah, figured I owed him that much, leave the patch up
+
+##### s8_club_water_tower_cut_085 · 4 konuşmacı #####
+# Oyun koşulları reg=club|day=7,3650|hour=16,5|mood=angry
+6501 | K1 | They hung Chigger's cut off the Riverside water tower, hung it right where we'd see
+6502 | K2 | So we ride tonight
+6503 | K3 | On what? We got gas for one run, the farm for food, or Riverside to bleed
+6504 | K4 | Chigger'd take the food run
+6505 | K2 | Chigger ain't voting
+6506 | K1 | He just did, food run, Riverside keeps till we got the gas to hate 'em with
+
+##### s9_c06_cops_ran_faster_001 · 2 konuşmacı #####
+# Oyun koşulları reg=club|mood=funny|world=road
+6507 | K1 | Ran the Rosewood road at seventy with thirty of them strung out behind us
+6508 | K2 | Just like the old days
+6509 | K1 | Old days it was cops chasing
+6510 | K2 | Cops ran faster
+
+##### s9_c06_kentucky_twice_004 · 2 konuşmacı #####
+# Oyun koşulları reg=club|day=7,200|mood=sad|world=fence
+6511 | K1 | Gypsy's tank's got forty-one state stickers on it, she wanted all forty-eight down below
+6512 | K2 | Seven short
+6513 | K1 | Seven short, and a fence around the county
+6514 | K2 | Put a second Kentucky on there, she'd laugh at that
+
+##### s9_c06_made_the_noise_002 · 2 konuşmacı #####
+# Oyun koşulları reg=club|day=5,150|mood=warm|world=vehicle
+6515 | K1 | Little boy in the church lot asked could he sit on my bike
+6516 | K2 | You let him?
+6517 | K1 | Let him twist the throttle, engine off, key in my pocket
+6518 | K2 | Bet he was let down
+6519 | K1 | Made the engine noise himself, loudest thing in Knox County all week, nobody shushed him
+
+##### s9_c06_mono_shirley_tab_001 · 1 konuşmacı #####
+# Oyun koşulları reg=club|role=biker,biker_boss|day=4,150|mood=warm|world=door
+6520 | K1 | Shirley at the roadhouse kept my tab on a bar napkin under the register, since eighty-nine
+6521 | K1 | Napkin's still there, four hundred and twelve dollars, in her handwriting, door was busted in, but nobody took the napkin
+6522 | K1 | Paid it, every dollar I had on me, and a twenty on top, Shirley always did expect a tip
+
+##### s9_c06_mono_snake_bit_003 · 1 konuşmacı #####
+# Oyun koşulları reg=club|role=biker|day=3,120|mood=funny
+6523 | K1 | Had her name put on this arm in seventy-eight, paid for it with a carburetor
+6524 | K1 | Covered it with a rattlesnake in eighty-four, when she left with the bass player
+6525 | K1 | One of 'em bit me Thursday, right on the snake, hahaha! Snakebit, wonder how the snake's feeling
+
+##### s9_c06_mono_still_riding_004 · 1 konuşmacı #####
+# Oyun koşulları reg=club|hour=20,2|mood=calm|world=road
+6526 | K1 | Ain't talked to You since my mama's funeral, you know why
+6527 | K1 | Still mad about it, still riding
+6528 | K1 | Keep the road clear to the clubhouse tomorrow, that's all, just the road
+
+##### s9_c06_mono_watch_the_feet_002 · 1 konuşmacı #####
+# Oyun koşulları reg=club|role=biker_boss|tmp=veteran|mood=grim
+6529 | K1 | Man that taught me to ride said watch the other fella's front wheel, never his face
+6530 | K1 | Same with these things, watch the feet, the face'll lie to you
+6531 | K1 | Used to lie to you, now it just kinda hangs there
+
+##### s9_c06_reflective_vest_003 · 2 konuşmacı #####
+# Oyun koşulları reg=club|mood=funny|world=road
+6532 | K1 | My old lady's making me ride in a reflective vest, the orange road crew kind
+6533 | K2 | Over your colors?
+6534 | K1 | Over my colors, says she's not burying me on account of a dark road
+6535 | K2 | She's right, though
+6536 | K1 | Don't you dare tell her that
+
+##### s9_c07_doll_on_handlebar_024 · 2 konuşmacı #####
+# Oyun koşulları reg=club|day=2,120|mood=sad|world=road
+6537 | K1 | What's with the doll zip-tied to your handlebars?
+6538 | K2 | Granddaughter did it at Easter, so she could pick out Papaw's bike in a parking lot full of 'em
+6539 | K1 | Where's she at?
+6540 | K2 | Her mama took her across to Indiana on the eighth, doll rides with me till I can go get her
+
+##### s9_c07_mono_nashville_and_back_010 · 1 konuşmacı #####
+# Oyun koşulları reg=club|role=biker,biker_boss|day=10,200|mood=funny
+6541 | K1 | Rode to Nashville and back in one day once, eight hundred miles, couldn't feel my legs for a week
+6542 | K1 | Rode four miles today and called it a real good day
+6543 | K1 | Four miles, and I can still feel my legs, I'll take the trade
+
+##### s8_clubcrime_labor_day_tab_274 · 2 konuşmacı #####
+# Oyun koşulları reg=club,crime|day=7,3650|mood=funny
+6544 | K1 | Your club still owes my family nine hundred dollars from the Labor Day party
+6545 | K2 | That party was last September, and half the men who drank it are dead
+6546 | K1 | Other half ain't
+6547 | K2 | Fine, we'll settle up in gas, two gallons
+6548 | K1 | Nine hundred dollars is not two gallons
+6549 | K2 | It is this week
+
+##### s12_mut2_club_036 · 1 konuşmacı #####
+# Oyun koşulları reg=club,outlaw|tmp=seasoned,predator|hour=22,4|mood=grim|world=window
+6550 | K1 | Jukebox going in a tavern with the poles down in the ditch
+6551 | K1 | Ride past it, don't slow, don't look in the window, ride past it
+
+##### s8_crime_amoxicillin_ounce_240 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,3650|mood=calm
+6552 | K1 | Woman at the church clinic says an ounce gets us a bottle of amoxicillin
+6553 | K2 | Church clinic's buying weed?
+6554 | K1 | For the ones who can't keep food down, the nurse there knows what she's doing
+6555 | K3 | Church people buying off us, Mama'd laugh herself sick
+6556 | K2 | Get two bottles
+
+##### s8_crime_army_boy_rifle_293 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=grim|world=building,road
+6557 | K1 | First customer after they shut the roads was an Army boy, still in uniform
+6558 | K2 | What'd he pay with?
+6559 | K1 | His rifle, said he didn't want to look at it for a while
+6560 | K2 | Then where'd he get off to?
+6561 | K1 | Drank half a jar on the porch and slept, woke up and walked back toward the wire
+
+##### s8_crime_barn_roof_243 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|hour=19,5|mood=calm|world=vehicle,building,fog
+6562 | K1 | Could we fire a still after dark without being noticed?
+6563 | K2 | I wouldn't count on it
+6564 | K1 | What if we found a barn?
+6565 | K2 | What if the roof's half gone? Walls aren't a promise of cover
+6566 | K1 | Then I keep thinking. Hell, can't even make a plan without an argument
+
+##### s8_crime_basement_twenties_260 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=funny
+6567 | K1 | Spent two years learning to print twenties in Shorty's basement
+6568 | K2 | Good ones?
+6569 | K1 | Best in Kentucky, nobody could tell
+6570 | K2 | And now nobody takes the real ones either
+6571 | K1 | So mine are finally worth exactly what theirs are
+
+##### s8_crime_bass_boat_208 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=angry
+6572 | K1 | Cecil owes me six hundred dollars from April
+6573 | K2 | Six hundred dollars don't buy a candle
+6574 | K1 | Then he owes me six hundred dollars of something
+6575 | K3 | What's six hundred dollars of something?
+6576 | K1 | His bass boat, and the trailer
+
+##### s8_crime_best_crop_205 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=0,60|mood=grim
+6577 | K1 | Two hundred plants on the ridge behind the Ekron church, sixty days out from harvest
+6578 | K2 | Who's gonna buy it? Louisville's gone
+6579 | K3 | Folks with a bite and a long night ahead of 'em, that's who
+6580 | K1 | Best crop I ever put in the ground, figures
+
+##### s8_crime_blue_flame_279 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|hour=19,4|mood=calm
+6581 | K1 | Light a spoonful, watch
+6582 | K2 | It's blue, you can barely see it
+6583 | K1 | Blue and clean is good, yellow means your cousin cut it with something
+6584 | K2 | Which cousin?
+6585 | K1 | All of 'em, one time or another
+
+##### s8_crime_bring_corn_231 · 4 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=fear
+6586 | K1 | West Point raiders want a case a week, or they burn the still
+6587 | K2 | A case a week is all we make
+6588 | K3 | Then we make two
+6589 | K4 | On what corn?
+6590 | K1 | On their corn, tell 'em if they want liquor, bring corn, Papaw made everybody that deal
+
+##### s8_crime_broad_daylight_mutter_291 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|day=60,160|hour=9,17|mood=calm
+6591 | K1 | Twenty years hiding in these rows, now I stand in the middle of 'em in broad daylight
+6592 | K1 | Nobody to catch me, nobody to sell to, nobody to brag to
+6593 | K1 | Grew it anyway, Junior'd cuss out loud at how tall it got
+
+##### s8_crime_burkhart_copper_264 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=funny
+6594 | K1 | Deputy Burkhart's at the door, the one who busted our still in eighty-eight
+6595 | K2 | Come to arrest us again?
+6596 | K1 | A job, says he knows every hiding spot in the county, since he found most of 'em
+6597 | K3 | Hire him
+6598 | K2 | He hauled off Daddy's copper
+6599 | K3 | Then his first job is finding us new copper
+
+##### s8_crime_cabinet_orders_246 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=sad|world=building
+6600 | K1 | Opal's still got the orders taped up on the kitchen cabinet
+6601 | K2 | Any we can fill?
+6602 | K1 | Pint of peach for Leroy Sims, quart for the Dawson boy's wedding, two pints for Mr. Haney, on credit
+6603 | K2 | Take 'em down?
+6604 | K1 | She won't let me, says they might still come by
+
+##### s8_crime_calendar_safe_249 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=funny
+6605 | K1 | What's the combination on the big safe?
+6606 | K2 | Merle had it
+6607 | K3 | Merle wrote it on the calendar, on the day he bought the safe
+6608 | K1 | What day?
+6609 | K3 | Don't know, calendar's at his house
+6610 | K2 | His house is the one with a yard full of them
+6611 | K1 | Then we drill, Drill's loud, get the bats
+
+##### s8_crime_can_line_212 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=calm
+6612 | K1 | I once strung cans on fishing line round a patch.. deer and nosy kids
+6613 | K2 | Did it work on the dead?
+6614 | K1 | They walked into it every night.. rattled like a tambourine
+6615 | K2 | And you came running
+6616 | K1 | With a flat shovel.. every night
+
+##### s8_crime_car_stereos_211 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=funny|world=vehicle
+6617 | K1 | Four hundred car stereos, pull-out decks, every one, took me three years to fill that garage
+6618 | K2 | What's that worth now?
+6619 | K1 | Traded one for a chicken yesterday
+6620 | K2 | A live one?
+6621 | K1 | Live one, she lays, so I'm up on the deal
+
+##### s8_crime_chopper_wave_206 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=1,90|hour=4,11|mood=funny
+6622 | K1 | Helicopter come over the ridge low this morning
+6623 | K2 | State police?
+6624 | K1 | Army, didn't even slow down over the patch
+6625 | K2 | Twelve years I hid from helicopters, now I stand in the field and wave, and they don't look down
+
+##### s8_crime_cider_ribbons_259 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6626 | K1 | Aunt Opal won the blue ribbon for apple cider at the county fair nine years running
+6627 | K2 | Cider
+6628 | K1 | Same three judges every year, took a sip, gave her a ribbon and a long hug
+6629 | K2 | Where are the ribbons now?
+6630 | K1 | Nailed up over the still, she says the still earned 'em
+
+##### s8_crime_class_ring_297 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=grim
+6631 | K1 | Raider came in to trade a class ring, nineteen seventy-four, initials D.W.H
+· K2 | So?
+6632 | K1 | Danny Hurt, sold him fishing lures every spring for twenty years
+6633 | K2 | You trade with him?
+6634 | K1 | Traded, kept the ring behind the counter, somebody ought to know where it ended up
+
+##### s8_crime_clinic_cases_234 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=calm
+6635 | K1 | Doctor at the Rosewood clinic wants a case of the high proof
+6636 | K2 | What's a doctor want with it?
+6637 | K3 | Cleaning wounds, cleaning tools, they ran out of rubbing alcohol the second week
+6638 | K1 | What's he trading?
+6639 | K3 | Stitches for anybody in the family, and he don't ask how you got cut
+6640 | K2 | That's worth two cases
+
+##### s8_crime_club_pound_225 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=30,3650|mood=angry
+6641 | K1 | Club says we owe 'em a pound for watching the patch all summer
+6642 | K2 | Watching it from who? From themselves?
+6643 | K3 | From everybody, from them things too, they lost a prospect up on that ridge
+6644 | K2 | Pay 'em half, then
+6645 | K1 | Pay 'em the whole pound, and a jar for that boy's grave
+
+##### s8_crime_corner_post_230 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|hour=17,21|mood=sad|world=fence
+6646 | K1 | Junior's dog still walks the fence line at the patch every evening, same way Junior walked it
+6647 | K2 | Nobody taught him that
+6648 | K1 | Junior did, every evening for six years
+6649 | K2 | Feed him at the corner post, then, that's where Junior stopped to smoke
+
+##### s8_crime_cowbell_286 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|mood=calm
+6650 | K1 | Old signal was one shot for a revenue man, two for the sheriff
+6651 | K2 | Can't shoot now, pulls 'em in
+6652 | K3 | Cowbell, one ring, stranger, two, dead ones, three, run
+6653 | K1 | Where'd you find a cowbell?
+6654 | K3 | On a cow
+
+##### s8_crime_cured_of_sober_221 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=fear
+6655 | K1 | Dog bit me, least I'm pretty sure it was a dog, hahaha, poured shine on it and drank the rest
+6656 | K2 | Shine don't cure nothing but sober
+6657 | K1 | Then I'm cured of that much
+6658 | K2 | Show me the bite
+6659 | K1 | Pour me another one first
+
+##### s8_crime_deacon_tooth_229 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=funny|world=door
+6660 | K1 | Deacon Hollis came round the back door for a jar
+6661 | K2 | Deacon Hollis? He preached against us every Easter
+6662 | K1 | Said it's for his wife's toothache
+6663 | K3 | His wife passed in eighty-nine
+6664 | K1 | Then I reckon it's for her memory
+
+##### s8_crime_diamond_carpet_232 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=funny
+6665 | K1 | Jewelry store in West Point, no alarm, no law, no glass left in the cases
+6666 | K2 | Diamonds?
+6667 | K3 | Diamonds all over the carpet, nobody's picked 'em up
+· K1 | Why not?
+6668 | K3 | What's a diamond do? Don't shoot, don't burn, can't eat it
+6669 | K2 | Get the watches, at least a watch tells time
+
+##### s8_crime_dickie_flag_270 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=grim|world=road
+6670 | K1 | Dickie Farris is coming up the road with a white flag, the one who testified on Uncle Roy
+6671 | K2 | Roy did seven years on account of Dickie
+6672 | K3 | Dickie's got a busted leg and nothing on him but that flag
+6673 | K1 | What are we doing about him?
+6674 | K2 | Let him go by, don't help him, don't lay a hand on him, we never saw him
+6675 | K3 | So we watch him limp past
+6676 | K2 | Yeah, and he gets to keep walking. That's us being merciful
+
+##### s8_crime_doris_pears_252 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=30,3650|hour=4,11|mood=warm
+6677 | K1 | Doris Whitt walked in this morning, alive, skinny as a rail
+6678 | K2 | For the ring?
+6679 | K1 | Asked what she owed, I told her the interest was waived on account of the end of the world
+6680 | K2 | She laugh?
+6681 | K1 | Paid me a can of pears anyhow, said she don't take charity from a pawnbroker
+
+##### s8_crime_drunk_hogs_210 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6682 | K1 | Hogs are drunk again
+6683 | K2 | You fed 'em the spent mash?
+6684 | K1 | They love it, laying out in the pen hollering
+6685 | K2 | Drunk hogs hollering all night pulls in every dead thing in the holler
+6686 | K1 | Then that's the best alarm in Knox County, it's just drunk
+
+##### s8_crime_dry_sign_288 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6687 | K1 | Sign coming into the county still says alcohol sales prohibited
+6688 | K2 | Only law left standing in Knox County
+6689 | K1 | And it's still the one nobody obeys
+
+##### s8_crime_earl_chainsaw_224 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=3,3650|mood=grim|world=door
+6690 | K1 | That's Earl Bishop at the front door, pawned his chainsaw every November, bought it back every April
+6691 | K2 | Want to let him in?
+6692 | K1 | No, his chainsaw's still in the back, though
+6693 | K2 | Guess he ain't buying it back this April
+
+##### s8_crime_false_floor_255 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=7,3650|mood=calm|world=vehicle
+6694 | K1 | Papaw's old truck still has the false floor in the bed, holds forty jars
+6695 | K2 | What are we hiding in it?
+6696 | K3 | Everything we don't want the West Point boys taking, shells, pills, the good knife
+6697 | K1 | Thirty years that truck hid liquor from the law, now it hides bandages from thieves, truck's come up in the world
+
+##### s8_crime_favor_owed_294 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=grim|world=water
+6698 | K1 | Papaw always said a favor owed don't die with the man
+6699 | K2 | So who's owed?
+6700 | K3 | Wendell Tate pulled Papaw out of the river in sixty-eight, Papaw never paid it back
+6701 | K1 | Wendell's grandson is at the gate burning up with fever
+6702 | K2 | Then open the gate, we're paying
+
+##### s8_crime_fence_prices_mutter_300 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=funny
+6703 | K1 | Gold watch, fifteen hundred, diamond earrings, eight hundred, color TV with the remote, two hundred
+6704 | K1 | Can of beef stew, can't get it, box of shells, can't get it, dry socks, don't even ask
+6705 | K1 | Twenty years in this business, and I should've been in socks
+
+##### s8_crime_first_quart_238 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6706 | K1 | Don't drink off the first quart of the run, that's the part that'll blind you, swear to God
+6707 | K2 | Tackett boys drink the first quart
+6708 | K1 | Tackett boys can't find their own front door
+6709 | K2 | I always figured that was the liquor
+6710 | K1 | Now you know which liquor
+
+##### s8_crime_fur_coat_269 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=3,70|mood=funny
+6711 | K1 | Man walked in wearing a fur coat, hundred degrees out
+· K2 | What for?
+6712 | K1 | Only way to carry it, wanted to trade it for a pistol
+6713 | K2 | You take it?
+6714 | K1 | Took it, first thing I've bought in months I'll be glad of come January
+
+##### s8_crime_granny_apron_289 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|hour=17,21|mood=funny|world=building
+6715 | K1 | Granny says no more guns at the supper table
+6716 | K2 | There's dead ones in the yard, Granny
+6717 | K3 | Then eat fast, guns on the porch
+6718 | K1 | You heard her
+6719 | K2 | She's got a pistol in her apron pocket
+6720 | K3 | I'm eighty-one, I'm the exception
+
+##### s8_crime_hearse_lily_283 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6721 | K1 | My granddaddy ran liquor to Louisville in nineteen twenty-nine, in a hearse
+6722 | K2 | A hearse?
+6723 | K1 | Nobody stops a hearse, he'd lay a lily on the dash and do thirty-five the whole way
+6724 | K2 | Funeral home in Muldraugh's got a hearse sitting out back
+6725 | K1 | Nobody'd stop a hearse now, either, different reasons
+
+##### s8_crime_honest_bead_209 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=warm
+6726 | K1 | Shake the jar, watch the bubbles
+6727 | K2 | They're big, they're sitting up on top
+6728 | K1 | That's a good bead, that's over a hundred, your granddaddy'd call that honest
+6729 | K2 | What's dishonest look like?
+6730 | K1 | Little bubbles that run off quick, like the man selling it
+
+##### s8_crime_honey_mash_218 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,3650|mood=warm
+6731 | K1 | Beekeeper up at March Ridge'll trade honey for a case of jars
+6732 | K2 | Honey mash, that's near about mead
+6733 | K3 | Papaw'd call it sissy liquor
+6734 | K1 | Papaw drank it at my cousin's wedding and danced with the preacher's wife
+6735 | K3 | That was the honey talking, then
+
+##### s8_crime_hymnal_code_248 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny|world=water
+6736 | K1 | On the CB, a jar's a Bible, a case is a hymnal
+6737 | K2 | Why church words?
+6738 | K1 | Revenue men never listened close to Bible talk
+6739 | K2 | What's a raid?
+6740 | K1 | Revival, you hear revival, you dump everything in the creek and go fishing
+
+##### s8_crime_keep_the_level_292 · 4 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=warm|world=vehicle
+6741 | K1 | Family's all here, vote, do the church bus people stay in the hay barn?
+6742 | K2 | The still's in the hay barn
+6743 | K3 | Move the still
+6744 | K4 | Move it? Took Papaw three weeks to get that thing level
+6745 | K1 | Them people got a baby that won't quit coughing
+6746 | K4 | Fine, move the still, I'm keeping the level
+
+##### s8_crime_kid_revolver_247 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=warm|world=door
+6747 | K1 | I remember a kid wanting to trade his daddy's revolver for soup
+6748 | K2 | Merle's rule, never buy off a kid
+6749 | K3 | That rule was for kids stealing, this kid said his daddy was buried in the yard
+6750 | K1 | So what did you do?
+6751 | K2 | Tried to get him help, a hungry kid shouldn't have to bargain with a gun
+
+##### s8_crime_last_sugar_202 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=20,3650|mood=grim|world=building
+6752 | K1 | Last sack of sugar in the county is sitting in that church pantry
+6753 | K2 | Then we go back to straight corn, like before sugar got cheap
+6754 | K1 | Straight corn takes twice as long and gives half
+6755 | K2 | Everything takes twice as long and gives half now, get the malt sprouting
+
+##### s8_crime_last_weld_263 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=sad
+6756 | K1 | Daddy was halfway through building the new still when it happened, boiler welded, no cap
+6757 | K2 | You finish it?
+6758 | K1 | Finished it last night, most of it
+6759 | K2 | Most?
+6760 | K1 | Left one seam on the back undone, that one's his
+
+##### s8_crime_lester_tv_236 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=4,3650|mood=funny
+6761 | K1 | That first Friday, Lester came in to buy his TV back, wanted to watch the news
+6762 | K2 | What'd the news say?
+6763 | K1 | Man in a suit said stay calm, Lester paid in quarters
+6764 | K2 | He get it home?
+6765 | K1 | Got it home, watched it till the static, brought it back Tuesday and asked what I'd give him
+
+##### s8_crime_logging_roads_215 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|mood=calm|world=road
+6766 | K1 | Army's got 31W, got the bridge, got every main road toward Fort Knox
+6767 | K2 | They ain't got the logging roads
+6768 | K3 | Daddy ran liquor down them logging roads with the headlights off in nineteen sixty-two
+6769 | K1 | You can still find 'em?
+6770 | K3 | I can find 'em drunk or blind, done it both ways since I was twelve
+
+##### s8_crime_lords_day_237 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6771 | K1 | Mamaw never allowed the still fired on the Lord's day
+6772 | K2 | Mamaw's been gone four years
+6773 | K1 | I was at the funeral, Dale
+6774 | K3 | So are we firing it or not?
+6775 | K1 | We're firing it, but nobody tastes a drop till Monday
+
+##### s8_crime_loud_sun_299 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|hour=5,10|mood=funny|world=building
+6776 | K1 | Why is the sun so loud?
+6777 | K2 | That's the rooster
+6778 | K1 | Shoot the rooster
+6779 | K2 | Rooster's the only one on this farm who got up on time
+
+##### s8_crime_mail_slot_262 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=3,3650|mood=funny|world=window
+6780 | K1 | Tammy put down four of 'em through the mail slot with a steak knife on a broom handle
+6781 | K2 | Through the mail slot?
+6782 | K1 | One at a time, said it's just like working the drive-through window at the bank
+6783 | K2 | She did work the drive-through
+6784 | K1 | Eleven years, says a dead one's got better manners than a Friday customer
+
+##### s8_crime_merle_rope_chain_242 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|mood=funny
+6785 | K1 | Merle always said when he died, sell everything in the shop and throw a party
+6786 | K2 | Who's buying?
+6787 | K3 | Nobody, so we're throwing a party with everything in the shop
+6788 | K1 | I'm wearing his gold rope chain
+6789 | K2 | It's hideous
+6790 | K1 | He'd have wanted it seen
+
+##### s8_crime_music_box_ticket_290 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|mood=sad
+6791 | K1 | Somebody pawned a music box in June, little dancer on top
+6792 | K2 | Does it play?
+6793 | K1 | Plays, I wind it when the shop gets too quiet
+6794 | K2 | Whose was it?
+6795 | K1 | Ticket says Amber Lynn Carter, age nine, her mama signed for her
+
+##### s8_crime_ninety_days_204 · 2 konuşmacı #####
+# Oyun koşulları reg=crime|day=14,3650|mood=sad
+6796 | K1 | Pawn book's got forty-one open tickets, due dates all through July and August
+6797 | K2 | Nobody's coming in to pay 'em off
+6798 | K1 | Doris Whitt pawned her wedding ring for a transmission, came in every month to pay the interest
+6799 | K2 | She coming this month?
+6800 | K1 | Store policy is ninety days past due, I'm giving her the ninety
+
+##### s8_crime_no_eyebrows_275 · 3 konuşmacı #####
+# Oyun koşulları reg=crime|mood=funny
+6801 | K1 | What happened to your eyebrows?
+6802 | K2 | Propane leak on the burner
+6803 | K3 | Went up so loud it pulled half the holler down on us
+6804 | K2 | And I put down every one of 'em with no eyebrows
+6805 | K3 | Only thing scarier than the dead is Dale with no eyebrows
+
+##### s8_crime_no_number_mutter_220 · 1 konuşmacı #####
+# Oyun koşulları reg=crime|day=5,3650|hour=4,11|mood=sad
+6806 | K1 | Forty years behind this counter, I know what every single thing in this county is worth
+6807 | K1 | Guns, rings, TVs, chainsaws, give me ten seconds and I'd have a number
+6808 | K1 | Woman brought in a little girl's shoe this morning and asked what I'd give, I couldn't say a number
