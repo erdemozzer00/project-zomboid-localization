@@ -17,3 +17,13 @@ Son temizlik doğrulaması: `araclar` unittest keşfinde 117 test geçti; Python
 ## 30 Kasım 2026 · Eski Türkçelerin yeniden çevirisi
 
 31.323 adayın 31.187 kaydı kurulu ana mod 1.5.4 kaynaklarında doğrulandı ve Fable girdisine alındı. 27.446 diyalog, 3.674 oyun içi arayüz/Oluşturucu, 54 Sandbox, 9 UI ve 4 eşya adı. Oyun oturumunda tek tek gözlenmedi. 92 diyalog ve 44 arayüz kaydı için güncel eşleşme doğrulanamadı. [Ayıklanan anahtarlar](../rapor/ESKI31_kaynakta_dogrulanamayan.txt). SNAY girdi ve çıktıları 30 Kasım arşivinde. ESKI31 paketlerinin Türkçe çıktıları bekleniyor.
+
+## 4 Aralık 2026 · ESKI31RD çıktı denetimi
+
+Gelen 14 parçada (51–62, 74 ve 75) aktarım öncesi düzeltme gerekiyor.
+
+- 51–56. parçalarda satır sonu noktalaması denetim eşiğinin altında (%1–15). 53. parçanın dosya adında fazladan nokta var.
+- 56–62. parçalarda sırasıyla 30, 13, 42, 57, 24, 13 ve 17 beklenen numara eksik. 58. parçada ayrıca girdide bulunmayan bir numara var.
+- 74. parçada altı şapkalı harf kullanımı ve tekil hitap sahnelerinde üç çoğul hitap işaretlendi. 75. parçada beş şapkalı harf kullanımı işaretlendi.
+
+Bu parçalar düzeltme ve aktarım onayı bekliyor. Mevcut onaylı teslimin [son kontrolü](../rapor/son_kontrol.md) temiz. Yerel Workshop 2.00 paketindeki 15 dosya doğrulandı. Arayüz JSON'u teslimdeki metinlerle dört onaylı bilgi kutusu anahtarını içeriyor.
