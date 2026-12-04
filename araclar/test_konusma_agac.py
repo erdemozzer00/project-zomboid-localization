@@ -106,7 +106,7 @@ class AgacEkiTesti(unittest.TestCase):
                 en = E.clean(E.fill(agac.prompt, o.lua.table_from({"season": en_mevsim})))
                 satir = o.lua.table_from({"id": agac.id, "text": en})
                 win = o.lua.table_from({"treeOffer": o.lua.table_from({"World": o.lua.table_from([satir])})})
-                self.assertEqual(C.promptRows(win, "World")[1].text, f"Herkes {tr_mevsim} ile nasıl başa çıkıyor?")
+                self.assertEqual(C.promptRows(win, "World")[1].text, f"Bu {tr_mevsim} herkes için nasıl geçiyor?")
                 self.assertEqual(satir.text, en)
                 satir.id = "diger_agac"
                 self.assertEqual(C.promptRows(win, "World")[1].text, en)
