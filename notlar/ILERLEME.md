@@ -49,3 +49,9 @@ Son kontrol temiz. Ana mod 1.5.4 için yerel Workshop 2.00 paketinde 15 dosya do
 | 62 | 22924–22940 | 17 |
 
 56. parçanın mevcut satırlarında son noktalama oranı %1. Paket tamamlanınca noktalama denetimi de tekrarlanmalı. 60. parçadaki `22030` futbol takımı üyelerine yöneltilen söz olduğu için çoğul.
+
+## 4 Aralık 2026 · ESKI31RDEK onaylı aktarım
+
+56–62. parçaların eksik 195 repliği tek girdide birleştirildi ve Erdem'in bu pakete özel isteğiyle GPT-6.2 Sol yüksek düşünme düzeyinde çevrildi. Erdem'in onayıyla 195 kayıt işlendi ve 194 değer değişti. Son kontrol temiz. Bütün kayıtlar teslim ve yerel Workshop 2.00 kopyasında doğrulandı. Yerel paketin 15 dosyasından yalnız RadioData.json değişti. [Paket kontrolü](../paketler/ESKI31RDEK.md) · [Son kontrol](../rapor/son_kontrol.md)
+
+Bu aktarım 56–62. parçaların eksik repliklerini kapsıyor. Bu parçaların daha önce gelen Fable satırları ile 51. parçadaki takas bildirimi ayrı olarak bekliyor.
