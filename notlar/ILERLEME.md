@@ -27,3 +27,25 @@ Gelen 14 parçada (51–62, 74 ve 75) aktarım öncesi düzeltme gerekiyor.
 - 74. parçada altı şapkalı harf kullanımı ve tekil hitap sahnelerinde üç çoğul hitap işaretlendi. 75. parçada beş şapkalı harf kullanımı işaretlendi.
 
 Bu parçalar düzeltme ve aktarım onayı bekliyor. Mevcut onaylı teslimin [son kontrolü](../rapor/son_kontrol.md) temiz. Yerel Workshop 2.00 paketindeki 15 dosya doğrulandı. Arayüz JSON'u teslimdeki metinlerle dört onaylı bilgi kutusu anahtarını içeriyor.
+
+## 4 Aralık 2026 · ESKI31RD onaylı aktarım
+
+Erdem'in aktarım onayıyla 52–55, 74 ve 75. parçaların 1.916 kaydı işlendi. Önceki onaylı metne göre 1.630 değer değişti. 53. parçanın dosya adı düzeltildi. Konuşma satırlarında eksik noktalama tamamlandı. Arayüz etiketleri ve kalıp parçaları bağlamlarına göre korundu. Şapkalı harfler ve doğrulanmış tekil hitaplar düzeltildi. Grup hitabı ve ettirgen emir istisnalarının gerekçeleri paket raporunda kayıtlı. [Paket kontrolü](../paketler/ESKI31RD_20261204.md)
+
+Son kontrol temiz. Ana mod 1.5.4 için yerel Workshop 2.00 paketinde 15 dosya doğrulandı. Yalnız `RadioData.json` değişti. Aktarılan 1.916 değer onaylı dosya, teslim ve Workshop kopyasında birebir eşleşti. Başarıyla aktarılan altı girdi/çıktı çifti çalışma dizininden silindi. Oyun içi deneme ve Steam yüklemesi bekliyor. [Son kontrol](../rapor/son_kontrol.md)
+
+51. parça numara olarak tam. `18607` için kaynakta geçen `Done. You gave one ` parçası, eşya adlarıyla birleştirilen takas sonucunun başlangıcı. Mevcut diyalog anahtarı tek başına bu cümleyi çevirmiyor. Satırın kapsam dışına alınması veya tam takas bildirimine yerelleştirme desteği eklenmesi gerekiyor. `18610` içerideki grubu soruyor ve çoğulu korunuyor. [Önceki kaynak tespiti](arsiv/2026-11-19/ILERLEME.md)
+
+58. parçanın ilk numarası İngilizce anlam, konum ve sonraki numarayla doğrulanarak `1091` yerine `21091` yapıldı. 56–62. parçalarda kalan 195 eksik, dosyaların sonundaki aşağıdaki aralıklarda. Anahtarların tamamı eski Gemini Z1 paketinde var. Bu teslimin yeni Fable karşılıkları eldeki dosyalarda bulunamadı. 51 ve 56–62'nin girdi ve çıktı dosyaları çalışma dizininde duruyor.
+
+| Parça | Eksik numaralar | Adet |
+|---|---|---:|
+| 56 | 20691–20720 | 30 |
+| 57 | 21078–21090 | 13 |
+| 58 | 21420–21460 | 41 |
+| 59 | 21774–21830 | 57 |
+| 60 | 22177–22200 | 24 |
+| 61 | 22558–22570 | 13 |
+| 62 | 22924–22940 | 17 |
+
+56. parçanın mevcut satırlarında son noktalama oranı %1. Paket tamamlanınca noktalama denetimi de tekrarlanmalı. 60. parçadaki `22030` futbol takımı üyelerine yöneltilen söz olduğu için çoğul.
