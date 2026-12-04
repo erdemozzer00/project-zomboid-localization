@@ -55,3 +55,11 @@ Son kontrol temiz. Ana mod 1.5.4 için yerel Workshop 2.00 paketinde 15 dosya do
 56–62. parçaların eksik 195 repliği tek girdide birleştirildi ve Erdem'in bu pakete özel isteğiyle GPT-6.2 Sol yüksek düşünme düzeyinde çevrildi. Erdem'in onayıyla 195 kayıt işlendi ve 194 değer değişti. Son kontrol temiz. Bütün kayıtlar teslim ve yerel Workshop 2.00 kopyasında doğrulandı. Yerel paketin 15 dosyasından yalnız RadioData.json değişti. [Paket kontrolü](../paketler/ESKI31RDEK.md) · [Son kontrol](../rapor/son_kontrol.md)
 
 Bu aktarım 56–62. parçaların eksik repliklerini kapsıyor. Bu parçaların daha önce gelen Fable satırları ile 51. parçadaki takas bildirimi ayrı olarak bekliyor.
+
+## 4 Aralık 2026 · 51 ve 56–62. parçaların kalan Fable aktarımı
+
+Erdem'in onayıyla 56–62. parçaların mevcut 2.395 Fable repliği ve 51. parçanın doğrulanabilen 353 satırı işlendi. Toplam 2.748 kaydın 2.682 değeri değişti. Önceden onaylı 195 ESKI31RDEK değeri korundu. 56. parçanın eksik son noktalaması ve şapkalı harfleri düzeltildi. 51. parçadaki yer adları özgün yazımlarıyla korundu. 18610 ve 22030'un gerçek çoğul hitabı muhafaza edildi. [Paket kontrolü](../paketler/ESKI31RDKALAN.md)
+
+Son kontrol temiz. Yerel Workshop 2.00 paketindeki 15 dosyadan yalnız RadioData.json değişti. Aktarılan değerler teslim ve Workshop kopyasında birebir eşleşti. 56–62. parçalar, ek 195 replikle birlikte tam doğrulandı ve yedi girdi/çıktı çifti silindi. [Son kontrol](../rapor/son_kontrol.md)
+
+51. parçanın girdi ve çıktı çifti duruyor. 18607 dinamik takas bildirimi. 18643–18649, 18651–18654 ve 18663–18667 hareket ve jest eşleştirme ifadeleri. Bunlar için aynı RadioData anahtarını kullanan bir altyazı yolu doğrulanamadı. 18643 yoldaş menüsünde Text.ui etiketi olarak da geçiyor. 18654 telsiz kayıtlarında da bulunuyor. Bu 17 kaydın mevcut onaylı değerleri korundu.
