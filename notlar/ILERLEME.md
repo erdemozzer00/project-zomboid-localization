@@ -16,7 +16,7 @@
 
 Sıradaki adım: önce yalnız [F1KAPI_1](../fable/girdi/F1KAPI_1.txt) denenecek.
 
-Önceki girdi ve çıktılar [24 Aralık arşivinde](arsiv/2026-12-24/fable-dosyalari/). Çıktısı gelmemiş ESKI31 girdileri de orada. ESKI31RD'nin 51. parçası 17 işlenmemiş satır için `fable/` içinde Erdem'in kararını bekliyor.
+Önceki girdi ve çıktılar [24 Aralık arşivinde](arsiv/2026-12-24/fable-dosyalari/). Çıktısı gelmemiş ESKI31 girdileri de orada. ESKI31RD'nin 51. parçası da 24 Aralık'ta Erdem'in kararıyla arşive taşındı. İşlenmeyen 17 satırın mevcut onaylı Türkçesi korunuyor.
 
 ## 27 Kasım 2026
 
