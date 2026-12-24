@@ -49,7 +49,7 @@ Kaynak konumlarında kısa adlar, kurulu modun `42.20/media/lua/client/ProjectAL
 
 **Son taslak ölçümü.** Sol’un dokuz satırlık rötuşundan sonra mevcut taslağın SHA-256 özeti `a4c1b763b842afe5d882b573fb214917aa05d8309dbdf5759caa7b9afa4455ee`. 32–61 arasındaki otuz hazır ad 160 px’e sığıyor. 106 px’te 11 ad, 76 px’te 25 ad kesiliyor. En uzun ad 53. satırdaki **Kara Defter Makineli Tüfekçisi**, 155 px. Adın tamamını gösteren kadro hücresi için 155 px net alan gerekiyor. Araç özeti aynı örnek değerlerle 465 px. 23. satır en uzun hazır adla 362 px. Aşağıdaki tablo ilk taslak ölçümlerini gösteriyor.
 
-[Ölçülen taslak](../fable/cikti/OLUSTKACAK_1.txt) · [Satırların kaynak anlamı](../fable/girdi/OLUSTKACAK_1.txt). Ölçüm anındaki SHA-256 özeti `a8cea9ae4418e3a35a74b425937cd81345792551ce23a12cb9fd02733e5363bc`. Aşağıdaki sonuçlar taslağın tam Türkçe olarak çizime verildiği durumu modelliyor. Bu ek için oyun açılmadı, masaüstüne bağlanılmadı. Ölçü birimi piksel. Sayılar aksi belirtilmedikçe yukarıdaki Small fontuyla hesaplandı.
+[Ölçülen taslak](../notlar/arsiv/2026-12-24/fable-dosyalari/cikti/OLUSTKACAK_1.txt) · [Satırların kaynak anlamı](../notlar/arsiv/2026-12-24/fable-dosyalari/girdi/OLUSTKACAK_1.txt). Ölçüm anındaki SHA-256 özeti `a8cea9ae4418e3a35a74b425937cd81345792551ce23a12cb9fd02733e5363bc`. Aşağıdaki sonuçlar taslağın tam Türkçe olarak çizime verildiği durumu modelliyor. Bu ek için oyun açılmadı, masaüstüne bağlanılmadı. Ölçü birimi piksel. Sayılar aksi belirtilmedikçe yukarıdaki Small fontuyla hesaplandı.
 
 | Öncelik · satır ve konum | Taslakta ölçülen metin | Hangi koşulda sığıyor? | Erdem’in onayına öneri |
 |---|---|---|---|

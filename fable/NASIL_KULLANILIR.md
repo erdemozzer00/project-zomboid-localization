@@ -1,17 +1,17 @@
-# Gemini veya Claude ile Türkçe oyun çevirisi
+# Yerel AI ile Türkçe oyun çevirisi
 
-1. [oyun-yerellestirme-tr](oyun-yerellestirme-tr/SKILL.md) dosyasını kullandığın ortamda bir kez yükle. Eski sürüm yüklüyse aynı isimli skill'i güncelle. Depoya erişim veya ikinci bir skill gerekmez.
-2. Her TXT için yeni sohbet aç. Yalnızca o paketi `fable/girdi/` içinden ekle. Klasörlerin adları eski araçlarla uyumluluk için korunuyor.
+1. Çeviri bu depoda yapılır. Çeviren yalnızca [oyun-yerellestirme-tr](oyun-yerellestirme-tr/SKILL.md) dosyasını ve verilen girdiyi okur. İkinci bir skill gerekmez.
+2. Her TXT'yi temiz bir oturumda ya da kendi alt ajanında çevirt. Girdiler `fable/girdi/` içinde. Klasörlerin adları eski araçlarla uyumluluk için korunuyor.
 3. Şu istemi kullan.
 
-> /oyun-yerellestirme-tr skill'ine uyarak ekteki TXT'yi çevir.
+> `fable/oyun-yerellestirme-tr/SKILL.md` dosyasını oku, sonra `fable/girdi/<AD>.txt` dosyasını ona göre çevir. Çıktıyı `fable/cikti/<AD>.txt` dosyasına yaz. Başka dosya açma, satırları tek tek kendin yaz.
 
-4. Modelin verdiği UTF-8 TXT'yi `fable/cikti/` içine aynı adla koy. Sohbet yanıtı aldıysan yalnızca `N | Türkçe` satırlarını kaydet. Kod bloğu sınırlarını dosyaya ekleme.
-5. Paketi Codex'e bildir. Üretim paketlerinde teknik kontrol ve Erdem'in onayından sonra aktarım yapılır. Özel çıktı adı verilen eski paketlerde paket talimatını izle.
+4. Çıktı aynı adla `fable/cikti/` içinde, UTF-8 ve yalnızca `N | Türkçe` satırlarından oluşur.
+5. Üretim paketlerinde teknik kontrol ve Erdem'in onayından sonra aktarım yapılır. Özel çıktı adı verilen eski paketlerde paket talimatını izle.
 
 ## İlk deneme
 
-[DENE20_1.txt](girdi/DENE20_1.txt) dosyasında 18 konuşma satırı ve iki arayüz ipucu var. Çıktıyı mevcut Türkçeyle karşılaştırmak için geri getir. Bu deneme üretim paketlerinden ayrıdır ve yamaya aktarılmaz.
+Önce yalnız [F1KAPI_1.txt](girdi/F1KAPI_1.txt) çevrilir. Erdem çıktıyı eski Türkçeyle yan yana okur. Ton oturunca kalan 19 girdiye geçilir.
 
 ## Proje içindeki kaynaklar
 

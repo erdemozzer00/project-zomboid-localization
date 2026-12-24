@@ -1,0 +1,140 @@
+# F1KAPI_1 · Kapıya gelen yabancı: kapıyı çalma ve "Kim o?" cevabı · 93 satır (1-93)
+# Çıktıyı F1KAPI_1.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu bir evde saklanıyor.
+# SAHNE: Kapıya bir yabancı gelmiş. Kapı kapalı, ikisi kapının iki yanından konuşuyor. Bütün satırları kapıdaki yabancı söylüyor; konuştuğu kişi içerideki oyuncu. NEREDE: kapı konuşmasında; oyuncu satırı okuyup sonra karşılık verir. Doğal duran uzunluk neyse o.
+# İlk başlıkta yabancı kapıyı çalıyor. Sonrakilerin hepsi oyuncunun "Kim o?" sorusuna cevap; başlık gelenin kim olduğunu söyler.
+# Satırlar başlık altında HAVUZ: oyun duruma uyan bir tanesini seçer, ardından oyuncu konuşur. Yani her satır tek başına duyulur.
+# Etiket konuşanı ve durumunu söyler. "halktan biri" sivil, işçi ya da kurtarma gönüllüsü olabilir; "aile" ailesiyle birlikte gelen biri; "suç dünyası" haydut, çete, motorcu, gangster gibi tekinsiz tiplerdir. "herkes" yazıyorsa satırı bu tiplerin hepsi söyleyebilir, belli birinin ağzına bağlama.
+# Oyuncu tek kişi. "folks" gibi çoğul seslenmeler, dışarıdaki içeride kaç kişi olduğunu bilmediği içindir.
+# YER TUTUCU: {sir} oyuncunun cinsiyetine göre değişen hitaptır (sir ya da ma'am). Türkçede atabilir ya da {g:abi|abla} ya da {g:beyefendi|hanımefendi} gibi, konuşana uyan iki biçimli bir hitapla verebilirsin. {g:pal|lady} da böyledir: solu erkek, sağı kadın oyuncuya; Türkçesini aynı kalıpla yaz ya da at.
+
+##### Kapı çalınıyor #####
+# Tür: replik. Oyuncu daha ses vermedi; yabancı kapıyı çalıp içeri sesleniyor.
+# 1: "we": yanında başkaları da var.
+1 | halktan biri | Knock, knock, anybody home? Please, we're not dangerous
+2 | halktan biri | Hello? Hello? It's me, a traveler, I need help
+3 | halktan biri | Excuse me, I'm sorry, is anyone there?
+4 | halktan biri | Please, if there's someone in there, answer me
+5 | suç dünyası | Knock, knock, open up, friendly visit
+6 | suç dünyası | Come on, open up, I'm getting impatient
+7 | polis | Police, open up, routine check
+8 | asker | Soldiers, open the door
+
+##### "Kim o?" · Aç bir insan #####
+# Tür: replik. "Kim o?" sorusuna cevap. Yiyecek istiyor. Utangaç, bitkin; tehlikeli sanılmaktan korkuyor.
+9 | halktan biri | It's just me, I'm sorry to bother you, I haven't eaten in two days, anything at all, a cracker
+10 | halktan biri | Please, I'm not here to cause trouble, I'm just hungry, so hungry, can you spare anything?
+11 | halktan biri | I'm sorry, I know it's a terrible time, I just... I'm starving, I'm so sorry to ask
+12 | halktan biri | Just a hungry person, that's all, please, even a spoonful of something
+13 | halktan biri | My name doesn't matter, I only want food, a little food, God bless you if you can
+14 | halktan biri | Hi, hi, I'm sorry, I know everyone's scared of knocks now, I'm not dangerous, I'm just hungry
+15 | halktan biri | Please open up, or just talk through the door, I don't mind, I only need something to eat
+16 | halktan biri | Please... please, I'm so hungry, I'd take anything, a crust, a spoon of anything
+17 | halktan biri | I'm not here to hurt you, I just can't remember my last meal, it was days ago
+18 | halktan biri | My kids are with me, they're by the road, they haven't eaten in two days, please
+19 | halktan biri | You don't have to open up, just slide something under, anything
+# 20: "this": kapı kapı yiyecek istemesi. Bundan utanıyor.
+20 | halktan biri | I know how this looks, I know, I'm sorry, I'm so ashamed
+21 | halktan biri | I'd work for it, anything, chop wood, carry water, just something to eat
+22 | halktan biri | God bless you if you can spare a can, God bless you if you can't, too
+23 | halktan biri | I won't come in, I mean it, I'll stay right here on the step
+24 | halktan biri | Anything, a biscuit, a cracker, I'm not picky, I'm just empty
+25 | halktan biri | Hello? Hello, {sir}, I won't come in, I only need something to eat, anything
+
+##### "Kim o?" · Gezgin satıcı #####
+# Tür: replik. "Kim o?" sorusuna cevap. Sırtında mal dolu çantasıyla dolaşıp takas yapıyor. Konuşkan, hafif esnaf ağzı.
+26 | halktan biri | Hey there, I'm a trader, I've got goods, tools, batteries, want to see what I've got?
+27 | halktan biri | Just a fellow with a bag full of stuff and a lot of miles on my boots, interested in a swap?
+28 | halktan biri | Name's not important, but my prices are fair, mostly, you looking to trade?
+29 | halktan biri | I've got what you need, or I can find it, for a price, you in the market?
+30 | halktan biri | Evening, folks, trader here, got some things you might want, no rush
+# 31: "such as it is": yaptığı işe geçim denip denmeyeceğiyle dalga geçiyor.
+31 | halktan biri | Don't worry, I'm harmless, just trying to make a living, such as it is
+# 32: "a crack": kapıyı tam açmasını değil, azıcık aralamasını istiyor.
+32 | halktan biri | Anyone home? I swap goods, fair deals, open the door a crack if you like
+33 | halktan biri | Fair prices, no cheating, no stealing, ask anyone along the road
+34 | halktan biri | I travel light, I trade smart, you tell me what you need
+35 | halktan biri | Got a lighter, got a razor, got a sewing kit, you in the market?
+36 | halktan biri | I've been walking since Tuesday with this pack, so I'll give you a good deal
+37 | halktan biri | Come on, let me show you what I've got, it can't hurt to look
+# 38: İçerideki ona "hırsız" demiş gibi, sözü tekrarlayıp kendini savunuyor. "mostly" kendiyle şakası.
+38 | halktan biri | Thief? I'm a merchant... there's a difference, mostly
+39 | halktan biri · gece | It's late, I know, but I saw your light, got a few things to swap, if you're interested
+# 40: "Early bird": sabahın köründe ayakta olan oyuncuya takılıyor.
+40 | halktan biri · sabah | Early bird, huh? Got the best selection of the day, come see
+
+##### "Kim o?" · Nüfus sayımı #####
+# Tür: replik. "Kim o?" sorusuna cevap. Evde kaç kişi yaşadığını yazmaya gelen görevli. "County" ilçe yönetimi, "Deputy" şerif yardımcısı.
+41 | polis | Deputy here, I need to know how many people are staying in this house, that's all
+42 | polis | County, we're going door to door, just checking on everybody, you alright in there?
+43 | polis | Evening, I'm with the county, I just need to ask a couple of questions, won't take long
+44 | polis | County is trying to account for everyone, I need names and numbers
+# 45: "a crack": kapıyı tam açmasını değil, azıcık aralamasını istiyor.
+45 | polis | Evening, folks, hold the door a crack, I only need a minute
+46 | polis | Sheriff's office, {sir}, we're taking a head count, nothing to worry about, just talk to me
+47 | asker | Army, counting residents, state how many persons are present
+48 | asker | Military patrol, answer a few questions, please, headcount and any wounded
+49 | asker | Military patrol, report any wounded, any ill, any missing
+
+##### "Kim o?" · Sokağa çıkmayın uyarısı #####
+# Tür: replik. "Kim o?" sorusuna cevap. Çevrede ölüler dolaşıyor, ev ev gezip herkese içeride kalmasını söylüyorlar. Polis resmi ama insan gibi, asker kısa ve emir kipinde.
+50 | polis | Deputy, stay inside, don't go out, there's trouble nearby, that's all I came to say
+51 | polis | Police, folks, we're advising everyone to stay indoors until further notice
+52 | polis | Stay where you are, lock your door, we'll let you know when it's safe
+53 | polis | Stay inside, folks, there's a danger in the area, I'm warning everyone
+54 | polis | Lock your doors, keep your lights low, we'll tell you when it's clear
+55 | polis | This is an advisory, please remain indoors until further notice
+56 | polis | Police! Word of warning, get inside and stay there
+57 | asker | Soldiers, stay indoors, this area is under advisory, do not go out
+58 | asker | Stay in your homes, that's an order, for your own safety
+59 | asker | Stay indoors, this area's under advisory, nobody goes out
+60 | asker | Soldiers, remain inside, secure your doors, wait for further orders
+
+##### "Kim o?" · Sıradan insanlar #####
+# Tür: replik. "Kim o?" sorusuna cevap. Komşu, yolcu, yalnız kalmış biri. Kimi yolunu kaybetmiş, kimi sadece bir insan sesi arıyor.
+61 | halktan biri | It's just me, a neighbor, kind of, I live a few blocks over, can we talk?
+62 | halktan biri | Hello? Hello, is anyone alive in there? I'm not dangerous, I'm just... alone
+63 | halktan biri | I'm lost and I don't know where else to go, can you spare a minute?
+64 | halktan biri | Hi, hi, sorry, I'm only passing through, I saw your place, thought I'd ask
+65 | halktan biri | Hello? Anyone home? I'm not armed, honest
+66 | halktan biri | It's just me, only me, I just wanted to talk to somebody
+67 | halktan biri | Hello? Is anybody home? I can hear you in there, I'm not dangerous
+68 | halktan biri | Please, can I just say a few words through the door? I won't try anything
+69 | halktan biri | I saw your place from the road and I got curious, nothing more
+70 | halktan biri | I'm a neighbor, kind of, I live a ways down, I just wanted to say hi
+71 | halktan biri | Is it safe to be out here? Is it safe in there? Can you tell me?
+72 | halktan biri | Don't open, don't open, just tell me you're alive, that's all I need
+73 | halktan biri | Hi, hi, I'm sorry, I know it's rude, I'm just so lonely
+74 | halktan biri | I'm Tom, I'm just looking for somebody to talk to, five minutes, that's it
+75 | halktan biri · gece | It's late, I know, I'm sorry, I saw your light, I'm so tired, can you help?
+76 | halktan biri · gece | I know it's late, I'm sorry, I couldn't sleep, I saw movement
+77 | aile | Hello, neighbor, we have a favor to ask
+78 | aile | Excuse me, {sir}, may I trouble you for a moment?
+
+##### "Kim o?" · Tekinsiz tipler #####
+# Tür: replik. "Kim o?" sorusuna cevap. Haraç ya da "iş teklifi" için gelmişler. Kibar görünen tehdit: yumuşak konuşuyor ama niyeti belli.
+79 | suç dünyası | Open up, we need to talk, nice and easy
+80 | suç dünyası | Evening, friend, we've got a business proposition, open the door
+81 | suç dünyası | Don't be scared, we're only asking for a little help, a little contribution
+# 82: "collecting": haraç topluyorlar, bağış ya da eşya değil.
+82 | suç dünyası | Hey, in there, we're collecting, you know how it is, come on out
+# 83: "Neighborhood fee": haracın kibarca adı.
+83 | suç dünyası | Neighborhood fee, folks, don't make it difficult
+84 | suç dünyası | Open up, we're nice folks, we just want to talk
+85 | suç dünyası | Evening, friend, we'd like to discuss a little arrangement
+86 | suç dünyası | In there, we've got a business proposition for you
+# 87: "how this goes": şartları kendileri koyacak.
+87 | suç dünyası | Come to the door, and we'll tell you how this goes
+# 88: Üç Küçük Domuz masalındaki kurdun evi üfleyip yıkma sözüne gönderme. Alaycı tehdit.
+88 | suç dünyası | Don't make us huff and puff, little pig
+
+##### "Kim o?" · Polis ve asker, acelesi olmayan ziyaret #####
+# Tür: replik. "Kim o?" sorusuna cevap. Sadece konuşmak ya da içerideki iyi mi diye bakmak istiyor.
+89 | polis | Police, open up, just want to talk, nothing to worry about
+90 | polis | Deputy here, no trouble, I'd just like a word
+91 | polis | Police, nothing urgent, just checking in
+# 92: "welfare check": içerideki sağ ve iyi mi diye bakılan ziyaret.
+92 | asker | Soldier here, routine welfare check
+93 | asker | Soldier, {sir}, I'm with the patrol, need a word

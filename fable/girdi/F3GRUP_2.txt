@@ -1,0 +1,199 @@
+# F3GRUP_2 · Rozet gösterince ve emir verince gelen tepkiler · 106 satır (110-215)
+# Çıktıyı F3GRUP_2.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Hayatta kalanlar gruplar halinde yaşıyor (fraksiyonlar).
+# SAHNE: Oyuncu karşısındaki gruba rozet gösterdi ya da onlara iş buyurdu. "·" satırı oyuncunun sözü; numaralı satırlar karşısındakinin tepkisi. Tür: hepsi replik. NEREDE: konuşma penceresinde; oyuncu satırı rahatça okur. Doğal duran uzunluk neyse o.
+# Başlık altındaki satırlar HAVUZ: oyun konuşanın grubuna uyan bir tanesini seçer. Her satır tek başına duyulur.
+# ETİKET konuşanın grubudur. kasabalı: sıcak ama temkinli taşralı. işçi: kuru, yorgun espri, alet edevat dili. kurtarma ekibi: itfaiyeci, sağlıkçı; sakin, sahiplenen. polis: düz, kısa, resmi. asker: kesik, kuralcı, duygusuz. suç dünyası: raconlu, pazarlıkçı, tepeden. baskıncı: kaba, ağzı bozuk, tehditkar. herkes: gruplardan herhangi biri söyleyebilir.
+# ".." yarım bırakılan ya da duraklanan sözdür.
+
+##### Rozete inandı: sıradan insan #####
+# Karşısında polis görünce rahatlıyor.
+· Oyuncu: "I'm police, look at this badge" (Polisim ben, şu rozete bak.)
+110 | kasabalı | Oh thank God, a real cop, please, what's going on
+111 | kasabalı | Officer, I'm glad you're here, what a relief
+
+##### Rozete inandı: polis ve asker #####
+# Rozete bakıyor, sorun görmüyor, yoluna gönderiyor.
+· Oyuncu: "I'm police, look at this badge" (Polisim ben, şu rozete bak.)
+112 | polis | Alright, I'll note it, you're good for now
+113 | polis | Badge looks right, carry on
+114 | asker | Alright, that checks out, go on
+115 | asker | Fine, just stay out of our area
+
+##### Rozete inandı: suçlular #####
+# Polise bulaşmak istemiyor, çekilip gidiyor.
+· Oyuncu: "I'm police, look at this badge" (Polisim ben, şu rozete bak.)
+116 | suç dünyası | Whoa, easy, no cops here, we were just leaving
+117 | suç dünyası | A badge, damn, fine, we're done, no trouble
+118 | baskıncı | Shit, a cop, we're gone, don't shoot
+119 | baskıncı | Okay, okay, we're leaving, don't do anything stupid
+
+##### Rozet sahte #####
+# Rozetin oyuncuya ait olmadığını anladı. Sivil korkup uzaklaşıyor; polis ve asker teslim olmasını istiyor; suçlular adamlarını üstüne salıyor ("get him" oyuncu için; oyuncu kadın da olabilir).
+· Oyuncu: "I'm police, look at this badge" (Polisim ben, şu rozete bak.)
+120 | kasabalı | Wait, that's not your badge, who are you really
+121 | kasabalı | That badge isn't yours, get away from me
+122 | polis | That badge isn't yours, hands up, now
+123 | polis | You're no officer, hands where I can see them
+124 | asker | That's not your badge, hands, now
+125 | asker | False credentials, hands up
+126 | suç dünyası | Nice try, that badge ain't yours, get him
+# 127: "Cop my ass": polis olduğuna inanmıyor, küfürlü.
+127 | suç dünyası | Cop my ass, that's stolen, get him
+# 128: "Cop my ass": polis olduğuna inanmıyor, küfürlü.
+128 | baskıncı | Cop my ass, that's a fake, get him
+129 | baskıncı | That ain't your badge, you're dead
+
+##### Peşine takılıyor #####
+# Kabul etti, oyuncunun peşinden geliyor.
+· Oyuncu: "Fall in with me" (Peşimden gel.)
+130 | kasabalı | Okay, okay, right behind you!
+131 | kasabalı | Alright, I'm sticking close, don't lose me
+# 132: "watch your pace": çok hızlı yürüme.
+132 | işçi | Yeah alright, I'll tag along.. watch your pace
+133 | kurtarma ekibi | Right behind you, go
+134 | kurtarma ekibi | Go, I've got your back
+135 | polis | Go ahead, I'll cover your back
+# 136: "call it": komut sende.
+136 | polis | Moving with you, call it
+137 | asker | Copy, moving with you
+# 138: "On you": seni takip ediyorum; emir değil, bildirim.
+138 | asker | On you, move
+139 | suç dünyası | Fine, I'll tag along a while
+# 140: "you're buying later": karşılığında ısmarlayacaksın.
+140 | suç dünyası | Alright.. but you're buying later
+141 | baskıncı | Yeah, yeah, I'm coming
+142 | baskıncı | Fine, lead the damn way
+
+##### Peşine takılmıyor #####
+# Reddediyor.
+· Oyuncu: "Fall in with me" (Peşimden gel.)
+143 | herkes | No, you don't give me orders
+144 | herkes | Since when do you give the orders?
+145 | herkes | Not yet, I don't know you well enough
+146 | herkes | Nah, I'm staying, no offense
+
+##### Olduğu yerde bekliyor #####
+# Kabul etti; durup etrafı kollayacak.
+· Oyuncu: "Hold here and keep your eyes open" (Burada bekle, gözünü dört aç.)
+147 | kasabalı | Okay, okay, staying right here
+148 | kasabalı | Right here, got it, I'll watch
+149 | işçi | Standing right here, take your time
+150 | işçi | Sure, I'll keep an eye out
+151 | kurtarma ekibi | I'll hold, eyes open
+152 | kurtarma ekibi | Staying here, go
+# 153: "keep it clear": burayı temiz tutar, kimseyi sokmaz.
+153 | polis | Holding, I'll keep it clear
+154 | polis | Got it, I'm holding
+155 | asker | Copy, holding
+156 | suç dünyası | Fine, I'll stand around like an idiot
+157 | suç dünyası | Alright, don't take all day
+158 | baskıncı | Yeah, I'll stay
+159 | baskıncı | Fine, hurry the hell up
+
+##### Beklemiyor #####
+# Reddediyor.
+· Oyuncu: "Hold here and keep your eyes open" (Burada bekle, gözünü dört aç.)
+160 | herkes | I'm not taking orders from you
+161 | herkes | Stay put? For someone I barely know? Nah
+
+##### Binayı kolluyor #####
+# Kabul etti; pencereye geçip nöbet tutacak.
+· Oyuncu: "Watch this building for me" (Benim için şu binaya göz kulak ol.)
+162 | kasabalı | I'll keep watch.. don't be long, okay?
+163 | kasabalı | Okay, I'll keep an eye out from inside
+164 | işçi | I'll take a window, shout if you need me
+# 165: "sit on the glass": pencere dibinde bekler.
+165 | işçi | I'll sit on the glass, go do your thing
+# 166: "up top": üst kattan.
+166 | kurtarma ekibi | I'll keep watch from up top
+167 | kurtarma ekibi | I'll look after the place, go
+168 | polis | I'll cover the place, go
+# 169: "you're clear": sen gidebilirsin.
+169 | polis | I've got the building, you're clear
+# 170: "overwatch": yüksekten kollama; asker dili.
+170 | asker | Taking overwatch
+# 171: "overwatch": yüksekten kollama. "move out" oyuncuya: ilerle.
+171 | asker | Overwatch set, move out
+172 | suç dünyası | I'll sit at the window.. you owe me
+173 | suç dünyası | Fine, I'll watch it, don't make it long
+174 | baskıncı | I'll watch the door, don't be long
+# 175: "sit on it": binanın başında bekler.
+175 | baskıncı | Yeah, I'll sit on it
+
+##### Nöbet tutacak yer yok #####
+# İstese de binada etrafı görecek pencere yok.
+· Oyuncu: "Watch this building for me" (Benim için şu binaya göz kulak ol.)
+# 176: "overwatch spot": etrafı kollayacak yüksek yer.
+176 | asker | No overwatch spot here
+177 | herkes | There's no good spot to watch from here
+178 | herkes | Nowhere to keep watch around this place.. sorry
+
+##### Binayı kollamıyor #####
+# Reddediyor.
+· Oyuncu: "Watch this building for me" (Benim için şu binaya göz kulak ol.)
+179 | herkes | Not my job, and not for you
+180 | herkes | I'm not babysitting your building
+
+##### Çekilip gidiyor #####
+# Oyuncu gitmesini istedi, ses etmeden gidiyor.
+· Oyuncu: "Move along, we're done here" (Yoluna devam et, burada işimiz bitti.)
+181 | kasabalı | Alright, alright, I'll leave you be
+182 | kasabalı | Okay, I'm going, take care of yourself
+# 183: "out of your hair": ayak altından çekilir.
+183 | işçi | Sure, I'll get out of your hair
+184 | işçi | Fine by me, got stuff to do anyway
+185 | kurtarma ekibi | Okay, take care of yourself
+186 | kurtarma ekibi | Alright, stay safe out here
+187 | polis | Moving along
+188 | polis | Fine, I'm clearing out
+189 | asker | Copy, clearing the area
+190 | suç dünyası | Whatever, I was leaving anyway
+191 | suç dünyası | Sure, sure, I'm gone
+192 | baskıncı | Fine, I'm gone
+# 193: Zaten gitmek istiyordu; ikiletmez.
+193 | baskıncı | Don't have to tell me twice
+
+##### Gitmiyor #####
+# Reddediyor.
+· Oyuncu: "Move along, we're done here" (Yoluna devam et, burada işimiz bitti.)
+194 | herkes | Who the hell are you to send me off?
+
+##### Nöbeti bırakıyor #####
+# Oyuncunun daha önce verdiği iş bitti; artık serbest.
+· Oyuncu: "Stand down, I've got it from here" (Geri çekil, bundan sonrasını ben hallederim.)
+195 | asker | Copy, standing down
+196 | herkes | Finally, I'm done
+197 | herkes | Alright, I'm done then
+198 | herkes | Okay, okay, I'll stop
+
+##### Sen kimsin de emir veriyorsun #####
+# Oyuncu tanımadığı birine emir verdi. Aynı grupta değiller.
+· Oyuncu: "Fall in with me" (Peşimden gel.)
+· Oyuncu: "Hold here and keep your eyes open" (Burada bekle, gözünü dört aç.)
+199 | kasabalı | Uh.. we're not together, friend
+200 | kasabalı | Hold on, I don't even know you
+201 | işçi | I don't work for you, buddy
+202 | işçi | Who put you in charge?
+# 203: "with you": aynı gruptan.
+203 | kurtarma ekibi | I'm not with you.. but I hope you're okay
+204 | kurtarma ekibi | We're not a team, sorry
+205 | polis | You don't give me orders
+206 | polis | That's not how this works
+# 207: "CO": komutan.
+207 | asker | You're not my CO
+# 208: "chain": emir komuta zinciri.
+208 | asker | Nope, you're not in my chain, pal
+209 | suç dünyası | Ha! Who the hell are you to tell me?
+210 | suç dünyası | Nah, you ain't my boss
+# 211: "I dare you": cesaretin varsa bir daha emret.
+211 | baskıncı | Order me again, I dare you
+212 | herkes | We're not together
+213 | herkes | I don't take orders from strangers
+
+##### Verecek bir şeyi yok #####
+· Oyuncu: "Can you spare some supplies?" (Biraz erzak ayırabilir misin?)
+214 | herkes | I'd help if I could, I'm almost out myself
+215 | herkes | Nothing I can spare right now

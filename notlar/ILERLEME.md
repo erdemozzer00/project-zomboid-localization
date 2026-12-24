@@ -1,4 +1,24 @@
-# İlerleme · 27 Kasım 2026
+# İlerleme
+
+## 24 Aralık 2026 · Durum
+
+4 Aralık'tan bu yana uzak karşılaşma altyazıları (6 Aralık), Oluşturucu aktarımı (7 Aralık), A-Life 1.5.5 ile ESKI31RD 46 ve 63–73 aktarımları (13 Aralık) ve 1.5.6 aktarımı (17 Aralık) yapıldı. Ayrıntılar aşağıda. Kurulu ana mod ve resmî EN tabanı 1.5.6.
+
+Çeviri artık bu depoda, yerel AI ile yapılıyor. Kısaltılmış [skill](../fable/oyun-yerellestirme-tr/SKILL.md) ve 20 girdi yerinde. Hiçbiri henüz çevrilmedi.
+
+| Paket | Girdi | Satır |
+|---|---:|---:|
+| F1KAPI | 3 | 306 |
+| F2ILAN | 3 | 275 |
+| F3GRUP | 3 | 314 |
+| F4ZIYARET | 4 | 447 |
+| F5SORU | 7 | 752 |
+
+Sıradaki adım: önce yalnız [F1KAPI_1](../fable/girdi/F1KAPI_1.txt) denenecek.
+
+Önceki girdi ve çıktılar [24 Aralık arşivinde](arsiv/2026-12-24/fable-dosyalari/). Çıktısı gelmemiş ESKI31 girdileri de orada. ESKI31RD'nin 51. parçası 17 işlenmemiş satır için `fable/` içinde Erdem'in kararını bekliyor.
+
+## 27 Kasım 2026
 
 | İş | Durum |
 |---|---|
@@ -78,12 +98,12 @@ Resmî İngilizce tabanı Steam manifesti `5828370435519641215` ile eşlendi. 58
 
 | Paket | Satır | Çıktı dosyası |
 |---|---:|---|
-| Resmî arayüz farkı | 57 | [UI155_1.txt](../fable/girdi/UI155_1.txt) |
-| Sandbox farkı | 59 | [S155_1.txt](../fable/girdi/S155_1.txt) |
-| Lua arayüzü ve Dünya Durumu | 21 | [LUA155_1.txt](../fable/girdi/LUA155_1.txt) |
-| Görevler sekmesi açılışları | 133 | [TASK155_1.txt](../fable/girdi/TASK155_1.txt) |
-| NPC sözleri ve sahneler | 224 | [RD155_1.txt](../fable/girdi/RD155_1.txt) · [RD155_2.txt](../fable/girdi/RD155_2.txt) |
-| Konuşma ağaçları | 47 | [AGAC155_1.txt](../fable/girdi/AGAC155_1.txt) |
+| Resmî arayüz farkı | 57 | [UI155_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/UI155_1.txt) |
+| Sandbox farkı | 59 | [S155_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/S155_1.txt) |
+| Lua arayüzü ve Dünya Durumu | 21 | [LUA155_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/LUA155_1.txt) |
+| Görevler sekmesi açılışları | 133 | [TASK155_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/TASK155_1.txt) |
+| NPC sözleri ve sahneler | 224 | [RD155_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/RD155_1.txt) · [RD155_2.txt](arsiv/2026-12-24/fable-dosyalari/girdi/RD155_2.txt) |
+| Konuşma ağaçları | 47 | [AGAC155_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/AGAC155_1.txt) |
 
 541 satırın TXT numarası, İngilizcesi ve hedef anahtarı altı haritayla karşılaştırıldı. `S155` içindeki dört değişen ipucu daha eski `M2b`, `SB1` ve `SB559R` haritalarında da bulunuyor. 1.5.5 aktarımında `S155` metni geçerli.
 
@@ -99,7 +119,7 @@ Erdem'in teknik kontrol koşullu onayıyla 1.5.5 için 541 kayıt işlendi. İki
 
 ESKI31RD 46 ve 63–73 parçalarından 4.091 kayıt işlendi, 3.944 değer değişti. 51. parçanın önceki aktarımı ve kapsam kararları korundu. Özgün TXT dosyaları notlarıyla duruyor. Birleşik aktarımda 788, 1466 ve 3961'in açılış tırnakları özgün çıktıyla eşlendi. Çoğul hitaplar, doğum anlatımları ve konuşma dilindeki ekler için gerekçeler [paket raporunda](../paketler/ESKI31RDARALIK.md).
 
-63–72 parçalarının sırasıyla 61, 50, 62, 28, 51, 18, 4, 26, 22 ve 27 eksik satırı [ESKI31RDEK2_1.txt](../fable/girdi/ESKI31RDEK2_1.txt) içinde. 349 kaydın eski Türkçesi yayımdaki değerlerle aynı. İki yeni haritadaki `_eski_numaralar` özgün sırayı saklıyor. Ek çeviri aynı adla fable/cikti içine geldiğinde ESKI31RDEK2 koduyla alınacak.
+63–72 parçalarının sırasıyla 61, 50, 62, 28, 51, 18, 4, 26, 22 ve 27 eksik satırı [ESKI31RDEK2_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/ESKI31RDEK2_1.txt) içinde. 349 kaydın eski Türkçesi yayımdaki değerlerle aynı. İki yeni haritadaki `_eski_numaralar` özgün sırayı saklıyor. Ek çeviri aynı adla fable/cikti içine geldiğinde ESKI31RDEK2 koduyla alınacak.
 
 [Son kontrol](../rapor/son_kontrol.md) temiz. Yerel Workshop klasörü bulunmadığı için SteamCMD'deki 3833513956 paketinin posteri ve projenin yayın ayarlarıyla yeniden oluşturuldu. Sürüm 2.00, görünürlük public. 15 dosya ve 4.632 aktarım doğrulandı. Yayımlanmış kopyaya göre IG_UI, Sandbox, RadioData, Creator ve L152 değişti. Steam güncellemesini Erdem yapacak.
 
@@ -112,7 +132,7 @@ Erdem'in bu pakete özel isteğiyle GPT-6.3 Astra'nın çevirdiği 349 replik on
 
 Kurulu 1.5.6 (Steam manifesti `1432380111393854620`) ile 1.5.5 resmî EN tabanı karşılaştırıldı. IG_UI 32, Sandbox 14 yeni anahtar içeriyor. Silinen veya değeri değişen resmî anahtar yok. Accept deal, Refuse deal, Orders ve Search onaylı Lua sözlüklerinde mevcut. Search için ortak “Arama” karşılığını Oluşturucu ve esir panelinde birlikte değerlendir. Eski Lua kopyası bulunmadığından tüm eksiklerin 1.5.6'da eklendiği varsayılmıyor.
 
-Fable'a yalnız [G156_1.txt](../fable/girdi/G156_1.txt) verilecek. Çıktı `fable/cikti/G156_1.txt`. 157 eksik metin ve ayrı tutulan bir rötuş var. 22 ek eksik 32–35 ve 140–157 arasında. Beş standart harita özgün numaraları koruyor.
+Fable'a yalnız [G156_1.txt](arsiv/2026-12-24/fable-dosyalari/girdi/G156_1.txt) verilecek. Çıktı `fable/cikti/G156_1.txt`. 157 eksik metin ve ayrı tutulan bir rötuş var. 22 ek eksik 32–35 ve 140–157 arasında. Beş standart harita özgün numaraları koruyor.
 
 | Satırlar | Kod | Hedef |
 |---|---|---|
@@ -128,7 +148,7 @@ Fable'a yalnız [G156_1.txt](../fable/girdi/G156_1.txt) verilecek. Çıktı `fab
 
 ## 17 Aralık 2026 · 1.5.6 yerel Workshop paketi hazır
 
-Erdem’in teknik kontrol temizse aktarım onayıyla [G156 çıktısı](../fable/cikti/G156_1.txt) beş pakete ayrıldı ve 158 satırın tamamı işlendi. Kurulu manifest değişmedi. Resmî EN tabanı 1.5.6 ile eşlendi. Teslime 35 arayüz metni, 14 Sandbox metni ve 108 replik eklendi. Değişen tek eski değer 158. satırdaki çoklu vuruş ipucu. Hiçbir eski anahtar silinmedi.
+Erdem’in teknik kontrol temizse aktarım onayıyla [G156 çıktısı](arsiv/2026-12-24/fable-dosyalari/cikti/G156_1.txt) beş pakete ayrıldı ve 158 satırın tamamı işlendi. Kurulu manifest değişmedi. Resmî EN tabanı 1.5.6 ile eşlendi. Teslime 35 arayüz metni, 14 Sandbox metni ve 108 replik eklendi. Değişen tek eski değer 158. satırdaki çoklu vuruş ipucu. Hiçbir eski anahtar silinmedi.
 
 [G156RD raporundaki](../paketler/G156RD.md) “tamam” ve “bir” başlangıçları farklı sahnelerdeki alternatifler. 140–143 ekibe söyleniyor. Çoğullar ve teslimdeki yazım korundu. Görev günlüğünde ad içeren geri dönüş satırı yalnız ilgili görevin günlük kaydı eşleştiğinde çevriliyor. İsimsiz karşılık korunuyor.
 

@@ -1,0 +1,161 @@
+# F1KAPI_3 · Kapıya gelen yabancı: üst arama, kapıdan dönme, teşekkür · 121 satır (186-306)
+# Çıktıyı F1KAPI_3.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu bir evde saklanıyor.
+# SAHNE: Kapıya bir yabancı gelmiş. Kapı kapalı, ikisi kapının iki yanından konuşuyor. Bütün satırları kapıdaki yabancı söylüyor; konuştuğu kişi içerideki oyuncu. NEREDE: kapı konuşmasında; oyuncu satırı okuyup sonra karşılık verir. Doğal duran uzunluk neyse o.
+# Satırlar başlık altında HAVUZ: oyun duruma uyan bir tanesini seçer, ardından oyuncu konuşur. Yani her satır tek başına duyulur.
+# Etiket konuşanı ve durumunu söyler. "halktan biri" sivil, işçi ya da kurtarma gönüllüsü olabilir; "aile" ailesiyle birlikte gelen biri; "suç dünyası" haydut, çete, motorcu, gangster gibi tekinsiz tiplerdir. "herkes" yazıyorsa satırı bu tiplerin hepsi söyleyebilir, belli birinin ağzına bağlama.
+# Etiketteki dost, tarafsız, mesafeli yabancının oyuncuya tavrıdır: dost rahat, tarafsız ölçülü, mesafeli gergin ve güvensiz.
+# YER TUTUCU: {sir} oyuncunun cinsiyetine göre değişen hitaptır (sir ya da ma'am). Türkçede atabilir ya da {g:abi|abla} ya da {g:beyefendi|hanımefendi} gibi, konuşana uyan iki biçimli bir hitapla verebilirsin. {g:pal|lady} da böyledir: solu erkek, sağı kadın oyuncuya; Türkçesini aynı kalıpla yaz ya da at.
+
+##### Üstünün aranmasına izin veriyor #####
+# Tür: replik. Oyuncu "Üstünü arayacağım" dedi, yabancı kabul etti. Bir kısmı aramadan önce, bir kısmı arama sürerken ya da bittikten sonra söylenir.
+186 | halktan biri · dost/tarafsız | Go ahead, check what you want, I've got nothing to hide, nothing at all
+187 | halktan biri · dost/tarafsız | Search me, fine, I understand why, everybody's scared
+188 | halktan biri · dost/tarafsız | Sure, go ahead, pockets, bag, whatever, just don't be rough
+# 189: Arama bitmiş.
+189 | halktan biri · dost/tarafsız | You've checked me, are we done?
+# 190: "Check-": sözü yarıda kesiliyor, bıçağı bulunmadan kendisi söylüyor.
+190 | halktan biri · dost/tarafsız | Check- I got a knife, it's for opening cans, honest
+191 | halktan biri · dost/tarafsız | Go on, search, I got nothing to hide... sorry for the trouble
+192 | halktan biri · dost/tarafsız | Here, check my bag, go ahead
+193 | halktan biri · dost/tarafsız | Take your time, go through it all, I've nothing to hide
+194 | halktan biri · dost/tarafsız | Alright, search me, but be gentle, I'm ticklish
+195 | halktan biri · aramada gizli silahı çıktı | There's a knife, I carry it for the road, I wasn't gonna use it, honest!
+196 | halktan biri · aramada gizli silahı çıktı | You found it, it's just for protection, I didn't want to scare you
+197 | halktan biri · aramada gizli silahı çıktı | I got a knife, it's for protection, I wasn't gonna use it
+198 | halktan biri · aramada gizli silahı çıktı | You found it, fine, it's just a little blade, please don't be mad
+199 | halktan biri · aramada ısırığı ortaya çıktı | Wait, wait, don't, it's not what you think, please, it's just a scratch, a scratch!
+200 | halktan biri · aramada ısırığı ortaya çıktı | No, no, please, don't look at that, I can explain, I can, please...
+201 | halktan biri · aramada ısırığı ortaya çıktı | Oh God, you saw it... please, it's not... I'm not... please let me explain
+202 | halktan biri · aramada ısırığı ortaya çıktı | No, no, don't look, don't look at that, please, please, it's not what it looks like
+203 | halktan biri · aramada ısırığı ortaya çıktı | Oh God, you saw... hang on, there's a reason for that
+# 204: Evi gözetlemeye gelmiş; kapıları saydığını ağzından kaçırıyor.
+204 | halktan biri · evin kapılarını sayıyordu | Fine, search, but I'm only counting the doors, don't read into it
+# 205: Aslında dolandırıcı, dürüstlük taslıyor.
+205 | halktan biri · dolandırıcı | Search me all you want, you won't find anything, I'm an honest man
+# 206: "a bad attitude": aksi biri olduğunu söyleyip kendiyle dalga geçiyor.
+206 | polis · dost/tarafsız | Search me if you must, you'll find a badge, a gun, and a bad attitude
+207 | polis · dost/tarafsız | Search if you must, you'll find nothing illegal
+208 | asker · dost/tarafsız | Search authorized, proceed, you'll find nothing but gear
+209 | suç dünyası · dost/tarafsız | Heh, go ahead, but keep your hands out of my pockets, I'm ticklish
+# 210: "a saint": masumluk taslıyor.
+210 | suç dünyası · dost/tarafsız | Search me, search me, you'll find nothing, I'm a saint
+211 | herkes · mesafeli | Check my pockets, then we are done
+212 | herkes · mesafeli | Keep it quick, I do not want to stay here
+213 | herkes · mesafeli | Alright, look, but do not take anything
+214 | herkes · mesafeli | Go on, I want this over with
+215 | herkes · mesafeli | Look for yourself, I have nothing else to say
+216 | herkes | Have you seen what you needed to see?
+217 | herkes | You've had a look, what worries you
+218 | herkes | Can I have a little room now?
+219 | herkes | Anything there you want to ask me about?
+220 | herkes | What happens now that you've looked
+
+##### Üstünü aratmıyor #####
+# Tür: replik. Oyuncu "Üstünü arayacağım" dedi, yabancı reddediyor. Kimi alınmış, kimi öfkeli.
+221 | halktan biri | No, no, I won't be searched, I'm a decent person, I don't deserve that
+222 | halktan biri | I'm not letting you touch my things, forget it, I'll go
+223 | halktan biri | Absolutely not, that's an insult, I came to ask for help, not to be treated like a criminal
+224 | halktan biri | You want to search me? No way, I'm leaving
+225 | halktan biri | Not a chance, my bag, my business, goodbye
+226 | halktan biri | Absolutely not, I'm not being frisked on a stranger's doorstep
+227 | halktan biri | No way, I came for help, not for humiliation
+228 | halktan biri | You can forget it, I'll leave before I let you touch my bag
+229 | halktan biri | Nope, nope, nope, search me and I scream
+230 | polis | You do NOT search an officer, are you out of your mind!
+231 | polis | I'm an officer, you do not search me
+232 | asker | Negative, I do not submit to searches
+# 233: "that'll be the day": bunun asla olmayacağını alayla söylüyor.
+233 | suç dünyası | Search me? Ha, that'll be the day
+234 | suç dünyası | Touch me and I'll bite your hand off
+235 | suç dünyası | Touch me and you'll lose a hand, {g:pal|lady}
+236 | herkes | No, I'm not giving you permission to search me
+237 | herkes | We can talk from here, no search
+238 | herkes | I'm not letting you go through my things
+239 | herkes | I'd rather leave than have you rummage through my gear
+# 240: Az önceki sözünü oyuncu izin saymış; izin vermediğini söylüyor.
+240 | herkes | That wasn't permission, leave my things alone
+
+##### Kapıdan dönüyor #####
+# Tür: replik. Oyuncu kapıyı açmadı, gitmesini söyledi. Etiket nasıl söylediğini belirtiyor: kibarca ya da kabaca. Yabancının son sözü.
+241 | halktan biri · oyuncu kibarca reddetti | Oh... okay, I understand, I'm sorry to have bothered you, I'll go
+242 | halktan biri · oyuncu kibarca reddetti | Alright, I'm leaving, I'm leaving, thank you for hearing me out, at least
+243 | halktan biri · oyuncu kibarca reddetti | That's alright, I'd say no too, take care
+244 | halktan biri · oyuncu kibarca reddetti | Alright, I'll go... hope things get better for you
+245 | halktan biri · oyuncu kibarca reddetti | I'm sorry for knocking, I'm sorry, I'm just... I'm so tired, goodbye
+# 246: "it might be me": yardım isteyen ses kendisi olabilir. Sitem ediyor.
+246 | halktan biri · oyuncu kibarca reddetti | I'll go, but if you hear someone calling for help, it might be me
+247 | halktan biri · oyuncu kibarca reddetti | That's alright, better safe than sorry, take care
+248 | halktan biri · oyuncu kibarca reddetti | Okay, I'll go, thanks for listening
+249 | halktan biri · oyuncu kibarca reddetti | I'll go, God keep you, and sorry again
+250 | halktan biri · oyuncu kaba davrandı | Wow, okay, no need to be like that, I only asked a question, jeez
+251 | halktan biri · oyuncu kaba davrandı | Charming, real charming, I hope the dead find you before I do
+# 252: "remind me to be kind": tersini kastediyor.
+252 | halktan biri · oyuncu kaba davrandı | Well, that was nice, thanks a lot, remind me to be kind to you next time
+253 | halktan biri · oyuncu kaba davrandı | I'm going, I'm going, no need to bite my head off
+254 | halktan biri · oyuncu kaba davrandı | Well, that's the last time I knock on this door
+# 255: "language": oyuncunun küfrü.
+255 | halktan biri · oyuncu kaba davrandı | Wow, I only asked, no need for language
+256 | halktan biri · oyuncu kaba davrandı | Fine, fine, I'm leaving, I hope you choke on your own pride
+257 | halktan biri · oyuncu kaba davrandı | Charming, just charming
+# 258: "message received": istenmediğini anladı.
+258 | halktan biri · oyuncu kaba davrandı | Ouch, okay, message received
+259 | halktan biri · oyuncu kaba davrandı | Screw you too, {g:buddy|lady}, I'm leaving anyway
+# 260: "lock up behind me": o gidince oyuncu kapıyı kilitlesin.
+260 | polis · oyuncu kibarca reddetti | Understood, I'll leave you be, stay safe, lock up behind me
+# 261: "lock up behind me": o gidince oyuncu kapıyı kilitlesin.
+261 | polis · oyuncu kibarca reddetti | Got it, lock up behind me
+262 | polis · oyuncu kibarca reddetti | {sir}, we'll move along, you take care
+263 | polis · oyuncu kaba davrandı | That's no way to talk to an officer, but I'll go, I'll go
+264 | polis · oyuncu kaba davrandı | That's no way to talk to a deputy, but I'll leave, for now
+265 | asker · oyuncu kibarca reddetti | Understood, we'll move on
+266 | asker · oyuncu kibarca reddetti | Acknowledged, moving on
+267 | asker · oyuncu kaba davrandı | Noted, uncooperative resident, moving on
+# 268: "logged": saygısızlığı kayda geçirdi, kuru asker mizahı.
+268 | asker · oyuncu kaba davrandı | Noted, disrespect logged
+269 | suç dünyası · oyuncu kibarca reddetti | Fine, you want to do it the hard way, we'll be back
+270 | suç dünyası · oyuncu kibarca reddetti | Suit yourself, but you'll be sorry later
+# 271: "we won't knock": gelecek sefer izin istemeden girecekler.
+271 | suç dünyası · oyuncu kibarca reddetti | Suit yourself, but we'll be back, and we won't knock
+272 | suç dünyası · oyuncu kaba davrandı | Hahaha, you've got guts, you'll need them, believe me
+273 | suç dünyası · oyuncu kaba davrandı | Big mistake, {g:pal|lady}, big mistake, we'll remember this house
+274 | suç dünyası · oyuncu kaba davrandı | You'll regret that tone, {g:pal|lady}
+275 | halktan biri | I'll go, take care
+276 | halktan biri | I'll be going
+
+##### Teşekkür ediyor #####
+# Tür: replik. Oyuncu ona yiyecek verdi ya da onunla kapıda takas yaptı. Yabancı ayrılmadan önce teşekkür ediyor.
+277 | halktan biri · oyuncu yiyecek verdi | Oh, you have no idea what this means to us
+278 | halktan biri · oyuncu yiyecek verdi | Thank you, thank you, I'll remember this, I'll remember your kindness always
+279 | halktan biri · oyuncu yiyecek verdi | Oh my... I can't believe it, thank you, truly, thank you
+280 | halktan biri · oyuncu yiyecek verdi | You're an angel, you really are, I won't forget this
+281 | halktan biri · oyuncu yiyecek verdi | Thank you, friend, I'll make it up to you, I will, somehow
+282 | halktan biri · oyuncu yiyecek verdi | I'm crying, sorry, I'm crying, it's just... nobody's been kind in so long
+283 | halktan biri · oyuncu yiyecek verdi | Thank you... I haven't eaten this good in a week!
+284 | halktan biri · oyuncu yiyecek verdi | You saved me, I mean it, I'll remember your face and your kindness
+285 | halktan biri · oyuncu yiyecek verdi | I'm crying, sorry, it's just... a stranger, giving me something, in these times
+286 | halktan biri · oyuncu yiyecek verdi | I'll pay you back, someday, somehow, I will
+287 | halktan biri · oyuncu yiyecek verdi | Thank you, truly, you've no idea what this means
+288 | halktan biri · oyuncu yiyecek verdi | Lord love you and your house
+289 | halktan biri · takas adil bitti | Pleasure doing business with you, honest folks are rare these days
+290 | halktan biri · takas adil bitti | Good deal... come find me if you need anything else
+291 | halktan biri · takas adil bitti | Thanks, friend, you're one of the good ones
+292 | halktan biri · takas adil bitti | That's the way to do it, no tricks, no games, thank you
+293 | halktan biri · takas adil bitti | Nice doing business with you
+294 | halktan biri · takas adil bitti | Pleasure, pleasure, you're an honest sort, rare these days
+295 | halktan biri · takas adil bitti | Thanks, friend, if you need anything else, I'm along this road
+296 | halktan biri · takas adil bitti | Nice doing business, come find me again
+297 | halktan biri · takas adil bitti | That's the way trading should be, thank you
+298 | halktan biri · takas adil bitti | You drive a fair bargain, I like that
+299 | aile · oyuncu yiyecek verdi | Bless you, dear, may the Lord keep you and yours
+300 | aile · oyuncu yiyecek verdi | Bless your heart, dear, hope your pantry never goes empty
+# 301: "remember your house": iyi anlamda.
+301 | polis · takas adil bitti | Noted, I'll remember your house, thanks
+302 | polis · takas adil bitti | Noted, thank you
+# 303: "a head for it": bu işten anlıyor. "kid" tepeden bakan bir hitap.
+303 | suç dünyası · takas adil bitti | Ha, nice doing business, kid, you've got a head for it
+304 | suç dünyası · takas adil bitti | Ha, you're alright, kid, nice doing business
+305 | halktan biri | Thanks a lot, really
+306 | halktan biri | Thanks, take care now

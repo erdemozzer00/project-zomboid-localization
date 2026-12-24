@@ -1,0 +1,175 @@
+# F5SORU_1 · "İlacın var mı?" ve "Hasta mısın?" cevapları · 110 satır (1-110)
+# Çıktıyı F5SORU_1.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış, su ve elektrik kesiliyor, ölüler sokakta. Isırılan ölüp diriliyor.
+# SAHNE: Oyuncu yolda ya da bir binada rastladığı birine soru sordu; numaralı satırlar onun cevabı. Tür: hepsi replik. NEREDE: konuşma penceresinde; oyuncu satırı rahatça okur. Doğal duran uzunluk neyse o.
+# Başlık altı HAVUZ: oyun konuşana uyan bir tanesini seçer, her satır tek başına duyulur. Tek istisna "↳ devamı" satırı: aynı kişi onu bir üstteki sözün hemen ardından söyler. İkisini birlikte kur ama ayrı satırda bırak; devam satırı küçük harfle başlasa da Türkçede tam cümledir.
+# ETİKET, kim konuşuyor: Halktan biri, sivil, aile, işçi: sıradan insanlar. Sağlıkçı, itfaiyeci, papaz, kurtarma ekibi: yardım etmeye çalışan, sakin insanlar. Polis, şerif, SWAT: ölçülü, resmi. Asker, özel kuvvet: kısa ve kesik. Milis: kasabasını koruyan silahlı taşralılar. Kanun dışı tipler: haydut taşralı ve raconlu, baskıncı zalim, çete üyesi sokak ağzıyla, motorcu kardeşlik havasında, gangster kibar ve hesapçı, firari mahkum tedirgin; suç dünyası hepsi olabilir. Herkes: bunlardan herhangi biri söyleyebilir, belli bir ağza bağlama.
+# ETİKET, ne halde: Dost, tarafsız, mesafeli, düşman: oyuncuya tavrı. Acemi: salgına alışamamış, ürkek. Pişmiş: ölülere alışmış, soğukkanlı. Kıdemli: çok şey görmüş. Yırtıcı: başkasının zayıflığından keyif alan. "yakında su", "yağmur", "sabah" gibi ekler satırın çıktığı ortamdır; metinde yoksa ekleme.
+# YER TUTUCU: {g:erkek|kadın} oyuncunun cinsiyetine göre değişir; aynı kalıpla Türkçe yaz ya da at. {sir} (sir ya da ma'am) da böyle: atabilir ya da {g:abi|abla}, {g:beyefendi|hanımefendi} gibi konuşana uyan bir hitapla verebilirsin. {street} sokak adı, İngilizce kalır, ek takılamaz.
+# Kasaba, sokak ve kişi adları İngilizce kalır (Muldraugh, Rosewood, Fallas Lake).
+
+##### "İlacın, sargı bezin var mı?" · Sıradan insanlar #####
+# Oyuncu "Do you have medicine?", "Got any bandages?" gibi bir şey sordu. Yaralı mı, ısırılmış mı belli değil; bazıları bundan huylanıyor.
+# 1: Elindeki tek şey bir aspirin ve burkulan bileğe saracak bir çorap; kendiyle dalga geçiyor.
+1 | halktan biri · dost/tarafsız | I'd help you if I could, I've got an aspirin and a sock for a sprain
+2 | halktan biri · acemi · dost/tarafsız | Medicine? I wish, I've got a half bottle of aspirin, and I need it
+3 | halktan biri · acemi · dost/tarafsız | No, I'm so sorry, I don't have anything, not even a bandage!
+# 4: Kekeliyor.
+4 | halktan biri · acemi · dost/tarafsız | W-we're out
+5 | ↳ devamı | we used the last on my son's arm
+6 | halktan biri · acemi · dost/tarafsız | Ask a nurse, a pharmacist, a vet!
+7 | ↳ devamı | someone who knows
+8 | halktan biri · acemi · dost/tarafsız | I don't have anything, I'm sorry
+9 | ↳ devamı | I'm praying for you
+10 | halktan biri · pişmiş · dost/tarafsız | Meds are rarer than gold
+11 | ↳ devamı | I've got none to spare
+12 | halktan biri · pişmiş · dost/tarafsız | Try the pharmacy back rooms, the vet clinics, the nursing homes
+13 | halktan biri · pişmiş · dost/tarafsız | I can tell you what helps, but I can't give it
+14 | halktan biri · pişmiş · dost/tarafsız | If it's serious, find someone who knows medicine
+15 | halktan biri · dost | I wish I could, truly
+16 | ↳ devamı | I'd give you my own
+17 | halktan biri · dost/tarafsız · şakacı | Medicine? I take whiskey for everything
+18 | ↳ devamı | it doesn't work, but it takes the edge off
+19 | aile · acemi · dost | I have half a bottle of children's Tylenol, it's grape, it's all I have, but take some if it's bad
+20 | aile · acemi · tarafsız/mesafeli | My husband needs his insulin and we're almost out, I can't give you anything, please understand
+21 | sivil · acemi · dost | I've got Band-Aids with cartoon dogs on 'em, my son picked them out, here, take the box
+22 | sivil · pişmiş · tarafsız | The pharmacy in Muldraugh got cleaned out Saturday, check the medicine cabinets in the nice houses up the hill
+23 | sivil · pişmiş · tarafsız | Aspirin, a roll of tape, and some peroxide, I'll trade you the tape, not the aspirin
+# 24: Kutudaki hap azaldıkça ses de azalıyor.
+24 | sivil · acemi · dost/tarafsız | There's aspirin in my bag and it rattles less every single day
+# 25: "Plant": çalıştığı fabrika; bitki değil.
+25 | işçi · dost | Plant first aid box had gauze and burn gel, I got some of the gauze, here, take two pads
+# 26: "Vet supply": veteriner malzemesi satan yer; eski asker değil. "touched": yağmalanmamış.
+26 | işçi · pişmiş · dost/tarafsız | Vet supply, same antibiotics, bigger bottles, and nobody's touched them
+27 | yaşlı · dost/tarafsız | Clean it with boiled water, wrap it tight, change it every day, that's all the medicine I got for you
+# 28: "quit asking about": ne işe yaradığını artık sormadığı haplar.
+28 | yaşlı · dost/tarafsız | Heart pills, pressure pills, and pills I quit asking about, take what fits you
+
+##### "İlacın, sargı bezin var mı?" · Halktan biri, oyuncuya mesafeli #####
+# Aynı soru.
+29 | halktan biri · mesafeli | I can't, please, step back
+30 | halktan biri · mesafeli | I'm not a pharmacy
+31 | halktan biri · mesafeli | Find a doctor
+32 | sağlıkçı · mesafeli | No medicine for strangers
+33 | sivil · acemi · mesafeli/düşman | Are you bit? Is that why you want medicine? Don't come any closer!
+34 | sivil · pişmiş · mesafeli/düşman | Medicine's the last thing anybody gives up, you know that, don't ask me again
+35 | kurtarma ekibi · mesafeli | Stay over there and tell me your symptoms, fever? Sweats? Anybody bite you?
+· Önceki cümle (çevrili, dokunma): "No, none to spare" = Yok, kendime ancak yetiyor.
+36 | halktan biri · mesafeli · devamı | I need everything I have
+
+##### "İlacın, sargı bezin var mı?" · Sağlıkçı, itfaiyeci, papaz #####
+# Aynı soru.
+37 | sağlıkçı · dost/tarafsız | I'd give you something if I could, but my stock is for the dying, and even that's thin
+38 | sağlıkçı · dost/tarafsız | Tell me your symptoms, and I'll say what I'd do, but I can't hand over pills
+# 39: "one of them": ölülerden biri.
+39 | sağlıkçı · dost/tarafsız | Show me where it hurts, if it's a scratch from one of them, I need to know before I waste gauze on it
+# 40: "goes red": yara kızarırsa.
+40 | sağlıkçı · tarafsız | I've got antibiotics for maybe three people, you don't look septic, keep it clean and come find me if it goes red
+41 | sağlıkçı · tarafsız/dost | Tell me what's wrong first, half of what folks ask me for, they don't need
+42 | papaz · dost/tarafsız | I can offer iodine and a prayer, the iodine stings worse
+43 | papaz · dost | Folks bring me their leftover pills and I keep 'em in a shoebox, come look
+
+##### "İlacın, sargı bezin var mı?" · Polis #####
+# Aynı soru.
+# 44: "Medic": sağlıkçı.
+44 | polis · dost/tarafsız · yolda | Medic's down the road at the school gym, they're out of antibiotics, though
+45 | polis · mesafeli | Not here, move along
+46 | polis · düşman | No supplies for hostile individuals
+47 | polis · kıdemli · tarafsız | Hospital in Louisville's gone, I heard Rosewood clinic had a nurse still working, can't promise
+# 48: "casing my car": soymak için gözüne kestirmek.
+48 | polis · mesafeli/düşman | You asking for medicine or casing my car? Back up
+49 | polis · dost/tarafsız · yakında araç | There's a first aid kit in the cruiser, I'll get you a bandage, {sir}, stay right where you are
+# 50: "the good stuff": kafa yapan ilaçlar.
+50 | şerif yardımcısı · tarafsız | Pharmacies got hit first, then hit again by the ones after the good stuff
+51 | SWAT · tarafsız/mesafeli | Team medic keeps the kit, not for civilians, sorry, {sir}
+
+##### "İlacın, sargı bezin var mı?" · Asker #####
+# Aynı soru.
+52 | asker · dost/tarafsız | Meds are for our own, try the aid station
+53 | asker · acemi · dost | I got a field dressing, I don't really know how to put it on you, but I can hand it over
+54 | asker · pişmiş · tarafsız | Aid station moved twice this week, last I heard it was at the Fallas Lake lodge, head there
+# 55: "a different conversation": ısırık varsa vuracağını ima ediyor.
+55 | asker · kıdemli · tarafsız/mesafeli | Roll up your sleeves first, no bite, you get a bandage, bite, you get a different conversation
+# 56: Sargı bezini uzatıyor, nasıl kullanacağını iki sözcükle söyleyip yolluyor. "go" oyuncuya.
+56 | özel kuvvet · dost/tarafsız | One field dressing, pressure, then wrap, go
+57 | özel kuvvet · mesafeli/düşman | Negative, our kit is mission stock
+58 | astsubay · kıdemli · tarafsız | Medic carries it, medic decides, that ain't me being difficult, that's the rule
+
+##### "İlacın, sargı bezin var mı?" · Kasaba milisi #####
+# Aynı soru.
+59 | milis · düşman | We keep our medicine for neighbors, not threats
+
+##### "İlacın, sargı bezin var mı?" · Haydut, baskıncı, çete, motorcu, gangster, firari #####
+# Aynı soru.
+60 | suç dünyası · dost/tarafsız | Medicine? Everybody wants it, nobody gives it away
+61 | suç dünyası · mesafeli | You think I'd share my painkillers? Funny
+# 62: "porch" sözün gelişi; başımdan git diyor.
+62 | suç dünyası · düşman | Bleed on somebody else's porch
+63 | baskıncı · düşman | Medicine? A bullet cures everything, ask anyone!
+64 | baskıncı · düşman | You're hurt? Good, it'll teach you!
+65 | baskıncı · düşman | Find a doctor, if you can find one!
+# 66: Uyuşturucu satıcısı ağzı: bir hafta geçmeden varını yoğunu verirsin.
+66 | baskıncı · yırtıcı · tarafsız | Painkillers? Oh, we got painkillers, you'd empty your whole life out for 'em by Friday
+# 67: Tehdit: yaralayacağını söylüyor.
+67 | baskıncı · yırtıcı · düşman | I'll give you something to need medicine for, keep asking
+# 68: "wonder how he's doing": adamın başına gelenle eğleniyor.
+68 | baskıncı · yırtıcı · düşman | Medicine, yeah, we took a bag of that off a fella Tuesday, wonder how he's doing
+69 | çete üyesi · düşman | Meds? Ain't got none, and wouldn't give you any!
+70 | çete üyesi · düşman | So you bleed, so what!
+71 | çete üyesi · mesafeli/tarafsız | Pharmacy on {street} is ours, we cleaned it out the first night, you're about a week late
+72 | motorcu · düşman | Medicine? Go find a hospital
+73 | motorcu · düşman | I don't share, not with hostile strangers
+# 74: "Doc": çetenin doktorunun lakabı.
+74 | motorcu · tarafsız/mesafeli | Doc rides with us, Doc don't treat strangers
+75 | gangster · düşman | Medical supplies are for friends only
+76 | gangster · tarafsız | I have codeine, I have penicillin, I also have a very long list of people who owe me
+77 | gangster · tarafsız · yakında araç | Antibiotics are worth more than a car right now, I'd know, I've priced both
+78 | firari mahkum · düşman | I've got nothing, nothing, go away!
+# 79: "Infirmary": kaçtığı hapishanenin reviri. "you'll love" alaycı.
+79 | firari mahkum · tarafsız/mesafeli | Infirmary's where I left it, go break in, they got a lock on the pill cage you'll love
+# 80: "they": ölüler.
+80 | firari mahkum · yırtıcı · düşman/mesafeli | Bleeding, huh? Hahaha, they can smell that, you know
+# 81: "off a vet's office": veterinerden kaldırmış.
+81 | haydut · tarafsız | Got some pills off a vet's office, dog antibiotics work on people, mostly, price is steep
+# 82: "a sock to bite": acıya dayanmak için ısırılan çorap.
+82 | haydut · dost | Moonshine on the cut and a sock to bite, that's the outlaw clinic
+
+##### "İlacın, sargı bezin var mı?" · Herkes #####
+# Aynı soru.
+83 | herkes · dost/tarafsız | I don't have anything, if I find some, I'll remember you
+84 | herkes · düşman | Sick? Good, stay away from me
+
+##### "Nezle mi oldun?" #####
+# Oyuncu "Do you have a cold?", "You sound rough" dedi. "cold" burada hastalık, hava değil.
+85 | halktan biri · acemi | Don't ask that, nobody wants to hear it, in this world
+# 86: "cold" değil kafa: uykusuzluktan sersemlemiş.
+86 | halktan biri · pişmiş | Only the kind in my head, Lack of sleep
+87 | halktan biri | Cough drops and a good coat, that's my secret
+88 | halktan biri · dost/tarafsız | A little sniffle
+89 | halktan biri · dost/tarafsız | I sound rough, don't I?
+90 | ↳ devamı | I've been coughing
+91 | ↳ devamı | nothing serious
+# 92: "dry": boğazı kuru.
+92 | halktan biri · dost/tarafsız | No, just dry
+93 | ↳ devamı | my throat is scratchy
+94 | halktan biri · mesafeli | I'm not sick
+95 | polis | Doing fine, now if I could just find a clean pair of socks
+96 | polis · tarafsız/mesafeli | A minor cold, nothing to worry about
+97 | asker | Medically fit, next question
+98 | asker · tarafsız/mesafeli | A common cold, medic is aware
+# 99: "A touch": hafif nezle.
+99 | milis · tarafsız/mesafeli | A touch, neighbor, my wife's tea is working
+100 | suç dünyası · yırtıcı | Don't ask me nothing that personal
+101 | baskıncı · tarafsız/mesafeli | I've got a cough, so what, you gonna report me?
+102 | baskıncı · tarafsız/mesafeli | Yeah, a little, mind your business
+103 | çete üyesi · tarafsız/mesafeli | Little sniffle, nothing serious
+104 | firari mahkum · tarafsız/mesafeli | I-- no, I'm not sick, I'm fine, I promise
+# 105: "A touch of something": hafif bir şey kapmış.
+105 | haydut · tarafsız/mesafeli | A touch of something, friend, it'll pass
+106 | motorcu · tarafsız/mesafeli | A bit of a cold, {g:brother|sister}, I'll live
+107 | herkes | No, I'm alright, why, do I sound bad
+108 | herkes | Sniffling, mostly, keep a little distance
+109 | herkes | Nope, healthy as a horse
+110 | herkes | If I had, I wouldn't tell you, no offense

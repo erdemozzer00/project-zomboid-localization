@@ -1,6 +1,6 @@
 # Project A-Life — Türkçe diyalog yerelleştirme rehberi
 
-Bu yerel rehber, İngilizce girdi için hangi sahne bilgisinin gerekli olduğunu ve Erdem'in istediği rötuşlarda korunacak Türkçe üslubu tarif eder. Çeviri Gemini veya Claude'da tek [yerelleştirme skill'i](../fable/oyun-yerellestirme-tr/SKILL.md) ile yapılır. Bir repliğin bağlamı gerekirken o bilgiyi doğrudan TXT'ye yaz.
+Bu yerel rehber, İngilizce girdi için hangi sahne bilgisinin gerekli olduğunu ve Erdem'in istediği rötuşlarda korunacak Türkçe üslubu tarif eder. Çeviri bu depoda, yerel AI ve tek [yerelleştirme skill'i](../fable/oyun-yerellestirme-tr/SKILL.md) ile yapılır. Rehber ile skill çelişirse skill geçerlidir. Bir repliğin bağlamı gerekirken o bilgiyi doğrudan TXT'ye yaz.
 
 ## Girdide sahne bağlamı
 
@@ -27,7 +27,7 @@ Kaynakta konuşanın kim olduğunu, kime seslendiğini ve repliğin nerede duyul
 
 Karakterler 1993 Kentucky'sinde yaşayan Hristiyan Amerikalılardır, ama oyuncu Türkçe duyar. 16 Aralık kararı gereği gündelik doğal Türkçe esastır. Kültürel çağrışımı güçlü kalıpları seyrek, sahnedeki etkiyi güçlendirdiklerinde kullan. “Allah'ım”, “Aman Allah'ım”, “Yarabbi”, “inşallah”, “vallahi”, “Allah'a emanet ol”, “Allah razı olsun”, “Allah korusun” gibi sözleri kaynak ve sahne istediğinde kullan. “Tanrım” de olur; zorunlu değil, yasak da değil. Din adamı (papaz) konuşuyorsa “Rabbim / Rab” ve kilise dili (Göklerdeki Babamız, Selam sana Meryem, Mezmur) korunur. Her “God” sözcüğü otomatik aynı karşılığa çevrilmez; ünlemse ünlem, duaysa dua, deyimse Türkçede aynı işi gören söz seçilir.
 
-Küfrün ve argonun gücünü kaynağa göre ayarla. Panik tek başına küfrü ağırlaştırma gerekçesi değildir. Kullanıcının kendi düzeltmelerindeki seçimler (ör. “Tanrım”, “Kahretsin”, “uğursuzluk getirirsin”) aynen kalır.
+Küfrün ve argonun dozunu İngilizcedeki kelimeye göre değil, konuşan karaktere göre ayarla. Ağzı bozuk laf yalnız ağzı bozuk tipe gider. Panik tek başına küfrü ağırlaştırma gerekçesi değildir. Kullanıcının kendi düzeltmelerindeki seçimler (ör. “Tanrım”, “Kahretsin”, “uğursuzluk getirirsin”) aynen kalır.
 
 | Kaynak | Uygun Türkçe örneği | Neden |
 |---|---|---|
@@ -35,7 +35,7 @@ Küfrün ve argonun gücünü kaynağa göre ayarla. Panik tek başına küfrü 
 | “Thank God” | “Çok şükür.” / “Allah'a şükür.” | Doğal Türkçe kalıp. |
 | “Go with God” | “Allah'a emanet ol.” | Veda kalıbı. |
 | “Honest to God” | “Allah şahidim olsun.” / “Yemin ederim.” | Vurgu işlevi korunur. |
-| “Shit!” | “Kahretsin!” / daha ağır kaynakta daha güçlü | Kaynağın gücü korunur. |
+| “Shit!” | “Kahretsin!” / ağzı bozuk karakterde daha güçlü | Dozu karakter belirler. |
 
 ## Kullanıcının düzeltmelerinden örnekler
 

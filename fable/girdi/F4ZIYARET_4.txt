@@ -1,0 +1,152 @@
+# F4ZIYARET_4 · Misafirin gidişi, evini tarif eden biri, ziyaretçinin halleri · 126 satır (322-447)
+# Çıktıyı F4ZIYARET_4.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu bir evde yaşıyor, kapısına yabancılar geliyor.
+# Dosyada üç ayrı şey var: misafirin veda sözü (replik), evinin yerini söyleyen biri (replik) ve ziyaretçinin o anki halini anlatan yıldızlı satırlar (anlatı). Başlıkların notlarını ayrı ayrı oku. Hepsi konuşma sırasında okunur; doğal duran uzunluk neyse o.
+# Etiket konuşanı söyler. "halktan biri" sivil, işçi ya da kurtarma gönüllüsü; "aile" ailesiyle kalan biri; "suç dünyası" haydut, çete, motorcu gibi tekinsiz tipler; "herkes" bunlardan herhangi biri.
+
+##### Misafir ayrılıyor #####
+# Tür: replik, havuz. Oyuncu bir gecedir evinde kalan misafire artık gitmesini söyledi. Çoğu minnettar ve mahcup; bir kısmı beklemiyordu.
+322 | halktan biri | Oh... sure, no, you're right, thanks for letting me stay
+323 | halktan biri | Time to go, then... I won't forget what you did, ever
+324 | halktan biri | Sure, I overstayed, I'm sorry, thank you for everything
+325 | halktan biri | Yeah, I knew this was temporary, no hard feelings, thanks
+326 | halktan biri | Already? Oh... yeah, ok, thank you
+327 | halktan biri | I'm leaving, I'm leaving, don't worry, I'll find somewhere else
+328 | halktan biri | I overstayed, I'm sorry, I'll get my things, thank you again
+329 | halktan biri | It was nice to feel safe for a night, thank you
+330 | halktan biri | I'm packing, I'm packing... I won't forget what you did
+331 | halktan biri | Right, time to go... and thank you, really
+332 | halktan biri | Thanks for everything, I mean it, I'll be out in a minute
+333 | halktan biri | You've been kinder than I deserve, thank you
+334 | halktan biri · yakında bina | I'll gather my things, thank you for the roof, it meant the world
+335 | halktan biri · yakında bina | Yeah... yeah, I get it, thanks for the roof
+336 | halktan biri · akşam ya da gece | I'll get going, God bless you... you saved my life tonight
+337 | halktan biri · sabah | Morning already? Alright, I'll be on my way, thank you for the bed
+338 | halktan biri · sabah | Morning already? Right, I'll leave, and thank you
+339 | aile | Bless you for having us, we'll go now, we won't be a bother
+340 | polis | Understood, I'll move out, thanks for the hospitality
+341 | polis | Understood, appreciate the shelter
+342 | asker | Copy, departing, thank you for the shelter
+343 | asker | Copy, departing, thank you
+344 | suç dünyası | Heh, kicking me out? Fine, fine, I was getting bored anyway
+345 | suç dünyası | Fine, I'm out, don't get sentimental
+346 | aile · yakında bina | We'll leave you in peace, dear, God bless this house
+
+##### Evinin yerini söylüyor #####
+# Tür: replik, havuz. Oyuncu "Nerede yaşıyorsunuz?" diye sordu; karşısındaki söylüyor ve oyuncunun haritasına işaretliyor. "dost" sıcak davet eder, "tarafsız" istemeye istemeye söyler.
+# YER TUTUCULAR: {kind} barınağın türü, tek sözcük, küçük harf: kamp, ev, karakol, tezgah, yer. {where} yeri: çoğunlukla ekini almış gelir ("Rosewood merkezinde", "Muldraugh kuzey yakasında"), bazen "buraya yakın bir yer". İkisine de ek takma ve cümleyi "Bizim ev Rosewood merkezinde" gibi okunacak biçimde kur. İkisi yan yana gelirse aralarına sözcük koy.
+347 | herkes · dost | Our {kind} is {where}, I'll mark it on your map, come by if you ever get stuck
+348 | herkes · dost | We stay {where}, the {kind}, nothing fancy but it's dry, I'll mark it for you
+# 349: "say I sent you": benim adımı ver.
+349 | herkes · dost | Home's the {kind} {where}, I put it on your map, knock first and say I sent you
+350 | herkes · dost | {where}, that's our {kind}, you're welcome there, I'm marking it on your map now
+351 | herkes · dost | You want to know where we sleep? The {kind}, {where}, I'll mark it for you, friend
+352 | herkes · dost | It's not much, the {kind} {where}, but there's hot food some nights, marked it for you
+353 | herkes · dost | Our {kind}'s {where}, drop by anytime, I've put a mark on your map
+354 | herkes · dost | We hold the {kind} {where}, you need a bed, you know where it is now
+# 355: "been straight": dürüst davrandın.
+355 | herkes · dost | Mark this down, our {kind} is {where}, you've been straight with us, so come by
+356 | herkes · tarafsız | We keep the {kind} {where}, I'll mark it, but knock first and keep your hands out
+357 | herkes · tarafsız | Our {kind} is {where}, don't make me regret telling you
+358 | herkes · tarafsız | {where}, the {kind}, that's all you're getting, it's on your map now
+359 | herkes · tarafsız | We bunk at the {kind} {where}, come in daylight, folks get jumpy after dark
+# 360: "Why?": neden sorduğuna şaşırıyor.
+360 | herkes · tarafsız | Why? Fine, the {kind}, {where}, marked it, just don't bring trouble
+361 | herkes · tarafsız | It's the {kind} {where}, I put it on your map, be polite when you get there
+362 | herkes · tarafsız | We live {where}, the {kind}, don't go telling every stranger, understand?
+363 | herkes · tarafsız | Home's the {kind}, {where}, I marked it, announce yourself before you come in
+364 | herkes · tarafsız | The {kind}, {where}, that's us, check your map, and don't bring the dead with you
+
+##### Ziyaretçinin o anki hali #####
+# Tür: anlatı. Konuşma penceresinde sözlerin arasında tek satır görünür: ziyaretçinin o an ne yaptığı. Etiket ruh halini söyler.
+# Baştaki ve sondaki yıldız (*) kalır. {v:He}, {v:his}, {v:him} gibi parçalar İngilizce zamirlerdir; Türkçede gerekmez, hiçbiri kalmasın. Şimdiki zaman, üçüncü tekil. Kısa ve görülebilir bir hareket, en çok 64 karakter: İngilizcede olmayan ayrıntı ekleme, duyguyu açıklama.
+# "you / your" oyuncudur: "ellerine bakıyor" gibi "sen" iyeliğiyle.
+365 | umutlu | *{v:He} leans in a little, trying to read your face*
+366 | umutlu | *{v:His} shoulders loosen, just slightly*
+367 | umutlu | *{v:He} gives a small, tired half-smile*
+368 | umutlu | *{v:He} nods, afraid to believe it yet*
+369 | umutlu | *{v:His} eyes soften while {v:he} waits for your answer*
+370 | aç | *{v:He} glances at your hands, then the house, then away*
+371 | aç | *{v:His} stomach growls and {v:he} pretends not to notice*
+372 | aç | *{v:He} swallows hard, eyes drifting toward the windows*
+373 | aç | *{v:He} licks cracked lips and stands a little straighter*
+374 | aç | *{v:His} coat hangs loose on a frame it used to fit*
+375 | aç · oyuncuya güvenmiyor | *{v:He} keeps both hands open and empty at {v:his} sides*
+# 376: "costs him": gururuna dokunuyor.
+376 | aç · oyuncuya güvenmiyor | *{v:He} asks without begging, and it clearly costs {v:him}*
+377 | aç · oyuncuya güveniyor | *{v:He} manages a crooked, hopeful smile*
+378 | aç · oyuncuya güveniyor | *{v:His} eyes brighten at the sound of your voice*
+379 | yaralı | *{v:He} holds {v:his} side and tries to hide the wince*
+380 | yaralı | *{v:He} leans on the frame like it is holding {v:him} up*
+381 | yaralı | *{v:His} face is gray, and {v:his} breath comes in short pulls*
+382 | yaralı | *{v:He} takes the weight off one leg, jaw tight*
+383 | yaralı | *{v:He} keeps one hand pressed under {v:his} ribs*
+384 | yaralı · oyuncuya güvenmiyor | *{v:He} stays upright out of stubbornness, jaw clenched*
+385 | tedirgin | *{v:He} fidgets with a strap on {v:his} bag and waits*
+386 | tedirgin | *{v:He} shifts {v:his} weight, unsure what to do with {v:his} hands*
+387 | tedirgin | *{v:He} clears {v:his} throat and glances at the door handle*
+388 | tedirgin | *{v:His} eyes dart to the windows, then back to you*
+389 | tedirgin | *{v:He} offers a polite, uncertain nod*
+390 | tedirgin | *{v:He} wipes {v:his} palms on {v:his} jacket*
+391 | korkmuş | *{v:He} keeps glancing back over {v:his} shoulder*
+392 | korkmuş | *{v:His} hands shake, and {v:he} cannot make them stop*
+393 | korkmuş | *{v:He} flinches at every sound from the street*
+394 | korkmuş | *{v:He} breathes like {v:he}'s been running for a long time*
+395 | korkmuş | *{v:His} eyes search the dark behind you*
+396 | korkmuş · oyuncuya güvenmiyor | *{v:He} takes half a step back, ready to bolt*
+397 | şüpheli, güvenmiyor | *{v:He} studies your hands before {v:he} studies your face*
+# 398: "the gap in the door": aralık duran kapı.
+398 | şüpheli, güvenmiyor | *{v:His} eyes keep flicking to the gap in the door*
+399 | şüpheli, güvenmiyor | *{v:He} stands a careful arm's length back, watching you move*
+400 | şüpheli, güvenmiyor | *{v:He} folds {v:his} arms and does not look away*
+401 | şüpheli, güvenmiyor | *{v:His} jaw works as {v:he} weighs every word*
+402 | şüpheli, güvenmiyor · üstü aranırken | *{v:He} lifts {v:his} arms slowly and stares past your shoulder*
+403 | şüpheli, güvenmiyor · üstü aranırken | *{v:He} holds very still and watches where your hands go*
+404 | bitkin | *{v:He} rubs {v:his} eyes with the heel of {v:his} hand*
+405 | bitkin | *{v:He} sways a little, as if the porch is tilting*
+406 | bitkin | *{v:His} pack straps bite into {v:his} shoulders*
+407 | bitkin | *{v:He} shifts from foot to foot, arms wrapped against the chill*
+408 | bitkin | *{v:He} stifles a yawn, then looks embarrassed about it*
+409 | bitkin | *{v:His} boots are caked with mud and coming apart at the toes*
+410 | kızgın | *{v:His} jaw sets, and {v:he} keeps {v:his} hands in plain view*
+411 | kızgın | *{v:He} draws a slow breath through {v:his} nose*
+412 | kızgın | *{v:He} glares for a long moment, then looks away*
+413 | kızgın | *{v:His} knuckles go white on the strap of {v:his} pack*
+414 | kızgın | *{v:He} mutters under {v:his} breath and shakes {v:his} head*
+415 | üşümüş | *{v:He} hugs {v:himself} and stamps {v:his} feet*
+416 | üşümüş | *{v:His} breath fogs in the air, and {v:his} teeth chatter*
+417 | üşümüş | *{v:He} tucks {v:his} hands under {v:his} arms*
+418 | üşümüş | *{v:He} shivers and tries to make it look like nothing*
+419 | çaresiz | *{v:He} looks like {v:he}'s about to cry*
+420 | çaresiz | *{v:His} voice cracks on the last word, and {v:he} swallows it*
+421 | çaresiz | *{v:He} stares at the ground, blinking hard*
+422 | çaresiz | *{v:His} hands twist together, white at the knuckles*
+423 | çaresiz | *{v:He} opens {v:his} mouth to argue, then closes it again*
+424 | rahat | *{v:He} rocks back on {v:his} heels, relaxed*
+425 | rahat | *{v:He} smiles with real warmth*
+426 | rahat | *{v:He} leans an elbow on the railing like {v:he} has all day*
+427 | rahat | *{v:He} gives a friendly nod, in no hurry*
+428 | rahat | *{v:His} eyes crinkle at the corners*
+429 | resmi | *{v:He} stands straight and keeps {v:his} voice level*
+430 | resmi | *{v:He} checks a small notebook, then looks up again*
+431 | resmi | *{v:He} waits with the patience of someone who does this often*
+432 | resmi | *{v:His} eyes move over the house, taking it in*
+433 | resmi | *{v:He} straightens {v:his} collar, polite but unsmiling*
+# 434: "it": oyuncunun verdiği şey.
+434 | minnettar | *{v:He} takes it in both hands, like it might disappear*
+435 | minnettar | *{v:He} presses {v:his} lips together and nods, unable to speak*
+436 | minnettar | *{v:His} eyes shine, and {v:he} looks away quickly*
+437 | minnettar | *{v:He} murmurs a thank you and means every word*
+# 438: "it": oyuncunun verdiği şey.
+438 | minnettar | *{v:He} tucks it inside {v:his} coat, close to {v:his} chest*
+439 | rahatlamış | *{v:His} shoulders drop, like something finally gives way*
+440 | rahatlamış | *{v:He} lets out a long breath {v:he} has been holding*
+441 | rahatlamış | *{v:He} laughs once, short and shaky, and wipes {v:his} face*
+442 | rahatlamış | *{v:He} keeps nodding, as if the answer might change*
+443 | rahatlamış | *{v:His} hands finally stop shaking*
+444 | kabullenmiş | *{v:He} nods slowly and starts to turn away*
+445 | kabullenmiş | *{v:His} shoulders sag as {v:he} shifts {v:his} pack*
+446 | kabullenmiş | *{v:He} shrugs, like {v:he} expects as much*
+447 | kabullenmiş | *{v:He} glances back once and says nothing more*

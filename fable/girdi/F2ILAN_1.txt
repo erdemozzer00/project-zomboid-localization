@@ -1,0 +1,200 @@
+# F2ILAN_1 · Konuşma düğmelerinin altındaki notlar · 90 satır (1-90)
+# Çıktıyı F2ILAN_1.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu yolda ya da kapıda karşılaştığı insanlarla (NPC) bir pencerede konuşuyor; söyleyeceğini düğmelerden seçiyor.
+# Bu dosyanın çoğu AÇIKLAMA NOTU: her düğmenin altında küçük harflerle bir ya da iki not durur. "sonuç notu" o düğmeyi seçince ne olacağını, "risk notu" işin tersine gidebileceği yeri, "koşul notu" seçebilmek için ne gerektiğini söyler.
+# "They / them" tek kişidir: karşındaki NPC. "you" oyuncudur, "sen" de. Onaylı notlar bu kalıpta: "They fall in behind you" ekranda "Peşine takılır". Yani geniş zaman, üçüncü tekil, sonda nokta yok.
+# Notun hangi düğmeye ait olduğu üstündeki "·" satırında yazar. Düğmenin Türkçesi onaylı ve sabit; notu onunla uyumlu kur, düğmeyi yeniden çevirme.
+# TERİMLER: standing = oyuncunun o kişiyle ya da grubuyla arası ("aran"). crew = ekip. crew den = o ekibin barındığı yer. raid = baskın.
+
+##### Karşındaki gruba soru ve istekler #####
+# Fraksiyon üyeleriyle (kasabalı, işçi, sağlıkçı, polis, asker, haydut) konuşurken çıkan düğmeler.
+· Düğme: "Heard of anyone planning a raid?" (ekranda: Baskına hazırlanan var mı, duydun mu?)
+1 | sonuç notu | A friend may warn you of a real raid
+# 2: "bond": aranızda kurulmuş güven bağı.
+2 | risk notu | Needs a bond with them
+· Düğme: "Know where the bad crews sleep?" (ekranda: Belalı ekipler nerede geceliyor, biliyor musun?)
+3 | sonuç notu | Marks a real crew den on your map
+4 | risk notu | They only tell people they trust
+· Düğme: "How do I stop a bad bleed?" (ekranda: Ağır kanama nasıl durdurulur?)
+5 | sonuç notu | Free advice, they warm to you
+· Düğme: "What do you do with the bitten?" (ekranda: Sizde ısırılanlara ne yapılıyor?)
+6 | sonuç notu | Shows how they treat the bitten
+· Düğme: "Anyone dangerous working this area?" (ekranda: Buralarda dolaşan tehlikeli biri var mı?)
+7 | sonuç notu | Marks a real den if they trust you
+· Düğme: "Do I need papers to move around?" (ekranda: Buralarda dolaşmak için belge lazım mı?)
+8 | sonuç notu | Tells you what they check for
+· Düğme: "What unit are you with?" (ekranda: Hangi birliktensin?)
+# 9: "veteran": asker geçmişi olan oyuncu.
+9 | sonuç notu | A veteran earns quick respect
+· Düğme: "Any word on what's out there?" (ekranda: Dışarıda neler oluyor, haber var mı?)
+# 10: "trusted contact": sana güvenen, tanıdığın biri.
+10 | sonuç notu | A trusted contact gives a real briefing
+11 | risk notu | Needs their trust
+· Düğme: "How are the crops holding up?" (ekranda: Ekinler nasıl, dayanıyor mu?)
+12 | sonuç notu | Easy talk, small gain in standing
+· Düğme: "Got food to swap for something?" (ekranda: Takaslık yiyeceğin var mı?)
+13 | sonuç notu | They may hand over food
+· Düğme: "Any spare tools you can part with?" (ekranda: Fazladan aletin var mı, verebileceğin?)
+# 14: "size up": üstündeki eşyaya bakıp seni tartar.
+14 | sonuç notu | They size up what you carry
+· Düğme: "Any wrecks or fires I should stay clear of?" (ekranda: Yaklaşmamam gereken kaza ya da yangın yeri var mı?)
+15 | sonuç notu | They warn you about the roads
+· Düğme: "Say a word for the ones we lost?" (ekranda: Kaybettiklerimizin ardından iki söz söyler misin?)
+16 | sonuç notu | They soften, standing goes up
+· Düğme: "I did time" (oyuncu hapis yattığını söylüyor)
+# 17: "hard cases": hapis görmüş, belalı tipler.
+17 | sonuç notu | Earns respect from hard cases
+# 18: "hear a liar": yalan söylediğini anlar. "1 in 4": dört kişiden biri.
+18 | risk notu | 1 in 4 hear a liar and turn on you
+· Düğme: "I'm police, look at this badge" (ekranda: Polisim ben, şu rozete bak.)
+# 19: "standoff": silahların çekildiği gergin karşılaşma.
+19 | sonuç notu | A badge can end the standoff
+# 20: "turn": sana karşı döner.
+20 | risk notu | Half of them see through it and turn
+21 | koşul notu | Needs a badge in your pack
+· Düğme: "Fall in with me" (ekranda: Peşimden gel.)
+22 | sonuç notu | They follow you for two minutes
+· Düğme: "Hold here and keep your eyes open" (ekranda: Burada bekle, gözünü dört aç.)
+23 | sonuç notu | They stand their ground for five minutes
+· Düğme: "Watch this building for me" (ekranda: Benim için şu binaya göz kulak ol.)
+# 24: "man a window": pencerede nöbet tutar.
+24 | sonuç notu | They man a window for three hours
+· Düğme: "Move along, we're done here" (ekranda: Yoluna devam et, burada işimiz bitti.)
+25 | sonuç notu | They leave the area
+# 26: "take it badly": alınıp tersleyebilir.
+26 | risk notu | Strangers may take it badly
+· Düğme: "Can you spare some supplies?" (ekranda: Biraz erzak ayırabilir misin?)
+27 | sonuç notu | A friend may hand over supplies
+28 | risk notu | Asking too often costs standing
+· Düğme: "Stand down, I've got it from here" (ekranda: Geri çekil, bundan sonrasını ben hallederim.)
+29 | sonuç notu | Ends their current order
+· Düğme: "Got anything you could spare?" (ekranda: Verebileceğin bir şey var mı?)
+30 | sonuç notu | They might hand over a little food or meds
+31 | risk notu | Ask too often and they get sick of you
+
+##### Genel sorular, istekler ve tehditler #####
+# Bu notların düğme metni elimizde yok; düğmenin konusu "·" satırında yazıyor.
+· Konu: yiyecek istemek
+32 | sonuç notu | A friend may hand over food
+33 | risk notu | Strangers say no
+· Konu: su istemek
+34 | sonuç notu | A friend may hand over water
+· Konu: ilaç istemek
+35 | sonuç notu | A friend may hand over medical supplies
+· Konu: gruplarına katılmak istemek
+# 36: "take you in": seni aralarına alır.
+36 | sonuç notu | They may take you in
+37 | risk notu | Low standing means a no
+· Konu: "benimle gel" demek
+38 | sonuç notu | They walk with you for a while
+· Konu: nerede yaşadıklarını sormak
+39 | sonuç notu | Marks their home on your map
+40 | risk notu | Only if they trust you
+· Konu: hakkında ne duyduklarını sormak
+41 | sonuç notu | Tells you what they heard about you
+· Konu: yoldan geçmenin bedelini sormak (haraç, geçiş parası)
+42 | sonuç notu | Learn the price to pass
+· Konu: kontrol noktasından nasıl geçileceğini sormak
+43 | sonuç notu | Learn how to get past a checkpoint
+· Konu: güvenlerini nasıl kazanacağını sormak
+44 | sonuç notu | Learn how to earn their trust
+· Konu: haber sormak
+45 | sonuç notu | They share what they heard
+· Konu: çevredeki tehlikeyi sormak
+46 | sonuç notu | They warn you about local trouble
+· Konu: nerede malzeme bulunduğunu sormak
+47 | sonuç notu | They hint where supplies might be
+· Konu: adını sormak
+48 | sonuç notu | Learn their name
+· Konu: kiminle takıldığını, hangi gruptan olduğunu sormak
+49 | sonuç notu | Learn who they run with
+· Konu: neyi koruduğunu sormak
+50 | sonuç notu | Learn what they are guarding
+· Konu: insanların nereye sığındığını sormak
+51 | sonuç notu | Learn where people take shelter
+· Konu: orduyu sormak
+52 | sonuç notu | Learn what they know about the army
+· Konu: Fort Knox'u sormak
+53 | sonuç notu | Learn what they know about the fort
+· Konu: havadan sudan konuşmak
+# 54: "they relax": karşındaki biraz gevşer.
+54 | sonuç notu | Small talk, they relax a little
+· Konu: öğüt istemek
+55 | sonuç notu | Free advice from someone who survived
+· Konu: başından neler geçtiğini sormak
+56 | sonuç notu | Learn what they lived through
+· Konu: nereye gittiğini sormak
+57 | sonuç notu | Learn where they are heading
+· Konu: moral verecek bir çift laf etmek
+58 | sonuç notu | Small talk lifts their mood
+· Konu: polis olduğunu söylemek
+# 59: "buys you a hearing": bu sayede seni dinlemeye razı olur. Sonraki üç satır da aynı kalıp.
+59 | sonuç notu | Your badge buys you a hearing
+· Konu: eğitimini öne sürmek (ör. sağlıkçı)
+60 | sonuç notu | Your training buys you a hearing
+· Konu: askerlik yaptığını söylemek
+# 61: "service": askerlik geçmişi.
+61 | sonuç notu | Your service buys you a hearing
+· Konu: bir becerini öne sürmek
+62 | sonuç notu | Your skills buy you a hearing
+· Konu: "eller yukarı" demek
+63 | sonuç notu | Makes them raise their hands
+64 | risk notu | Armed people may fight back
+· Konu: silahını bıraktırmak
+65 | sonuç notu | Makes them drop the weapon
+· Konu: "çek git" demek
+66 | sonuç notu | Makes them leave at once
+· Konu: eşyalarını vermesini istemek, soymak
+67 | sonuç notu | Makes them hand over their things
+68 | risk notu | Costs standing, may start a fight
+
+##### Tanışma ve dedikodu soruları #####
+# Karşındakini tanımak, çevreyi öğrenmek için genel sorular.
+· Düğme: "So what's your story?" (ekranda: Eee, senin hikayen ne?)
+69 | sonuç notu | Who they are and what they did before
+# 70: "keep it short": az konuşur.
+70 | risk notu | Strangers keep it short
+· Düğme: "Who's trouble around here, who's alright?" (ekranda: Buralarda kim belalı, kim sağlam?)
+71 | sonuç notu | Real groups nearby, marked if they trust you
+# 72: "steer you wrong": bilerek yanlış yönlendirebilir.
+72 | risk notu | Wary people may steer you wrong
+· Düğme: "How long you been out here?" (ekranda: Ne zamandır buralardasın?)
+73 | sonuç notu | How long they've lasted, how they're holding up
+· Düğme: "Heard any rumours?" (ekranda: Kulağına bir şey çalındı mı?)
+74 | sonuç notu | Raids, helicopters, shootings they heard about
+# 75: "scraps": kırıntı kadar bilgi.
+75 | risk notu | Strangers only give you scraps
+· Konu: çevrede son günlerde neler olduğunu sormak
+76 | sonuç notu | Local threats and what happened lately
+· Konu: henüz kimsenin girmediği, yağmalanmamış yerleri sormak
+77 | sonuç notu | Places nobody has been into lately
+
+##### Çevre, takas ve komşular #####
+# Konuşmayı uzatan sorular.
+· Düğme: "What do you do around here?" (ekranda: Sen buralarda ne iş yaparsın?)
+78 | sonuç notu | They tell you what keeps them busy
+· Düğme: "Got anything to trade?" (ekranda: Takas edecek bir şeyin var mı?)
+79 | sonuç notu | They say what they have or want
+· Düğme: "Who else is around here?" (ekranda: Buralarda başka kimler var?)
+80 | sonuç notu | They tell you who lives nearby
+· Düğme: "How do I find the place?" (ekranda: Orayı nasıl bulurum?)
+81 | sonuç notu | They describe the way there
+· Düğme: "Mind if I stop by sometime?" (ekranda: Bir ara uğrasam olur mu?)
+82 | sonuç notu | They say if you are welcome
+· Düğme: "Where exactly?" (ekranda: Tam neresi?)
+# 83: "people they know": yalnız tanıdığı kişilere.
+83 | risk notu | They only tell people they know
+· Düğme: "Who's behind it?" (ekranda: Arkasında kim var?)
+84 | sonuç notu | They name a real crew if one is moving
+· Düğme: "Anything I can help with?" (ekranda: Bir yardımım dokunur mu?)
+85 | sonuç notu | They say what they need
+86 | oyuncu sözü | What do you need most?
+87 | sonuç notu | They say what they would swap for
+· Düğme: "Who else trades around here?" (ekranda: Buralarda başka kim takas yapıyor?)
+88 | sonuç notu | They point you to other traders
+· Düğme: "Anyone friendly I can trust?" (ekranda: Güvenilecek, iyi niyetli biri var mı?)
+89 | sonuç notu | They tell you who to look for
+· Düğme: "Anyone I should avoid?" (ekranda: Uzak durmam gereken biri var mı?)
+90 | sonuç notu | They warn you about the wrong kind of company

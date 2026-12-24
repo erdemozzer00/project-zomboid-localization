@@ -1,0 +1,181 @@
+# F3GRUP_3 · Selamlaşma ve yolda ilk seslenme · 99 satır (216-314)
+# Çıktıyı F3GRUP_3.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Hayatta kalanlar gruplar halinde yaşıyor (fraksiyonlar).
+# SAHNE: İlk üç başlıkta oyuncu daha önce konuştuğu birinin yanına yine geldi; bu onun ilk sözü. Sonrakilerde bir grup oyuncuyu yolda durduruyor ya da içinde olduğu eve dışarıdan sesleniyor. Oyuncu daha bir şey söylemedi. Tür: hepsi replik. NEREDE: konuşmanın açılış sözü olarak görünür; bir bakışta okunacak kadar kısa dursun.
+# Başlık altındaki satırlar HAVUZ: oyun konuşanın grubuna uyan bir tanesini seçer. Her satır tek başına duyulur.
+# ETİKET konuşanın grubudur. kasabalı: sıcak ama temkinli taşralı. işçi: kuru, yorgun espri, alet edevat dili. kurtarma ekibi: itfaiyeci, sağlıkçı; sakin, sahiplenen. polis: düz, kısa, resmi. asker: kesik, kuralcı, duygusuz. suç dünyası: raconlu, pazarlıkçı, tepeden. baskıncı: kaba, ağzı bozuk, tehditkar. herkes: gruplardan herhangi biri söyleyebilir.
+# ".." yarım bırakılan ya da duraklanan sözdür.
+# Eve seslenen satırlarda içeride kaç kişi olduğunu bilmiyorlar; "whoever's in there", "occupants", "folks" bu yüzden. Yoldakilerde karşılarında tek kişi var.
+
+##### Oyuncuyu seviyor, geri geldi #####
+# Onu gördüğüne seviniyor.
+216 | kasabalı | There you are! God, good to see you
+217 | kasabalı | Hey, you came back! Was hoping you would
+# 218: "Pull up a crate": sandığı çek otur; sandalye yerine sandık.
+218 | işçi | Well look who's back! Pull up a crate
+219 | işçi | Hey! Still breathing, good
+220 | kurtarma ekibi | You made it back, thank God
+221 | kurtarma ekibi | Good to see you in one piece!
+222 | polis | Good to see you.. staying out of trouble?
+223 | polis | Back again, glad to see it
+224 | asker | Back again, good, what do you need?
+225 | asker | Good to see a familiar face
+226 | suç dünyası | Hey! My favorite troublemaker
+# 227: "crawled back": takılıyor, kötü niyetli değil.
+227 | suç dünyası | Look who crawled back, ha!
+228 | baskıncı | You again, huh.. fine, what is it?
+229 | baskıncı | Back already? Alright
+
+##### Oyuncuya güvenmiyor, geri geldi #####
+# Eskiden aralarında tatsızlık olmuş. Kimi çekiniyor, kimi terslenerek karşılıyor.
+230 | kasabalı | Oh.. it's you again, what now?
+231 | kasabalı | I remember you, please don't start anything
+232 | işçi | You again? Make it quick
+233 | işçi | I remember you, so say what you want
+234 | kurtarma ekibi | I remember you.. say what you came to say
+# 235: "barely": zar zor sabrediyor.
+235 | kurtarma ekibi | You again? I'm listening, barely
+236 | polis | I remember you, don't start anything
+237 | polis | You again, hands where I can see them
+238 | asker | You! What do you want?
+239 | asker | Back again? Make it brief
+240 | suç dünyası | Look who showed up again.. you've got nerve
+# 241: "This better be good": geçerli bir sebebin olsa iyi olur.
+241 | suç dünyası | You again? This better be good
+242 | baskıncı | You again?! What the hell do you want?
+243 | baskıncı | Back for more, huh
+
+##### Ne iyi ne kötü, geri geldi #####
+# Sıradan, kısa bir karşılama.
+244 | kasabalı | Hey again! You doing alright?
+245 | kasabalı | Hi.. back again, everything okay?
+246 | işçi | Back again, what's up?
+247 | işçi | Hey, need something?
+248 | kurtarma ekibi | Hi again, anything I can do?
+249 | polis | Back again, what do you need?
+# 250: "anything to report": bildirecek bir şey var mı.
+250 | polis | Hey, anything to report?
+# 251: "Talk": konuş, söyle.
+251 | asker | Talk, what do you need?
+252 | asker | Back again, go ahead
+253 | suç dünyası | Back already? What is it?
+# 254: "what's the word": ne haber.
+254 | suç dünyası | Hey, what's the word?
+
+##### Polis durduruyor #####
+# "county detail" ilçe polisi ekibi.
+255 | polis · yolda | Hold it right there, county detail, identify yourself
+256 | polis · yolda | Stop where you are, hands where I can see them
+257 | polis · eve sesleniyor | You in the building, come out slow, we just want to talk
+258 | polis · eve sesleniyor | Inside the house, this is the county, step out and talk to us
+
+##### Sokağa çıkma yasağı #####
+# Hava kararmış, yasak saati geçmiş.
+259 | polis · yolda | Curfew's on, folks, what are you doing out here at this hour
+260 | polis · yolda | Nobody moves after dark, tell me why you do
+# 261: "Lights out": ışıkların sönük olması gerekirken yanıyor. İçeridekine söylüyor.
+261 | polis · eve sesleniyor | Lights out in there, come out and explain yourself
+262 | polis · eve sesleniyor | It's past curfew, whoever's inside, come out and talk
+
+##### Yardım isteyen polis #####
+# Sıkışmışlar, güvenilir bir ele ihtiyaçları var.
+# 263: "steady": soğukkanlı, eli titremeyen.
+263 | polis · yolda | Hey, you, hold up, we could use somebody steady, got a minute
+264 | polis · yolda | Hang on, friend, we need a hand, not trouble
+265 | polis · eve sesleniyor | Whoever's in there, we need help, not trouble, come out
+266 | polis · eve sesleniyor | Inside the house, we need a hand with something, come talk
+267 | polis · yolda | We're short handed, a few of ours are down, will you lend a hand for a bit
+
+##### Polis silahı bıraktırıyor #####
+# Oyuncunun elinde silah var.
+# 268: "if you do it right": dediğimizi yaparsan.
+268 | polis · yolda | Weapon down, now, nobody gets shot if you do it right
+269 | polis · yolda | Put the gun on the ground, slow, and we all go home
+270 | polis · eve sesleniyor | You in there, put the weapons down and come out
+271 | polis · eve sesleniyor | Inside, weapons down and out here, now
+
+##### Asker: burası yasak bölge #####
+272 | asker · yolda | Stop right there! This area's closed, what are you doing here?
+273 | asker · yolda | Whoa, nobody's allowed out here, who the hell are you?
+274 | asker · eve sesleniyor | Occupants, exit the structure with your hands visible
+275 | asker · eve sesleniyor | Occupants of the building, exit with your hands visible
+
+##### Asker silahı bıraktırıyor #####
+276 | asker · yolda | Drop the weapon, you have five seconds
+277 | asker · yolda | Lower your weapon, that's the only warning you get
+278 | asker · eve sesleniyor | Inside, weapons down and come out, now
+
+##### Asker adam topluyor #####
+# Ellerinde silah tutan az, oyuncuya iş teklif ediyorlar.
+# 279: "shooters": silah kullanabilen adam.
+279 | asker · yolda | You, civilian, hold up, we're short on shooters, interested in work
+280 | asker · eve sesleniyor | Whoever's inside, we have a proposition, come out and hear it
+281 | asker · eve sesleniyor | Occupants, we have an offer for you, come out and hear it
+# 282: "hold a line": mevzi tutmak.
+282 | asker · yolda | We need people who can hold a line, rations and a bunk, what do you say
+
+##### Asker: gece devriyesi #####
+# Karanlıkta oyuncuyu fark ediyorlar.
+# 283: "Contact": devriyenin birini fark ettiğini bildiren asker sözü.
+283 | asker · yolda | Contact at night, hands up, no sudden moves
+284 | asker · yolda | Stand still, you're in a night security zone, don't test me
+285 | asker · eve sesleniyor | Night security, whoever's inside, come out slowly
+
+##### Haraççılar ve soyguncular #####
+# Yolu kesmişler ya da evin önüne dayanmışlar. Kimi kibar görünen tehdit, kimi düpedüz soygun.
+286 | suç dünyası · yolda | Hey, hey, this road costs, pay up or turn around
+# 287: "toll": yol haracı.
+287 | suç dünyası · yolda | Stop right there, toll's due, and I ain't a patient man
+288 | suç dünyası · eve sesleniyor | Come on out, we've got a business proposition
+# 289: "the rent": haraç; evin zaten onların olduğunu ima ediyor.
+289 | suç dünyası · eve sesleniyor | Nice place you've got, come out and we'll talk about the rent
+# 290: "the wrong dark": karanlıkta yanlış yere girdin.
+290 | baskıncı · yolda, gece | Don't move, you walked into the wrong dark
+291 | baskıncı · yolda, gece | Got you, easy now, empty your pockets, slow
+292 | baskıncı · eve sesleniyor | Come out where we can see you, and bring your things
+293 | baskıncı · eve sesleniyor | Come out, we're taking a look at what you've got
+
+##### Açlar #####
+# Yiyecek istiyorlar, vurulmaktan korkuyorlar.
+# 294: "mister" kullanıyor; oyuncu kadın da olabilir, cinsiyetsiz bir hitapla ver.
+294 | kasabalı · yolda | Please, mister, anything to eat, we haven't had a bite in days
+295 | kasabalı · yolda | Hey, wait, don't shoot, we're just hungry
+296 | kasabalı · eve sesleniyor | Hello in there, we're not here to hurt anyone, we're hungry
+# 297: "the house": evdekilere sesleniyor.
+297 | kasabalı · eve sesleniyor | Hello, the house, please, we're starving out here
+298 | kasabalı · yolda | You got any food to spare, please, we're starving out here
+
+##### Adını duymuşlar #####
+# Oyuncunun ünü yayılmış. İyi mi kötü mü olduğu belli değil; merak ve temkin.
+299 | herkes · yolda | Hold up, I know who you are, we heard what you did
+300 | herkes · eve sesleniyor | Hey, in there, we know your name, come out and talk
+# 301: "the house": evdekilere sesleniyor.
+301 | herkes · eve sesleniyor | Hey, the house, we know who lives here, come out and talk
+# 302: "run with us": bize katıl. "guns that don't flinch": gözünü kırpmayan silahlı adam.
+302 | herkes · yolda | Folks like you could run with us, we're looking for guns that don't flinch
+
+##### Burası bizim #####
+# Toprağını koruyan kasabalılar.
+303 | kasabalı · yolda | This is our land, say what you want or keep walking
+304 | kasabalı · yolda | Whoa, hold on, we don't know you, what do you want
+# 305: Karşısındakinin kim olduğunu görmeden sesleniyor; yalnız olmadığını belli ediyor.
+305 | kasabalı | Who's out there, we've got guns and we've got neighbors
+306 | kasabalı · eve sesleniyor | Whoever's in there, we saw you go in, come out and tell us why
+
+##### Yardım isteyen siviller #####
+# 307: "a person": ölü değil, insan görünce rahatlıyor.
+307 | herkes · yolda | Oh good, a person, we need help, can you spare a minute
+308 | herkes · eve sesleniyor | Hello in there, please, we need help, not a fight
+# 309: "the house": evdekilere sesleniyor.
+309 | herkes · eve sesleniyor | Hello the house, we're in a bad spot, can you help
+310 | herkes · yolda | Something's wrong at our place and we're short a pair of hands, could you help
+
+##### Ağır silahlı oyuncudan çekiniyorlar #####
+# Oyuncunun üstünde büyük silahlar var.
+# 311: "iron": silah. "keep it down": namluyu indir; ses değil.
+311 | herkes · yolda | That's a lot of iron you're carrying, please keep it down
+312 | herkes · yolda | Easy with the weapon, we don't want trouble
+313 | herkes · eve sesleniyor | Whoever's in there, keep your guns down and come out
+314 | herkes · eve sesleniyor | Keep your guns down, whoever's in there, and come out

@@ -1,0 +1,221 @@
+# F3GRUP_1 · Grup üyelerine sorulan sorular ve cevapları · 109 satır (1-109)
+# Çıktıyı F3GRUP_1.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Hayatta kalanlar gruplar halinde yaşıyor (fraksiyonlar).
+# SAHNE: Oyuncu bir grubun üyesiyle yüz yüze konuşuyor. "·" satırındaki soruyu oyuncu sordu; numaralı satırlar karşısındakinin cevabı. Tür: hepsi replik. NEREDE: konuşma penceresinde; oyuncu satırı rahatça okur. Doğal duran uzunluk neyse o.
+# Başlık altındaki satırlar HAVUZ: oyun konuşanın grubuna uyan bir tanesini seçer. Her satır tek başına duyulur.
+# ETİKET konuşanın grubudur. kasabalı: sıcak ama temkinli taşralı. işçi: kuru, yorgun espri, alet edevat dili. kurtarma ekibi: itfaiyeci, sağlıkçı; sakin, sahiplenen. polis: düz, kısa, resmi. asker: kesik, kuralcı, duygusuz. suç dünyası: raconlu, pazarlıkçı, tepeden. baskıncı: kaba, ağzı bozuk, tehditkar. herkes: gruplardan herhangi biri söyleyebilir.
+# YER TUTUCULAR: {faction} fraksiyonun adı (İngilizce özel ad ya da "bir tayfa"). {where} yer tarifi; "Rosewood merkezinde" gibi ekli de gelebilir, "buraya yakın bir yer" gibi eksiz de. İkisine de ek takma, cümleyi iki durumda da bozulmayacak kur.
+
+##### Baskın haberi var #####
+# Karşısındaki oyuncuya güveniyor ve duyduğunu fısıldıyor: {faction} oyuncunun evini basmaya hazırlanıyor.
+· Oyuncu: "Heard of anyone planning a raid?" (Baskına hazırlanan var mı, duydun mu?)
+1 | kasabalı | Don't quote me, but I heard {faction} is coming your way
+2 | kasabalı | People are talking, {faction} is getting ready for you, watch your back
+3 | işçi | Drivers say {faction} is on the move, and it's toward you
+4 | işçi | Heard it at the yard, {faction} wants your place, be ready
+5 | kurtarma ekibi | I got word {faction} is planning something against you, brace for it
+6 | kurtarma ekibi | I shouldn't say, but {faction} is coming, you've got a little time
+7 | polis | Off the record, {faction} is mobilizing against you, tighten up
+8 | polis | We tracked {faction} moving your direction, I'd get ready
+# 9: "on the net": asker telsiz ağı.
+9 | asker | Heard it on the net, {faction}'s gearing up to hit you, get ready
+# 10: "no doubt" kesin konuşuyor.
+10 | asker | {faction}'s pulling people together, they're coming for you, no doubt
+# 11: "wants you gone": seni ortadan kaldırmak istiyor.
+11 | suç dünyası | Word on the street, {faction} wants you gone, you didn't hear it from me
+12 | suç dünyası | Friend to friend, {faction} is coming for you, sleep with one eye open
+13 | baskıncı | Heard {faction} is coming for you, don't make me regret telling you
+# 14: "you're welcome": teşekkür beklemeden alaycı söylüyor.
+14 | baskıncı | {faction} is coming, you're welcome, now get lost
+
+##### Baskın haberi yok #####
+# Aynı soru; duyduğu bir şey yok.
+· Oyuncu: "Heard of anyone planning a raid?" (Baskına hazırlanan var mı, duydun mu?)
+15 | kasabalı | Quiet as far as I know, thank God
+16 | kasabalı | Nothing I've heard, and I hear most things
+17 | işçi | Nothing at the yard, all quiet
+18 | işçi | No word of it, but keep a bat by the door anyway
+# 19: "knock on wood": nazar değmesin diye söylenen söz.
+19 | kurtarma ekibi | Nothing on the radio, knock on wood
+20 | kurtarma ekibi | Calm so far, stay sharp anyway
+# 21: "credible": doğrulanmış istihbarat.
+21 | polis | Nothing credible, I'll tell you if that changes
+22 | polis | Nothing on our end
+23 | asker | Nope, it's quiet out there, for now
+24 | asker | Haven't seen a thing, and we'd see it
+25 | suç dünyası | Nothing I know of, and I'd know
+26 | suç dünyası | Not yet, give it time
+# 27: "why, you scared": alay ediyor.
+27 | baskıncı | Nothing, why, you scared
+28 | baskıncı | Don't know, don't care
+
+##### Bunu sana söylemem #####
+# Oyuncu baskını ya da belalı ekiplerin yerini sordu; karşısındaki onu yeterince tanımıyor, söylemiyor.
+· Oyuncu: "Heard of anyone planning a raid?" (Baskına hazırlanan var mı, duydun mu?)
+· Oyuncu: "Know where the bad crews sleep?" (Belalı ekipler nerede geceliyor, biliyor musun?)
+29 | kasabalı | I barely know you, why would I tell you that
+30 | kasabalı | That's not something I say to a stranger
+31 | kurtarma ekibi | I'd like to trust you, we're just not there yet
+32 | kurtarma ekibi | Come back when we know each other better
+33 | polis | I don't discuss that with people I can't vouch for
+34 | polis | Not with you, not yet
+# 35: Askeri kural: yalnız bilmesi gereken bilir, sen onlardan değilsin.
+35 | asker | Need to know, and you don't
+36 | asker | Can't tell you that, not my call
+37 | suç dünyası | You and me aren't that close, pal
+# 38: "costs": böyle bilgi parayla.
+38 | suç dünyası | That kind of talk costs, and you're not paying
+
+##### Belalıların yeri #####
+# Karşısındaki yeri biliyor ve oyuncunun haritasına işaretliyor. {where} o ekibin barındığı yer.
+· Oyuncu: "Know where the bad crews sleep?" (Belalı ekipler nerede geceliyor, biliyor musun?)
+39 | herkes | {where}, that's where the bad ones sleep, I marked it, be careful
+40 | herkes | We keep an eye on {where}, I marked it on your map
+41 | herkes | Hostiles are holed up at {where}, marked on your map
+# 42: "don't go in light": hafif silahla, hazırlıksız girme.
+42 | herkes | {where}, confirmed activity, don't go in light
+43 | herkes | {where}, we saw them going in and out, I marked it for you
+44 | herkes | Stay clear of {where}, I put it on your map
+45 | herkes | {where}, I marked it on your map, stay away from there
+46 | herkes | Try not to go near {where}, I marked it for you
+
+##### Belalıların yeri belli değil #####
+# Aynı soru; kesin bilgisi yok.
+· Oyuncu: "Know where the bad crews sleep?" (Belalı ekipler nerede geceliyor, biliyor musun?)
+47 | herkes | Nothing I can point to right now
+48 | herkes | No fresh sign of them, I'll let you know
+49 | asker | No confirmed positions
+50 | asker | Nothing confirmed
+51 | herkes | I wouldn't know, sorry
+52 | herkes | Nobody's told me anything solid
+
+##### Kanamayı durdurmak #####
+# İlk yardım bilen biri anlatıyor.
+· Oyuncu: "How do I stop a bad bleed?" (Ağır kanama nasıl durdurulur?)
+# 53: "don't peek": bastırırken kaldırıp bakma. "keep it high": yaralı yeri yukarıda tut.
+53 | kurtarma ekibi | Pressure first, hard, and don't peek, then wrap it and keep it high
+54 | kurtarma ekibi | Clean cloth, press until your arm shakes, then press some more
+55 | kurtarma ekibi | Press on it hard and don't let go, whatever you do
+56 | kurtarma ekibi | Wrap it tight, keep it above your heart, and keep moving slow
+
+##### Isırılanlar #####
+# Isırılan kurtulamıyor, birkaç gün içinde ölüp dirilecek. Konu ağır; alay yok.
+· Oyuncu: "What do you do with the bitten?" (Sizde ısırılanlara ne yapılıyor?)
+# 57: "how it ends": sonunda ne olduğunu saklamıyor.
+57 | kurtarma ekibi | We keep them apart and stay with them, I won't lie to you about how it ends
+58 | kurtarma ekibi | A quiet room, water, and someone to hold their hand, that's all we've got
+59 | asker | Anybody bitten gets a room alone, that's the order, no exceptions
+# 60: "I don't talk about the rest": sonunda vurduklarını ima ediyor.
+60 | asker | We lock 'em up and watch 'em, and I don't talk about the rest
+61 | kurtarma ekibi | I keep them comfortable and I don't make promises
+# 62: Kim olduğuna göre değişmesinden nefret ediyor.
+62 | kurtarma ekibi | Depends who it is, and I hate that it does
+
+##### Belge, kimlik #####
+· Oyuncu: "Do I need papers to move around?" (Buralarda dolaşmak için belge lazım mı?)
+63 | polis | No papers, but expect to be asked who you are and what you're carrying
+# 64: "clean record": sabıkasız olmak.
+64 | polis | Nobody carries papers now, a badge or a clean record buys more than ID
+65 | polis | Not anymore, just keep your hands where people can see them
+66 | polis | Papers don't mean much now, your face and your hands do
+
+##### Hangi birlik #####
+# Asker cevap veriyor. "Guard" Ulusal Muhafızlar: hafta sonları talim yapan yedek askerler.
+· Oyuncu: "What unit are you with?" (Hangi birliktensin?)
+# 67: "what's left of it, and you": bölükten kalan bir avuç asker; "and you" soruyu geri yolluyor, "ya sen".
+67 | asker | Reserve company, what's left of it, and you
+# 68: "detail": görevli birlik. Başka bir şey söylemeyecek.
+68 | asker | Fort Knox detail, and that's all you get
+# 69: "weekend warrior": hafta sonu askeri, kendiyle dalga geçiyor.
+69 | asker | National Guard, weekend warrior, never thought I'd use any of it
+70 | asker | Used to be Guard, now I'm whatever's left of it
+
+##### Oyuncu eski asker #####
+# Oyuncu askerlik yaptığını söyledi; karşısındaki asker saygı gösteriyor.
+# 71: "branch": kara, hava, deniz... hangi kuvvet. Soru.
+71 | asker | You served, I can tell, sit easy, what was your branch
+# 72: "vet" eski asker; veteriner değil.
+72 | asker | A vet, good, that makes two of us out here
+# 73: "vet" eski asker; veteriner değil.
+73 | asker | Another vet, hell, we should talk more
+74 | asker | You served, I can see it, welcome
+
+##### Ekinler #####
+· Oyuncu: "How are the crops holding up?" (Ekinler nasıl, dayanıyor mu?)
+75 | kasabalı | Bad year, rot in the beans and crows in the corn, we'll scrape by
+76 | kasabalı | Better than I feared, the garden's the only good news we've got
+77 | kasabalı | Dry spell and nobody to pick, same as everyone
+78 | kasabalı | We'll eat, but not much more than that
+
+##### Araba ve benzin #####
+· Oyuncu: "Know anything about cars and fuel?" (Arabadan, benzinden anlar mısın?)
+# 79: "full of something worse": içinde ölü var.
+79 | işçi | Every car out there is dead or full of something worse, if one starts, grab the fuel and go
+# 80: Benzin birkaç ayda bozulur; henüz bozulmamış benzin nimet.
+80 | işçi | Gas goes bad in a few months, anything older than that is a gift
+81 | işçi | Check the battery first, then the fuel, and never idle near a crowd
+# 82: "turns over": motor tutarsa. "till it quits": bozulana kadar.
+82 | işçi | If it turns over, don't push your luck, drive it till it quits
+
+##### Alet istemek #####
+· Oyuncu: "Any spare tools you can part with?" (Fazladan aletin var mı, verebileceğin?)
+# 83: "everything I own has a job": boşta aleti yok.
+83 | işçi | Spare tools? Ha, everything I own has a job, show me what you carry and we'll see
+84 | işçi | Maybe, if you've got something I'm missing
+85 | işçi | I'd keep mine if I were you, good tools are worth more than bullets
+86 | işçi | Not many to spare, sorry
+
+##### Ev savunmak #####
+· Oyuncu: "How would you hold a house against a crew?" (Ekip bastırsa bir evi nasıl savunurdun?)
+# 87: "cut the stairs": merdiveni kır ki yukarı çıkamasınlar.
+87 | herkes | Boards on the windows, cut the stairs, one door in and one out, and keep the noise down
+# 88: "Hold the ground floor last": en son zemin katı savun.
+88 | herkes | Hold the ground floor last, they always come from where you aren't looking
+89 | herkes | Block the windows, keep one way out, and sleep upstairs
+90 | herkes | Hard to say, nothing holds forever, you just make it cost more
+
+##### Uzak durulacak yerler #####
+· Oyuncu: "Any wrecks or fires I should stay clear of?" (Yaklaşmamam gereken kaza ya da yangın yeri var mı?)
+91 | kurtarma ekibi | The highway south is wrecks and glass, go around by the back roads
+92 | kurtarma ekibi | Anywhere there was smoke last week, there's nothing left worth the walk
+# 93: "bad ideas": oraya gitmek akılsızlık.
+93 | kurtarma ekibi | Stay off the highway, it's all wrecks and bad ideas
+# 94: "crowds": ölü kalabalığı.
+94 | kurtarma ekibi | Burned places draw crowds, I'd skip them
+
+##### Ölenlerin ardından #####
+# Oyuncu kaybettikleri için dua ya da iki söz istiyor. Sıcak ve ağırbaşlı.
+· Oyuncu: "Say a word for the ones we lost?" (Kaybettiklerimizin ardından iki söz söyler misin?)
+# 95: "I do": her gece onlar için dua ediyor, dua ettiği kişilere oyuncuyu da ekleyecek.
+95 | herkes | I do, every night, and I'll add you to the list
+# 96: Dua. "this one": karşısındaki oyuncu, yaşamaya devam etsin.
+96 | herkes | Lord, keep them close, and keep this one moving, amen
+97 | herkes | Yes, we should, give me a moment
+98 | herkes | I think about them every day, thank you for asking
+
+##### Oyuncu hapis yatmış, karşısındaki de o dünyadan #####
+# Oyuncu "I did time" dedi. Bunlar sınıyor ya da kendinden sayıyor.
+# 99: "Where, and what for": nerede, hangi suçtan yattın.
+99 | suç dünyası | Yeah? Where, and what for
+# 100: "fellow graduate": o da hapisten çıkma; hapsi okul gibi anıyor.
+100 | suç dünyası | A fellow graduate, huh, relax then
+# 101: "yard": hapishane avlusu.
+101 | suç dünyası | Yeah? Which yard, who ran it
+102 | suç dünyası | Heh, fine, you're one of us, sort of
+
+##### Oyuncu hapis yatmış, karşısındaki sıradan biri #####
+# Aynı söz; karşısındaki tedirgin oluyor.
+103 | kasabalı | That's fine, I'm not judging, just keep your distance
+# 104: "all that": suç işleri.
+104 | kasabalı | Oh, okay, well, I hope you're done with all that
+105 | polis | Is that so, I'll remember that
+106 | polis | Sure, and I'll be watching you
+107 | herkes | Good to know, I guess
+108 | herkes | I won't hold it against you, not yet
+
+##### Yalan ortaya çıktı #####
+# Oyuncu hapis yattığı yalanını söyledi, suçlular anladı ve yanındakilere saldırı emri veriyor.
+# 109: "drop": vurup yere serme emri; yanındakilere söylüyor.
+109 | suç dünyası | Bullshit, drop this mofo

@@ -1,0 +1,184 @@
+# F2ILAN_2 · Yolda yardım, iş alma, görev bildirimleri · 95 satır (91-185)
+# Çıktıyı F2ILAN_2.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu yolda ya da kapıda karşılaştığı insanlarla (NPC) bir pencerede konuşuyor; söyleyeceğini düğmelerden seçiyor.
+# Dosyada üç tür karışık; etiket hangisi olduğunu söyler. OYUNCU SÖZÜ: oyuncunun seçip söylediği cümle. Oyuncu kadın da olabilir erkek de, her türlü insan olabilir. Oyundaki öteki oyuncu sözleri gibi cümle sonu noktasıyla biter, İngilizcesinde olmasa da.
+# AÇIKLAMA NOTU ("sonuç notu", "risk notu"): düğmenin altındaki kısa bilgi. "They / them" tek kişidir, karşındaki NPC. Onaylı kalıp: "They fall in behind you" ekranda "Peşine takılır"; geniş zaman, üçüncü tekil, sonda nokta yok.
+# EKRAN METNİ: başlık, bildirim, kart etiketi, düğme. Kısa, sonda nokta yok (İngilizcede varsa koy).
+# "·" satırındaki düğmelerin Türkçesi onaylı ve sabit; notu onunla uyumlu kur.
+# TERİMLER: standing = oyuncunun o kişiyle arası ("aran"). crew = ekip. job = iş.
+
+##### Yolda kalmış araba #####
+# Oyuncu, arabası bozulmuş ya da benzini bitmiş biriyle konuşuyor.
+· Düğme: "Here, take my can and fill up" (ekranda: Al şu bidonumu, depoyu doldur.)
+91 | sonuç notu | They get fuel and warm to you
+92 | risk notu | Uses fuel from your can
+· Düğme: "Siphon it out of my tank" (ekranda: Benim depodan hortumla çek.)
+93 | risk notu | Drains your car
+· Düğme: "Can't help, I've got nothing spare" (ekranda: Yardım edemem, verecek fazlam yok.)
+# 94: "hear a no": NPC ret cevabı alır.
+94 | sonuç notu | They hear a no
+95 | risk notu | Costs standing
+· Düğme: "Pop the hood, I'll jump that battery" (ekranda: Aç kaputu, aküye takviye yapayım.)
+96 | sonuç notu | Brings a dead battery back
+# 97: Oyuncunun kendi arabası yakında olmalı.
+97 | risk notu | Needs your car close
+· Düğme: "Let me look at that engine" (ekranda: Şu motora bir bakayım.)
+98 | sonuç notu | Fixes some engine damage
+# 99: "know you": seni tanıyor olması gerek.
+99 | risk notu | They need to know you
+· Düğme: "Get in, I'll take you along" (ekranda: Atla, seni de götüreyim.)
+100 | sonuç notu | They follow you to your car
+· Düğme: "Fuel for supplies, deal?" (ekranda: Yakıta karşılık erzak. Anlaştık mı?)
+# 101: "pay in supplies": karşılığını malzemeyle öder.
+101 | sonuç notu | You pour fuel, they pay in supplies
+· Düğme: "Which way are you headed? I know the road" (ekranda: Ne tarafa gidiyorsun? Yolu bilirim.)
+102 | sonuç notu | Small talk that earns a little standing
+
+##### Laf açma #####
+# Oyuncu kendinden söz ederek konuşma açıyor.
+· Düğme: "Cleared a few on the way here" (ekranda: Gelirken yolda birkaçını temizledim.)
+103 | sonuç notu | They notice what you did out there
+· Düğme: "Rough day, I'm not at my best" (ekranda: Bugün canım çıktı, pek halim yok.)
+104 | sonuç notu | They see you hurt and react
+· Düğme: "I know a bit of first aid" (ekranda: İlk yardımdan biraz anlarım.)
+105 | sonuç notu | They see you as someone useful
+· Düğme: "Strange hour to be out" (ekranda: Dışarıda gezilecek saat değil bu.)
+106 | sonuç notu | Easy talk about the dark
+· Düğme: "So what do you folks make of me?" (ekranda: Peki siz benim için ne diyorsunuz?)
+# 107: "where you stand": onların gözünde yerinin ne olduğu.
+107 | sonuç notu | A friend tells you where you stand
+108 | risk notu | Needs a real bond with them
+
+##### Sana teklif edilen iş #####
+# Bir NPC oyuncuya iş ya da takas teklif etmiş. İlk satırlar oyuncunun cevabı ve notları.
+# "offer lapses": teklifin süresi doluyor.
+109 | oyuncu sözü | Alright, I'll take the job
+110 | sonuç notu | Starts the job they offered you
+111 | risk notu | Do it before the offer lapses
+112 | oyuncu sözü | Not now, find someone else
+113 | sonuç notu | They drop it and move on
+114 | risk notu | They will not ask again for a while
+# 115: Bir NPC oyuncuyla konuşmak istiyor.
+115 | bildirim başlığı | Somebody wants a word
+116 | bildirim | A neighbour has a job for you
+117 | oyuncu sözü | Swap something with me
+118 | sonuç notu | Trades one of their items for one of yours
+# 119: "the fairer the rate": takas oranı o kadar adil olur.
+119 | risk notu | The better they know you the fairer the rate
+
+##### İş alma cevapları #####
+# Oyuncu bir iş istemiş, NPC işi anlatmış. Bunlar oyuncunun seçebileceği cevaplar ve notları.
+· Düğme: "I'll take it slow and careful" (ekranda: Acele etmem, temkinli giderim.)
+120 | sonuç notu | Safer, steadier pay
+· Düğme: "I'll go in hard and finish it" (ekranda: Dalarım içeri, işi bitiririm.)
+# 121: "more thanks": daha çok minnet.
+121 | sonuç notu | Riskier, better pay and more thanks
+· Düğme: "I'll hand over what I'm carrying" (ekranda: Üstümde olanı veririm.)
+# 122: "Done now": iş hemen biter.
+122 | sonuç notu | Done now, smaller pay, more thanks
+# 123: İşi istemediğini söylüyor.
+123 | oyuncu sözü | Not for me
+124 | sonuç notu | They find someone else
+· Düğme: "I'll see what I can find" (ekranda: Bir bakınayım, ne bulursam getiririm.)
+125 | sonuç notu | Bring it back for the promised pay
+· Düğme: "Got some on me right now" (ekranda: Şu an üstümde var biraz.)
+126 | sonuç notu | They tell you what they'll pay
+· Düğme: "About that job of yours" (ekranda: Şu senin işi konuşalım.)
+127 | sonuç notu | Ask how it stands
+· Konu: aldığı işten vazgeçmek
+# 128: "Gives the job up": oyuncu işi bırakır.
+128 | sonuç notu | Gives the job up and costs you some trust
+· Konu: biten işin ödemesini istemek
+129 | sonuç notu | Collect what you were promised
+
+##### Nöbet ve gözcülük işi #####
+# NPC oyuncuya bir binada nöbet tutma ya da yüksekten gözcülük etme işi verir. Başlık ve altındaki açıklama birlikte görünür. "The whole crew": oyuncunun yanındaki ekip.
+130 | bildirim | Job done
+131 | görev başlığı | Watch duty
+132 | görev açıklaması | Hold the post for a while
+133 | görev başlığı | Lookout
+134 | görev açıklaması | Watch from up high for a while
+# 135: "Post held": nöbet yeri bırakılmadan süre doldu.
+135 | görev başlığı | Post held
+136 | görev açıklaması | Report back to the one who asked
+# 137: "lapsed": süresi doldu.
+137 | görev başlığı | Job lapsed
+# 138: "window": işin yapılabileceği zaman aralığı; pencere değil.
+138 | görev açıklaması | You missed the window
+139 | bildirim | Task complete
+· Düğme: "Got a building that needs watching?" (ekranda: Nöbet tutulacak bina var mı?)
+140 | sonuç notu | Pays for a few hours at a window
+· Düğme: "Need a lookout up high?" (ekranda: Yukarıdan gözcülük edecek biri lazım mı?)
+141 | sonuç notu | Pays for watching from upstairs
+# 142: "a good name": çevrede iyi tanınmak.
+142 | risk notu | Needs a good name around here
+· Düğme: "Any other work going around?" (ekranda: Başka iş var mı ortalıkta?)
+143 | sonuç notu | Points you at a paying job
+· Düğme: "Everyone take a window and watch" (ekranda: Herkes bir pencere tutsun, gözünüz dışarıda olsun.)
+# 144: "mans the building": ekip pencerelere dağılıp nöbet tutar.
+144 | sonuç notu | The whole crew mans the building for three hours
+145 | risk notu | They need to trust you
+
+##### Oyuncunun NPC'ye verdiği cevaplar #####
+# Bu kez soruyu NPC soruyor: önce "nasılsın", sonra "nereye gidiyorsun", sonra "yollar nasıl". Her satır oyuncunun seçebileceği ayrı bir cevap.
+# 146: "holding up": idare ediyor, ayakta.
+146 | oyuncu sözü | I'm holding up, thanks for asking
+147 | oyuncu sözü | Not great, to be honest
+148 | oyuncu sözü | I'd rather not get into it
+149 | oyuncu sözü | Back to where I'm staying
+150 | oyuncu sözü | Looking for supplies
+151 | oyuncu sözü | I'd rather keep that to myself
+152 | oyuncu sözü | Nothing worth mentioning where I've been
+153 | oyuncu sözü | I've seen dead people on the road, be careful
+154 | oyuncu sözü | I haven't been far, I can't tell you much
+
+##### Gözdağı vermek #####
+# Oyuncu birini korkutmaya çalışmış, başaramamış. Dört replik NPC'nin küçümseyen cevabı (havuz; her biri tek başına). Kalanlar o seçeneğin yanındaki şart yazısı: hangi özellikten kaç gerektiği. {stat} özelliğin adı (Fitness, Menace gibi), {need} ve {have} sayı.
+# 155: Karakterin kondisyon özelliği.
+155 | özellik adı | Fitness
+# 156: Oyuncunun ne kadar göz korkuttuğunu gösteren değer.
+156 | özellik adı | Menace
+157 | replik | You? Don't make me laugh.
+158 | replik | Try that on someone who scares easy.
+159 | replik | Look at you. No.
+160 | replik | Not a chance. Not from you.
+# 161: Dakika kısaltması.
+161 | süre birimi | min
+162 | şart yazısı | {stat} {need} needed, you have {have}
+
+##### Konuşma penceresini açma #####
+# NPC'nin yanında çıkan küçük yazı ve ipucu. {name} kişinin adı (Earl, Darlene); ek takılamaz.
+163 | ekran metni | Answer {name}
+164 | ekran metni | Talk to {name} at the door
+165 | ekran metni | Talk to {name} at the window
+166 | ekran metni | Talk to {name}
+167 | ekran metni | Click to answer. Right-clicking them works too.
+168 | ekran metni | Click to start the conversation. Right-clicking works too.
+169 | ekran metni | Window
+
+##### Kişi defteri ve harita #####
+# NPC evinin yerini söyleyince rehbere kaydedilir. "contact" rehberdeki kişi.
+170 | bildirim | Contact added
+171 | bildirim | Contact updated
+172 | sonuç notu | Saves a contact and marks their home
+
+##### Fraksiyon türleri #####
+# Ayar ekranında liste. Aynı listedeki onaylı karşılıklar: Civilians = Siviller, Gangs = Çeteler. "League" kasaba milis birliği.
+173 | liste adı | Special forces
+174 | liste adı | Workers
+175 | liste adı | Rescue crews
+176 | liste adı | Crime crews
+177 | liste adı | Biker clubs
+178 | liste adı | Leagues
+179 | liste adı | Prison crews
+
+##### Harita görevi #####
+# Görev kartı ve yön etiketleri. Yön adları cümle içinde küçük harfle geçer.
+180 | kart etiketi | Task
+181 | oyuncu sözü | I'm out. Find someone else
+182 | yön etiketi | north-east
+183 | yön etiketi | south-east
+184 | yön etiketi | south-west
+185 | yön etiketi | north-west

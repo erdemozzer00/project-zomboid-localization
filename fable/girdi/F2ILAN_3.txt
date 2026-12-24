@@ -1,0 +1,242 @@
+# F2ILAN_3 · İş ilanları: başlık, açıklama, ödeme notu · 90 satır (186-275)
+# Çıktıyı F2ILAN_3.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu yolda ya da kapıda karşılaştığı insanlarla (NPC) bir pencerede konuşuyor; söyleyeceğini düğmelerden seçiyor.
+# SAHNE: Kamplardaki insanlar oyuncuya iş verir. Her iş için aynı sırayla üç satır var:
+#   görev başlığı: görev listesinde ve kartında görünen ad. Çok kısa, yapılacak işi söyler.
+#   görev açıklaması: başlığın altındaki tek cümle. Oyuncunun ne yapacağını anlatır.
+#   sonuç notu: oyuncunun sorduğu düğmenin altındaki not. "Pays for X": karşındaki NPC, X işini yapana ödeme yapar. Parayı alan oyuncudur; oyuncu bir şey satın almıyor.
+# "·" satırlarında oyuncunun işi sorduğu ve bitince söylediği onaylı cümleler var; aynı şeylere aynı adı ver (ilaç, tahta, sandık, sürü...).
+# Hepsi ekran metni: sonda nokta yok. Üç satır aynı işi anlatır ama birbirinin tekrarı gibi durmasın.
+# TERİMLER: the dead = ölüler. horde = sürü. pack (of the dead) = güruh. gate = kampın kapısı. lookout = gözetleme yeri. beacon, signal fire = işaret ateşi.
+
+##### İş 1 #####
+· Oyuncu sorar: "Got a house that needs clearing?" (Temizlenecek ev var mı?)
+· İş bitince: "The house is clear" (Evi temizledim.)
+186 | görev başlığı | Clear a house
+187 | görev açıklaması | Empty a house of the dead so the group can use it
+188 | sonuç notu | Pays for emptying a building of the dead
+
+##### İş 2 #####
+· Oyuncu sorar: "Anyone need walking to the next town?" (Öbür kasabaya götürülecek biri var mı?)
+· İş bitince: "You're safe, this is the place" (Geldik, burası. Artık güvendesin.)
+189 | görev başlığı | Escort to the next town
+190 | görev açıklaması | Walk the road with a traveller until the far marker
+191 | sonuç notu | Pays for getting someone there alive
+
+##### İş 3 #####
+· Oyuncu sorar: "Anyone short on medicine?" (İlacı azalan var mı?)
+· İş bitince: "I brought the medicine" (İlaçları getirdim.)
+192 | görev başlığı | Fetch medicine
+193 | görev açıklaması | Bring antibiotics and bandages for a sick patient
+194 | sonuç notu | Pays for bringing pills and bandages
+
+##### İş 4 #####
+· Oyuncu sorar: "Need water carried in?" (Su taşıyacak adam lazım mı?)
+· İş bitince: "Here's the water" (Al, suyu getirdim.)
+195 | görev başlığı | Bring water
+# 196: "dry camp": suyu bitmiş kamp.
+196 | görev açıklaması | Carry clean drinking water back to a dry camp
+197 | sonuç notu | Pays for clean water bottles
+
+##### İş 5 #####
+· Oyuncu sorar: "Is a generator giving you trouble?" (Jeneratörle başın dertte mi?)
+· İş bitince: "I've got the parts" (Parçalar bende.)
+198 | görev başlığı | Fix the generator
+199 | görev açıklaması | Find wire and a screwdriver to get a generator running
+200 | sonuç notu | Pays for carrying in repair parts
+
+##### İş 6 #####
+· Oyuncu sorar: "Anything need recovering?" (Geri getirilecek bir şey var mı?)
+· İş bitince: "I found your crate" (Sandığını buldum.)
+201 | görev başlığı | Recover a lost crate
+202 | görev açıklaması | Bring back a crate lost on the road
+203 | sonuç notu | Pays for bringing back lost cargo
+
+##### İş 7 #####
+· Oyuncu sorar: "Need a road scouted?" (Keşfe çıkılacak yol var mı?)
+· İş bitince: "I scouted the road" (Yolu kolaçan ettim.)
+204 | görev başlığı | Scout a road
+205 | görev açıklaması | Walk out and report what is on the road
+206 | sonuç notu | Pays for a report on what is ahead
+
+##### İş 8 #####
+· Oyuncu sorar: "Got a message to send?" (Götürülecek mesaj var mı?)
+· İş bitince: "I delivered it" (Yerine ulaştırdım.)
+207 | görev başlığı | Deliver a message
+208 | görev açıklaması | Carry a written message to another camp
+209 | sonuç notu | Pays for carrying a word to someone
+
+##### İş 9 #####
+· Oyuncu sorar: "Need building material hauled?" (Taşınacak yapı malzemesi var mı?)
+· İş bitince: "I brought the planks" (Tahtaları getirdim.)
+210 | görev başlığı | Haul planks for the fence
+211 | görev açıklaması | Bring planks and nails to patch a fence
+212 | sonuç notu | Pays for carrying planks and nails
+
+##### İş 10 #####
+· Oyuncu sorar: "Need food brought in?" (Yiyecek lazım mı? Getiririm.)
+· İş bitince: "I've got the meat" (Eti getirdim.)
+213 | görev başlığı | Hunt for food
+# 214: "lives on cans": konserveyle idare ediyor.
+214 | görev açıklaması | Bring fresh meat to a camp that lives on cans
+215 | sonuç notu | Pays for fresh meat
+
+##### İş 11 #####
+· Oyuncu sorar: "Is anyone missing?" (Kaybolan var mı?)
+· İş bitince: "I found them" (Buldum onları.)
+216 | görev başlığı | Find a missing person
+# 217: "proof": kişinin akıbetini gösteren bir kanıt.
+217 | görev açıklaması | Follow the last known trail and bring back proof
+218 | sonuç notu | Pays for finding someone who didn't come back
+
+##### İş 12 #####
+· Oyuncu sorar: "Need someone on the gate tonight?" (Bu gece kapıda nöbet tutacak biri lazım mı?)
+· İş bitince: "The night is over" (Gece bitti, sabahı gördük.)
+219 | görev başlığı | Guard the gate
+# 220: "Hold the gate": kapıyı savunur, bırakmaz.
+220 | görev açıklaması | Hold the gate against whatever comes
+# 221: "through the watch": nöbet bitene kadar.
+221 | sonuç notu | Pays for holding the gate through the watch
+
+##### İş 13 #####
+· Oyuncu sorar: "Anything that needs burning?" (Yakılacak bir şey var mı?)
+· İş bitince: "It's burned" (Yaktım, bitti.)
+# 222: "the pile": ceset yığını; üstüne tahta dizilip yakılıyor.
+222 | görev başlığı | Burn the pile
+223 | görev açıklaması | Stack planks on the pile and light it
+# 224: "clearing a pile": yakılarak ortadan kaldırılan ceset yığını.
+224 | sonuç notu | Pays for clearing a pile of the dead
+
+##### İş 14 #####
+· Oyuncu sorar: "Need a battery for something?" (Bir şeye pil lazım mı?)
+· İş bitince: "I've got a battery" (Pil bende.)
+# 225: Araç aküsü. Üstteki onaylı cümlelerde "pil" geçiyor ama kastedilen bu; üç satırda da "akü" yaz.
+225 | görev başlığı | Salvage a car battery
+226 | görev açıklaması | Find a working car battery
+227 | sonuç notu | Pays for a working car battery
+
+##### İş 15 #####
+· Oyuncu sorar: "Anyone badly hurt here?" (Burada ağır yaralı var mı?)
+· İş bitince: "I brought help" (Yardım getirdim.)
+228 | görev başlığı | Bring medical aid
+229 | görev açıklaması | Carry dressings to a wounded person and treat them
+230 | sonuç notu | Pays for bringing medical help
+
+##### İş 16 #####
+· Oyuncu sorar: "Did someone take something from you?" (Elinden bir şey mi aldılar?)
+· İş bitince: "I got your things back" (Eşyalarını geri aldım.)
+231 | görev başlığı | Get back what was stolen
+# 232: "crew": grubu basıp soyan ekip.
+232 | görev açıklaması | Take back goods from the crew that raided the group
+233 | sonuç notu | Pays for retrieving stolen goods
+
+##### İş 17 #####
+· Oyuncu sorar: "Got goods to move between camps?" (Kamplar arasında taşınacak mal var mı?)
+· İş bitince: "The trade is done" (Takas tamam.)
+# 234: Mal alıp başka kampa götürme, karşılığını getirme işi.
+234 | görev başlığı | Trade run
+235 | görev açıklaması | Carry a crate to another camp and bring something back
+236 | sonuç notu | Pays for carrying a trade between two camps
+
+##### İş 18 #####
+· Oyuncu sorar: "Is a pack of the dead hanging around?" (Buralarda dolanan ölü güruhu mu var?)
+· İş bitince: "The pack is gone" (Güruh dağıldı, gitti.)
+237 | görev başlığı | Hunt a roaming pack
+238 | görev açıklaması | Track down the pack that keeps turning up on the road
+239 | sonuç notu | Pays for hunting down a roaming pack
+
+##### İş 19 #####
+· Oyuncu sorar: "Need a signal lit?" (İşaret mi yakılacak?)
+· İş bitince: "The signal is lit" (İşareti yaktım.)
+240 | görev başlığı | Light the beacon
+241 | görev açıklaması | Carry a light up high and set a signal fire
+242 | sonuç notu | Pays for lighting a signal fire
+
+##### İş 20 #####
+· Oyuncu sorar: "Is the power out here?" (Elektrikler kesik mi burada?)
+· İş bitince: "The power is back" (Elektrik geldi.)
+243 | görev başlığı | Restore the power
+# 244: "breaker box": sigorta kutusu.
+244 | görev açıklaması | Take wire and a screwdriver to a dead breaker box
+# 245: "dead line": elektriği kesik hat; telefon ya da süre değil.
+245 | sonuç notu | Pays for fixing a dead line
+
+##### İş 21 #####
+· Oyuncu sorar: "Anything broken that needs a part?" (Parça bekleyen bozuk bir şey var mı?)
+· İş bitince: "I found the parts" (Parçaları buldum.)
+246 | görev başlığı | Find a radio part
+247 | görev açıklaması | Find electronics to get a radio talking again
+248 | sonuç notu | Pays for finding electronic parts
+
+##### İş 22 #####
+· Oyuncu sorar: "Is anyone trapped somewhere?" (Bir yerde mahsur kalan var mı?)
+· İş bitince: "They're out and alive" (Çıkardım, sağ salim.)
+249 | görev başlığı | Rescue a trapped survivor
+# 250: "pinned": ölüler yüzünden çıkamıyor, mahsur.
+250 | görev açıklaması | Get a pinned survivor out of a building full of the dead
+251 | sonuç notu | Pays for getting a survivor out alive
+
+##### İş 23 #####
+· Oyuncu sorar: "Got crops that need watching?" (Başında beklenecek ekin var mı?)
+· İş bitince: "The harvest is safe" (Hasat güvende.)
+252 | görev başlığı | Guard the harvest
+# 253: "the last row is in": hasat bitene kadar.
+253 | görev açıklaması | Watch the crops until the last row is in
+254 | sonuç notu | Pays for watching a garden through the day
+
+##### İş 24 #####
+· Oyuncu sorar: "Anyone need a meeting arranged?" (Buluşma ayarlamamı isteyen var mı?)
+· İş bitince: "I made the meeting" (Buluşmaya gittim, görüştük.)
+255 | görev başlığı | Meet a contact
+# 256: "contact": buluşulacak kişi.
+256 | görev açıklaması | Hand a note to a contact at a quiet spot
+257 | sonuç notu | Pays for showing up where a contact waits
+
+##### İş 25 #####
+· Oyuncu sorar: "Is something making noise nearby?" (Yakınlarda gürültü yapan bir şey mi var?)
+· İş bitince: "The noise is gone" (Gürültü kesildi.)
+258 | görev başlığı | Silence the alarm
+# 259: "pulling the dead in": sesi ölüleri buraya çekiyor.
+259 | görev açıklaması | Shut off an alarm that is pulling the dead in
+260 | sonuç notu | Pays for shutting off a noisy alarm
+
+##### İş 26 #####
+· Oyuncu sorar: "Anyone you haven't heard from?" (Haber alamadığın biri var mı?)
+· İş bitince: "I checked on them" (Gidip yokladım onları.)
+261 | görev başlığı | Check on a neighbor
+262 | görev açıklaması | Knock on a door and report what you find
+263 | sonuç notu | Pays for checking that a neighbor is alive
+
+##### İş 27 #####
+· Oyuncu sorar: "Need clean cloth for dressings?" (Pansuman için temiz bez lazım mı?)
+· İş bitince: "I've got the cloth" (Bezler hazır.)
+264 | görev başlığı | Find clean cloth
+# 265: "dressings": pansuman.
+265 | görev açıklaması | Bring sheets and rags for dressings
+266 | sonuç notu | Pays for bringing sheets and rags
+
+##### İş 28 #####
+· Oyuncu sorar: "Is a horde in the way?" (Yolu kesen sürü mü var?)
+· İş bitince: "The horde is gone" (Sürüden eser kalmadı.)
+267 | görev başlığı | Lure a horde away
+# 268: Oyuncu gürültü yapıp sürüyü yoldan uzağa çeker, sonra sıvışır.
+268 | görev açıklaması | Make noise far from the road and slip away
+269 | sonuç notu | Pays for drawing a horde off with noise
+
+##### İş 29 #####
+· Oyuncu sorar: "Anything the next camp should hear?" (Öbür kampın bilmesi gereken bir şey var mı?)
+· İş bitince: "The warning went out" (Uyarıyı ilettim.)
+# 270: "relay": uyarı kamptan kampa telsizle aktarılır.
+270 | görev başlığı | Run the radio relay
+271 | görev açıklaması | Set a radio up on high ground so a warning reaches the next camp
+272 | sonuç notu | Pays for setting up a radio link
+
+##### İş 30 #####
+· Oyuncu sorar: "Is an old lookout still manned?" (Eski gözetleme yerinde hala nöbet tutan var mı?)
+· İş bitince: "I checked the lookout" (Gözetleme yerine baktım.)
+273 | görev başlığı | Check the old lookout
+# 274: "silent": haber alınamayan.
+274 | görev açıklaması | Climb to a silent lookout and report who is up there
+275 | sonuç notu | Pays for climbing up and reporting

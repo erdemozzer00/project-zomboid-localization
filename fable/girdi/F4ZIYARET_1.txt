@@ -1,0 +1,183 @@
+# F4ZIYARET_1 · Kapıdaki yabancıya sorular, 1. bölüm · 96 satır (1-96)
+# Çıktıyı F4ZIYARET_1.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu bir evde yaşıyor, kapısına yabancılar geliyor.
+# SAHNE: Kapı kapalı; oyuncu içeriden soru soruyor, yabancı dışarıdan cevap veriyor. Bütün numaralı satırlar yabancının ağzından. Tür: hepsi replik. NEREDE: kapı konuşmasında; oyuncu satırı okuyup sonra karşılık verir. Doğal duran uzunluk neyse o.
+# Her başlık ayrı bir yabancı; aynı başlıktaki satırlar aynı kişinin ağzından çıkmış gibi dursun.
+# Oyuncu aynı soruyu üç kere sorabilir; her soruya üç cevap var ve sırayla gelir. "ilk soruş": bilgiyi verir. "tekrar sorunca": aynı şeyi kısaca, "söyledim ya" havasında yineler. "üçüncü kez sorunca": sabrı ya da gücü tükenmiştir. (Soru yerine teşekkür varsa aynı mantık: ilk söyleyişte, tekrar söyleyince, üçüncü kez.) Üçü art arda duyulabilir, birbirinin aynısı olmasın; ama bilgi (sayı, yer, süre) değişmesin.
+# ".." duraklama ya da yarım kalan sözdür.
+
+##### Dışarıda sıkışan arkadaşı #####
+# Yabancının arkadaşı bir evde zeminden aşağı düşmüş. Oyuncudan gelip onu çıkarmasını istiyor.
+· Oyuncu sorar: "What happened to your friend?"
+1 | ilk soruş | Fell through a floor, can't climb out, been there since morning
+2 | tekrar sorunca | Fell through a floor, I told you, can't climb out
+3 | üçüncü kez sorunca | Please, no more questions, they could be hurt worse
+· Oyuncu sorar: "Is it dangerous there?"
+4 | ilk soruş | A few of them wandering the yard, but I can lead you around
+5 | tekrar sorunca | A few of them, but there's a way around, I know it
+6 | üçüncü kez sorunca | It's safe if we move fast, please hurry
+
+##### Dilenci #####
+# Aç; yiyecek istiyor.
+· Oyuncu sorar: "How long since you ate?"
+7 | ilk soruş | Two days, maybe three.. I lost count
+8 | tekrar sorunca | Still two days, nothing's changed since you asked
+9 | üçüncü kez sorunca | Same answer, please, I'm too tired for more questions
+· Oyuncu sorar: "Where are you coming from?"
+10 | ilk soruş | Down past the highway, everything there is picked clean
+11 | tekrar sorunca | Like I said, the highway, nothing left there
+12 | üçüncü kez sorunca | I walked a long way, can we stop going over it?
+
+##### Ölülerden kaçan #####
+# Peşinde ölüler var, kapıyı açtırmak için bağırıyor. Panik.
+· Oyuncu sorar: "What is chasing you?"
+13 | ilk soruş | Dead ones, a pack of them, off the road!
+14 | tekrar sorunca | I said, dead ones, they're coming, open the door!
+15 | üçüncü kez sorunca | THEY'RE COMING, please, PLEASE!
+· Oyuncu sorar: "How many are there?"
+16 | ilk soruş | A handful.. five, maybe six, I didn't stop to count!
+17 | tekrar sorunca | Five or six, they're close, hurry!
+18 | üçüncü kez sorunca | Too many, are we really doing this right now?!
+
+##### Sarhoş #####
+# Kapıya dayanmış zararsız bir sarhoş. Dili dolanıyor, lafı uzatıyor, içeri girip muhabbet etmek istiyor.
+· Oyuncu sorar: "What do you want?" (Ne istiyorsun?)
+# 19: Neşeli sarhoş.
+19 | ilk soruş | Company! A drink! A song! In whatever order!
+20 | tekrar sorunca | I want.. company, I said, didn't I?
+21 | üçüncü kez sorunca | I want you to stop asking and open up!
+· Oyuncu sorar: "How much have you had?"
+# 22: "hic": hıçkırık.
+22 | ilk soruş | Enough to forget my own name, hah, hic
+23 | tekrar sorunca | Enough, that's all you need to know
+24 | üçüncü kez sorunca | A few, a few more, who's counting?
+· Oyuncu sorar: "Where is your home?"
+25 | ilk soruş | Home, home, somewhere.. down the road, lost the key
+26 | tekrar sorunca | Down the road, that's all I remember
+27 | üçüncü kez sorunca | I don't remember, just leave me alone, friend!
+
+##### Yardım isteyen aile #####
+# Evleri yanmış, küçük bir çocukla yoldalar; bir süre başlarını sokacak yer istiyorlar.
+· Oyuncu sorar: "Where are you coming from?"
+28 | ilk soruş | The east side, our street burned two nights ago
+29 | tekrar sorunca | The east side, our street burned, I said
+30 | üçüncü kez sorunca | Please, we have nowhere else, don't make me retell it
+· Oyuncu sorar: "Do you have kids with you?"
+31 | ilk soruş | Yes, one small one, she's tired and hungry
+32 | tekrar sorunca | Yes, one small one, I told you
+33 | üçüncü kez sorunca | Yes, please, let her warm up
+
+##### Nüfus sayımı yapan memur #####
+# Evde kaç kişi yaşadığını yazıyor. İyi niyetli, yorgun; elinden az şey geliyor.
+· Oyuncu sorar: "What is the count for?"
+34 | ilk soruş | Food and medicine, they send it where people live
+35 | tekrar sorunca | Supplies, it goes where the list says people live
+36 | üçüncü kez sorunca | It's only a head count, nothing more
+· Oyuncu sorar: "What happens to the list?"
+37 | ilk soruş | It goes to the station, then the county, nobody else
+38 | tekrar sorunca | Station, then county, that's the whole route
+39 | üçüncü kez sorunca | It's not going anywhere bad, trust me
+· Oyuncu sorar: "Is any help coming?"
+40 | ilk soruş | I hope so, I really do.. I just write the numbers down
+41 | tekrar sorunca | I can't promise anything, I'm sorry
+42 | üçüncü kez sorunca | Please, I don't have more than what I said
+
+##### Sahte polis #####
+# Polis olduğunu söylüyor ama yalan. Uydururken tökezliyor, sıkışınca sinirlenip tehdide geçiyor.
+· Oyuncu sorar: "Which station are you from?"
+# 43: Yalanı o anda uyduruyor, kekeliyor.
+43 | ilk soruş | Uh.. main station, the one on the, uh, the main road
+44 | tekrar sorunca | The main station, I said, why does it matter?!
+45 | üçüncü kez sorunca | Stop asking me questions and open the door
+· Oyuncu sorar: "Who is your sergeant?"
+# 46: Adı o anda uyduruyor.
+46 | ilk soruş | Sergeant.. Miller, yeah, Miller, he sent us
+# 47: "what are you, a lawyer": soruya sinirleniyor.
+47 | tekrar sorunca | I said Miller, what are you, a lawyer?
+48 | üçüncü kez sorunca | You're wasting my time, open up
+· Oyuncu sorar: "What is the warrant for?"
+# 49: "welfare check": içeridekiler iyi mi diye bakılan ziyaret; bunu o an uyduruyor.
+49 | ilk soruş | No warrant, we're just.. checking, it's a welfare check
+50 | tekrar sorunca | A welfare check, I told you, don't make this hard
+51 | üçüncü kez sorunca | Last time, open up before we do it the hard way
+· Oyuncu sorar: "Can I see some ID?"
+52 | ilk soruş | Uh.. yeah, my badge is in the car, I'll show you inside
+53 | tekrar sorunca | I said it's in the car, are you deaf?!
+54 | üçüncü kez sorunca | I'm done asking nicely, open the door
+
+##### Silah toplayan polis #####
+# İlçe, dolaşan silahları topluyor; oyuncununkini de istiyor. Gerçek polis, emri kendi de sevmiyor.
+· Oyuncu sorar: "Why do you want the guns?"
+55 | ilk soruş | Too many fights over them, the county's collecting the loose ones
+56 | tekrar sorunca | Too many fights, I said
+57 | üçüncü kez sorunca | It's an order, I didn't write it
+· Oyuncu sorar: "Do I get them back?"
+58 | ilk soruş | When it's over, yes, you'd get a receipt
+59 | tekrar sorunca | A receipt and a promise, that's what I have
+60 | üçüncü kez sorunca | I won't lie to you, I can't say
+· Oyuncu sorar: "Which station are you from?"
+61 | ilk soruş | County sheriff's office, the one up the main road
+62 | tekrar sorunca | The sheriff's office up the main road, like I said
+# 63: "dispatcher": telsizdeki görevli; "if she's still answering" merkezin çöktüğünü ima ediyor.
+63 | üçüncü kez sorunca | Ask the dispatcher, if she's still answering
+
+##### "Evden çıkmayın" diyen polis #####
+# Çevrede ölüler dolaşıyor, ev ev gezip uyarıyor.
+· Oyuncu sorar: "Why stay inside? What's out there?"
+64 | ilk soruş | Infected movement in the area, we're asking everyone to stay put
+65 | tekrar sorunca | I said, movement in the area, stay put
+# 66: "Ma'am, sir": kapının ardında kim olduğunu bilmiyor.
+66 | üçüncü kez sorunca | Ma'am, sir, please, just keep the door shut
+· Oyuncu sorar: "How long will this last?"
+67 | ilk soruş | I can't give you a day, sorry.. maybe a week
+68 | tekrar sorunca | Still no date, I'd tell you if I had one
+69 | üçüncü kez sorunca | I don't know, and I'm not going to lie to you
+· Oyuncu sorar: "Who gave the order?"
+70 | ilk soruş | County emergency office, it's on every sheet at the station
+71 | tekrar sorunca | The county, like I told you
+72 | üçüncü kez sorunca | It's on the posted notice, I'm just the one delivering it
+
+##### Kalacak yer isteyen #####
+# Birkaç gece kalmak istiyor, karşılığında iş görecek.
+· Oyuncu sorar: "What can you do to help?"
+73 | ilk soruş | Repairs, cooking, laundry, I'm handy with a hammer
+74 | tekrar sorunca | Repairs, cooking, laundry, I said
+75 | üçüncü kez sorunca | Tell me what you need and I'll do it
+· Oyuncu sorar: "Why did you leave your last place?"
+# 76: "The owner": kaldığı evin sahibi.
+76 | ilk soruş | The owner turned on us when the food ran thin
+77 | tekrar sorunca | He turned on us, over food, I told you
+78 | üçüncü kez sorunca | I'd rather not get into the rest
+
+##### Ev ev gezen sağlıkçı #####
+# Küçük bir ücret karşılığı muayene ve tedavi ediyor. İşini bilen, lafı uzatmayan biri. "supplies" para yerine geçen malzeme.
+· Oyuncu sorar: "What do you treat?"
+79 | ilk soruş | Cuts, fevers, infections, anything short of surgery
+80 | tekrar sorunca | Cuts, fevers, infections, I said
+# 81: "specific problem": belli bir şikayetin varsa.
+81 | üçüncü kez sorunca | Ask me about a specific problem, I'll tell you honestly
+· Oyuncu sorar: "What does it cost?"
+82 | ilk soruş | Two supplies for the treatment, looking is free
+83 | tekrar sorunca | Two supplies, looking is free, I said
+84 | üçüncü kez sorunca | Same price, I'm not going to bargain over bandages
+· Oyuncu sorar: "Where were you trained?"
+85 | ilk soruş | County hospital, third year of residency, before it all went wrong
+86 | tekrar sorunca | County hospital, I told you, no tricks
+87 | üçüncü kez sorunca | I'm a nurse, not a magician, are we doing this?
+
+##### Yarasını gösteren hasta #####
+# Hasta ya da yaralı; oyuncudan bakmasını istiyor.
+· Oyuncu sorar: "How long has it been like this?"
+88 | ilk soruş | Since yesterday, it got worse overnight
+89 | tekrar sorunca | Since yesterday, I said, it's getting worse
+90 | üçüncü kez sorunca | It's getting bad, please look at it
+· Oyuncu sorar: "Where does it hurt?"
+91 | ilk soruş | Right here, deep, and it throbs when I walk
+92 | tekrar sorunca | Right here, I showed you
+93 | üçüncü kez sorunca | Everywhere near it, honestly
+· Oyuncu sorar: "Have you taken anything for it?"
+94 | ilk soruş | Just water, I ran out of everything else
+95 | tekrar sorunca | Only water, I told you
+96 | üçüncü kez sorunca | Nothing, please, anything would help

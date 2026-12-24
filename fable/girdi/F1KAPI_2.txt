@@ -1,0 +1,129 @@
+# F1KAPI_2 · Kapıya gelen yabancı: "Silahını indir" cevabı · 92 satır (94-185)
+# Çıktıyı F1KAPI_2.txt adıyla kaydet: yalnızca "N | Türkçe" satırları, aynı numaralar, aynı sıra.
+# "#" satırları sana not, "·" satırları bağlam; ikisi de çevrilmez.
+#
+# OYUN: Project Zomboid, A-Life modu. Temmuz 1993, Kentucky; salgın yeni patlamış. Oyuncu bir evde saklanıyor.
+# SAHNE: Kapıya bir yabancı gelmiş. Kapı kapalı, ikisi kapının iki yanından konuşuyor. Bütün satırları kapıdaki yabancı söylüyor; konuştuğu kişi içerideki oyuncu. NEREDE: kapı konuşmasında; oyuncu satırı okuyup sonra karşılık verir. Doğal duran uzunluk neyse o.
+# Satırlar başlık altında HAVUZ: oyun duruma uyan bir tanesini seçer, ardından oyuncu konuşur. Yani her satır tek başına duyulur.
+# Etiket konuşanı ve durumunu söyler. "halktan biri" sivil, işçi ya da kurtarma gönüllüsü olabilir; "aile" ailesiyle birlikte gelen biri; "suç dünyası" haydut, çete, motorcu, gangster gibi tekinsiz tiplerdir. "herkes" yazıyorsa satırı bu tiplerin hepsi söyleyebilir, belli birinin ağzına bağlama.
+# Etiketteki dost, tarafsız, mesafeli yabancının oyuncuya tavrıdır: dost rahat, tarafsız ölçülü, mesafeli gergin ve güvensiz.
+# YER TUTUCU: {weapon} yabancının elindeki silahın adı, küçük harfle ve eksiz gelir ("av tüfeği", "beyzbol sopası", "o silah" gibi). Ek takılamaz; {weapon} yerine başka sözcük koyma, silme. Cümleyi eksiz duracağı bir yere kur.
+
+##### Silahını indiriyor #####
+# Tür: replik. Oyuncu kapının arkasından "Silahını bırak / kaldır" dedi. Bunlar yabancının cevabı. Kabul ediyor; silahı indirdi, kılıfına soktu ya da ortadan kaldırdı.
+# 94: "There, there" karşısındakini yatıştırıyor. "put it away" emir değil, silahı kendisi kaldırdı.
+94 | halktan biri | There, there, put it away, see, my hands are empty, can we talk now?
+95 | halktan biri | Done, done, it's down, I'm not here to fight
+# 96: "Look at that": boş ellerini gösteriyor.
+96 | halktan biri | Look at that, nothing in my hands, can I come closer?
+97 | halktan biri | It's holstered, see? Easy, easy
+98 | halktan biri | All right, everything's put away, you can breathe now
+# 99: "There, there" karşısındakini yatıştırıyor.
+99 | halktan biri | There, there, it's put away, see? We can talk like friends now
+100 | halktan biri | Done, done, it's tucked away, I just wanted to feel safe
+101 | halktan biri | Look, my hands, empty
+102 | halktan biri | Done, it's down, you can breathe
+103 | polis | Weapon's secured, you have my word
+# 104: "satisfied": bıkkın bir soru, istediğin oldu mu der gibi.
+104 | polis | Holstered, there, satisfied
+105 | polis | Holstered, you have my word
+# 106: "slung": silah kayışıyla omza asıldı.
+106 | asker | Weapon slung, hands clear
+107 | asker | Weapon secured, hands clear
+# 108: "put it away" emir değil, kendi silahını kaldırdı. "lamb": zararsız olduğunu alaycı söylüyor.
+108 | suç dünyası | Fine, fine, put it away, look, I'm a lamb
+109 | suç dünyası | Fine, put away, relax
+110 | herkes | All right, I'd rather talk than frighten you
+111 | herkes | Easy, I'm not asking for a fight
+112 | herkes | Can we give each other a little room?
+113 | herkes | I hear you, let's keep this calm
+114 | herkes | No argument from me, can we talk?
+
+##### Silahını indirmiyor #####
+# Tür: replik. Aynı istek, bu kez reddediyor. Kimi özür diliyor, kimi alay ediyor.
+115 | halktan biri | No, I'm keeping it, out there it's the only thing between me and them, sorry
+116 | halktan biri | I can't, not out here, I'm sorry, please understand
+117 | halktan biri | No way, you put yours down first, then we'll see
+118 | halktan biri | Not on your life, I'm not defenseless for anybody
+119 | halktan biri | No, I keep it, it's what keeps me alive
+# 120: "naked": silahsız kendini savunmasız hisseder.
+120 | halktan biri | Sorry, not out here, I'd feel naked
+121 | halktan biri | I'm not putting it down, you could be anyone
+122 | polis | No, I'm an officer, I keep my weapon
+123 | polis | I keep my weapon, it's my duty
+124 | asker | Negative, I retain my weapon
+125 | asker | I retain my arms
+126 | suç dünyası | Ha, no, not a chance, you must be joking
+# 127: "cute": isteği komik ve safça buluyor.
+127 | suç dünyası | Haha, no, that's cute
+128 | herkes | No, I don't know you well enough for that
+# 129: "then": silahı indirmeyecek, o yüzden uzak duracak.
+129 | herkes | I'd rather keep my distance, then
+130 | herkes | Ask me something else, I'm not agreeing to that
+131 | herkes | You can refuse to talk, but my answer's still no
+132 | herkes | I'm not comfortable doing that for a stranger
+
+##### Elinde ateşli silah var, kaldırıyor #####
+# Tür: replik. Aynı istek; elinde tabanca ya da tüfek var ({weapon}), kaldırmayı kabul ediyor. 
+133 | herkes · dost | Alright, I'll put {weapon} away, no trouble
+134 | herkes · dost | Yeah, putting {weapon} away, I don't want a fight
+135 | herkes · dost | Sure, give me a second with {weapon}
+136 | herkes · dost | Easy, I'll put {weapon} away
+137 | herkes · dost | I get it, I'll keep {weapon} out of my hands
+138 | herkes · dost | Fair enough, putting {weapon} away now
+139 | herkes · tarafsız | Alright, putting {weapon} away
+140 | herkes · tarafsız | Fine, I'll put {weapon} away while we talk
+141 | herkes · tarafsız | {weapon} goes away, alright?
+142 | herkes · tarafsız | Okay, I'll keep {weapon} put away
+# 143: "ideas": bunu fırsat bilip bir şeye kalkışmasın.
+143 | herkes · tarafsız | I'll put {weapon} away, just don't get any ideas
+144 | herkes · tarafsız | Putting {weapon} away, we're just talking
+145 | herkes · mesafeli | Fine, {weapon} goes away, keep your distance
+146 | herkes · mesafeli | I'll put {weapon} away, don't try anything
+147 | herkes · mesafeli | Alright, putting {weapon} away, stay there
+148 | herkes · mesafeli | I'll keep {weapon} out of my hands, that's all you're getting
+149 | herkes · mesafeli | Fine, putting {weapon} away, I'm not coming closer
+# 150: "yours": oyuncunun silahı.
+150 | herkes · mesafeli | {weapon} goes away, you keep yours down too
+
+##### Elinde sopa, bıçak gibi bir şey var, indiriyor #####
+# Tür: replik. Aynı istek; elindeki ateşli silah değil ({weapon}: sopa, balta, bıçak...). Küçümseyerek "alt tarafı bir ..." diyenler var.
+151 | herkes · dost | It's just {weapon}, I'll lower it
+152 | herkes · dost | Yeah, keeping {weapon} down, no trouble
+153 | herkes · dost | Only {weapon}, I'm lowering it
+154 | herkes · dost | Easy, I'll keep {weapon} down while we talk
+155 | herkes · dost | Sure, {weapon} stays down, I'm not here to hurt you
+156 | herkes · dost | Alright, lowering {weapon}, I get it
+157 | herkes · tarafsız | Just {weapon}, I'll lower it
+158 | herkes · tarafsız | Alright, keeping {weapon} down
+159 | herkes · tarafsız | Fine, {weapon} stays down while we talk
+160 | herkes · tarafsız | Only {weapon}, I'm not swinging it at you
+161 | herkes · tarafsız | Okay, I'll lower {weapon}, stay where you are
+162 | herkes · tarafsız | {weapon} stays down, we're just talking
+163 | herkes · mesafeli | It's {weapon}, I'll lower it, keep back
+164 | herkes · mesafeli | Fine, keeping {weapon} down, don't push it
+165 | herkes · mesafeli | I'll lower {weapon}, that doesn't mean I trust you
+166 | herkes · mesafeli | Only {weapon}, I'll keep it down, you stay there
+167 | herkes · mesafeli | Alright, {weapon} stays down, don't come closer
+168 | herkes · mesafeli | Lowering {weapon}, now keep yours away from me
+
+##### Elleri zaten boş #####
+# Tür: replik. Aynı istek; yabancının elinde silah yok, bunu gösteriyor.
+169 | herkes · dost | I'm empty-handed, easy
+170 | herkes · dost | See? Empty hands, I just want to talk
+171 | herkes · dost | No weapon in my hands, no trouble
+172 | herkes · dost | I've got nothing in my hands, you're alright
+173 | herkes · dost | Hands are empty, I'm not here for a fight
+174 | herkes · tarafsız | Nothing in my hands
+175 | herkes · tarafsız | Empty hands, look for yourself
+176 | herkes · tarafsız | I'm not holding a weapon
+177 | herkes · tarafsız | There's nothing to put away, my hands are empty
+178 | herkes · tarafsız | Look at my hands, nothing there
+179 | herkes · tarafsız | No weapon in my hands, we're just talking
+180 | herkes · mesafeli | My hands are empty, don't start
+181 | herkes · mesafeli | Look, nothing in my hands, keep back
+# 182: "yours": oyuncunun silahı.
+182 | herkes · mesafeli | I'm empty-handed, you keep yours down too
+183 | herkes · mesafeli | Nothing to put away, what else do you want
+184 | herkes · mesafeli | No weapon in my hands, don't try anything
+185 | herkes · mesafeli | Empty hands, that's all you're getting
