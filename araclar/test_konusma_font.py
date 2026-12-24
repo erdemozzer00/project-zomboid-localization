@@ -111,6 +111,40 @@ class Oyun:
 
 
 class KonusmaFontTesti(unittest.TestCase):
+    def test_uzak_karsilasma_altyazisi(self):
+        anahtarlar = ("RD_ALifeLine_1922f58272b1cc26", "RD_ALifeLine_29e6d0f53899f612",
+                      "RD_ALifeLine_4bef689e02b243dd")
+        for dil in ("TR", "EN"):
+            with self.subTest(dil=dil):
+                oyun = Oyun(dil=dil)
+                for dosya in ("server/ProjectALife/Decisions/ALifeStandoff.lua",
+                              "shared/ProjectALife/Core/ALifeNotice.lua"):
+                    oyun.lua.execute((MOD_LUA / dosya).read_text(encoding="utf-8-sig"))
+                oyun.lua.execute("""
+                    for _, f in ipairs(BASLA) do f() end
+                    OYUNCU = { getX = function() return 0 end, getY = function() return 0 end,
+                        getZ = function() return 0 end, isLocalPlayer = function() return true end }
+                    SHELL.getX = function() return MESAFE end
+                    SHELL.getY, SHELL.getZ = OYUNCU.getY, OYUNCU.getZ
+                    ProjectALife.Watchdog = { bindings = { npc = { shell = SHELL } } }
+                    DURUM = { player = OYUNCU, leaderUid = "npc" }
+                    ProjectALife.UI2Subtitles = { voice = function(name, text, opts)
+                        assert(opts.shell == SHELL)
+                        ALTYAZI = text
+                        return true
+                    end }
+                """)
+                relay = oyun.g.ProjectALife.Standoff.relay
+                oyun.g.MESAFE = 12
+                relay(oyun.g.DURUM, EN[anahtarlar[0]])
+                self.assertIsNone(oyun.g.ALTYAZI)
+                oyun.g.MESAFE = 13
+                for anahtar in anahtarlar:
+                    relay(oyun.g.DURUM, EN[anahtar])
+                    self.assertEqual(oyun.g.ALTYAZI, TR[anahtar] if dil == "TR" else EN[anahtar])
+                relay(oyun.g.DURUM, "Unregistered encounter line")
+                self.assertEqual(oyun.g.ALTYAZI, "Unregistered encounter line")
+
     def test_gercek_replik_cevrilir_ve_harfleri_korunur(self):
         oyun = Oyun()
         text = oyun.cevir(EN[ORNEK_ANAHTAR])

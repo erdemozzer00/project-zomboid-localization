@@ -43,6 +43,64 @@ end
 
 local cevir
 
+local gorunumKarsiliklari = {
+    ["NEW FACTION"] = "+ NEW FACTION", ["NEW MEMBER"] = "+ NEW MEMBER",
+    ["UNFILED"] = "Unfiled", ["infinite"] = "INFINITE", ["melee"] = "MELEE", ["visitor"] = "Visitor",
+}
+
+local gorunumKaliplari = {
+    { "^(%d+) NPC  (%d+) ranged  (%d+) melee$", "{members} NPC \194\183 {ranged} ranged \194\183 {melee} melee", {"members", "ranged", "melee"} },
+    { "^(%d+) issues?$", "{count} issues", {"count"} },
+    { "^(%d+) shown$", "{count} shown", {"count"} },
+    { "^d(%-?%d+)%-(%-?%d+)$", "d{first}\226\128\147{last}", {"first", "last"} },
+    { "^d(%-?%d+)%+$", "d{first}+", {"first"} },
+    { "^wt ([%d%.]+)$", "wt {weight}", {"weight"} },
+    { "^(%d+) mags?  (%d+) each$", "{mags} mags {capacity} each", {"mags", "capacity"} },
+    { "^SAVED  (%d+) s ago$", "SAVED {count} s ago", {"count"} },
+    { "^SAVED  (%d+) min ago$", "SAVED {count} min ago", {"count"} },
+    { "^(.+) %- %.  Click to select%. Drag onto a folder to file it%.$",
+        "{faction}. Click to select. Drag onto a folder to file it.", {"faction"} },
+    { "^(.+) %- (.+)%.  Click to select%. Drag onto a folder to file it%.$",
+        "{faction} - {category}. Click to select. Drag onto a folder to file it.", {"faction", "category"} },
+    { "^(.+)%.  Click to select%. Drag onto a folder to file it%.$",
+        "{faction}. Click to select. Drag onto a folder to file it.", {"faction"} },
+    { "^(%d%d:%d%d) %- (%d%d:%d%d) %(saved schedule%)$", "{start} - {end} (saved schedule)", {"start", "end"} },
+    { "^Saved: (.-), (.+)%. Crews over (%d+) %(two cars%) use the default car%.$",
+        "Saved: {vehicle}, {paint}. Crews over {limit} (two cars) use the default car.", {"vehicle", "paint", "limit"} },
+    { "^Call (%d+)$", "Call {index}", {"index"} },
+    { "^Planning (%d+) of (%d+)$", "Planning {done} of {total}", {"done", "total"} },
+    { "^NPC (.+): authored, skipped (%d+) seasons?$", "NPC {name}: authored, skipped {count} seasons", {"name", "count"} },
+    { "^ADD missing shipped NPC (.+)$", "Add missing shipped NPC {name}", {"name"} },
+    { "^(%d+) factions, (%d+) NPCs change; (%d+) NPCs keep their own outfits; (%d+) warnings$",
+        "{n} factions, {m} NPCs change; {k} NPCs keep their own outfits; {w} warnings", {"n", "m", "k", "w"} },
+}
+
+local function doldur(en, values)
+    local translated = sor(en)
+    if translated == en then return nil end
+    return (string.gsub(translated, "{(%a+)}", function(name) return values[name] end))
+end
+
+local function gorunumKalibi(s)
+    for _, rule in ipairs(gorunumKaliplari) do
+        local fields = { string.match(s, rule[1]) }
+        if fields[1] ~= nil then
+            local values = {}
+            for i, name in ipairs(rule[3]) do values[name] = sor(fields[i]) end
+            return doldur(rule[2], values) or s
+        end
+    end
+    local off, weight, days = string.match(s, "^(OFF  )wt ([%d%.]+)  (d.+)$")
+    if days == nil then weight, days = string.match(s, "^wt ([%d%.]+)  (d.+)$") end
+    if days ~= nil then
+        return (off and sor("OFF") .. "  " or "") .. cevir("wt " .. weight) .. "  " .. cevir(days)
+    end
+    local issues = string.match(s, "^ISSUES  (%d+)$")
+    if issues ~= nil then return sor("ISSUES  ") .. issues end
+    if s == "infinite  no limit" then return sor("INFINITE") end
+    return s
+end
+
 local function kalip(s, derinlik)
     for i = 1, #KALIPLAR do
         local k = KALIPLAR[i]
@@ -84,6 +142,13 @@ end
 local function bul(s, derinlik)
     local t = sor(s)
     if t ~= s or derinlik > 4 then return t end
+    local alias = gorunumKarsiliklari[s]
+    if alias ~= nil then
+        t = sor(alias)
+        if t ~= alias then return (string.gsub(t, "^%+%s+", "")) end
+    end
+    t = gorunumKalibi(s)
+    if t ~= s then return t end
     t = kalip(s, derinlik)
     if t ~= s then return t end
     local boya = string.match(s, "^Saved: default car, (.+)%.$")
@@ -144,6 +209,14 @@ local function sar(oge)
                             x = math.max(2, self.width / 2 - genislik(font, t) / 2)
                         end
                         s = t
+                    end
+                    local limit = self.ALifeTurkceSarjorGenislik
+                    if ad == "drawText" and type(limit) == "number" and genislik(font, s) > limit then
+                        local capacity, total = string.match(s, "^(.-) | (.+)$")
+                        if capacity ~= nil then
+                            asil(self, capacity, x, y, r, g, b, a, font, ...)
+                            return asil(self, total, x, y + getTextManager():getFontHeight(font), r, g, b, a, font, ...)
+                        end
                     end
                 end
                 return asil(self, s, x, y, r, g, b, a, font, ...)
@@ -241,10 +314,29 @@ local function gez(oge, derinlik)
     end
 end
 
+local function profilBasliginiCevir(window)
+    local primary, secondary = window.primaryCapacityLabel, window.secondaryCapacityLabel
+    if primary ~= nil and secondary ~= nil and type(primary.x) == "number" and type(secondary.x) == "number"
+            and primary.y == secondary.y and secondary.x > primary.x then
+        -- On the wide card the sidearm caption starts 186 px before its capacity label.
+        primary.ALifeTurkceSarjorGenislik = secondary.x - primary.x - ProjectALife.CreatorScreen.px(190)
+    end
+    local profile, header = window.currentProfile, window.profileHeader
+    if type(profile) ~= "table" or type(profile.general) ~= "table" or header == nil then return end
+    local name = profile.general.name
+    if type(name) ~= "string" then return end
+    local translated = sor(name)
+    if translated ~= name and type(header.setName) == "function" then
+        header:setName(ProjectALife.CreatorScreen.fitText(translated, header.font or UIFont.Medium,
+            window.profilePane and window.profilePane.width - 242 or 400))
+    end
+end
+
 local function pencere(w)
     if type(w) ~= "table" or w.ALifeTurkcePencere then return end
     w.ALifeTurkcePencere = true
     gez(w, 0)
+    profilBasliginiCevir(w)
     local asil = w.prerender
     if type(asil) ~= "function" then return end
     -- Sekme değişince yeni öğeler eklenir: birkaç karede bir yeni öğeleri de sar
@@ -252,7 +344,10 @@ local function pencere(w)
         if not Ek.kapali then
             Ek.kare = Ek.kare + 1
             if Ek.kare % 15 == 0 then
-                local ok, hata = pcall(gez, self, 0)
+                local ok, hata = pcall(function()
+                    gez(self, 0)
+                    profilBasliginiCevir(self)
+                end)
                 if not ok then kapat(hata) end
             end
         end
@@ -323,13 +418,86 @@ local function kur()
     local Creator = ProjectALife and ProjectALife.CreatorScreen
     if type(Creator) ~= "table" or Creator.ALifeTurkceKurulu or type(Creator.open) ~= "function" then return end
     Creator.ALifeTurkceKurulu = true
+    local progress = Creator.drawSeasonalProgress
+    if type(progress) == "function" then
+        Creator.drawSeasonalProgress = function(panel, ...)
+            if not Ek.kapali and turkce() then sar(panel) end
+            return progress(panel, ...)
+        end
+    end
+    local avatar = Creator.refreshAvatarLoadout
+    if type(avatar) == "function" then
+        Creator.refreshAvatarLoadout = function(window, ...)
+            avatar(window, ...)
+            if Ek.kapali or not turkce() or type(getItemNameFromFullType) ~= "function" then return end
+            for _, entry in pairs(window.avatarLoadout or {}) do
+                if type(entry.fullType) == "string" and entry.fullType:find(".", 1, true) then
+                    local ok, name = pcall(getItemNameFromFullType, entry.fullType)
+                    if ok and type(name) == "string" and name ~= "" and name ~= entry.fullType then entry.label = name end
+                end
+            end
+        end
+    end
+    local ux = Creator.ux
+    local dense = Creator.dense
+    if type(dense) == "table" then
+        for _, field in ipairs({ "statLine", "scheduleLine" }) do
+            local original = dense[field]
+            if type(original) == "function" then
+                dense[field] = function(...)
+                    local value = original(...)
+                    return not Ek.kapali and turkce() and cevir(value) or value
+                end
+            end
+        end
+    end
+    if type(ux) == "table" and type(ux.decorateCard) == "function" and type(dense) == "table"
+            and type(dense.factionStats) == "function" then
+        local decorate = ux.decorateCard
+        ux.decorateCard = function(card, selected, tip, ...)
+            if not Ek.kapali and turkce() and type(tip) == "string" and card.record ~= nil
+                    and type(card.profiles) == "table" and type(dense.statLine) == "function"
+                    and type(dense.scheduleLine) == "function" then
+                local stats = dense.factionStats(card.record, card.profiles)
+                tip = gorunumKalibi(tip) .. "\n" .. dense.statLine(stats) .. "\n" .. dense.scheduleLine(stats)
+            end
+            return decorate(card, selected, tip, ...)
+        end
+    end
+    if type(ux) == "table" and type(ux.drawTabRow) == "function" then
+        local drawTabs = ux.drawTabRow
+        ux.drawTabRow = function(strip, entries, active)
+            if Ek.kapali or not turkce() then return drawTabs(strip, entries, active) end
+            local localized = {}
+            for index, entry in ipairs(entries) do
+                localized[index] = { id = entry.id, label = cevir(string.upper(entry.label)) }
+            end
+            return drawTabs(strip, localized, active)
+        end
+    end
+    if type(ux) == "table" and type(ux.memberTip) == "function" then
+        local memberTip = ux.memberTip
+        ux.memberTip = function(record, ...)
+            local tip = memberTip(record, ...)
+            if Ek.kapali or not turkce() or type(tip) ~= "string" then return tip end
+            tip = string.gsub(tip, " %- behavior ([%w_]+) %- ", function(id)
+                local label = ProjectALife.UI2Theme.behaviorWord(id)
+                return " - " .. (doldur("behavior {profile}", { profile = sor(label) }) or ("behavior " .. id)) .. " - "
+            end, 1)
+            local suffix = "Click to edit. Right-click to delete."
+            local body, status = string.match(tip, "^(.*) %- ([^.]+)%.  Click to edit%. Right%-click to delete%.$")
+            if body ~= nil then
+                return cevir(body) .. " - " .. cevir(string.upper(status)) .. ".  " .. sor(suffix)
+            end
+            return tip
+        end
+    end
     -- refreshModuleRuleHints rewrites the combo tooltip immediately on a state change.
     local asilIpucu = Creator.addTooltip
     if type(asilIpucu) == "function" then
         Creator.addTooltip = function(control, text, ...)
-            if not Ek.kapali and type(control) == "table" and control.ruleTip and type(text) == "string"
-                    and string.find(text, " RULES: ", 1, true) and turkce() then
-                local ok, metin = pcall(ipucuCevir, text)
+            if not Ek.kapali and type(control) == "table" and type(text) == "string" and turkce() then
+                local ok, metin = pcall(control.ruleTip and ipucuCevir or gorunumKalibi, text)
                 if ok then text = metin end
             end
             return asilIpucu(control, text, ...)
@@ -376,6 +544,10 @@ local function kur()
             if not Ek.kapali and type(s) == "string" and turkce() then
                 local ok, t = pcall(cevir, s)
                 if ok then
+                    if s == "WT" and type(room) == "number" and genislik(font, t) > room then
+                        local short = doldur("wt {weight}", { weight = "" })
+                        if short ~= nil then t = string.gsub(short, "%s+$", "") end
+                    end
                     s = t
                     if type(room) == "number" and string.find(s, "[\128-\255]") then
                         return sigdirUtf8(s, font, room)

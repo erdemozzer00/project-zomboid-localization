@@ -1,0 +1,423 @@
+# ESKI31RD_17.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_17.txt. Yalnızca N | Türkçe yaz. 5921–6290 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_BEFORE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5921 | NPC | now everyone has nowhere
+5922 | NPC | and ordinary was a miracle
+5923 | NPC | I miss it like a limb
+
+##### ASK_BEFORE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5924 | NPC | ha, I'd frame one now
+
+##### ASK_BITTEN · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5925 | NPC | I check every night, head to toe
+5926 | NPC | I don't want to miss anything
+5927 | NPC | scratched, once, on a nail
+5928 | NPC | I washed it with whiskey
+5929 | NPC | take a proper look, please
+5930 | NPC | you can check my legs, too
+5931 | NPC | I'd walk away myself
+5932 | NPC | I scrub them raw
+5933 | NPC | I have dreams that I am, though
+5934 | NPC | I wake up checking
+
+##### ASK_CAR_FUEL #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you have a car" / "any gas" / "where can i find fuel"
+5935 | reg=civilian,family,worker,rescue|st=friendly,neutral | Gas? I siphoned the last of mine two days ago, try the station on the highway
+5936 | reg=civilian,family,worker,rescue|st=friendly,neutral | We walked here, there's a tank in the shed, but it's the mower's
+5937 | reg=civilian,family,worker,rescue|st=friendly,neutral | Gas? Any gas? I've been looking for days, there's not a drop in the county
+5938 | reg=civilian,family,worker,rescue|st=friendly,neutral | No ride, no keys, no gas, no luck, the perfect combination
+5939 | reg=civilian,family,worker,rescue|st=friendly,neutral | Siphon it, if you can find a hose and a stomach for it, the taste stays in your mouth for days
+5940 | reg=civilian,family,worker,rescue|st=friendly,neutral | I had a truck... ran dry on the way here, left it where it died
+5941 | reg=civilian,family,worker,rescue|st=friendly,neutral | Fuel's the new gold, if you find any, you'd better hide it
+5942 | reg=civilian,family,worker,rescue|st=friendly,neutral | Try the farms, they keep tanks for tractors, but they guard them with shotguns
+5943 | reg=civilian,family,worker,rescue|st=friendly,neutral | I don't drive anymore, I walk, it's slower, but nobody can steal my boots
+5944 | reg=civilian,family,worker,rescue|st=friendly,neutral | No idea, I never paid attention to that kind of thing
+5945 | reg=civilian,family,worker,rescue|st=careful | Fuel's precious, I'm not telling you where mine is
+5946 | reg=civilian,family,worker,rescue|st=careful | Why? you want to take my keys?
+5947 | reg=law|st=friendly,neutral | County pumps were drained on the third, try the farm co-op on 31
+5948 | reg=law|st=friendly,neutral | Cruisers are on fumes, siphon from the wrecks on the interstate
+5949 | reg=law|st=careful | Fuel's rationed, you want it, you can show me a permit
+5950 | reg=military,swat,elite|st=friendly,neutral | Fuel is issued by the quartermaster, not a civilian matter
+5951 | reg=military,swat,elite|st=careful | No, every drop of fuel is spoken for
+5952 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Gas costs, you got something to trade, we'll talk
+5953 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Siphon it from a wreck, everybody does
+5954 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Why? So you can drive away with mine?
+5955 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Fuel? You want fuel? You can have a face full of exhaust
+5956 | st=friendly,neutral | A full tank is a rare thing now, I can't help you
+5957 | st=careful | Keep your hands off my car and we won't have a problem
+5958 | role=worker | Check the depots, the garages, the equipment yards, diesel's easier to find than gas
+5959 | role=civilian_loner | I use a mule now, you don't have to find gas for a mule
+5960 | reg=raider|st=neutral,careful | Gas? I don't have a car, I take theirs
+5961 | reg=raider|st=neutral,careful | Fuel's gold now, you think I'd tell you where to find it
+5962 | reg=raider|st=neutral,careful | There's a tank of diesel at the farm south of here, but I'd tell you wrong if you asked nicely
+5963 | reg=raider|st=neutral,careful | I siphon what I need, and I don't share the spot, or the hose
+5964 | reg=raider|st=neutral,careful | Car? Keys went missing three days ago, don't ask
+5965 | reg=raider|st=hostile | Gas? I'll show you where to get gas, down a well, headfirst!
+5966 | reg=raider|st=friendly | Honestly? I haven't found any in days, and it's killing me
+5967 | reg=gang|st=neutral,careful | Car? We had one, ran out of gas on day two
+5968 | reg=gang|st=neutral,careful | Gas station on the corner has been picked clean
+5969 | reg=gang|st=neutral,careful | My boy knows where to find fuel, but he ain't telling
+5970 | reg=gang|st=neutral,careful | Every tank on this side of town been drained by us, you're riding a bicycle
+5971 | reg=gang|st=hostile | Fuel? Stay out of our way and you'll keep what you have
+5972 | reg=gang|st=friendly | Could use gas myself, you find any, tell me
+5973 | reg=club|st=neutral,careful | Gas station on the highway got hit hard, nothing left
+5974 | reg=club|st=neutral,careful | Siphoned my last drop from a wreck, you'll have to do the same
+5975 | reg=club|st=hostile | Gas is mine, hands off
+5976 | reg=club|st=hostile | Ask about the club's gas again and you'll walk the rest of your short life
+5977 | reg=club|st=friendly | I've got a couple of gallons, we might make a trade
+5978 | reg=crime|st=neutral,careful | Fuel is an asset, and I don't discuss assets
+5979 | reg=crime|st=neutral,careful | I could arrange some, at market price, which has risen sharply
+5980 | reg=crime|st=friendly | Perhaps we can come to an arrangement
+5981 | reg=prison|st=neutral,careful|world=trees | I don't have a car, I walk, nobody can follow footsteps in the woods
+5982 | reg=prison|st=neutral,careful | Gas? Haha, I'm just trying to find a pair of socks
+5983 | reg=prison|st=hostile | Don't ask me about cars!
+5984 | reg=prison|st=friendly | I wish I had one, I'd drive until I ran out of road
+5985 | reg=outlaw|st=neutral,careful | Fuel's scarce, but a gas can can last a long time if you're careful
+5986 | reg=outlaw|st=neutral,careful | Wrecks have gas in the tank, you just need a hose and a strong stomach
+5987 | reg=outlaw|st=neutral,careful | Truck stop up the road, maybe, I haven't been
+5988 | reg=outlaw|st=friendly | If you find any, let me know, I'll trade you for it
+5989 | role=deserter|st=neutral,careful | I left my truck at the base, I wish I hadn't
+5990 | reg=law|st=neutral,careful | Fuel is rationed, department vehicles only
+5991 | reg=law|st=neutral,careful | Gas stations are secured, you'd need authorization
+5992 | reg=law|st=neutral,careful | We've been siphoning from abandoned cars ourselves
+5993 | reg=law|st=hostile | Fuel is not available to civilians
+5994 | reg=law|st=friendly | I can't help directly, but there's a station by the courthouse with a little left
+5995 | role=law_sheriff|st=neutral,careful | We're down to our last tank, and then it's horses or feet
+5996 | reg=military|st=neutral,careful | Fuel is controlled, civilian requests are denied
+5997 | reg=military|st=neutral,careful | Vehicles are restricted to authorized personnel
+5998 | reg=military|st=hostile | Fuel is not for you, move along
+5999 | reg=military|st=friendly | Sorry, friend, it's all accounted for
+6000 | role=soldier_nco|st=neutral,careful | Fuel is life, and I won't waste any
+6001 | role=soldier_green|st=neutral,careful | I don't know where the fuel is, they never tell us anything
+6002 | role=mercenary|st=neutral,careful | Fuel's money, same as anything else
+6003 | role=militia|st=neutral,careful | We've got diesel for the tractor, but it's precious
+6004 | role=militia|st=neutral,careful | Old Pete has a barrel in his barn, but he guards it
+6005 | reg=family|tmp=fresh|st=neutral,friendly | Our station wagon ran dry on 31W with the kids in the back, we walked from there, it's still sitting on the shoulder
+6006 | reg=civilian|tmp=fresh|st=neutral,friendly | I have a car but I can't drive it, the noise brings them, I just sit in it sometimes, sorry
+6007 | reg=civilian,family|tmp=fresh|st=careful,hostile | Don't you even look at my truck, it's all we've got to get out of here
+6008 | reg=civilian|tmp=seasoned|st=friendly,neutral | Siphon from the cars on the bridge, garden hose, get it started, don't swallow, everybody swallows the first time
+6009 | reg=civilian,worker|tmp=seasoned|st=neutral | Gas station tanks are underground, pumps need power, figure out a hand pump and you're a rich man
+6010 | reg=family|role=family_elder|st=friendly | Lawnmower gas in the shed, maybe a gallon, it's got oil mixed in, your engine won't thank you
+6011 | reg=worker|st=friendly,neutral | County road garage kept a diesel tank for the dozers, out past the landfill, padlocked, but padlocks are a state of mind
+6012 | reg=worker|st=neutral | I drove a delivery truck for eleven years, now it's a very large paperweight, no gas
+6013 | reg=rescue|role=rescue_firefighter,rescue_medical|st=neutral,careful | Engine's got a quarter tank and a lot of miles to cover, I can't spare it
+6014 | reg=rescue|role=rescue_clergy|st=friendly,neutral | The church van's out of gas since the ninth, we walk to the people now
+6015 | reg=law|st=careful,hostile | If we find fuel, we're keeping it, you'll have to look elsewhere
+6016 | reg=swat|st=neutral,careful,hostile | Negative, our fuel moves the team, back off
+6017 | reg=military|tmp=fresh|st=friendly,neutral | We've got jerry cans on the Humvee, but they're counted, I, I really can't, sorry
+6018 | reg=military|tmp=seasoned,veteran|st=neutral | Fuel point at Fort Knox is off-limits, don't try the cordon for gas, they'll shoot you for a gallon
+6019 | reg=military|tmp=veteran|st=friendly | Deuce-and-a-half is parked on the Ekron road, out of gas, tanks aren't, well, one isn't
+6020 | reg=elite|st=friendly,neutral | Airstrip, crop dusters, Avgas burns, won't love your engine
+6021 | reg=elite|st=careful,hostile | No, move
+6022 | reg=outlaw,crime|st=neutral | Got five gallons of the good stuff hid where you won't find it, talk to me about a price
+6023 | reg=raider|tmp=predator|st=neutral,careful | You drive? Good, now we know where the car is, hahaha
+6024 | reg=raider,prison,gang|tmp=predator|st=hostile | Gas? Sure, I'll pour it on you and see how bright you burn
+6025 | reg=club|st=friendly,neutral | Bikes sip gas, we found a tanker, that's all I'll say, and I already said too much
+6026 | reg=prison|st=neutral,friendly | We hotwired a van off the prison lot, Guards' van, they won't be needing it
+6027 | reg=civilian|tmp=fresh|st=friendly,neutral | Car's got a quarter tank and I don't know how to get gas out of a dead pump
+6028 | reg=family|tmp=seasoned|st=neutral,friendly | Pumps don't work without power, you need a hose, a jug, and a strong stomach
+6029 | reg=worker|tmp=seasoned|st=neutral | Farm tanks, every farm's got a diesel tank up on legs, that's where the fuel is
+6030 | role=rescue_firefighter|st=neutral,friendly|world=generator | Generator tank at any school, diesel, and nobody's thought of it yet
+6031 | role=rescue_clergy|st=friendly | Church van's got half a tank, I'd rather it went to somebody than sat in a lot
+6032 | reg=civilian|tmp=seasoned|st=neutral,friendly | Siphon downhill and don't suck the hose, get a squeeze bulb, your lungs will thank you
+6033 | role=law_deputy|st=neutral | County pumps are locked and I've no key, the man with the key went to Louisville
+6034 | role=law_sheriff|st=neutral|mood=funny | I've been running on fumes and spite since the ninth
+6035 | role=soldier_nco|tmp=veteran|st=neutral | Fuel's controlled, if it's got a bumper number on it, it ain't for you
+6036 | role=soldier_green|tmp=fresh|st=neutral | We siphoned a school bus, Sergeant called it requisitioning, didn't feel like it
+6037 | role=elite_delta|tmp=veteran|st=neutral | Fuel's the first thing to run out and the last thing anybody plans for
+6038 | reg=club|st=neutral | Bike gets fifty to the gallon, kind of makes the argument for itself
+6039 | role=crime_member|st=neutral | I've got fuel, it ain't cheap, and the price climbs every time you ask again
+6040 | role=family_elder|st=friendly,neutral | Earl kept a five gallon can behind the shed for the mower, it's still back there
+6041 | role=civilian_loner|st=careful | Cars are noise, I quit driving on the seventh and I've been better off for it
+6042 | reg=raider,gang|tmp=predator|st=hostile | You've got a car? Huh, well, that changes this conversation considerable
+6043 | reg=club|st=neutral,careful | Bike runs on fumes, {g:brother|sister}, I'm hoarding every drop
+6044 | reg=law|tmp=seasoned|st=friendly,neutral | I'm running this cruiser on fumes and faith, {sir}, county pumps are behind the jail if you can get in
+
+##### ASK_CAUSE · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6045 | NPC | it doesn't help me
+
+##### ASK_CAUSE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6046 | NPC | somebody says it's the air
+6047 | NPC | somebody says it's us
+6048 | NPC | I heard a lab did
+6049 | NPC | I heard a lot
+6050 | NPC | maybe it was a mistake
+6051 | NPC | maybe it was both
+6052 | NPC | the first honest thing I heard
+6053 | NPC | and it'll go to the same place, if we're lucky
+6054 | NPC | and it's still open
+6055 | NPC | then they stopped saying anything
+6056 | NPC | my aunt says aliens
+6057 | NPC | my cousin says it's the Mormons
+6058 | NPC | the damage is done
+6059 | NPC | I think this is the worst kind
+
+##### ASK_CAUSE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6060 | NPC | a chemical spill, they said
+6061 | NPC | the news said it, before it went dark
+
+##### ASK_CAUSE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6062 | NPC | the cause is behind us, the effect is all around
+
+##### ASK_CAUSE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6063 | NPC | scientists, doctors, preachers, all guessing
+6064 | NPC | it's the water, it's the air, it's the Army
+
+##### ASK_CAUSE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6065 | NPC | she's always wanted me dead
+6066 | NPC | that's my theory
+6067 | NPC | nobody's disproved it
+
+##### ASK_CHECKPOINT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "whats with the checkpoint" / "is the bridge blocked" / "who is at the roadblock"
+6068 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The checkpoint? don't go, they'll turn you around, or worse, they shot at a family last week
+6069 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | They've blocked the bridge... with concrete, with trucks, with soldiers, nobody gets across
+6070 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I- it's closed, all closed, sealed, I tried, they yelled at me through a megaphone
+6071 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Roadblock on every main road, soldiers in masks, asking for papers, what papers
+6072 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Some guys with rifles set one up at the corner, they're not Army, I don't know what they are
+6073 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Checkpoints are traps, either Army, or locals, or thieves, and you can't tell until you're close
+6074 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | They search you, they take your stuff, they send you back, if you're lucky
+6075 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Don't bring anything you can't lose, and don't say anything you can't take back
+6076 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | They let medical cases through, once, but not anymore
+6077 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I counted four on the way here, each one meaner than the last
+6078 | reg=civilian,family,worker,rescue|st=careful | Why? you running from something?
+6079 | reg=civilian,family,worker,rescue|st=careful | Go and see, I won't stop you
+6080 | reg=civilian,family,worker,rescue|st=careful | I stay away from them, and so should you
+6081 | role=militia | Our checkpoint is for protection, not detention, and if you cooperate, no one gets hurt
+6082 | role=civilian_loner | I go around, always around, through the fields, through the woods, under the wire
+6083 | role=worker | Truck drivers tell me the interstate is a parking lot with armed guards
+6084 | reg=raider|st=neutral,careful | Who's at the roadblock? Whoever has the guns, today that's us
+6085 | reg=raider|st=neutral,careful | Blocked? It's blocked because it's profitable, you see?
+6086 | reg=raider|st=neutral,careful | The Army set up a roadblock, we set up another, now everyone's collecting something
+6087 | reg=raider|st=neutral,careful | Pay or turn around, those are the options, and the second one isn't popular
+6088 | reg=raider|st=hostile | Checkpoint? You're standing in it!
+6089 | reg=raider|st=friendly | Honestly? It's a mess, nobody knows who's in charge, I went around it through the fields
+6090 | reg=gang|st=neutral,careful | Checkpoint? Man, the cops had one, then the Army, then us, now nobody
+6091 | reg=gang|st=neutral,careful | Roadblock at the interchange, don't go, they'll rob you blind
+6092 | reg=gang|st=neutral,careful | Who's at the checkpoint? Anyone with a gun and a bad attitude
+6093 | reg=gang|st=hostile | The checkpoint's mine, and it's closed to you!
+6094 | reg=gang|st=friendly | I can show you a way around it, if you promise not to tell
+6095 | reg=club|st=neutral,careful | Roadblock on the highway is Army, they turn everyone back, no exceptions
+6096 | reg=club|st=neutral,careful | We run a toll on the county road, small, fair, keeps the peace
+6097 | reg=club|st=hostile | Checkpoint's closed to the likes of you!
+6098 | reg=club|st=friendly | They know me at the roadblock, I could get you through, for a favor
+6099 | reg=crime|st=neutral,careful | Checkpoints are an administrative inconvenience, I know how to circumvent them
+6100 | reg=crime|st=neutral,careful | Passage can be arranged, with the right people
+6101 | reg=crime|st=friendly | I'll see what I can do for you
+6102 | reg=prison|st=neutral,careful | No, no, I stay away from checkpoints, they check ID, they check faces
+6103 | reg=prison|st=neutral,careful | I saw soldiers at one, a mile from here, I went the other way
+6104 | reg=prison|st=hostile | Don't take me to a checkpoint!
+6105 | reg=prison|st=friendly | I know a back way, but it's through the woods, and it's scary
+6106 | reg=outlaw|st=neutral,careful | There's three between here and the county line, I know how to dodge each one
+6107 | reg=outlaw|st=neutral,careful | Army holds the main road, deputies hold the secondary, nobody holds the creek
+6108 | reg=outlaw|st=friendly | I'll walk you around it, friend, it's a long way, but it's safe
+6109 | reg=law|st=neutral,careful | Checkpoints are established to control the spread, please comply with instructions
+6110 | reg=law|st=neutral,careful | County deputies are manning the roadblock on the highway, it's temporary
+6111 | reg=law|st=neutral,careful | We can't let anyone through without clearance, I'm sorry
+6112 | reg=law|st=neutral,careful | I can't vouch for a roadblock I haven't checked
+6113 | reg=law|st=hostile | Checkpoint rules apply, comply or be detained
+6114 | reg=law|st=friendly | I'd let you pass if I could, truly, but orders are orders
+6115 | role=law_corrections|st=neutral,careful | I've stood at three checkpoints this week, and every one of them was a nightmare
+6116 | reg=military|st=neutral,careful | Checkpoint is under military control, state your business
+6117 | reg=military|st=neutral,careful | Civilians are not permitted beyond the barrier
+6118 | reg=military|st=neutral,careful | The roadblock is a quarantine measure, there are no exceptions
+6119 | reg=military|st=hostile | Turn back immediately, or you will be detained!
+6120 | reg=military|st=friendly | I hate this part of the job, but I have to turn you around, I'm sorry
+6121 | role=soldier_nco|st=neutral,careful | I run this checkpoint, and I run it by the book, no exceptions
+6122 | role=soldier_green|st=neutral,careful | I'm on checkpoint duty, I'm so scared of making a mistake, I'm sorry
+6123 | role=militia|st=neutral,careful | Our men hold the county road, we check everybody, no exceptions
+6124 | role=militia|st=neutral,careful | Checkpoints keep out the raiders, but they also keep out good folks, it breaks my heart
+6125 | role=militia|st=friendly | We'll let you through if you're peaceful, just leave your weapons with us
+6126 | reg=civilian,family,worker,rescue|st=friendly | Checkpoints? Ugh, don't ask, they stop everyone, ask a hundred questions, then maybe let you through
+6127 | reg=civilian,family,worker,rescue|st=friendly | I hear they're turning folks back, and shooting those who argue, I'd avoid them if I were you
+6128 | reg=civilian,family,worker,rescue|st=friendly | Roadblocks everywhere, it's like they don't want anyone to leave, not that anyone could
+6129 | reg=civilian,family,worker,rescue|st=friendly | Be polite, hands visible, don't make sudden moves, that's the only advice I've got
+6130 | reg=civilian,family,worker,rescue|st=careful,neutral | Don't ask me about checkpoints, I want nothing to do with them
+6131 | reg=family|st=friendly | Those soldiers are just boys, scared boys, be kind to them and they'll be kind back, mostly
+6132 | reg=law,swat|st=friendly | Just routine, do what we ask and you'll be on your way
+6133 | reg=law,swat|st=friendly | We've got a few, and we're strict, nobody wants a bite getting through
+6134 | reg=law,swat|st=careful,neutral | That's official business, move along
+6135 | reg=military,elite|st=friendly | Checkpoints are in place for containment, comply and you'll pass
+6136 | reg=military,elite|st=friendly | Do not approach armed, state your business, wait for clearance
+6137 | reg=military,elite|st=careful,neutral | Restricted information, step back
+6138 | reg=outlaw,raider,gang,club,crime,prison|st=friendly | Checkpoints? Ha, I go around them, they're full of sheep with guns
+6139 | reg=outlaw,raider,gang,club,crime,prison|st=friendly | Don't bother, they'll just rob you, legally
+6140 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | What do you care? You planning something?
+6141 | reg=law,swat|st=careful | Checkpoints are for people who behave
+6142 | reg=military,elite|st=careful | Comply and you'll pass
+6143 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Avoid them, they're traps
+6144 | reg=civilian,family,worker,rescue|st=hostile | Why, so you can sneak past it? Not telling
+6145 | reg=military,elite|st=hostile | Restricted information
+6146 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Checkpoints? We rob them, ha
+6147 | st=friendly,neutral | I don't have a confirmed checkpoint to send you to
+6148 | st=careful|world=cars,road | A few cars across a road don't tell you who's giving the orders
+6149 | st=hostile | Looking for permission to pass? You won't find it in this conversation
+6150 | reg=civilian,family|tmp=fresh|st=neutral,friendly | I'd like somebody official to tell me which way is alright, I really would
+6151 | reg=military,swat,elite|st=neutral,careful | No verified passage, do not assume a uniform means an open route
+6152 | reg=rescue|st=friendly,neutral | I'd rather say I don't know than send you into a standoff
+6153 | reg=worker|st=neutral | Nobody ever built a roadblock to make a trip easier
+6154 | reg=club,outlaw,crime|st=neutral,careful | Ask who's collecting the toll before you start counting your change
+6155 | reg=prison,gang,raider|st=careful,hostile | Some people call it a checkpoint because it sounds nicer than what it is
+6156 | reg=civilian|tmp=fresh|st=friendly | They turned us around at the county line, not mean about it, just turned us around
+6157 | reg=family|tmp=fresh|st=friendly|world=vehicle | They took our names on a clipboard and said wait in the car, we waited six hours
+6158 | reg=worker|tmp=seasoned|st=friendly,neutral | They'll want your hands, show 'em before they ask and the whole thing goes quicker
+6159 | role=rescue_firefighter|st=friendly,neutral|world=vehicle | They let the ambulance through on the sixth, not the seventh, nothing changed but the day
+6160 | role=rescue_clergy|st=friendly | A boy of nineteen with a rifle told me to go home, he called me sir, he was shaking
+6161 | reg=civilian|tmp=seasoned|st=friendly | Wave from far off, stop when they say stop, don't get out, don't reach for nothing
+6162 | role=family_elder|st=friendly,neutral | They asked my temperature like I'd know it, I said warm, that's all I knew
+6163 | role=rescue_medical|st=friendly,neutral | They run a thermometer on you, anybody warm goes in the second line, don't be warm
+6164 | role=law_deputy|st=neutral | That's the Guard, not us, they don't take our calls and we quit taking theirs
+6165 | role=law_sheriff|st=neutral | Two conversations through a rifle scope this month, both with our own Army
+6166 | role=soldier_nco|tmp=veteran|st=neutral|world=road | Roadblock procedure, they wave, they call out, then they fire on the road, in that order
+6167 | role=soldier_green|tmp=fresh|st=neutral | I stood one for two days, I still don't know what I was supposed to be stopping
+6168 | reg=elite|tmp=veteran|st=neutral | A static post is men told what to do and never told why, behave accordingly
+6169 | reg=club|st=neutral|hour=16,22 | Rode up on one at dusk, they put six lights on me, I turned around real slow
+6170 | role=crime_member|st=neutral | There's a man at one post takes whiskey for a slow look, I didn't say which post
+6171 | role=mercenary|st=neutral | Been through four, three took a bribe, one took my rifle, cost of doing business
+6172 | reg=worker|tmp=seasoned|st=neutral|world=road | They bulldozed the road behind theirs, even if they let you by, you can't come back
+6173 | reg=family,civilian|tmp=seasoned|st=neutral|world=cars | Bridge is blocked with two dump trucks and a wire, the wire's the part folks miss
+6174 | reg=civilian|tmp=fresh|st=careful | Don't drive at it, there's a car out there that drove at it and it's still sitting there
+6175 | role=civilian_loner|st=careful | I go around, always around, nobody at a roadblock has ever been glad to see me
+6176 | role=law_trooper|st=careful | They don't recognize my badge, I learned that at forty feet with my hands up
+6177 | reg=swat|st=careful|hour=7,18 | On foot, in daylight, hands empty, talking the whole way, or don't approach at all
+6178 | role=deserter|st=careful | I stood on one, then I walked off one, that's all I'll say, if it's alright with you
+6179 | role=militia|st=careful | Ours is a gate and a bell, theirs is a wire and a machine gun, know which you're at
+6180 | reg=family|tmp=fresh|st=careful|mood=sad | They wouldn't take my daughter, said she had a cough, she's had that cough since May
+6181 | reg=raider|tmp=predator|st=hostile|world=vehicle,road | We put a truck across a road too, ours don't come with any rules, though
+6182 | reg=gang|tmp=predator|st=hostile|world=road | There's a checkpoint on this street, it's me, what are you carrying?
+6183 | role=raider_boss|tmp=predator|st=hostile | Them roadblocks are the best thing ever happened to me, nobody can run anywhere
+6184 | reg=prison|tmp=predator|st=hostile | Gates, wire, a man with a list, I've done this before, different clothes, same deal
+6185 | reg=civilian|tmp=fresh|st=hostile | Go stand in that line yourself, take a jug of water, you'll be there a while
+6186 | reg=civilian,worker|tmp=seasoned|st=hostile | They ain't letting anybody out and they ain't telling you that part out loud
+6187 | reg=raider|st=neutral,careful | Checkpoint? That's a toll booth, {g:pal|lady}, and I'm the toll collector
+6188 | reg=club|st=neutral,careful | Checkpoints are the only thing that works, {g:brother|sister}, nobody wants chaos
+
+##### ASK_CHURCH #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is there a church" / "anyone praying together" / "where is the church"
+6189 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Church? yes, there's one down the road, little white one, steeple, the doors are open, people go there, to pray
+6190 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Saint Anne's... or Calvary, or the Baptist one, I forget which, somebody's THERE, I saw a light
+6191 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | W-we pray together in the evenings... the few of us who are left, it helps, a little
+6192 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't go... I'm not religious, but I understand why you'd want to
+6193 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | There's a service every Sunday, even now, even if only three people come
+6194 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The church is a gathering spot, a clearinghouse for news, a place to sit, a place to cry
+6195 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Pastor's still there, still preaching, still burying, he's a strong man
+6196 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Nuns at the convent take people in, feed them, pray for them, they're tough...
+6197 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Thick walls and it's quiet, that's the best I can say for it
+6198 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Churches are the first place they look, and the last place they give up on
+6199 | reg=civilian,family,worker,rescue|st=friendly | You'd be welcome, there's always a pew, sit wherever you like
+6200 | reg=civilian,family,worker,rescue|st=careful | Church? now? what for? God left
+6201 | reg=civilian,family,worker,rescue|st=careful | Find your own faith
+6202 | role=rescue_clergy | Our doors are always open... come in, rest, pray, or just sit in the quiet
+6203 | role=rescue_clergy | We hold vespers at dusk, you're welcome to stay, there's always a seat
+6204 | role=family_elder | Honey, I've been to church every Sunday for seventy years, and I'm not stopping now
+6205 | role=family_man,family_woman | We pray at the table... every meal, even if it's just a cracker
+6206 | reg=raider|st=neutral,careful | Church? There's one down the road, full of people praying, they made the mistake of locking the doors
+6207 | reg=raider|st=neutral,careful | I don't do church, preacher took my money once and told me it was God's will
+6208 | reg=raider|st=neutral,careful | Church is for people who still believe someone's listening
+6209 | reg=raider|st=neutral,careful | Sure, there's one, but if you go in I wouldn't turn my back on the pastor
+6210 | reg=raider|st=hostile | Church? You can pray all you like, nobody's answering!
+6211 | reg=raider|st=friendly | Honestly? I've been thinking about going, sit in the back, just to feel something
+6212 | reg=raider|st=friendly | Yeah, there's a little chapel, they take in anyone, no questions, I stayed a night once, they fed me
+6213 | reg=gang|st=neutral,careful | Church? My grandmother's church is still there, I think, the choir was singing last week
+6214 | reg=gang|st=neutral,careful | Preacher on the corner takes people in, he's good people, don't mess with him
+6215 | reg=gang|st=neutral,careful | Church's full of folks hiding, they got nowhere else to go
+6216 | reg=gang|st=hostile | Church? There's no church for you!
+6217 | reg=gang|st=friendly | I go sometimes, sit in the back pew, nobody bothers me
+6218 | reg=club|st=neutral,careful | Church? There's one on the hill, ringing the bell every evening, I like the sound
+6219 | reg=club|st=neutral,careful | Not a churchgoing man, but I respect those who are, there's one past the quarry
+6220 | reg=club|st=neutral,careful | Reverend at the little white one took in a dozen strays, fed 'em for a week
+6221 | reg=club|st=hostile | Church? Not for the likes of you!
+6222 | reg=crime|st=neutral,careful | Church, naturally, there's several in the county, all with congregations, all with secrets
+6223 | reg=crime|st=neutral,careful | Some pastors are more sympathetic than others
+6224 | reg=crime|st=friendly | I'd gladly escort you, if you'd like
+6225 | reg=prison|st=neutral,careful | Church? Oh God, yes, I want to, I want to pray, but I'm scared I'll burn up when I walk in
+6226 | reg=prison|st=neutral,careful | I found Jesus inside, I want to find Him again out here
+6227 | reg=prison|st=hostile | Don't talk to me about church!
+6228 | reg=prison|st=friendly | There's a small one, quiet, maybe we could sit together
+6229 | reg=outlaw|st=neutral,careful | Little country church, back in the woods, still ringing the bell, I think
+6230 | reg=outlaw|st=neutral,careful | Preacher there doesn't ask questions, hands out soup on Sundays
+6231 | reg=outlaw|st=friendly | I'll take you, friend, I haven't been in years
+6232 | reg=law|st=neutral,careful | The Methodist church is a designated shelter, ask for the pastor
+6233 | reg=law|st=neutral,careful | A few churches are open as shelters, got volunteers and some supplies
+6234 | reg=law|st=neutral,careful | Pastor Ellis runs a prayer group each evening, all are welcome
+6235 | reg=law|st=neutral,careful | I can't confirm any church as a shelter
+6236 | reg=law|st=hostile | Church gatherings are discouraged, they attract the dead
+6237 | reg=law|st=friendly | I go when I can, it helps, you're welcome to join me
+6238 | reg=military|st=neutral,careful | Chaplain services are available at the base, civilians may attend
+6239 | reg=military|st=neutral,careful | Churches are not on the approved shelter list
+6240 | reg=military|st=hostile | Religious gatherings are restricted
+6241 | reg=military|st=friendly | I try to attend, it keeps me sane
+6242 | role=soldier_green|st=neutral,careful | I pray in my bunk every night, does that count? I'm not sure it counts
+6243 | role=militia|st=neutral,careful | Our church is the heart of the township, we hold services in the barn now
+6244 | role=militia|st=neutral,careful | Pastor Ellis would welcome you, he welcomes everyone
+6245 | role=militia|st=friendly | Come Sunday, friend, bring your voice, we'll make room
+6246 | st=friendly,neutral | I don't know which churches still have people in them
+6247 | st=careful | A steeple doesn't tell you who's behind the door
+6248 | st=hostile | Go ask somebody who's in a forgiving mood
+6249 | reg=family,civilian|tmp=fresh|st=neutral,friendly | I keep thinking I should go, then I remember I don't know who's left to sit beside
+6250 | reg=military,swat,elite|st=neutral,careful | No verified aid station at a church, I can't send you to one
+6251 | reg=rescue|st=friendly,neutral | A church can hold people, that doesn't mean it has supplies for them
+6252 | reg=worker|st=friendly,neutral|world=building | Best roof repair I ever did was for a church, got paid in cash and three casseroles
+6253 | reg=club,outlaw,prison|st=neutral,careful | I wouldn't walk into any building just because I liked what it used to mean
+6254 | reg=raider,crime,gang|st=careful,hostile | A prayer won't make strangers open their doors
+6255 | reg=civilian|tmp=fresh|st=friendly | Cedar Grove still had folks in it Sunday, I ain't been back since Sunday
+6256 | reg=family|tmp=seasoned|st=friendly | Brother Stiles holds something every evening, no singing, he says singing carries
+6257 | reg=worker|tmp=seasoned|st=friendly,neutral | Little Bethel's got a hand pump well, I go for the water, not the sermon, Lord forgive me
+6258 | role=rescue_clergy|st=friendly | We meet at six, it ain't much of a service, a psalm, then we count who came back
+6259 | role=rescue_firefighter|st=friendly,neutral|world=building | Church basement's the coolest room in any building, that's why folks gather down there
+6260 | reg=civilian|tmp=seasoned|st=friendly | They pray at the Methodist one with the lights off, I sat in the back a while
+6261 | role=family_elder|st=friendly|mood=warm | Sixty-two years in the same pew, third from the front, left side, seat's still there
+6262 | role=rescue_medical|st=friendly,neutral | The clergy fella keeps a list of who's alive, worth more than a prayer right now
+6263 | role=law_sheriff|st=neutral|mood=grim | I've buried eleven people out of one church this month... so yes, there's a church
+6264 | role=soldier_nco|tmp=veteran|st=neutral | Chaplain went out with the second convoy, we say our own now, or we don't
+6265 | role=soldier_green|tmp=fresh|st=neutral | Mama'd want me in a church, I keep meaning to, I keep not going
+6266 | reg=elite|tmp=veteran|st=neutral|mood=grim | I've cleared four churches, two had people, two had what was left of people
+6267 | reg=club|st=neutral | Got baptized in the Ohio when I was nine, that's the last church business I did
+6268 | role=crime_member|st=neutral | Church folks feed people and don't ask questions, don't tell 'em I said useful
+6269 | role=mercenary|st=neutral | Churches, schools, firehouses, people gather where they gathered before, every time
+6270 | reg=worker|tmp=seasoned|st=neutral|mood=grim | They ring the bell at Cedar Grove when somebody dies, it's been ringing a lot
+6271 | reg=family,civilian|tmp=seasoned|st=neutral|mood=sad | Marquee out front still says the Fourth of July picnic, nobody's changed the letters
+6272 | reg=civilian,family|tmp=fresh|st=careful | I don't know, I used to go, I don't know what I'd say in there now
+6273 | role=civilian_loner|st=careful | Lot of people in one room, all breathing on each other, no thank you
+6274 | role=law_trooper|st=careful | There's a group in a church that don't want a uniform walking in, I respect that
+6275 | reg=swat|st=careful | Unconfirmed, any building with fifty people in it, I approach slow
+6276 | role=deserter|st=careful,neutral | I slept in a church balcony three nights, nobody ever looks up, that's my advice
+6277 | role=militia|st=careful|world=road | They pray, we watch the road, don't go in armed, they'll ask you to step out
+6278 | reg=family|tmp=fresh|st=careful|mood=sad | My girl asked if God's asleep, I said maybe he's busy, don't make me say more
+6279 | reg=raider|tmp=predator|st=hostile | A church? Sure, go on in and pray, see if He gets to you before we do
+6280 | reg=gang|tmp=predator|st=hostile|world=door | Church folks are the easiest people in this county, they open the door every time
+6281 | role=raider_boss|tmp=predator|st=hostile | We leave churches alone, not out of respect, they got nothing worth the walk
+6282 | reg=prison|tmp=predator|st=hostile | Chaplain came round every Sunday for four years, never once brought me a smoke
+6283 | reg=civilian|tmp=fresh|st=hostile | I prayed six days straight, don't ask me about churches
+6284 | reg=civilian,worker|tmp=seasoned|st=hostile | Go if it helps you, it quit helping me somewhere around the ninth
+6285 | reg=club|st=friendly | I'll walk you over, {g:brother|sister}, it's a good place
+6286 | role=law_deputy|st=neutral | There's a congregation meeting somewhere on {street}, I let them be, they let me be
+
+##### ASK_COLD_FEEL #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "are you cold" / "are you freezing" / "you warm enough"
+6287 | NPC | It's winter, cold comes with the territory
+6288 | NPC | Cold enough that I notice, not enough that I stop
+6289 | NPC | Cold? Can't tell anymore, everything's the same temperature now
+6290 | NPC | Cold's cold, ask me again when it's worse

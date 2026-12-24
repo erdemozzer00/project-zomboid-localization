@@ -1,0 +1,510 @@
+# ESKI31RD_3.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_3.txt. Yalnızca N | Türkçe yaz. 741–1110 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### RELOAD #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Şarjör değiştiriyor/silahı dolduruyor; ekibe 'koruyun'.
+741 | tmp=fresh | Wait! It's empty! I gotta-- hold on!
+742 | tmp=fresh | Shit, my hands, stop shaking, stop shaking!
+743 | tmp=seasoned | Loading up, need some space
+
+##### SAFE_MOMENT #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Kısa bir güvende an; derin nefes.
+744 | role=family_youth,family_woman|mood=sad | Can we pretend it's a normal Sunday? Just for a minute?
+745 | reg=civilian,family,worker,rescue | Is this what peace feels like? I forgot, honestly
+746 | reg=worker | Quiet shift, don't jinx it
+747 | reg=civilian,family,worker|tmp=fresh|mood=sad | Hmmm, hmm, hmmm, sorry, it's something my mom used to sing
+748 | reg=civilian,family,worker|tmp=fresh|mood=sad | I keep wanting to hum. Feels wrong with it this quiet
+749 | reg=civilian,family,worker|tmp=fresh|hour=16,5|mood=sad | Please God, please just let it stay quiet for tonight
+750 | reg=civilian,family,worker|tmp=fresh|mood=fear | Is it over? Is it really over? For now?
+751 | reg=civilian,family,worker|tmp=fresh|mood=fear | It's too quiet, it's too quiet, but I'll take it
+752 | reg=civilian,family,worker|tmp=seasoned|mood=calm | Humming something low, a hymn, an old one, don't remember all the words
+753 | reg=civilian,family,worker|tmp=seasoned|mood=calm | Feet up a minute, but I'm keeping one eye open
+754 | reg=civilian,family,worker|tmp=seasoned|mood=calm | Quiet moments are free, enjoy them
+755 | reg=civilian,family,worker|mood=funny | Do-do-do-do, I can't stop the song, it's stuck in my head, heh
+756 | role=rescue_medical | Hmm hmm hmmm, lullaby, I used it on the kids' ward, calms them down
+757 | role=rescue_medical | Gonna wash up and restock the kit, breathe a minute
+758 | role=rescue_clergy | Bless this little place, bless these good people
+759 | role=rescue_clergy | Praying for you, praying for the whole world, why not
+760 | role=rescue_clergy | Be still, my soul, be still, that's the one I like
+761 | reg=civilian,family,worker|mood=warm | Whisper a prayer for everyone who didn't make it
+762 | reg=civilian,family,worker|hour=4,9|mood=warm | Thank you, Lord, for one more sunrise, and one more sunset
+763 | hour=21,4 | Quiet in the dark, soft crickets, a distant owl, almost peaceful
+764 | hour=21,4 | Stars out, no moon, no noise, no trouble
+765 | hour=21,4 | Hmmm, hmm, a night song, sleepy, slow
+766 | hour=5,8 | Sunrise, soft light, birds again, God, this is nice
+767 | hour=5,8|world=fog | Quiet morning, mist on the ground, it looks like heaven
+768 | hour=17,20 | Sunset, orange sky, long shadows, a good time for a prayer
+769 | hour=17,20 | Golden hour, they used to call it, the best light of the day
+770 | reg=civilian,family,worker,rescue|tmp=fresh | Is it over? Please say it's over, even for a little while
+771 | reg=civilian,family,worker,rescue|tmp=fresh | I've got goosebumps from the quiet, is that weird?
+772 | reg=civilian,family,worker,rescue|tmp=fresh | Is it over? Are we okay? Please say we're okay for a minute
+773 | reg=civilian,family,worker,rescue|tmp=fresh | This is nice, so nice, I'm not even going to think about tomorrow
+774 | reg=civilian,family,worker,rescue|tmp=seasoned | Don't jinx it, don't even say it, just enjoy
+775 | reg=civilian,family,worker,rescue|tmp=seasoned | Quiet, huh? I'll take it, and I'll still keep one eye open
+
+##### SHOUT_HEARD_CAREFUL #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Uzaktan gelen bir bağırışa cevap veriyor.
+776 | reg=civilian,worker|tmp=seasoned,veteran|world=fence | If {he} comes past the fence, {he}'s not leaving
+777 | reg=family,civilian|tmp=fresh | Oh God, {he}'s coming this way, isn't {he}?
+778 | reg=worker,rescue,civilian | We don't know {him} and we don't want to
+779 | reg=family,civilian,rescue|tmp=fresh | Walk away, {mister}, please just walk away
+780 | reg=worker,family | Gate stays shut, I don't care what {he}'s selling
+781 | reg=civilian,family,crime | Don't answer {him}, not one word
+782 | reg=worker,family,outlaw|tmp=seasoned|world=window | {he} yells again, I want somebody at the side window
+783 | reg=civilian,family|tmp=fresh | Oh God, {he}'s coming closer, {he} is, isn't {he}?
+784 | reg=civilian,family|tmp=fresh | Please don't answer {him}, please, please
+785 | reg=family,worker,civilian | Gate stays shut, I don't care how nice {he} sounds
+786 | reg=family,worker,civilian | Bar the gate, then we'll hear what {he} wants
+787 | reg=outlaw,worker,raider | One more holler and I put one in the dirt by {his} feet
+788 | reg=civilian,family,rescue|tmp=fresh | Walk on, {mister}, please just walk on by
+789 | reg=worker,family,outlaw|tmp=seasoned | Don't look at {him}, look past {him}, at the corn
+790 | reg=worker,outlaw,crime|tmp=seasoned,veteran | Twice from the same spot, {he} ain't moving, why ain't {he} moving?
+791 | reg=outlaw,crime,worker|tmp=veteran | Shouting at a house is how a {g:man|woman} counts guns, nobody answer
+
+##### SHOUT_HEARD_FRIENDLY #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Uzaktan gelen bir bağırışa cevap veriyor.
+792 | reg=civilian,family,worker | That's the one who brought the water, let {him} in
+793 | reg=civilian,worker,outlaw | Somebody answer {him} before {he} does it again
+794 | reg=civilian,worker|tmp=seasoned | That's a live {g:man|woman} yelling, I could cry, I won't, but I could
+795 | reg=rescue,family,civilian|mood=warm | Answer {him}, kindly, folks remember kindly
+
+##### SHOUT_HEARD_HOSTILE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Uzaktan gelen bir bağırışa cevap veriyor.
+796 | reg=family,civilian,worker,law | That's {him}! That's the one!
+797 | reg=law,military,family,civilian|world=trees | There's the shooter, don't let {him} get to the trees
+798 | reg=family,civilian,worker,outlaw | Everybody up! {He}'s back!
+
+##### SHOUT_HEARD_NEUTRAL #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Uzaktan gelen bir bağırışa cevap veriyor.
+799 | reg=civilian,family,worker | What in the world is {he} yelling about?
+800 | reg=civilian,family,worker | Was that a name {he} said? Anybody catch a name?
+801 | reg=civilian,family,worker | Is {he} talking to us or to {himself}? Hard to tell out here
+802 | reg=civilian,worker,outlaw|tmp=seasoned | Stranger's shouting, keep an eye on {him}
+803 | reg=family,civilian,worker | What does {he} want? Don't answer {him} yet
+804 | reg=worker,outlaw,crime,club | Somebody tell that fool to shut {his} mouth
+805 | reg=rescue,worker | Whoever that is, {he}'s alive, that's something
+806 | reg=civilian,worker,outlaw | Great, now every dead thing in {town} knows where we are
+807 | reg=civilian,worker,outlaw | Somebody's out there running {his} mouth at the whole county
+808 | reg=civilian,family,worker|tmp=seasoned | Keep your hands where {he} can see them, but don't wave
+809 | reg=rescue,worker,civilian | {he} don't sound hurt, {he} sounds loud
+810 | reg=worker,outlaw,civilian|tmp=seasoned | Don't answer yet, let {him} yell twice
+811 | reg=civilian,worker|tmp=seasoned | Hollering at nothing, I've done it myself, I won't judge {him}
+812 | reg=worker,outlaw,law|tmp=seasoned,veteran | Could be a {g:man|woman} in trouble, could be bait for one
+813 | reg=family,civilian,worker|tmp=seasoned | Hush now, let {him} come to us if {he}'s coming
+814 | reg=worker,civilian,outlaw|mood=funny | Man's got a set of lungs on {him}, I'll give {him} that much
+815 | reg=outlaw,worker|hour=11,17|mood=funny|world=hot | Hollering in this heat in Kentucky, {he}'ll pass out before {he} finds us
+
+##### NIGHT_CANT_SEE #####
+# 
+816 | NPC | Where are they shooting from?? Can't see shit!
+817 | NPC | Can't see a damn thing out here
+818 | NPC | Where the hell is that coming from
+819 | NPC | I can't see them, I can't see anything
+820 | NPC | Somebody's out there, I just can't find them in this dark
+821 | NPC | Too dark, I got nothing, nothing at all
+822 | NPC | Who's shooting? Where? I can't see
+823 | NPC | Come out where I can see you
+824 | NPC | I know you're out there, I just can't see you
+825 | NPC | It's pitch black, I can't tell where it's coming from
+826 | NPC | Show yourself, I can't see jack out here
+827 | NPC | Stay low, I can't see where they are
+828 | reg=raider,gang,outlaw,crime,club,prison,military,elite | Can't see shit, can't see shit, who's got eyes on them
+829 | reg=raider,gang,outlaw,crime,club,prison,military,elite | Where's the muzzle flash, where, I got no eyes on them
+830 | reg=raider,gang,outlaw,crime,club,prison,military,elite | Dark as hell, I can't see a damn thing
+831 | reg=raider,gang,outlaw,crime,club,prison,military,elite | Anyone got eyes on that shooter? Anyone?
+832 | reg=raider,gang,outlaw,crime,club,prison,military,elite | Night's eating my eyes, I got nothing out there
+833 | reg=civilian,family,worker | Please, I can't see who it is, please stop
+834 | reg=civilian,family,worker | Oh God, who's out there, I can't see anyone
+835 | reg=civilian,family,worker | I can't see them, where are they, where
+836 | reg=civilian,family,worker | Don't know where it's coming from, it's too dark
+837 | reg=law,swat,rescue,military | Shots fired, no visual, I repeat no visual
+838 | reg=law,swat,rescue,military | Can't get a visual in this dark, hold position
+839 | reg=law,swat,rescue,military | I have no eyes on the shooter, stay behind cover
+
+##### NIGHT_LIGHT_SPOTTED #####
+# 
+840 | NPC | Light! There!
+841 | NPC | I see a light, over there
+842 | NPC | Torch! Somebody's got a torch
+843 | NPC | Light moving out there, get on it
+844 | NPC | There, that light, that's them
+845 | NPC | Somebody lit up out there, easy target
+846 | NPC | Flashlight, right there, I see it
+847 | NPC | Got a light, got a light, over there
+848 | reg=raider,gang,outlaw,crime,club,prison,military,elite,swat,law | Idiot's got a light on, put him down
+849 | reg=raider,gang,outlaw,crime,club,prison,military,elite,swat,law | Lit up like a Christmas tree, take the shot
+850 | reg=raider,gang,outlaw,crime,club,prison,military,elite,swat,law | There he is, kill that light
+851 | reg=raider,gang,outlaw,crime,club,prison,military,elite,swat,law | Light, two o'clock, drop him
+852 | reg=civilian,family,worker | There's a light, somebody's coming
+853 | reg=civilian,family,worker | Someone's out there with a light, get back
+854 | reg=civilian,family,worker | Is that a flashlight? Who is that
+
+##### GENERIC #####
+# Konuşma penceresinde. NPC oyuncuya bir şey sordu ya da teklif etti, oyuncu HAYIR düğmesine bastı; bu, NPC'nin o cevaba yüz yüze tepkisi. Oyuncu okuyup konuşmaya devam eder. Genel bir soruya verilen cevap.
+855 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Good to know where we stand
+
+##### NPC_OPEN #####
+# Konuşma penceresinde. NPC oyuncuya bir şey sordu ya da teklif etti, oyuncu HAYIR düğmesine bastı; bu, NPC'nin o cevaba yüz yüze tepkisi. Oyuncu okuyup konuşmaya devam eder. NPC açılışta 'iyi misin / her şey yolunda mı' gibi bir şey sormuştu.
+856 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Aww, hey, it's okay, it's okay not to be okay
+857 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Not okay is the new okay, I guess, tell me what hurts
+858 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Nobody's okay anymore, you're just the first one to admit it
+859 | reg=civilian,family,worker,rescue|st=careful,neutral | Hmm, not okay how? Hurt? Hungry? Infected?
+860 | NPC | Shit, hurt, hungry, or just all of it? Ask me what you need, I can't promise I've got it
+861 | NPC | Me neither, honestly, we don't have to pretend for a minute
+862 | NPC | Take a breath, you're here, you're talking, start with that
+863 | NPC | I'm sorry, I don't have some big speech, I can listen, though
+864 | NPC | Alright, one thing at a time, what do you need to know?
+865 | NPC | No, I didn't figure, sit down and start with the worst part
+866 | NPC | Alright, you don't have to perform for me, what do you need?
+867 | NPC | I hear you, I won't tell you it gets better, ask me something useful instead
+868 | NPC | Copy, sit down before you fall down, then talk
+869 | NPC | Okay, I've got water and a bad attitude, which do you want first?
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+870 | NPC | and keep a distance from mine
+871 | NPC | and you can't afford it!!
+872 | NPC | like me
+873 | NPC | I hand out warnings, and you've had yours
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+874 | NPC | mostly because nobody takes it
+875 | NPC | you've got good sense, I can tell
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+876 | NPC | nobody tells you your feet will outlive your good sense
+877 | NPC | a full pack kills you faster than hunger
+878 | NPC | the rest will follow, or they won't
+879 | NPC | the rest is luck
+880 | NPC | it'll matter when one of them stops being a neighbor
+881 | NPC | three if you can
+882 | NPC | a song, a story, a name, a recipe
+883 | NPC | it keeps the dark off
+884 | NPC | names, dates, places
+885 | NPC | you'll forget, and it'll matter
+886 | NPC | thirst makes you stupid before it makes you dead
+887 | NPC | forgive quickly, that's a balance I haven't mastered
+888 | NPC | especially now
+889 | NPC | the hero's the one who doesn't come back
+890 | NPC | you'll thank me
+891 | NPC | infection kills quieter than teeth
+892 | NPC | most of them aren't yours
+893 | NPC | boredom is safety, and safety is rare
+894 | NPC | a busy hand is a calm hand...
+895 | NPC | you can tell a lot, before they open their mouths
+896 | NPC | and don't carry what you can't use
+897 | NPC | out loud, every time
+898 | NPC | it costs nothing, and it's worth everything
+899 | NPC | I know, boring
+900 | NPC | but a slip-on comes off when you run, and you don't get a second try
+901 | NPC | I found out the hard way, in a cellar, in the dark, with company
+902 | NPC | it's morbid, but if you go down, somebody can tell your mama
+903 | NPC | not to keep them out, to hear when the living come in...
+904 | NPC | wet feet will end you faster than hunger
+905 | NPC | ask me how I know
+906 | NPC | actually don't
+907 | NPC | for the next person who's hungry, or for you, tomorrow
+908 | NPC | it tricks your stomach into thinking there's more
+909 | NPC | one stash goes bad, you still have the other
+910 | NPC | my daddy taught me, hunting
+911 | NPC | it's quiet, it works
+912 | NPC | it'll hold a tarp, a body, or a boat
+913 | NPC | for the door, the gun, or a friend
+914 | NPC | if you can
+915 | NPC | they hear it first, and they love you anyway
+916 | NPC | somebody's using it, and they'll come back
+917 | NPC | it's good for your head
+918 | NPC | not during, after
+919 | NPC | during you don't have time
+920 | NPC | it's easier on whoever has to find you
+921 | NPC | I forgot that once
+922 | NPC | we don't need to discuss what happened
+923 | NPC | manners are the last thing to go, and the first thing people trust
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+924 | NPC | later it's a scramble
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+925 | NPC | the morning's a better teacher
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+926 | NPC | breakfast first
+927 | NPC | the morning's for looking
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+928 | NPC | survival is mostly routine
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+929 | NPC | a week is nothing, a month is long
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|hour=16,5|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+930 | NPC | not tomorrow
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+931 | NPC | I've buried a few who did!!
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+932 | NPC | when your heart's hammering, count your breaths, one to ten, and again
+933 | NPC | something cold, something heavy
+
+##### ASK_ADVICE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+934 | NPC | and never trust a woman who says "I've got it"
+935 | NPC | you never know
+
+##### ASK_ADVICE · reg=civilian,family|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+936 | NPC | I used to ask my wife where we kept the towels
+
+##### ASK_ADVICE · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+937 | NPC | a still man is a hidden man
+938 | NPC | less noise, less smell
+939 | NPC | smell carries
+940 | NPC | water keeps no secrets, but it keeps your trail
+941 | NPC | they don't crackle
+942 | NPC | it cures meat, cleans wounds, and buys friends
+943 | NPC | things crawl in
+944 | NPC | the woods settle, and tell you what's there
+945 | NPC | it's cheaper than a map
+
+##### ASK_ADVICE · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+946 | NPC | you'd be surprised how useful
+947 | NPC | that's three rules, and they've never failed me
+948 | NPC | my mother said that... and she buried three husbands...
+949 | NPC | especially not at the kitchen
+950 | NPC | we know where the bodies are buried
+951 | NPC | and I mean that literally, these days
+
+##### ASK_ADVICE · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+952 | NPC | kids need it, and so do we
+953 | NPC | there's a balance, and I haven't found it yet
+954 | NPC | you'll find the strength somewhere
+955 | NPC | somebody has to be awake
+956 | NPC | and let them see you smile
+
+##### ASK_ADVICE · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+957 | NPC | heroes die first in every movie
+958 | NPC | and learn to hide, and learn to be quiet
+959 | NPC | in that order
+960 | NPC | if you can find any
+961 | NPC | believe me, nobody can run in dress shoes
+962 | NPC | and keep your mouth shut
+
+##### ASK_ADVICE · role=law_deputy|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+963 | NPC | Yeah, easy for me to say... take a second, though, think it through
+
+##### ASK_ADVICE · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+964 | NPC | and your mouth shut
+965 | NPC | not after
+
+##### ASK_ADVICE · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+966 | NPC | it organizes your mind
+967 | NPC | it costs nothing, and it returns
+968 | NPC | a burden shared is lighter
+969 | NPC | prayer is better after rest
+970 | NPC | the rest is easier after that
+
+##### ASK_ADVICE · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+971 | NPC | before you sit, before you speak
+972 | NPC | it works for smoke, and it works for bullets
+973 | NPC | I've carried men who forgot
+974 | NPC | and trust your gear more
+975 | NPC | not a coat, not a photograph
+976 | NPC | not a dog
+
+##### ASK_ADVICE · role=swat_lead|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+977 | NPC | Someone will panic, leave room for that
+
+##### ASK_ADVICE · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+978 | NPC | it's true for everything, even bandages
+979 | NPC | a dull blade is a dangerous blade
+980 | NPC | two sets of hands, two sets of eyes
+981 | NPC | even now, especially now
+982 | NPC | if a door doesn't open, it's telling you something
+
+##### ASK_ADVICE · st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+983 | NPC | You're gonna get things wrong, we all are, doesn't mean you're no good at this
+
+##### ASK_ADVICE · tmp=fresh|day=0,7 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+984 | NPC | You wanted something useful, I know, I just... that's all I can think about
+985 | NPC | And I only heard bits of it, don't go doing something because I said it sounded alright
+
+##### ASK_ADVICE · tmp=fresh|fact=recent_zombie_contact #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+986 | NPC | God, listen to me, like that's a normal thing to say
+987 | NPC | Things, fuck, I don't know what to call them
+
+##### ASK_AGE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "how old are you" / "what is your age" / "how old r you"
+988 | reg=civilian,family,worker,rescue|st=friendly,neutral | Thirty-four, though lately I feel eighty, and sometimes twelve
+989 | reg=civilian,family,worker,rescue|st=friendly,neutral | Forty-one... I think, forty-two next month, if there IS a next month
+990 | reg=civilian,family,worker,rescue|st=friendly,neutral | Old enough to know better, young enough to still try
+991 | reg=civilian,family,worker,rescue|st=friendly,neutral | Twenty-six... I was supposed to get married in September
+992 | reg=civilian,family,worker,rescue|st=friendly,neutral | Seventeen, don't tell my mom, I told her I was eighteen so she'd let me go
+993 | reg=civilian,family,worker,rescue|st=friendly,neutral | Fifty-three, and I've never felt it more than today
+994 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sixty-two, and my knees are asking if we can stop now
+995 | reg=civilian,family,worker,rescue|st=friendly,neutral | Almost thirty, I had a whole plan for thirty
+996 | reg=civilian,family,worker,rescue|st=friendly,neutral | Twenty-two, I just graduated, I was going to be a nurse, I'm a nurse, I guess, just without the hospital
+997 | reg=civilian,family,worker,rescue|st=friendly,neutral | Forty-eight, which is old enough to be tired, and too young to quit
+998 | reg=civilian,family,worker,rescue|st=friendly,neutral | Seventy-eight, and I'm not done yet, don't count me out
+999 | reg=civilian,family,worker,rescue|st=friendly,neutral | Nineteen, and I feel like I've lived a hundred years since Friday...
+1000 | reg=civilian,family,worker,rescue|st=friendly,neutral | Thirty-eight
+1001 | reg=civilian,family,worker,rescue|st=friendly,neutral | Twenty-three
+1002 | reg=civilian,family,worker,rescue|st=friendly,neutral | Old enough to know a lot of things I wish I didn't
+1003 | reg=civilian,family,worker,rescue|st=friendly,neutral | Fifty-two
+1004 | reg=civilian,family,worker,rescue|st=friendly,neutral | Forty-four
+1005 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sixty-seven
+1006 | reg=civilian,family,worker,rescue|st=careful | That's rude to ask a lady
+1007 | reg=civilian,family,worker,rescue|st=careful | My age is my business
+1008 | reg=civilian,family,worker,rescue|st=careful | Old enough to shoot straight, that's all you need to know about me
+1009 | role=rescue_medical|st=friendly,neutral | Thirty-six, and I've aged ten years in ten days, ask me again tomorrow, I'll be forty-six
+1010 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Old enough to remember when the world made sense
+1011 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Ask me tomorrow, I'll be a day older
+1012 | reg=raider|st=neutral,careful | Old enough to know better, young enough to not give a shit
+1013 | reg=raider|st=neutral,careful | Twenty-six, why, you thinking I'm too young for this
+1014 | reg=raider|st=neutral,careful | How old? Old enough to put you in the ground
+1015 | reg=raider|st=neutral,careful | Thirty-three, and it feels like ninety these days
+1016 | reg=raider|st=neutral,careful | Does it matter? Age doesn't mean anything out here
+1017 | reg=raider|st=hostile | Old enough to kill you, that's how old
+1018 | reg=raider|st=friendly | Thirty-one, you? You look like you've had a rough week
+1019 | reg=gang|st=neutral,careful | Nineteen, but I've lived like a man since I was twelve
+1020 | reg=gang|st=neutral,careful | Old enough to run things, that's how old
+1021 | reg=gang|st=neutral,careful | Twenty, why? You think I'm a kid
+1022 | reg=club|st=neutral,careful | Forty-four, and the knees feel every year
+1023 | reg=club|st=neutral,careful | Old enough to remember when this was a quiet county
+1024 | reg=club|st=neutral,careful | Fifty-one, and I've buried a lot more people since last week
+1025 | reg=club|st=hostile | Old enough to know better than to answer you
+1026 | reg=club|st=friendly | Thirty-eight, ask my back how it feels
+1027 | reg=crime|st=neutral,careful | That is a personal question
+1028 | reg=crime|st=neutral,careful | Old enough to be careful
+1029 | reg=crime|st=neutral,careful | Forty, give or take
+1030 | reg=crime|st=friendly | Thirty-five, and I've got the knees to prove it
+1031 | reg=prison|st=neutral,careful | Twenty-nine, but it felt like a hundred in there
+1032 | reg=prison|st=neutral,careful | Thirty-four, I think, I lost count
+1033 | reg=prison|st=hostile | Why?! Why do you wanna know?!
+1034 | reg=prison|st=friendly | Twenty-seven, I was supposed to get out at thirty
+1035 | reg=outlaw|st=neutral,careful | Forty, forty-one, I stopped counting birthdays a while ago
+1036 | reg=outlaw|st=neutral,careful | Old enough to know how to survive, young enough to do it
+1037 | reg=outlaw|st=friendly | Pushing fifty, and still standing, can you believe it
+1038 | role=deserter|st=neutral,careful | Twenty-two, and I feel eighty
+1039 | reg=law|st=neutral,careful | Forty-two, why do you ask
+1040 | reg=law|st=hostile | That is not relevant
+1041 | reg=law|st=friendly | Thirty-nine, still got a few good years in me
+1042 | role=law_sheriff|st=neutral,careful | Fifty-eight, and tired
+1043 | reg=military|st=neutral,careful | Twenty-eight, almost done with my enlistment
+1044 | reg=military|st=friendly | Twenty-one, my mom'd kill me if she knew I was here
+1045 | role=soldier_green|st=neutral,careful | Nineteen... I'm only nineteen, I shouldn't be here
+1046 | role=soldier_green|st=neutral,careful | Um, twenty? I think I'm twenty
+1047 | reg=elite|st=neutral,careful | Not your concern, move along
+1048 | role=militia|st=neutral,careful | Fifty-three, which is old enough to know exactly what I'm doing
+1049 | role=militia|st=neutral,careful | Forty-six, with a bad shoulder
+1050 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Twenty-three, turned twenty-three on the eighth, had a cake from the grocery with my name spelled wrong
+1051 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Old enough to know better than to be out here, young enough I don't know what else to do
+1052 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Thirty-one, my mother still sends me a card with five dollars in it every year, sent, she sent me one
+1053 | reg=civilian,family|role=family_man,civilian_man|tmp=fresh|st=friendly,neutral | Thirty-nine, forty in September, if there's a September, my wife was planning a party, she'd already bought the hats
+1054 | reg=family|role=family_youth|tmp=fresh|st=friendly,neutral | I'm seventeen, please don't tell me I'm old enough, everybody keeps telling me I'm old enough
+1055 | reg=civilian,family|role=family_elder|tmp=seasoned|st=friendly,neutral | Sixty-eight, buried a wife, a war and two good dogs, figured I'd seen the worst of it, figured wrong
+1056 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Forty-one, I think, quit counting days, so I might be forty-two by now and nobody sang
+1057 | reg=civilian,family,worker,rescue|st=hostile | Why, you figuring whether you can take me? Try it
+1058 | reg=rescue|role=rescue_firefighter|st=friendly,neutral | Thirty years on the fire department, do the math, my knees'll tell you I'm a hundred
+1059 | reg=rescue|st=friendly,neutral | Old enough to have held a lot of hands at the end, young enough to keep doing it a while yet
+1060 | reg=worker|st=friendly,neutral | Fifty-two, thirty years of it at the distillery, they always said the angels took their share, took everybody's now
+1061 | reg=law,swat|st=friendly,neutral | Forty-four, twenty-one years with the department, was going to put in my papers at twenty-five
+1062 | reg=law,swat|st=friendly,neutral | Old enough to remember when this badge meant something to folks, that was two weeks ago
+1063 | reg=law,swat|st=careful,hostile | My age isn't the subject, your hands are, keep them visible
+1064 | reg=military|tmp=fresh|st=friendly,neutral | Eighteen, nineteen in October, I enlisted for the college money
+1065 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Thirty-six, old for the job, young for the rank, neither one matters much out here
+1066 | reg=elite|st=friendly,neutral | Old enough
+1067 | reg=military,elite|st=careful,hostile | Doesn't concern you, give us some space
+1068 | reg=outlaw,crime|st=friendly,neutral | Thirty-some, had a birthday in county lockup once, fellas made me a cake out of honey buns, best one I ever had
+1069 | reg=outlaw,crime|st=friendly,neutral | Twenty-nine, spent most of it being told I wouldn't see thirty, starting to think they were onto something
+1070 | reg=raider,gang,club,prison|st=friendly,neutral | Old enough to have done time, young enough to do it again, not that anybody's left to lock me up
+1071 | reg=raider,gang,club,prison|st=friendly,neutral | What's it to you? You counting how long I got left? Longer than you, bet on it
+1072 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Old enough to know strangers asking cute questions usually want something
+1073 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Older than you're gonna get if you don't shut up and move
+1074 | reg=civilian|tmp=fresh|st=friendly,neutral | Twenty-six, I keep thinking that's too young for this, then I look around
+1075 | reg=family|st=neutral,friendly | Thirty-eight, feels like sixty since the fourth
+1076 | reg=worker|tmp=seasoned|st=neutral | Fifty-one, working since I was fifteen, so call it seventy in the joints
+1077 | role=rescue_medical|st=neutral | Twenty-nine, Aged out of a nursing shift and into whatever this is
+1078 | role=rescue_clergy|st=friendly,neutral | Sixty-four, preached forty of 'em, never had a month like this one
+1079 | role=rescue_firefighter|st=neutral | Forty-three, twenty on the job, both those numbers feel made up now
+1080 | reg=civilian|tmp=seasoned|st=neutral | Old enough to remember when a siren meant a tornado
+1081 | role=family_elder|st=neutral,friendly | Eighty-one in November, if there's a November
+1082 | role=law_deputy|st=neutral | Twenty-four, I got this badge in March, March!
+1083 | role=law_sheriff|st=neutral|mood=sad | Sixty-two, I was going to retire in the spring and buy a bass boat
+1084 | role=soldier_nco|tmp=veteran|st=neutral | Thirty-six, half of it in green, wouldn't know how to do anything else now
+1085 | role=soldier_green|tmp=fresh|st=neutral | Nineteen, twenty in October, I keep saying that like it's a plan
+1086 | reg=elite|tmp=veteran|st=neutral,careful | Old enough, and that's all you're getting
+1087 | reg=club|st=neutral | Forty-seven, riding since I was thirteen, broke both collarbones doing it
+1088 | reg=prison|tmp=predator|st=hostile,neutral | Thirty-one, nine of 'em in a state facility, you do the rest of the arithmetic
+1089 | reg=civilian|tmp=fresh|st=hostile | Why does that matter? Does any of it matter? Nothing matters, so
+
+##### ASK_AGE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1090 | NPC | but I feel eighty-eight
+1091 | NPC | some days, a hundred
+1092 | NPC | I was going to turn twenty-four in August
+1093 | NPC | And young enough to keep going anyway
+1094 | NPC | my knees say sixty
+1095 | NPC | my heart says thirty
+1096 | NPC | I've been grown for about a week
+1097 | NPC | middle-aged, middle of nowhere, middle of the end
+1098 | NPC | retired, tired, and inspired
+
+##### ASK_GROUP #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1099 | reg=civilian|tmp=fresh|st=neutral|mood=sad | Group? There's me, there used to be six of us in a house on {street}
+
+##### ASK_GROUP · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1100 | NPC | are you trying to count us?
+1101 | NPC | people who'd hurt you
+1102 | NPC | with you listening?
+
+##### ASK_GROUP · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1103 | NPC | they'd like you
+
+##### ASK_GROUP · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1104 | NPC | the dog's the only one who never complains
+1105 | NPC | it's a lot of personalities
+1106 | NPC | we have eight
+1107 | NPC | we say the other four's names at dinner
+1108 | NPC | he's nine
+1109 | NPC | he asks a lot of questions
+1110 | NPC | we pray, and we cook, and we argue about the cooking

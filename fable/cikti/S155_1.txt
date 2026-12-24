@@ -1,0 +1,59 @@
+1 | Sunucu büyüklüğü
+2 | A-Life'ın oyuncu sayısına göre nasıl plan yapacağını belirler. Otomatik, kademeyi çevrimiçi görülen en yüksek oyuncu sayısına göre seçer (4'e kadar Tek kişi/Co-op, 16'ya kadar Küçük, 50'ye kadar Büyük, fazlası Dev). Tek kişi/Co-op: klasik sınırlar, dünya için tek zar, tek oyunculudaki gibi. Küçük/Büyük/Dev: oyuncu kümesi başına NPC sınırları kümedeki oyuncularla artar, sunucu sınırı yük altında düşer (isteğe bağlı), küme başına bir karşılaşma zarı atılır (her turda 2/3/4), baskınlar kümeler arasında sırayla döner, uzak gruplar arka plana alınıp uzaktaki gezgin gruplara dönüşür ve bir oyuncu yaklaşınca geri gelir; dünya havuzu ve uzaktaki gezgin grup sınırı da büyür. Tek oyunculu her zaman Tek kişi/Co-op gibi oynanır.\nVarsayılan Otomatik (1).
+3 | Otomatik
+4 | Tek kişi / Co-op
+5 | Küçük sunucu (en fazla 16)
+6 | Büyük sunucu (en fazla 50)
+7 | Dev sunucu (en fazla 100)
+8 | [Uzman] Oyuncu kümesi birleşme mesafesi (kare)
+9 | A-Life çevrelerindeki NPC'leri planlarken birbirine bundan yakın oyuncular tek küme sayılır. 0 ise değer Sunucu büyüklüğü ayarından alınır: 180, Dev 160.\nVarsayılan 0.
+10 | [Uzman] Arka plana alınan gruplar için ek yer
+11 | Sunucunun arka plana aldığı uzak gruplar için uzaktaki gezgin grup listesine, normal sınırın üstüne eklenen satır sayısı. 0 ise değer Sunucu büyüklüğü ayarından alınır: Tek kişi/Co-op 0, Küçük 24, Büyük 60, Dev 100.\nVarsayılan 0.
+12 | [Uzman] Kümedeki her ek oyuncu için eklenen NPC
+13 | Sunucuda (Küçük ve üstü) her oyuncu kümesi, Gezgin hayatta kalan sınırı (NPC) değerine ek olarak ilkinden sonraki her oyuncu için bu kadar NPC daha barındırabilir; küme sınırını aşamaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Tek kişi/Co-op 0, Küçük 3, Büyük 2, Dev 2.\nVarsayılan 0.
+14 | [Uzman] Oyuncu kümesi başına NPC sınırı
+15 | Sunucuda (Küçük ve üstü) bir oyuncu kümesinin barındırabileceği en fazla etkin ve yakındaki NPC sayısı. 0 ise değer Sunucu büyüklüğü ayarından alınır: sabit sınır yoktur, kümedeki oyuncularla birlikte sunucu sınırına kadar artar (Tek kişi/Co-op = Gezgin hayatta kalan sınırı (NPC); cluster_dynamic_cap kapalıyken Küçük 40, Büyük 36, Dev 32).\nVarsayılan 0.
+16 | [Uzman] Oyuncu kümesi başına en küçük NPC payı
+17 | Sunucu sınırı oyuncu kümeleri arasında paylaştırılırken hiçbir küme bundan azını almaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 8, Büyük 6, Dev 5.\nVarsayılan 0.
+18 | [Uzman] En küçük baskın ve baskın için küme yeri
+19 | Sunucuda (Küçük ve üstü) doğal baskın yalnızca en az bu kadar NPC yeri olan oyuncu kümesinde başlar ve baskın üst sınırını aşmamak kaydıyla asla bundan küçük olmaz. Düşman Keşifçiler bu değerle kendi alt sınırlarından küçük olanı kullanır. 0 ise değer Sunucu büyüklüğü ayarından alınır: her kademede 4.\nVarsayılan 0.
+20 | [Uzman] Her ek oyuncu kümesi için dünya havuzu artışı
+21 | Sunucuda (Küçük ve üstü) dünya havuzu, İlçe hayatta kalan havuzu (NPC) değerine ilkinden sonraki her oyuncu kümesi için bu kadar eklenerek bulunur; İlçe hayatta kalan havuzu (NPC) değerinin 4 katını asla aşmaz. Daha küçük bir boyut ancak 6 oyun saati boyunca geçerli kaldıktan sonra kullanılır. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 40, Büyük 30, Dev 25. Preset_ExplicitValues açıkken 0, artış yok demektir.\nVarsayılan 0.
+22 | [Uzman] Sunucuda uzaktaki gezgin grup sınırı yüzdesi
+23 | Sunucuda (Küçük ve üstü) Uzaktaki gezgin grup sınırı bu yüzdeyle çarpılır; böylece daha çok oyuncu kümesinin grupları uzaktaki gezgin grup listesinde kalır. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 150, Büyük 200, Dev 250. 100 hiçbir şeyi değiştirmez.\nVarsayılan 0.
+24 | [Uzman] Sunucu geneli NPC sınırı
+25 | Tüm sunucudaki en fazla etkin NPC sayısı; bütün oyuncu kümeleri paylaşır. Sınıra ulaşılınca yeni ortaya çıkışlar bekler; kimse kaldırılmaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Tek kişi/Co-op = Gezgin hayatta kalan sınırı (NPC), Küçük 120, Büyük 200, Dev 260.\nVarsayılan 0.
+26 | [Uzman] A-Life sunucu süresi bütçesi (tick başına ms)
+27 | Sunucuda (Küçük ve üstü) A-Life, tick başına kendi sunucu süresini ölçer (saniyede 10 tick, her 10 saniyede ortalaması alınır). Sunucu geneli NPC sınırı, yalnızca Yük altında en düşük sunucu NPC sınırı 1-99 arasına ayarlıysa bu bütçe aşıldığında adım adım düşürülür; yeni ortaya çıkışlar ve uyanmalar bekler, kimse kaldırılmaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 8, Büyük 10, Dev 12.\nVarsayılan 0.
+28 | [Uzman] Yük altında en düşük sunucu NPC sınırı (yüzde)
+29 | A-Life süre bütçesini aşarken sunucu geneli NPC sınırının en çok ne kadar düşebileceğini, sınırın yüzdesi olarak belirler. 0 ise değer Sunucu büyüklüğü ayarından alınır: her büyüklükte 100; yani A-Life NPC'leri hiç azaltmaz, yalnızca süresini ölçer. Yalnızca sunucu süresi kazanmak için NPC sayısından vazgeçeceksen düşür. Sınır hiçbir zaman bir normal kümenin (Gezgin hayatta kalan sınırı) altına inmez ve yük azalınca dakikada yüzde 5 geri yükselir; kimse kaldırılmaz, yeni ortaya çıkışlar bekler.\nVarsayılan 0.
+30 | [Uzman] Baskın alanı boyutu (kare)
+31 | Otomatik bir baskın veya düşman grup bir noktaya saldırdıktan sonra o noktanın bu kadar kare çevresindeki alan dinlenir; böylece kalabalık bir üs art arda saldırıya uğramaz. Tek dinlenme, alanın içindeki herkesi kapsar. 0 ise yalnızca tam o nokta dinlenir. Yönetici baskınları bunu yok sayar.\nVarsayılan 200.
+32 | [Uzman] Büyük saldırıdan sonra alan dinlenmesi (oyun günü)
+33 | Tam ölçekli baskından, üs baskınından veya bir oyuncuya ulaşan karakol savaş grubundan sonra bu süre boyunca o alanı başka büyük saldırı da daha küçük düşman grup da hedef almaz. 0 bu dinlenmeyi kapatır.\nVarsayılan 4.
+34 | [Uzman] Küçük saldırıdan sonra alan dinlenmesi (oyun saati)
+35 | Düşman Keşifçiler, intikam grubu veya suikastçılar bir noktaya saldırdıktan sonra bu süre boyunca o alanı başka küçük düşman grup hedef almaz. 0 bu dinlenmeyi kapatır.\nVarsayılan 12.
+36 | Karakol kurulma hızı
+37 | Anında: karakol, zemini yüklenir yüklenmez kurulur ve adamları yerleşir; kısa bir takılma olur. Kademeli: her seferinde birkaç nesne kurulur; yakındayken veya bakarken ara verilir.\nVarsayılan Anında (1).
+38 | Anında
+39 | Kademeli
+40 | Helikopter geçişi: 7. müzik parçası ağırlığı
+41 | Helikopter geçişinde 7. müzik parçasının göreli olasılığı. Olasılıklar, ağırlıkların toplamlarına bölünmesiyle bulunur. 0 ise hiç çalmaz.\nVarsayılan 25.
+42 | Erken dönemden sonraki yenileme geliş hızını belirler. Gelişler erken dönemdeki hızdan bu hıza kademeli olarak düşer; yalnızca kayıpların yerini doldurur.\nVarsayılan 3.0.
+43 | Geçen araç temizliği (saniye)
+44 | Yoluna devam eden geçen araç, yakınında bu süre boyunca hiçbir oyuncu bulunmadığında ekibiyle birlikte kaldırılır. Kullandığın araç kalır.\nVarsayılan 180.
+45 | [Uzman] Hafif yakın dövüş darbeleri: azami HP'nin bu yüzdesinin altında yalnızca HP
+46 | Bir NPC'ye isabet eden ve azami HP'sinin bu oranından azını götüren yakın dövüş darbesi yara açmayıp yalnızca HP kaybettirebilir. 0 = varsayılan (25).
+47 | [Uzman] Hafif yakın dövüş darbeleri: yalnızca HP olasılığı
+48 | Hafif bir yakın dövüş darbesinin morluk, çizik veya kesik bırakmama olasılığı, yüzde olarak. 0 = varsayılan (60).
+49 | NPC'leri üssünden uzak tut
+50 | Davetsiz ve düşman olmayan NPC'ler, tanınan üslere (tek oyunculu/co-op) ve sahiplenilmiş güvenli evlere girmez, içlerinden de geçmez. Baskıncılar, yoldaşlar, esirler, ziyaretçiler ve telsiz yardımı etkilenmez.\nVarsayılan açık.
+51 | Üs uzak durma payı (kare)
+52 | Davetsiz ve düşman olmayan NPC'lerin üs çevresinde ayrıca uzak durduğu ek mesafe.\nVarsayılan 6.
+53 | NPC'ler seni esir alabilir
+54 | Düşman ekipler ağır yaralı oyuncuyu alıp bir süre tutabilir. Taşıdığın eşyalar o odadaki bir çantaya konur ve her zaman dışarı çıkabilirsin. Yalnızca tek oyunculu, henüz test edilmedi.\nVarsayılan kapalı.
+55 | Mod silahı payı (yüzde)
+56 | Vanilla silah listesindeki uygun bir silahın, yüklü bir moddaki uyumlu bir silahla değiştirilme olasılığı. Kaç NPC'nin silah taşıdığını değiştirmez, özel NPC teçhizatlarını da geçersiz kılmaz.\nVarsayılan 20.
+57 | Sağ tık menüsündeki yönetici konsolu, ortaya çıkarma paneli, karşılaşma listesi, karakol kurucu ve baskın kurulumu. Bunları görmek için Tanılama gerekmez. Temiz bir sağ tık menüsü için bunu kapat; Oluşturucu (Insert tuşu) ve dünya durumu (Home tuşu) kendi tuşlarında ve duraklatma menüsünde kalır. Sunucudaki yöneticiler etkilenmez.\nVarsayılan açık.
+58 | Telefonların bir oyun haftasında ne sıklıkta çaldığını belirler. Taşınan Cep Telefonları: Düşük'te haftada en fazla 2, Orta'da 4, Yüksek'te 7. Ofis masa telefonları: bir o kadar daha, ayrı sayılır. Ev telefonları ilk haftada: yaklaşık 3, 5 veya 7. Performans modu Hafif veya Performans iken bu ayar Düşük'te kalır.\nVarsayılan Düşük (1).
+59 | Sıradan bir zombi cesedinde çalabilen ve cevaplanabilen bir Cep Telefonu bulunma sıklığını belirler. A-Life hayatta kalanında asla bulunmaz. Düşük: yaklaşık 167 cesette 1. Orta: 67'de 1. Yüksek: 33'te 1.\nVarsayılan Düşük (1).

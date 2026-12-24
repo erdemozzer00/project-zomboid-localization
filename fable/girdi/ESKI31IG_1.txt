@@ -1,0 +1,381 @@
+# ESKI31IG_1.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31IG_1.txt. Yalnızca N | Türkçe yaz. 1–370 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### IG_UI #####
+# Oyun içi arayüz metni.
+1 | IGUI_ALifeUI_21188c281b8c66a2 | Edit NPC...
+2 | IGUI_ALifeUI_19f832dc31da0a46 | Persistent
+3 | IGUI_ALifeUI_63e88b2511b46a73 | Invulnerable
+4 | IGUI_ALifeUI_15b304ac04576b74 | Stationary
+5 | IGUI_ALifeUI_1bf863770c599697 | Leash radius...
+6 | IGUI_ALifeUI_0b881080172e0e51 | Off
+7 | IGUI_ALifeUI_5e635a8e4eda4bfe | {n} tiles
+8 | IGUI_ALifeUI_67b7e55b61140546 | A-Life: session siren
+9 | IGUI_ALifeUI_0a09e06a7417c336 | A-Life: meta event {kind}
+10 | IGUI_ALifeUI_7413305e1088f094 | No faction in the catalog has members
+11 | IGUI_ALifeUI_5a80346b260e9205 | Automatic faction
+12 | IGUI_ALifeUI_350a3f6069d11910 | Diagnostics...
+13 | IGUI_ALifeUI_0ef54c452f6a8367 | Toggle encounter arrows
+14 | IGUI_ALifeUI_73146f0c71fa096c | Toggle A-Life squads on world map
+15 | IGUI_ALifeUI_656f37615c35a113 | Dump module QA to console.txt
+16 | IGUI_ALifeUI_4810d37f4d1cc2f9 | Silence world audio (stuck helicopter)
+17 | IGUI_ALifeUI_1c2ae61141e12bb7 | A-Life: world audio silenced ({n})
+18 | IGUI_ALifeUI_469a79cb674123ff | Dump NPC blackbox to console.txt
+19 | IGUI_ALifeUI_466ef68b0c2ca012 | Dump town census to console.txt
+20 | IGUI_ALifeUI_560868db1d219be8 | Make this building picked over
+21 | IGUI_ALifeUI_57f7cb637b0fa706 | Picked-over state of this building
+22 | IGUI_ALifeUI_30b9d65863351169 | the server does not list you as an admin
+23 | IGUI_ALifeUI_145ba1e52a6fa692 | the server could not load its catalog
+24 | IGUI_ALifeUI_170b25e806d5f259 | that faction is no longer in the catalog
+25 | IGUI_ALifeUI_3539ddd330617290 | no answer from the server
+26 | IGUI_ALifeUI_29efe138099ec2b7 | Loading factions ({n}s) - reopen this menu
+27 | IGUI_ALifeUI_1a8d0ecb06202563 | No answer from the server - asking again (try {n})
+28 | IGUI_ALifeUI_318876c17858ba7f | No answer from the server after {n} tries - reopen to retry
+29 | IGUI_ALifeUI_14c17b1f30583634 | Factions refused: {reason}
+30 | IGUI_ALifeUI_210eba3c3c6a9d9d | A-Life: removing actors within {n} tiles
+31 | IGUI_ALifeUI_137d5aa637c795eb | A-Life: removing every actor
+32 | IGUI_ALifeUI_14cac36b759ee20e | A-Life: removing every squad
+33 | IGUI_ALifeUI_2afb0ac5488f8085 | A-Life: custom profiles and factions cleared
+34 | IGUI_ALifeUI_03644164134ad7d6 | Open faction & NPC Creator
+35 | IGUI_ALifeUI_4e424e682f2ef4cf | Only a server admin can change factions and NPCs here.
+36 | IGUI_ALifeUI_42e795a20a3f2c30 | A-Life world status
+37 | IGUI_ALifeUI_246f154439180ba9 | A-Life Creator
+38 | IGUI_ALifeUI_37255a12527dc2a5 | A-Life: save bug report
+39 | IGUI_ALifeUI_33e717824e1e5277 | [A-LIFE] Project A-Life
+40 | IGUI_ALifeUI_171489a10ef0e25b | More tools: tick Diagnostics in Options > Project A-Life
+41 | IGUI_ALifeUI_7596d08f5069533e | Admin console...
+42 | IGUI_ALifeUI_2474939e3f2b708d | Runtime status
+43 | IGUI_ALifeUI_02983fdb5571fbf1 | Open classic spawn panel
+44 | IGUI_ALifeUI_7c42310d58406a49 | Delete nearest outpost
+45 | IGUI_ALifeUI_7130b66630a08480 | Delete the nearest outpost and everyone staffing it?
+46 | IGUI_ALifeUI_797cda9416232802 | Build staffed outpost here...
+47 | IGUI_ALifeUI_3d4212d2562cea00 | Configure full-scale raid...
+48 | IGUI_ALifeUI_760a51ca2e028f4c | Play a meta event here...
+49 | IGUI_ALifeUI_6f430808424c717c | Distant gunfire
+50 | IGUI_ALifeUI_13e2c82350236fb3 | Car crash
+51 | IGUI_ALifeUI_1aca814e090d8e04 | Ambience (siren, scream, radio)
+52 | IGUI_ALifeUI_71bf4a943444415a | Session siren
+53 | IGUI_ALifeUI_5f4272692d1c606c | Remove NPCs...
+54 | IGUI_ALifeUI_12c4dd5d11b490c2 | Within {n} tiles of here
+55 | IGUI_ALifeUI_4da53a2a422e8c2a | Remove every A-Life NPC within {n} tiles of here?
+56 | IGUI_ALifeUI_26bf3f0f059fd15b | Every A-Life NPC on the map
+57 | IGUI_ALifeUI_4bdb861d3dec8693 | Remove EVERY A-Life NPC in the world? Saved squads are lost too.
+58 | IGUI_ALifeUI_2d960701130d44e5 | Every squad on the map
+59 | IGUI_ALifeUI_6ee8a80330c4613f | Delete EVERY squad on the map?
+60 | IGUI_ALifeUI_3dcb487e59e4fff7 | Reset creator overrides
+61 | IGUI_ALifeUI_3fb021b43e5f8db7 | Reset the Creator? This deletes every custom profile and faction on this world.
+62 | IGUI_ALifeUI_41816d621ba54f96 | Personal
+63 | IGUI_ALifeUI_0e6425af6c046394 | World
+64 | IGUI_ALifeUI_510863b821fd69ba | Supplies
+65 | IGUI_ALifeUI_58ef65812ed57cf0 | Holding {item}
+66 | IGUI_ALifeUI_757c8afd15806cf3 | (asked)
+67 | IGUI_ALifeUI_0b10e38232da3a99 | (new)
+68 | IGUI_ALifeUI_0de4820e296da948 | (later)
+69 | IGUI_ALifeUI_263b56a567c167cf | (asked for)
+70 | IGUI_ALifeUI_19a6e93a1372aec7 | Friendly - glad to talk to you
+71 | IGUI_ALifeUI_2cfa34687ba79ccb | Neutral - will hear you out
+72 | IGUI_ALifeUI_74fe090b4b415bdf | Wary - wants you to keep your distance
+73 | IGUI_ALifeUI_056293402df9b191 | Hostile - not in a talking mood
+74 | IGUI_ALifeUI_3598c5704263030f | Sizing you up...
+75 | IGUI_ALifeUI_0e4ec6d659a91d31 | Visit
+76 | IGUI_ALifeUI_7c8cca535d3b8d7f | Talk
+77 | IGUI_ALifeUI_0b87d6a4172a6a7f | Ask
+78 | IGUI_ALifeUI_7c892ffa5c4f1bcc | More
+79 | IGUI_ALifeUI_0d9755542992177e | Leave
+80 | IGUI_ALifeUI_07aa18e95d491efb | Stranger
+81 | IGUI_ALifeUI_3c83daef3a29f4bd | Talking to {name}
+82 | IGUI_ALifeUI_2cd6dc4354287a44 | Talking to a stranger
+83 | IGUI_ALifeUI_26226a6e4b89e6e4 | Waiting for an answer...
+84 | IGUI_ALifeUI_72776b3323643a58 | They asked you something. Pick an answer.
+85 | IGUI_ALifeUI_18c8de35380246b7 | Press the chat key to say anything else out loud.
+86 | IGUI_ALifeUI_30ab4a8e65d86a50 | How are you settling in?
+87 | IGUI_ALifeUI_0317597812d60a8d | How long are you staying?
+88 | IGUI_ALifeUI_27f7d6f90c46f3a5 | Is anyone else with you?
+89 | IGUI_ALifeUI_18887b8758a0b3ab | Are you hurt? Any bites?
+90 | IGUI_ALifeUI_2b4200b0299d73e3 | Cancel
+91 | IGUI_ALifeUI_1261ce8c036cde6e | More  /  {page} of {count}
+92 | IGUI_ALifeUI_7a93e8d56fab5a40 | Yeah... I'm doing alright.
+93 | IGUI_ALifeUI_2844fcb67eaaa8eb | No. Not really.
+94 | IGUI_ALifeUI_3886b6da45febf29 | Ask to travel with their group; this does not recruit or command them.
+95 | IGUI_ALifeUI_6bca14f84fe4844a | You asked this a moment ago. Asking again will annoy them.
+96 | IGUI_ALifeUI_28570c020a1017e7 | They may not take this well from someone they hardly know.
+97 | IGUI_ALifeUI_764929051448cb89 | The conversation system is not loaded. Restart after updating the mod.
+98 | IGUI_ALifeUI_729f0bbd7c1ccbec | No reply yet. You can try again.
+99 | IGUI_ALifeUI_3c1705ff71af928a | Get within six tiles, on the same floor.
+100 | IGUI_ALifeUI_6250b51a306af4ca | Get on the same side of the wall first.
+101 | IGUI_ALifeUI_73043e3746cbfd1f | They're hostile. This isn't a good time to chat.
+102 | IGUI_ALifeUI_323e549d5d16149d | They're fighting. Try again when it's safe.
+103 | IGUI_ALifeUI_353bbe877b414df4 | They don't trust you enough to travel together.
+104 | IGUI_ALifeUI_089e6ab9014e1564 | They haven't asked you a yes-or-no question.
+105 | IGUI_ALifeUI_056822905f07bfef | Give them a second.
+106 | IGUI_ALifeUI_65d497245978abdb | They have nothing to add right now.
+107 | IGUI_ALifeUI_1c2ea6c13a7971fa | NPC conversations are disabled on this server.
+108 | IGUI_ALifeUI_30ec0ed337dd3add | That person is no longer available.
+109 | IGUI_ALifeUI_0daa7a56647159b7 | The conversation has ended.
+110 | IGUI_ALifeUI_2d1f8cb60b73fad7 | They lowered their hands.
+111 | IGUI_ALifeUI_4f2e31e64c64128d | They ended the conversation.
+112 | IGUI_ALifeUI_4c4b6332761429d1 | They don't want to talk right now.
+113 | IGUI_ALifeUI_0b10e94a3d3285e3 | They aren't at your door or window right now. Step closer.
+114 | IGUI_ALifeUI_1d1a27590b318186 | Step closer to them first, about three tiles.
+115 | IGUI_ALifeUI_1c8558f6792e62ad | Stand at the door first.
+116 | IGUI_ALifeUI_63c13382717b786d | Open the door first.
+117 | IGUI_ALifeUI_64663ace05d275b1 | They can't get to the door right now.
+118 | IGUI_ALifeUI_26e1d7ab3978b632 | You have no food they would take: nothing rotten, nothing raw.
+119 | IGUI_ALifeUI_6fbbdb2562ad081f | You have no bandage or disinfectant to spare.
+120 | IGUI_ALifeUI_19a6d8123818ce46 | That list expired. Choose what to give again.
+121 | IGUI_ALifeUI_075b0ff659581a16 | That item is no longer available. Choose what to give again.
+122 | IGUI_ALifeUI_652f900127552c7e | Cannot open the item list right now.
+123 | IGUI_ALifeUI_3093142b6aa6cfe3 | Choose one food item to give
+124 | IGUI_ALifeUI_3eaac656674ef948 | Choose one medical supply to give
+125 | IGUI_ALifeUI_754b25dc4ff0a9b4 | Choose which tool to lend
+126 | IGUI_ALifeUI_0953133d45d6a62f | They did not ask for food.
+127 | IGUI_ALifeUI_1e80526265f98034 | They are already patched up.
+128 | IGUI_ALifeUI_443f23ec2584d057 | They have nothing to trade right now.
+129 | IGUI_ALifeUI_1acc3f01781054b5 | They don't have enough of that.
+130 | IGUI_ALifeUI_125a0a46385ef0bd | They don't trust you enough to trade.
+131 | IGUI_ALifeUI_379428c60c036038 | Finish the offer on the table first.
+132 | IGUI_ALifeUI_14a83ae07731a264 | Ask what they have first.
+133 | IGUI_ALifeUI_350c2509093d0565 | They are still being searched.
+134 | IGUI_ALifeUI_381bf0085c450d84 | You already asked to search them.
+135 | IGUI_ALifeUI_21155cc04c27d482 | Their inventory could not be checked. Try again.
+136 | IGUI_ALifeUI_5903896c6cc5aa68 | Nobody is home to answer.
+137 | IGUI_ALifeUI_24da1abc28631c8d | That is not on offer right now.
+138 | IGUI_ALifeUI_5b8152247b7fe28b | Something is wrong with the inventory. Try again.
+139 | IGUI_ALifeUI_215eb9da11164624 | They aren't answering right now.
+140 | IGUI_ALifeUI_30a2760054571e48 | They couldn't do that just now, try again
+141 | IGUI_ALifeUI_67ef2b5c357243b9 | They have nothing to add right now
+142 | IGUI_ALifeUI_21099d250b10e6d9 | They didn't catch that
+143 | IGUI_ALifeUI_40694abc7aa513dc | Nobody comes by this place yet
+144 | IGUI_ALifeUI_713f44ec37135336 | They don't seem to know this house
+145 | IGUI_ALifeUI_12fb8f6d5b16630e | Nobody is coming to the door right now
+146 | IGUI_ALifeUI_3f04c6da248ea8f5 | Only the host can settle that
+147 | IGUI_ALifeUI_0c1f97153365b085 | There is nothing to bluff about here
+148 | IGUI_ALifeUI_4905400732a92b55 | They don't carry a callsign
+149 | IGUI_ALifeUI_0c47040b6d1ddfbd | They haven't asked you that yet
+150 | IGUI_ALifeUI_138ecabd7bd7054d | Give them a second
+151 | IGUI_ALifeUI_00cc34e50d96065a | Pick one of the door options to talk to them
+152 | IGUI_ALifeUI_6b6a66e51b10706f | You can't tell if the door is open or shut
+153 | IGUI_ALifeUI_0466e85d48aab6c8 | Nobody asked for your guns
+154 | IGUI_ALifeUI_0944818a401d00dd | That conversation expired, start a new one
+155 | IGUI_ALifeUI_0e3adfe13361d187 | They aren't asking to come in
+156 | IGUI_ALifeUI_59d3b592547c6aed | That item can't be handed over right now
+157 | IGUI_ALifeUI_2d05ea6978558fc9 | They have no job for you right now
+158 | IGUI_ALifeUI_6a7ddd5e1980324e | They aren't asking to borrow anything
+159 | IGUI_ALifeUI_01f3da387dff9180 | You have nothing they would take in a fair swap
+160 | IGUI_ALifeUI_5245005623e1b99c | You have no spare tool to lend
+161 | IGUI_ALifeUI_7869c0080dcfb5ad | You don't have enough items for that
+162 | IGUI_ALifeUI_25e3a3d71b4d2439 | You don't have enough to pay what they want
+163 | IGUI_ALifeUI_5249487a2ab96946 | They aren't walking with you
+164 | IGUI_ALifeUI_52ee52000fded0fe | They won't walk with you here
+165 | IGUI_ALifeUI_33e702c73300d3b1 | They didn't ask for anything
+166 | IGUI_ALifeUI_6376eaab67526126 | You can't do that right now
+167 | IGUI_ALifeUI_4df7f2f4065e6861 | They said no
+168 | IGUI_ALifeUI_67fc3c3c267add84 | The hand-over fell through
+169 | IGUI_ALifeUI_03a657b55c07167c | They're busy with another offer, give them a second
+170 | IGUI_ALifeUI_61dbdb9a69c8ac55 | The hand-over went wrong, check your bag
+171 | IGUI_ALifeUI_54c9f35c0c2783b1 | Your bag changed, ask what they have again
+172 | IGUI_ALifeUI_50debf286d22d023 | That offer fell through, ask again
+173 | IGUI_ALifeUI_59427ea030ec6851 | They backed out of the swap
+174 | IGUI_ALifeUI_3016088c30fee671 | The swap can't be done right now
+175 | IGUI_ALifeUI_60c485ae7e466fcd | That swap went wrong, check your bag
+176 | IGUI_ALifeUI_39e6113410630358 | They're still sorting their stock, give them a second
+177 | IGUI_ALifeUI_7242beb56ddad55c | Nothing to treat right now
+178 | IGUI_ALifeUI_1721a6815c2a9b8a | They don't know what to say to that
+179 | IGUI_ALifeUI_118699102baca9f8 | They aren't ready to talk
+180 | IGUI_ALifeUI_15d923221baeb79a | They aren't friendly anymore
+181 | IGUI_ALifeUI_1854fecd277a9918 | They have nothing to say right now
+182 | IGUI_ALifeUI_4c9f980b73594c73 | That isn't something to ask right now
+183 | IGUI_ALifeUI_2ae32a2e5027e575 | That isn't something to bring up here
+184 | IGUI_ALifeUI_5fc4faf30255cc31 | They aren't a guest here
+185 | IGUI_ALifeUI_70d3933632a0fe26 | They are thinking it over, try again in a moment
+186 | IGUI_ALifeUI_3a025fb6599aa8f0 | They can't tell who you are right now
+187 | IGUI_ALifeUI_677cb42d37f2ea44 | They don't know what you mean
+188 | IGUI_ALifeUI_6662b5e75b4433f7 | They can't take that from you right now
+189 | IGUI_ALifeUI_032c51563e112de3 | They turned your offer down
+190 | IGUI_ALifeUI_6e47c30d4d5cd576 | They lost the thread, try that again
+191 | IGUI_ALifeUI_5d55c17d651e14b8 | That moment has passed
+192 | IGUI_ALifeUI_1672582228226f98 | They are carrying:
+193 | IGUI_ALifeUI_42aea7ca3ffb995e | They are not carrying any items.
+194 | IGUI_ALifeUI_1fd42fa80408284a | Survivor {n}
+195 | IGUI_ALifeUI_5216d5341ef69b8c | [A-LIFE] Talk to someone nearby
+196 | IGUI_ALifeUI_25638d2613c86774 | Visitor: {name}
+197 | IGUI_ALifeUI_40c978a8066a1c5e | worn out
+198 | IGUI_ALifeUI_197dc44b0c769c35 | in pain
+199 | IGUI_ALifeUI_3c983ec95bbbe6e1 | something to eat
+200 | IGUI_ALifeUI_7e7bfb003a6a1b7b | something for the pain
+201 | IGUI_ALifeUI_7c88a33c5c2cccae | Look
+202 | IGUI_ALifeUI_1e71fb952be9de77 | a hot meal
+203 | IGUI_ALifeUI_08f8c3bf74d6bd02 | a cup of coffee
+204 | IGUI_ALifeUI_7226836d4e4f9a19 | some rest
+205 | IGUI_ALifeUI_213ef4e24d054016 | a bed for the night
+206 | IGUI_ALifeUI_33fc735f15734764 | a shower
+207 | IGUI_ALifeUI_2c7ebcb36cca2de3 | to wash up
+208 | IGUI_ALifeUI_58ce73cf6015951e | clean clothes
+209 | IGUI_ALifeUI_1f3f4acb7133a31a | a blanket
+210 | IGUI_ALifeUI_7cdf99be1940e055 | a warm stove
+211 | IGUI_ALifeUI_3d96b9cd63005f2e | better boots
+212 | IGUI_ALifeUI_067c244c055cf35c | a bandage
+213 | IGUI_ALifeUI_19f027150ac662c7 | medicine for a son
+214 | IGUI_ALifeUI_57f72116040c2d29 | medicine for a wife
+215 | IGUI_ALifeUI_1a6f9f7f762e7589 | a lighter
+216 | IGUI_ALifeUI_00893adf6e78073d | a drink
+217 | IGUI_ALifeUI_5faacb7e4efd3f30 | the shakes to stop
+218 | IGUI_ALifeUI_51abe2cc26dab36d | news of the Army
+219 | IGUI_ALifeUI_51c7ce9b2daf6546 | news of the town
+220 | IGUI_ALifeUI_2a0d6ed55bb2eb04 | news of family
+221 | IGUI_ALifeUI_017d299661ef86ce | a radio
+222 | IGUI_ALifeUI_1939ddd65cbbd010 | a television
+223 | IGUI_ALifeUI_015cfea13fc71d51 | a phone
+224 | IGUI_ALifeUI_0eedb22610f63b4d | a map
+225 | IGUI_ALifeUI_6ca6d5af2eadf03a | a ride
+226 | IGUI_ALifeUI_7ee746087be6da07 | time alone
+227 | IGUI_ALifeUI_18f8fe152b97df37 | to be useful
+228 | IGUI_ALifeUI_327166c837eeec35 | work to do
+229 | IGUI_ALifeUI_0d208f3415eb9604 | to be believed
+230 | IGUI_ALifeUI_6a95bb214c385490 | to talk
+231 | IGUI_ALifeUI_0ead1e045dfafc39 | a church
+232 | IGUI_ALifeUI_03abf79906473122 | a moment to pray
+233 | IGUI_ALifeUI_6c9e2a962c8aae67 | a book
+234 | IGUI_ALifeUI_6278a2fa2f4f9965 | a game of cards
+235 | IGUI_ALifeUI_314f6ed3052cddc1 | pen and paper
+236 | IGUI_ALifeUI_0da857a5220eb314 | a letter delivered
+237 | IGUI_ALifeUI_3b5b769d1e81881e | to find family
+238 | IGUI_ALifeUI_302573280a1732c3 | to find someone
+239 | IGUI_ALifeUI_45f7a6952f72b5aa | to bury someone
+240 | IGUI_ALifeUI_71913777330ac298 | a safe place
+241 | IGUI_ALifeUI_1bc68c6e008977e7 | doors that lock
+242 | IGUI_ALifeUI_0e2a616e62273acc | a candle
+243 | IGUI_ALifeUI_52057dcb6978feca | food for a dog
+244 | IGUI_ALifeUI_0eed9ce510f4ec24 | a hat
+245 | IGUI_ALifeUI_3ad614a3602fb207 | a photo kept safe
+246 | IGUI_ALifeUI_1ee62e7438a7dee1 | to leave before dark
+247 | IGUI_ALifeUI_468f7023277dd202 | to stay the winter
+248 | IGUI_ALifeUI_5bc6e4b975e80e71 | to stay a few nights
+249 | IGUI_ALifeUI_29879cf4179ddbb0 | to get home
+250 | IGUI_ALifeUI_24de45360e7f4e4c | to cross the river
+251 | IGUI_ALifeUI_01be92d5747b2867 | to reach Louisville
+252 | IGUI_ALifeUI_01be78976d31dcda | to see a doctor
+253 | IGUI_ALifeUI_02bffa9f37658a67 | a door that locks
+254 | IGUI_ALifeUI_11aeb6090bf614b7 | a quiet corner
+255 | IGUI_ALifeUI_7644e990094a2cc0 | forgiveness from a son
+256 | IGUI_ALifeUI_3a92cd4c67fd74e5 | Choose what to hand over
+257 | IGUI_ALifeUI_0ba23c427a9c7949 | You have nothing to hand over for that right now.
+258 | IGUI_ALifeUI_0f4c1b134f68d862 | dirty
+259 | IGUI_ALifeUI_60114b314f9be379 | freshly washed
+260 | IGUI_ALifeUI_188b683804a23848 | Wearing: {list}
+261 | IGUI_ALifeUI_4de4a6890c68cf2c | Wearing: nothing you can make out
+262 | IGUI_ALifeUI_42067f6c0857535b | Holding: {list}
+263 | IGUI_ALifeUI_3c7bf7230b396422 | They look: {list}
+264 | IGUI_ALifeUI_54d6299b191f6a11 | They could use: {list}
+265 | IGUI_ALifeUI_24dbdfb8161e14dc | Seen in their bags: {list}
+266 | IGUI_ALifeUI_5e31fac8627af478 | You know: {note}
+267 | IGUI_ALifeUI_49d659340279c93a | Nothing to see yet.
+268 | IGUI_ALifeUI_1eebc9f74b2fbb93 | [A-LIFE] Outpost radio
+269 | IGUI_ALifeUI_69a989942b8e7816 | Disable communications in this outpost
+270 | IGUI_ALifeUI_3eaf2bbf469f9233 | Use the radio: call the outpost's faction
+271 | IGUI_ALifeUI_5104f70e41d97269 | I just cut off all communications for that outpost, go to hell.
+272 | IGUI_ALifeUI_021714f469432f39 | Come and get me.
+273 | IGUI_ALifeUI_2977302d7424201c | That was their radio. They won't forget who cut it.
+274 | IGUI_ALifeUI_44cd110e24ba5677 | They're sending people. Hold on.
+275 | IGUI_ALifeUI_045c59fa0448fc92 | Static... then a voice asking where exactly you are.
+276 | IGUI_ALifeUI_3be759720452595b | Get closer to the radio.
+277 | IGUI_ALifeUI_5376c7e253ce8207 | This radio is already dead.
+278 | IGUI_ALifeUI_63693ce151e60693 | Dead air. Someone already killed this radio.
+279 | IGUI_ALifeUI_4690f74c634bffaf | The channel is busy. Try again later.
+280 | IGUI_ALifeUI_3f7147972c42bb25 | Nobody is listening on this frequency.
+281 | IGUI_ALifeUI_194909887ecb7c96 | Slow down.
+282 | IGUI_ALifeUI_0d0c41fb1e7ecb7c | Done.
+283 | IGUI_ALifeUI_6c89b7cd4ef25853 | Nothing happens ({reason}).
+284 | IGUI_ALifeUI_7b3861b9085b7cdb | A-Life diagnostics were off on the server for you - turned on, press again
+285 | IGUI_ALifeUI_2dc7f2da77ce2496 | A-Life diagnostics were off on the server for you - turned on, retrying
+286 | IGUI_ALifeUI_64e31eba1747b2e1 | A-Life diagnostics are off - Options > Project A-Life
+287 | IGUI_ALifeUI_63a86246333eefce | Cinematic
+288 | IGUI_ALifeUI_0cf9f7e878d03b36 | A-Life Diagnostics is ON and slows the game. Turn it off in Options > Project A-Life
+289 | IGUI_ALifeUI_030adc053ed64d3e | Project A-Life
+290 | IGUI_ALifeUI_7221abc15edd0406 | Join our Discord for more help
+291 | IGUI_ALifeUI_07a87f097f696120 | Opens discord.gg/alife in your browser or the Steam overlay.
+292 | IGUI_ALifeUI_14a7b1072ef4ede8 | Questions, bug reports and faction share codes: the A-Life Discord is at discord.gg/alife.
+293 | IGUI_ALifeUI_2d51016f6cf656e7 | Show A-Life in the right-click menu
+294 | IGUI_ALifeUI_5f50d0755c4ede8a | Shows A-Life entries in right-click menus (outpost radio, squad map). Off by default. NPC talk is always there. The admin tools and the Creator entry also need Diagnostics. The A-Life Creator (Insert) and world status (Home) are always on keys in Key Bindings and on buttons in the pause menu.
+295 | IGUI_ALifeUI_18f34d6b44057f44 | Enable the A-Life radio panel
+296 | IGUI_ALifeUI_180cd1824a9aa234 | On by default. Adds an A-Life Radio entry to the right-click menu of any radio or walkie-talkie, and a button in the radio window. It opens one panel with your standing, the people who told you where they live, what you heard on the air and notes from your base. Off removes the entries at once, no restart.
+297 | IGUI_ALifeUI_14477c7a1ca5d903 | Cinematic talk window
+298 | IGUI_ALifeUI_397977c13726fda6 | On: the new Fallout-style talk window with portrait, opinion bar and numbered answers. Off: the classic window. Takes effect the next time you start a conversation.
+299 | IGUI_ALifeUI_46b0e06b22ac9815 | A-Life colors in the talk window
+300 | IGUI_ALifeUI_25e6526f291fd88d | On by default: the talk window uses the A-Life blue-grey palette. Off: the classic dark green and gold look. Takes effect the next time you start a conversation.
+301 | IGUI_ALifeUI_07eb92c35bcfeea5 | Boxed NPC speech
+302 | IGUI_ALifeUI_27946cf52a2efe50 | On: named speech boxes. Off: the game's plain floating text above NPC heads. Applies immediately on this computer only, including multiplayer. The world setting can also turn boxes off.
+303 | IGUI_ALifeUI_3596f2117bd253d1 | Compact NPC speech boxes
+304 | IGUI_ALifeUI_2486991526e4f0bc | On: smaller text and boxes, leaving more of the scene visible. Off: larger text. Applies immediately to new speech on this computer. Plain floating text is unchanged.
+305 | IGUI_ALifeUI_571855e360411926 | NPC speech box size
+306 | IGUI_ALifeUI_2341d7833f6fd7ec | Small is the default. Applies to new boxed speech; classic overhead text is unchanged.
+307 | IGUI_ALifeUI_0e1a62a025847b89 | Small
+308 | IGUI_ALifeUI_42d898cb41a9df5a | Medium
+309 | IGUI_ALifeUI_0d956a32290d4cfe | Large
+310 | IGUI_ALifeUI_3e986b93043aa74b | Hide long speech boxes while moving
+311 | IGUI_ALifeUI_229860ba122c9da0 | On by default. Long boxes return when you stop moving. Short warnings stay visible.
+312 | IGUI_ALifeUI_69fa4f7f331fcaeb | Calm around NPCs
+313 | IGUI_ALifeUI_1f99baa207b3c9b3 | On by default. While only A-Life NPCs are near, they do not raise your panic moodle and do not trigger the zombie surprise sound. Real zombies still do, and so does damage. Affects only you, on this computer.
+314 | IGUI_ALifeUI_73402db032f1293f | Wound check panel
+315 | IGUI_ALifeUI_0f78b8bd5b5b37ed | On by default. Check wounds on a survivor opens a health panel like the vanilla one, with a body silhouette, the wound list and a treatment menu. Off: the wounds are only shown as a line of text over their head. Applies the next time you check wounds.
+316 | IGUI_ALifeUI_33524e28683c2fae | Reputation notifications
+317 | IGUI_ALifeUI_452361bc4d2701ca | On by default. A floating note shows each change to your reputation with the reason, and a banner announces a new level. Affects only you, on this computer.
+318 | IGUI_ALifeUI_71631f700786abe4 | Reputation tab in the character window
+319 | IGUI_ALifeUI_4b3187a73a25ae05 | On by default. Adds a Reputation tab next to Temperature that lists every level you have unlocked. Takes effect at once. Affects only you, on this computer.
+320 | IGUI_ALifeUI_2a9a2d6469c1c7c1 | Peek through the door
+321 | IGUI_ALifeUI_07307a382c3aedf7 | On by default. Right-click a closed door you can reach and choose Peek through the door: you lean in and get a peephole view of who or what is standing in front of it. Nothing outside notices you except by a small chance the server sets. Off hides the entry and the key.
+322 | IGUI_ALifeUI_7f89d1f84d5a099d | Real view in the peephole
+323 | IGUI_ALifeUI_391f94f8502c8e89 | On by default. The peephole draws the real ground, walls, trees and fences in front of the door, lit by the real time of day and weather. Off: the old stylised view with a flat ground colour. Applies the next time you peek.
+324 | IGUI_ALifeUI_33980d073b8ccc1e | Peek style: Lens
+325 | IGUI_ALifeUI_5de1b12c220374bb | On by default: the peephole is a dark round lens with a night-vision, dusk or daylight grade, film grain and a blink when you look. Off: the Classic look, a plain framed window. Applies the next time you peek.
+326 | IGUI_ALifeUI_516351952106c2e6 | Peek full screen
+327 | IGUI_ALifeUI_430420ca14a79141 | On by default: the peephole takes over the whole screen, black around the lens, and Esc, right-click or Back away leaves it. Off: the lens floats in a window over the game. Needs Peek style: Lens. Applies the next time you peek.
+328 | IGUI_ALifeUI_310b54714ef3a602 | Creator saves in the background
+329 | IGUI_ALifeUI_2f8a969721c18a23 | On by default. The Creator writes your NPC in the background in small slices, so closing it or switching NPC never freezes the game. Turn it off only if saving misbehaves: the old save, which can take a long time on a big NPC list, comes back.
+330 | IGUI_ALifeUI_62d4b78b2b2aad94 | Creator writes short profile files
+331 | IGUI_ALifeUI_2e9da2a3439dd8de | On by default. The Creator leaves out clothing and loadout lines that only repeat the default value, so the NPC file is a third of the size and opens much faster. The file is rewritten this way on your next save, and the old copy is kept next to it as a backup. Older files still load. Turn it off to write every line again.
+332 | IGUI_ALifeUI_31106a833505ee11 | Creator suggests clothing by season and role
+333 | IGUI_ALifeUI_1cdcd4610edb872f | On by default. The Creator's clothing pickers list the items that suit the outfit set's season and the member's role first, mark novelty, protective and out-of-era items, warn about collisions before you choose, and each outfit set shows a health badge with a Suggest fix button. SHOW ALL in a picker lists everything. Turn it off to get the plain alphabetical lists back.
+334 | IGUI_ALifeUI_6e2870713fb3e279 | Diagnostics (SLOWS THE GAME, KEEP OFF)
+335 | IGUI_ALifeUI_3c8779f1435edc45 | WARNING: THIS TANKS PERFORMANCE WHILE IT IS ON. Leave it off unless you are testing or sending a bug report. Off by default. Shows the A-Life right-click entries: the test tools (spawner, dumps, map layers) and the Creator. In multiplayer the server accepts them only from an admin.
+336 | IGUI_ALifeUI_09d67c9a25cb52d9 | Flight recorder (blackbox)
+337 | IGUI_ALifeUI_2aabf716744e0bd7 | Off by default. Records NPC activity for bug reports. Needs Diagnostics and slows the game while on. Costs nothing while off.
+338 | IGUI_ALifeUI_3c5eae3e31a5c72c | PROJECT A-LIFE
+339 | IGUI_ALifeUI_267676355d17b2b5 | A-Life: arrows refused - {reason}
+340 | IGUI_ALifeUI_0e9b82bd288cb2ab | A-Life: encounter arrows ON
+341 | IGUI_ALifeUI_620bd99e3fff6cba | A-Life: encounter arrows OFF
+342 | IGUI_ALifeUI_7afaf83a76adf75b | You pick up radio chatter: {faction} are getting ready to hit a place near here - hours, not days
+343 | IGUI_ALifeUI_48ed72735e5666a3 | Radio chatter: some crew's gearing up to hit a place close by, hours not days
+344 | IGUI_ALifeUI_6324d01615672a66 | THIS IS HOW YOU DIED
+345 | IGUI_ALifeUI_0bf09a26011e5904 | YOUR LAST STAND BEGINS
+346 | IGUI_ALifeUI_370ca7041e6577e2 | Is that a helicopter?
+347 | IGUI_ALifeUI_6d7659fa6b3d5472 | You can see a helicopter rappeling people
+348 | IGUI_ALifeUI_7926a35c6d3089c0 | killed someone you attacked first
+349 | IGUI_ALifeUI_12f2e5f5141fa970 | What brings you here?
+350 | IGUI_ALifeUI_37209eaf6991329d | What do you need from me?
+351 | IGUI_ALifeUI_4ab2f24b49b8265e | What exactly do you need?
+352 | IGUI_ALifeUI_48737a0c6ec67c99 | Are you hurt or bitten?
+353 | IGUI_ALifeUI_41ffe50b66019527 | Did you come alone?
+354 | IGUI_ALifeUI_2ea36b584e0be190 | How long do you need to stay?
+355 | IGUI_ALifeUI_26100f1a7215b823 | Tell me more
+356 | IGUI_ALifeUI_1c5871bd3046066b | What should I know?
+357 | IGUI_ALifeUI_7b6dd1ae0b4a2649 | Can I see some ID?
+358 | IGUI_ALifeUI_5a1d715326820ae9 | Keep some of it, you earned it
+359 | IGUI_ALifeUI_6645f5ba7d29a80d | Can we make it less?
+360 | IGUI_ALifeUI_0f1230f57912a828 | I can spare some food [give one item]
+361 | IGUI_ALifeUI_2d4eb34b3e3b9f8d | What have you got to trade?
+362 | IGUI_ALifeUI_65f009cc0fb0e38d | Agreed, let's swap [confirm trade]
+363 | IGUI_ALifeUI_793703f514c90abc | No deal, I'll keep my things
+364 | IGUI_ALifeUI_398e150815e34d65 | Put the weapon away before we talk
+365 | IGUI_ALifeUI_0c515c763e2c6aa1 | Let me check what you're carrying [search]
+366 | IGUI_ALifeUI_38855509439c1902 | Here's who's home, no bites that we know of
+367 | IGUI_ALifeUI_0a02b1784cd988fd | Here's who's home... someone has been bitten
+368 | IGUI_ALifeUI_664d186b67a0da00 | You can come inside
+369 | IGUI_ALifeUI_6c4e785a4a2782d2 | Let me help with that [use bandage or disinfectant]
+370 | IGUI_ALifeUI_3c51e80529858235 | Alright, I'll help [accept job]

@@ -1,0 +1,483 @@
+# ESKI31RD_14.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_14.txt. Yalnızca N | Türkçe yaz. 4811–5180 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_TIME #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what time is it" / "whats the time" / "got the time"
+4811 | role=soldier_green|tmp=fresh|st=neutral | Uh, {time}? That's what mine says, I hope it's right, I don't know anymore
+4812 | role=elite_delta|tmp=veteran|st=neutral | {time}, and you've got about twenty minutes before the light turns on you
+4813 | reg=club|st=neutral | {time}, clock on the bike quit in '91 and I never got round to fixing it
+4814 | role=crime_member|st=neutral | {time}, why, you got somewhere to be? That's interesting all by itself
+4815 | role=family_elder|st=friendly,neutral|world=building | {time} by the kitchen clock, and that clock's been right since 1968
+
+##### ASK_TOOLS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "got any tools" / "need a hammer" / "where can i find a crowbar"
+4816 | reg=civilian,family,worker,rescue|st=friendly,neutral | Got a crowbar, but I'm keeping it, it's saved my life twice
+4817 | reg=civilian,family,worker,rescue|st=friendly,neutral | Toolbox in the shed, but it's picked over, the good stuff is gone
+4818 | reg=civilian,family,worker,rescue|st=friendly,neutral | A wrench? sure, I've got one, I can't give it away, borrowing is another matter
+4819 | reg=civilian,family,worker,rescue|st=friendly,neutral | What are you trying to fix? maybe I can help... maybe I can't
+4820 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hardware stores, garages, workshops, any place that smells like oil and sawdust
+4821 | reg=civilian,family,worker,rescue|st=friendly,neutral | I used to own a whole shop of 'em... now I carry two in my pockets
+4822 | reg=civilian,family,worker,rescue|st=friendly,neutral | Nails, screws, bolts, wire, I have all of it, but I'm not giving it away
+4823 | reg=civilian,family,worker,rescue|st=careful | Tools? go find your own
+4824 | reg=civilian,family,worker,rescue|st=careful | Not lending, not selling, not giving
+4825 | role=worker | I've got a whole bench, what do you need? name it, and I'll tell you if I can spare it
+4826 | role=civilian_loner | A good knife, a hatchet, a saw, three things I won't part with
+4827 | reg=raider|st=neutral,careful | Tools? I've got a crowbar, a hammer, and a pair of bolt cutters, and none of them are for lending
+4828 | reg=raider|st=neutral,careful | A hammer and nails are worth more than gold these days, find your own
+4829 | reg=raider|st=neutral,careful | Tools are for builders, I'm more of a demolition guy
+4830 | reg=raider|st=neutral,careful | Hardware stores got picked clean in week one, good luck
+4831 | reg=raider|st=neutral,careful | You need a wrench? Everything's a wrench if you hit it hard enough
+4832 | reg=raider|st=hostile | Tools? I'll use a hammer on your skull!
+4833 | reg=gang|st=neutral,careful | Tools? We ain't a hardware store
+4834 | reg=gang|st=neutral,careful | Check the garage on the corner, maybe there's something left
+4835 | reg=gang|st=neutral,careful | I lent my crowbar to a buddy, never got it back, don't ask me
+4836 | reg=gang|st=hostile | Tools? Ain't giving you nothing!
+4837 | reg=club|st=neutral,careful | A good set of wrenches is a biker's best friend, and I don't lend
+4838 | reg=club|st=neutral,careful | Check the garages on the highway, mechanics keep spare tools
+4839 | reg=club|st=hostile | Tools? Try asking nicer!
+4840 | reg=crime|st=neutral,careful | Tools can be acquired, for a price
+4841 | reg=crime|st=neutral,careful | I have access to a full workshop, but access is not free
+4842 | reg=crime|st=friendly | Let me see what I can find for you
+4843 | reg=prison|st=neutral,careful | Tools? No, no, I don't have any, I can't be near sharp things
+4844 | reg=prison|st=neutral,careful | They took our tools away, I mean, I don't have any
+4845 | reg=prison|st=hostile | No tools! No! Stay away from me!
+4846 | reg=outlaw|st=neutral,careful | I carry a hatchet, a knife, and a good length of rope, that's it
+4847 | reg=outlaw|st=neutral,careful | Tools are worth more than money, I keep mine close
+4848 | reg=law|st=neutral,careful | Standard equipment only, I can't lend anything
+4849 | reg=law|st=neutral,careful | The courthouse has a tool locker, you'd need authorization
+4850 | reg=law|st=neutral,careful | Don't assume a locked shed is abandoned
+4851 | reg=law|st=hostile | Tools are not for civilians
+4852 | reg=military|st=neutral,careful | Tools are standard issue, I cannot lend them
+4853 | reg=military|st=neutral,careful | Engineers have supplies, but they're guarded
+4854 | reg=military|st=hostile | No tools for civilians
+4855 | role=soldier_green|st=neutral,careful | I have a bayonet and an entrenching tool, but I'm not allowed to give them away
+4856 | role=militia|st=neutral,careful | Farm tools, mostly, a scythe, a shovel, a pitchfork
+4857 | role=militia|st=neutral,careful | My barn has everything, but you'd have to work for it
+4858 | st=friendly,neutral | A shed or a garage would be my first guess, I don't know what's left in either
+4859 | st=careful | I'm not opening my things so you can look through them
+4860 | st=hostile | Find your own tools, you're not getting mine by asking
+4861 | reg=civilian,family|tmp=fresh|st=neutral,friendly | I never learned which end of a wrench was which, Regretting that pretty hard
+4862 | reg=military,swat,elite|st=neutral,careful | I don't have a supply location to give you
+4863 | reg=rescue|st=friendly,neutral | I'm not carrying a workshop for everyone I meet
+4864 | reg=worker|st=neutral,friendly | A good hammer outlasts the fellow who keeps borrowing it
+4865 | reg=club|st=neutral,friendly | Never bought a socket set without losing the one I needed first
+4866 | reg=prison,raider,gang,crime,outlaw|st=careful,hostile | Tools, food, guns, everybody wants something that isn't theirs yet
+4867 | reg=civilian|tmp=fresh|st=friendly | I've got a screwdriver and a rock, the rock's been doing most of the work
+4868 | reg=family|tmp=seasoned|st=friendly | Earl's toolbox is in the garage, take the hammer, leave the level, it was his daddy's
+4869 | reg=worker|tmp=seasoned|st=friendly,neutral | Cheater bar, pipe wrench, hacksaw, that's my three, which one solves your problem?
+4870 | role=rescue_firefighter|st=friendly,neutral|world=vehicle,door | There's a halligan on the truck, you open a door with that, you ain't quiet about it
+4871 | role=rescue_clergy|st=friendly | Church shed's got a push mower and a shovel, take the shovel, folks need the shovel
+4872 | reg=civilian|tmp=seasoned|st=friendly | Take my flathead, bring it back, I'm serious about that part, I've only got the one
+4873 | role=family_elder|st=friendly|mood=warm | Papaw's tools are in the smokehouse, oiled and wrapped in rags, he'd want 'em used
+4874 | role=law_deputy|st=neutral|world=vehicle | Pry bar in every trunk in the fleet, whether there's a fleet left, I can't tell you
+4875 | role=law_sheriff|st=neutral|world=door | I'm not in the tool business, try a garage with the door already hanging open
+4876 | role=soldier_nco|tmp=veteran|st=neutral|world=vehicle | Entry tools were on the vehicle, Vehicle's gone, so, no
+4877 | role=soldier_green|tmp=fresh|st=neutral,friendly | I got issued a shovel and a bayonet, you want the shovel? Take the shovel
+4878 | reg=elite|tmp=veteran|st=neutral | I carry what I need and not one thing more, that's how you carry gear without it carrying you
+4879 | reg=club|st=neutral | Socket set's in the saddlebag, touch it and we'll learn a lot about each other
+4880 | role=crime_member|st=neutral | Bolt cutters, best money I never spent, not selling 'em, though
+4881 | role=mercenary|st=neutral | Tools I'll rent, Rate's a can of something a day, and you bring it back oiled
+4882 | reg=worker|tmp=seasoned|st=neutral | Every hardware store got cleaned out on the fifth by folks buying plywood
+4883 | role=rescue_medical|st=neutral|world=vehicle | Wrong kind of tools, mine are little and they cost more than a truck
+4884 | reg=civilian,family|tmp=fresh|st=careful|world=road | I don't-- I'm not opening my bag out here in the road, sorry
+4885 | role=civilian_loner|st=careful | Anything I carry, I carry for a reason, go look in a shed, there's a thousand sheds
+4886 | role=law_trooper|st=careful | I've got a lockout bar and a lug wrench, and a stranger gets neither
+4887 | reg=swat|st=careful | Negative, breaching gear stays with the team
+4888 | role=deserter|st=careful,neutral | I've got a can opener on a string around my neck, that's my whole hardware store
+4889 | role=militia|st=careful | Ask Wanda, she writes down every tool that leaves that shed, and she checks it twice
+4890 | reg=family|tmp=fresh|st=careful|sex=f | My husband knew where everything was, I'm still finding out what all we own
+4891 | reg=raider|tmp=predator|st=hostile|hour=16,5 | Tools? Got a bolt cutter and a bad idea, both of 'em are busy tonight
+4892 | reg=gang|tmp=predator|st=hostile | You want tools, buy tools, oh, right, nobody's selling, tough break
+4893 | role=raider_boss|tmp=predator|st=hostile | I take tools, I don't hand 'em out, that's how it works around here
+4894 | reg=prison|tmp=predator|st=hostile | I spent four years wanting a hacksaw, you think I'd give one away now?
+4895 | reg=civilian|tmp=fresh|st=hostile|world=vehicle | Everybody wants something off me, tools, food, the truck, go on, get
+4896 | reg=civilian,worker,family|tmp=seasoned|st=hostile | Borrowed is a word I quit believing in around the sixth of July
+4897 | reg=worker|tmp=seasoned|st=friendly|world=vehicle | Any two-car garage on {street} has a hammer in it, no secret, you just gotta go look
+
+##### ASK_TRADE · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4898 | NPC | and don't try to cheat me
+4899 | NPC | but I'm counting every item
+4900 | NPC | and step back
+
+##### ASK_TRADE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4901 | NPC | I'm tired of being the one who gives
+
+##### ASK_TRADE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4902 | NPC | ask my wife, she's still waiting to get her way
+
+##### ASK_TRADE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4903 | NPC | I'll trade it
+4904 | NPC | it's only gold
+4905 | NPC | it's not for trade
+
+##### ASK_TRADE · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4906 | NPC | a deer for a boxful of shells
+4907 | NPC | not junk
+
+##### ASK_TRADE · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4908 | NPC | peaches, pickles, jam
+4909 | NPC | for a good blanket, I'd part with two
+4910 | NPC | I'll trade a mended coat for a can of beans...
+
+##### ASK_TRADE · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4911 | NPC | I can cook
+4912 | NPC | I can trade labor for food
+
+##### ASK_TRADE · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4913 | NPC | and, like, batteries
+4914 | NPC | I'm fast
+
+##### ASK_TRADE · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4915 | NPC | you know the drill
+4916 | NPC | but we're fair
+
+##### ASK_TRADE · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4917 | NPC | don't tell the bishop
+4918 | NPC | that's the going rate
+
+##### ASK_TRADE · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4919 | NPC | and strong backs
+
+##### ASK_TRADE · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4920 | NPC | what's broken, what've you got?
+4921 | NPC | wire, nails, rope
+
+##### ASK_WARM_PLACE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "where can i get warm" / "where can a person get warm" / "know anywhere with a fire going"
+4922 | NPC | Not sure, look for smoke
+4923 | NPC | Any house with a chimney, that's where I'd start
+4924 | NPC | Wherever the wind isn't
+4925 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=building | Somewhere out of the wind
+4926 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=building | Near a stove, if you can find one
+4927 | reg=civilian,family,worker,rescue|st=friendly,neutral | Layer up
+
+##### ASK_WARM_PLACE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4928 | NPC | the warmest place is inside your coat
+
+##### ASK_WARM_PLACE · reg=civilian,family,worker,rescue|st=friendly,neutral|world=building #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4929 | NPC | a corner, a barn, a cellar
+4930 | NPC | I haven't
+
+##### ASK_WATER #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you have water" / "is the water safe" / "where can i get water"
+4931 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=rain | There's a rain barrel behind the house, it's not clean, but it's something
+4932 | reg=civilian,family,worker,rescue|st=friendly,neutral | A little left in the canteen, half is yours
+4933 | reg=civilian,family,worker,rescue|st=careful | I'm sorry, I can't spare any
+4934 | reg=civilian,family,worker,rescue|st=careful | No water, none, and I'm not sharing the little I have
+4935 | reg=civilian,family,worker,rescue|st=careful | There's a creek!
+4936 | reg=civilian,family,worker,rescue|st=careful | I have just enough for me
+4937 | reg=law|st=friendly,neutral|world=water | Try the creek downhill, boil it first
+4938 | reg=law|st=careful | None for strangers, move on
+4939 | reg=military,swat,elite|st=friendly,neutral | Water's rationed, ask at the aid station
+4940 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Water? That'll cost you a smoke at least
+4941 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral|world=water | Creek's that way, drink it if you dare
+4942 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Thirsty? So am I
+4943 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | I'll give you water, in your face
+4944 | st=friendly,neutral | Boil what you find, don't drink it raw
+4945 | role=rescue_medical|st=friendly,neutral | We boil what we have, and we ration it, it's safe, but it's not plentiful
+4946 | role=rescue_medical|st=friendly,neutral | Water's clean in the basin, but only for the sick, please find your own source
+4947 | role=rescue_medical|st=careful | Find your own water
+4948 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Water? Oh, I don't have much
+4949 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | There's a creek, I think, I'm not sure it's safe
+4950 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I wish I had a spare bottle, but I'm down to my last
+4951 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Sorry... no, I'm rationing, just a mouthful a day!
+4952 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Be careful where you drink
+4953 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Boil it, always boil it
+4954 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Rain's best, clean, free, catch it in anything
+4955 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Try the old farm wells, deep ones run clear
+4956 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Don't trust standing water...
+4957 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I've got a jug, but it's spoken for
+4958 | reg=civilian,family,worker,rescue|st=friendly | Take a sip, a small one, you look parched
+4959 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Water? I've been drinking my own sweat
+4960 | reg=raider|st=hostile | Water? I'll drown you in the creek!
+4961 | reg=raider|st=hostile | You thirsty? Good, suffer!
+4962 | reg=raider|st=hostile | Find your own water, I'm not your servant!
+4963 | reg=gang|st=hostile | Water? Dig a well!
+4964 | reg=gang|st=hostile | Ain't giving you nothing, move!
+4965 | reg=gang|st=hostile | Get off my corner before I make you thirsty for good
+4966 | reg=club|st=hostile | I don't share, especially not with you
+4967 | reg=crime|st=hostile | I don't provide for hostile parties
+4968 | reg=prison|st=hostile | No water, no nothing, go away!
+4969 | reg=outlaw|st=hostile | Find your own, stranger
+4970 | reg=outlaw|st=hostile | Water? Not from me
+4971 | reg=law|st=hostile | No water for those who threaten us
+4972 | role=militia|st=hostile | We keep our well for friends, not hostile strangers
+4973 | reg=family|tmp=fresh|st=friendly | I filled every bathtub in the house before the pressure dropped, here, take a jug, boil it anyway, okay?
+4974 | reg=civilian|tmp=fresh|st=friendly | Tap water went brown on Sunday, we've been drinking the ginger ale, I've got one bottle left, it's yours
+4975 | reg=civilian,family|tmp=fresh|st=neutral | I've only got this canteen and it's half, I'm scared to give any away, I'm sorry
+4976 | reg=civilian,family|tmp=fresh|st=careful,hostile | Don't come near the well, it's ours, please, just go find your own
+4977 | reg=civilian,worker|tmp=seasoned|st=friendly,neutral|world=building | Water heater, every house has forty gallons sitting in the basement, open the valve at the bottom
+4978 | reg=civilian|tmp=seasoned|st=neutral|world=water | Creek by March Ridge runs clear, but I've seen what's floating upstream, boil it twice
+4979 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Toilet tanks, not the bowl, the tank, don't make that face, it's clean water
+4980 | reg=civilian,worker|tmp=seasoned|st=careful,hostile | Get your own, I walked four miles for these jugs
+4981 | reg=family|role=family_elder|st=friendly | My daddy dug that cistern in fifty-eight, still sweet, bring a clean bucket and you can have a pail
+4982 | reg=worker|st=friendly,neutral | Water tower in West Point still had pressure last week, spigot at the base, bring a wrench
+4983 | reg=worker|st=neutral,careful | I worked the water plant, nobody's running the chlorine now, don't drink from a tap, whatever you do
+4984 | reg=rescue|role=rescue_medical|st=friendly | Here, small sips, you're dry as a bone, your lips are split
+4985 | reg=rescue|role=rescue_firefighter|st=friendly,neutral|world=vehicle | Engine carries five hundred gallons, it's not drinking water, but boiled it'll keep you alive
+4986 | reg=rescue|role=rescue_clergy|st=friendly | The baptismal font's full and I don't think He'd mind, come on in and fill your bottle
+4987 | reg=rescue,civilian|tmp=seasoned|st=careful|world=road | Stay back, I'll set a bottle on the curb and you pick it up after I walk away
+4988 | reg=law,swat|st=careful | Take a step back, you can ask for water from there
+4989 | reg=law,swat|st=hostile | Not from this unit, move along
+4990 | reg=swat|st=neutral | Our water's for the team, there's a spring behind the church on Rosewood Road, go
+4991 | reg=military|tmp=fresh|st=friendly,neutral | Uh, you can have my canteen, I got another one, I think, here
+4992 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | Water buffalo trailer's dry, I can give you a purification tablet, drop it in and wait thirty minutes
+4993 | reg=military|st=careful,hostile | Negative, keep your distance from the patrol
+4994 | reg=elite|st=friendly,neutral | Tablets, two, thirty minutes, don't come back
+4995 | reg=elite|st=careful,hostile | No, walk away
+4996 | reg=outlaw|st=friendly | Water's the one thing I don't sell, here, now we're square on nothing
+4997 | reg=outlaw,crime|st=neutral | I got a still up the holler, water's the cheap part, what are you paying?
+4998 | reg=raider|tmp=predator|st=hostile,careful|world=water | You want water? River's right there, go jump in it, see what grabs you
+4999 | reg=raider,prison|tmp=predator|st=neutral,hostile | I'll give you a drink, kneel down and open your mouth, hahaha, look at his face!
+5000 | reg=gang|st=neutral,careful | Fire hydrant on the corner is ours, you drink, you pay
+5001 | reg=club|st=neutral | Beer's cheaper than water at the clubhouse, that tell you anything?
+5002 | reg=club|st=hostile,careful | Ask a patch for water again and you'll be spitting teeth instead
+5003 | reg=crime|st=neutral,careful | Bottled water's a luxury now, and luxuries cost, that's just business
+5004 | reg=prison|st=careful,neutral|world=building | Six years drinking out of a steel sink, you can have the ditch
+5005 | reg=civilian|tmp=fresh|st=friendly,neutral|world=vehicle | There's a case of bottled in the trunk, hot as tea, but it's water
+5006 | reg=worker|tmp=seasoned|st=friendly,neutral | Water heater in any house holds forty gallons, drain it from the bottom valve
+5007 | role=rescue_medical|st=neutral,friendly | Boil it a full minute, rolling, not a simmer, and not for thirty seconds
+5008 | role=family_elder|st=friendly,neutral | Hand pump at Little Bethel still draws, tastes like iron and it never quit on us
+5009 | role=law_deputy|st=neutral | Water point at the firehouse, while it lasts, that's the one thing I can point at
+5010 | reg=raider,gang|tmp=predator|st=hostile | Water, everybody gets real polite when they're thirsty, ain't that something
+5011 | reg=law|st=friendly|world=vehicle | Got a couple bottles in the trunk, take one, {sir}, drink it in the shade
+5012 | reg=law|tmp=seasoned|st=neutral | Fire station on Main was handing out water the first week, try there, {sir}
+
+##### ASK_WATER · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5013 | NPC | I can't give more
+
+##### ASK_WATER · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5014 | NPC | it's an acquired taste
+
+##### ASK_WATER · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5015 | NPC | I boil what I can, and it tastes like rust
+5016 | NPC | bad water's worse than none
+
+##### ASK_WATER · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5017 | NPC | I've seen what raw water does
+5018 | NPC | ponds and puddles will put you on your back for a week
+
+##### ASK_WEATHER #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is it going to rain" / "hot today" / "whats the weather"
+5019 | NPC | Could be worse
+5020 | NPC | Weather's weather, can't change it
+5021 | NPC | It's the one thing nobody can loot
+5022 | NPC | Ask me tomorrow, I'll have a different answer
+5023 | NPC | Don't talk to me about weather, talk to me about shelter
+5024 | reg=civilian|st=friendly,neutral|world=rain | Looks like rain, I should bring the laundry in, out of habit, I mean
+5025 | reg=family|st=friendly,neutral | Too hot for the kids to sleep, I wish we had a fan
+5026 | reg=worker|st=friendly,neutral|world=building | Heat's the worst thing on a roof, not that roofs matter anymore
+5027 | reg=worker|st=friendly,neutral|world=building | Hottest July since '83, I bet, worked a tin roof in '83, felt exactly like this
+5028 | reg=rescue|st=friendly,neutral|world=storm | Clouds are building to the west, be careful of lightning
+5029 | reg=law|st=friendly,neutral | Overcast, cool, good for patrols
+5030 | reg=swat|st=friendly,neutral|hour=16,22|world=rain | Rain by dusk, we won't see far
+5031 | reg=military|st=friendly,neutral | Heat's the enemy today, two of ours went down on the line yesterday, drink water
+5032 | reg=elite|st=friendly,neutral|world=fog | Fog tomorrow, good
+5033 | reg=outlaw|st=friendly,neutral|world=building | Smells like a storm, I'd find a roof
+5034 | reg=raider|st=friendly,neutral | Nice weather for robbing
+5035 | reg=gang|st=friendly,neutral | Hot as hell, stay in the shade
+5036 | reg=gang|st=friendly,neutral | Hot as hell, good for business, people get stupid in the heat
+5037 | reg=club|st=friendly,neutral|world=road | Clear skies, open road, shame there's no road
+5038 | reg=crime|st=friendly,neutral | Fine day for business
+5039 | reg=prison|st=friendly,neutral | Feels good to be outside, rain or shine
+5040 | reg=prison|st=friendly,neutral | It's weather, outside weather, after a cell, I ain't complaining about any of it
+5041 | st=friendly,neutral|world=rain | Rain by supper, and a rainbow after, don't ask me how I know
+5042 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The weather? who cares about the weather, I'm just trying to stay alive
+5043 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know... I don't look up anymore, I look at my feet
+5044 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Weather's the least of my worries, and the biggest of my complaints
+5045 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Ask the sky, I've stopped listening to forecasts
+5046 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Same as ever, wet and sticky and no way to tell what's next
+5047 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|hour=7,18 | Is it sunny? is it cloudy? honestly, I couldn't tell you, I haven't looked at the sky in days
+5048 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Sky tells you everything, if you know how to read it
+5049 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I go by the birds, when they go quiet, something's coming
+5050 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Can't say, it changes by the hour, and I've got bigger things to watch
+5051 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Weather doesn't care what happened, it just goes on, a comfort, in a way
+5052 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | No weatherman to tell us, so we guess, and we guess wrong, half the time
+5053 | reg=civilian,family,worker,rescue|st=friendly | Not great, not terrible, a day like any other, how about yours?
+5054 | reg=civilian,family,worker,rescue|st=friendly | Eh, it changes on you every time, can't trust it
+5055 | reg=civilian,family,worker,rescue|st=careful | Why? you planning a picnic
+5056 | reg=civilian,family,worker,rescue|st=careful | Look up, genius
+5057 | reg=civilian,family,worker,rescue|st=careful | Look up
+5058 | reg=civilian,family,worker,rescue|st=careful | Weather? Why the sudden interest
+5059 | reg=civilian,family,worker,rescue|st=careful | It's weather
+5060 | reg=civilian,family,worker,rescue|st=careful | Wet, dry, hot, cold
+5061 | reg=civilian,family,worker,rescue|st=careful | Weather's fine, you staying out in it is fine too, over there
+5062 | reg=civilian,family,worker,rescue|st=careful | You didn't walk up on me to talk about the weather, what do you want?
+5063 | role=civilian_loner | Weather's my business, I live by it, it's the only thing I trust
+5064 | role=civilian_loner|hour=16,22|world=wind | Smells like change on the wind, I'd say a storm by sunset, but I've been wrong before
+5065 | role=family_elder|world=rain | My knees say rain, and they're never wrong, so keep an umbrella, if you have one
+5066 | role=family_man,family_woman | The kids ask every day if they can play outside, and every day I have to say no
+5067 | reg=raider|st=neutral,careful | Weather? Look up, genius
+5068 | reg=raider|st=neutral,careful | I don't care about the weather, the dead come out in everything
+5069 | reg=raider|st=neutral,careful | You want a forecast? Dead, with a chance of dead
+5070 | reg=raider|st=neutral,careful|world=rain,snow | Rain, shine, sleet, snow, they come either way, so why bother asking
+5071 | reg=raider|st=hostile | Weather's about to turn bad for you, that's the forecast!
+5072 | reg=raider|st=friendly | Honestly, weather's about the only thing I can still enjoy, so I pay attention
+5073 | reg=gang|st=neutral,careful | You're asking about weather? In this
+5074 | reg=gang|st=neutral,careful|world=rain | Don't matter, they don't care if it's raining
+5075 | reg=gang|st=hostile | Weather? Look up, the sky is free
+5076 | reg=club|st=neutral,careful | I used to ride in anything, now I just hide in everything
+5077 | reg=club|st=neutral,careful | Look up, it'll tell you more than I will
+5078 | reg=club|st=hostile | Weather's none of your concern
+5079 | reg=club|st=friendly|world=road | A good day for a ride, if the roads were clear
+5080 | reg=crime|st=neutral,careful | The weather is a variable I cannot control, so I ignore it
+5081 | reg=crime|st=neutral,careful | I leave meteorology to the experts, wherever they are
+5082 | reg=crime|st=friendly | Pleasant enough, all things considered
+5083 | reg=prison|st=neutral,careful | Weather? I'm just glad to be outside, I don't care what it's doing
+5084 | reg=prison|st=neutral,careful | Sky's still there, that's all I know, I never look up anymore
+5085 | reg=prison|st=hostile | Why do you care about the weather?!
+5086 | reg=prison|st=friendly | I love the sun, honestly, I missed it in there
+5087 | reg=outlaw|st=neutral,careful|world=wind | I read the sky, the clouds, the wind, it tells me when to move
+5088 | reg=outlaw|st=neutral,careful | Weather's changing, I can feel it in my knees
+5089 | reg=outlaw|st=neutral,careful|world=trees | Woods tell you the weather better than any radio
+5090 | reg=outlaw|st=friendly | Looks like it'll hold, friend, if you're moving, go now
+5091 | role=deserter|st=neutral,careful | Weather doesn't matter if you can't stop running
+5092 | reg=law|st=neutral,careful | Weather forecasts are no longer available
+5093 | reg=law|st=neutral,careful | We've had no official reports, just what we see
+5094 | reg=law|st=neutral,careful | Weather's the least of our worries
+5095 | reg=law|st=hostile | Weather is not a relevant topic at the moment
+5096 | reg=law|st=friendly | Hold on to what you've got and stay warm, that's all I can say
+5097 | role=law_sheriff|st=neutral,careful | Weather's been nothing but trouble this week
+5098 | reg=military|st=neutral,careful | Weather conditions are not a priority
+5099 | reg=military|st=neutral,careful | No updates on weather
+5100 | reg=military|st=hostile | Weather is classified, ha, no, but I'm not discussing it
+5101 | reg=military|st=friendly | It's what it is, friend, we make do
+5102 | role=soldier_nco|st=neutral,careful | Weather doesn't change the mission
+5103 | role=soldier_green|st=neutral,careful | I miss normal weather, the kind you complain about at lunch
+5104 | role=mercenary|st=neutral,careful | Weather's a factor in every job, never in my favor
+5105 | role=militia|st=neutral,careful | Weather is the farmer's religion, and I've been praying hard
+5106 | role=militia|st=neutral,careful | Crops don't care about the end of the world
+5107 | role=militia|st=friendly | Looks fair enough, neighbor, the Lord willing
+5108 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=window | Hot, so hot, power's out so the fans don't work, and I'm too scared to open the windows at night
+5109 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=rain | Looks like storms, Mama always said when the leaves flip upside down, it's fixing to rain
+5110 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I don't know, the weatherman on channel 11 used to tell me, I miss him, isn't that dumb?
+5111 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Hot again, somebody told me the heat makes them slower, I hope that's true
+5112 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Heat's gonna sit on us till August, drink more than you think you need and don't loot in the afternoon
+5113 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|hour=10,17|world=water | Clouds building over the river, storm by supper, put out every pot you've got
+5114 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral|world=rain | Rain's better when you've got somewhere dry to go, don't let it talk you into taking a stupid chance
+5115 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral|hour=5,9|world=water,fog | Fog by the river makes me nervous, I'd rather see the route than guess what's along it
+5116 | reg=civilian,family,worker,rescue|st=hostile | Forecast says you're leaving
+5117 | reg=worker|st=friendly,neutral|world=rain | Barometer in the shop says rain, that barometer's been right more often than the Army
+5118 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | Heat stroke kills as sure as a bite now, shade from noon to three, drink, and salt your food if you have salt
+5119 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=water | Sticky and hot, good weather for a baptism in the creek, we did two last Sunday
+5120 | reg=law|st=friendly,neutral|world=water,storm | Storm line coming off the river later, lightning's been hitting the poles, stay off high ground
+5121 | reg=law,swat|st=careful,hostile | Weather's none of your concern, back up
+5122 | reg=military|tmp=seasoned,veteran|st=friendly,neutral|hour=16,22 | Storms expected this evening, visibility's gonna drop, and so will your odds if you're on the move
+5123 | reg=elite|world=storm | Thunderstorms after eighteen hundred, plan movement around it
+5124 | reg=military|st=careful,hostile | I'm not here to chat, move along
+5125 | reg=outlaw,raider,crime|st=friendly,neutral | Hot enough to cook a dead one on the blacktop, smells like somebody already did
+5126 | reg=club|st=friendly,neutral | Good riding weather if it holds off, clouds say it won't
+5127 | reg=outlaw,raider,gang,club,crime,prison|st=hostile|world=storm | Storm's coming, alright, for you
+5128 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Ask me about the weather one more time and see what happens
+5129 | reg=civilian|tmp=fresh|st=friendly,neutral|world=rain | Hot, hotter tomorrow, probably, I quit hoping for rain about a week back
+5130 | reg=family|tmp=seasoned|st=neutral | Sky's got that green look off west, get inside if it goes green
+5131 | reg=worker|tmp=seasoned|st=neutral | It's fixing to come up a cloud, you can smell it coming off the field
+5132 | role=rescue_medical|st=neutral,friendly | Drink before you're thirsty, this heat's put more folks down than anything else
+5133 | role=rescue_clergy|st=neutral,friendly|world=rain | Rain'd be a mercy, it'd also put out everybody's fire, so I don't pray for it
+5134 | reg=civilian|tmp=seasoned|st=neutral | Ninety-five and no wind, same as yesterday and the day before that one
+5135 | role=law_deputy|st=neutral | Weather radio's still going, only broadcast left that tells the plain truth
+5136 | role=soldier_nco|tmp=veteran|st=neutral|world=rain | Rain's cover and rain's misery, depends what you're doing out in it
+5137 | role=elite_delta|tmp=veteran|st=neutral|world=rain | Rain's no promise of cover, if you've got somewhere to be, choose your route before you start moving
+5138 | reg=club|st=neutral|world=road | Wet road in this heat comes up slick as glass the first ten minutes
+5139 | role=family_elder|st=friendly,neutral|world=rain | My knee says rain by Thursday, my knee's been right about sixty years
+5140 | role=crime_member|st=neutral|world=door | A storm's good for business, nobody hears a door in a storm
+5141 | reg=raider,gang|tmp=predator|st=hostile | Hot, you'll be hotter here in a minute, that was a joke, mostly
+5142 | reg=raider|st=neutral,careful | Weather's the least of your problems, {g:pal|lady}
+5143 | reg=gang|st=neutral,careful | Weather, {g:man|lady}? Hot in the day, worse at night, that's all I know
+5144 | reg=gang|st=friendly | I miss the radio forecast, {g:man|lady}, the guy was funny
+5145 | reg=club|st=neutral,careful | Weather is weather, {g:brother|sister}, what are you going to do about it
+5146 | reg=law,swat|st=friendly,neutral|hour=7,18|world=vehicle | Hot and humid, {sir}, Hydrate, and don't sit in a closed vehicle in the sun
+
+##### ASK_WEATHER · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5147 | NPC | pick one
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5148 | NPC | there's your answer
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5149 | NPC | through the window I saw a man walking across the yard with his arms out
+5150 | NPC | he walked right into the fence, and kept walking, into the fence
+5151 | NPC | he went to see, I stayed with the baby...
+5152 | NPC | that's the last I saw of him
+5153 | NPC | I was late picking up my boy
+5154 | NPC | I found his school empty, the doors open, the lunchboxes on the tables
+5155 | NPC | the choir was mid-hymn
+5156 | NPC | somebody in the back pew started coughing, and didn't stop
+5157 | NPC | the patient in bed six flatlined... I called a code
+5158 | NPC | he sat up, before we even started
+5159 | NPC | every channel had the same man saying the same thing
+5160 | NPC | every town had its sirens going
+5161 | NPC | by evening, no sirens
+5162 | NPC | we thought it was a long way off
+5163 | NPC | it was one day off
+5164 | NPC | he drank it
+5165 | NPC | and asked for another, and another, then he stopped breathing
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5166 | NPC | two of those are gone
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5167 | NPC | it feels like another life
+5168 | NPC | like a movie I saw once
+5169 | NPC | it's been so long, and so long ago, and so close
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5170 | NPC | it took less than a day for the town to go quiet
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5171 | NPC | that's what happened, that's the truth, and nobody will ever say it
+5172 | NPC | and I'm tired of being QUIET!
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=calm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5173 | NPC | then people stopped coming to church, and the rumor grew legs
+5174 | NPC | you don't want to read it
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5175 | NPC | Southern manners, you know
+5176 | NPC | nobody wanted to be rude
+5177 | NPC | and a lady in aisle five tried to eat the cashier
+5178 | NPC | I'm not kidding, and I still got my coupons validated
+5179 | NPC | best day of my life, until the line started biting
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5180 | NPC | a man collapsed, and everybody gathered, and then he sat up

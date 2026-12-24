@@ -1,0 +1,417 @@
+# ESKI31RD_5.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_5.txt. Yalnızca N | Türkçe yaz. 1481–1850 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_HORDE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1481 | NPC | I timed it
+1482 | NPC | I've never been so still
+1483 | NPC | look for yourself too
+
+##### ASK_HORDE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1484 | NPC | he went out to look
+1485 | NPC | they found him in the morning
+1486 | NPC | I was late that Sunday
+
+##### ASK_HORDE · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1487 | NPC | the ground hums
+1488 | NPC | tell me what you actually saw
+1489 | NPC | then we can decide whether to move
+
+##### ASK_HORDE · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1490 | NPC | I thought it was a delivery
+1491 | NPC | it wasn't
+
+##### ASK_HOSPITAL #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "where is the hospital" / "is there a doctor" / "wheres the hospital"
+1492 | reg=civilian|st=friendly,neutral | County hospital's overrun, I wouldn't go within a mile
+1493 | reg=family|st=friendly,neutral | We took my mother-in-law there on day two, we left without her
+1494 | reg=worker|st=friendly,neutral | The clinic on Fourth might have supplies, if anyone's alive in there
+1495 | reg=worker|st=friendly,neutral | I'd rather admit I don't know than send you to the wrong place hurt
+1496 | reg=rescue|st=friendly,neutral | The hospital is a tomb, the clinic on Pike is still working, barely
+1497 | reg=rescue|st=friendly,neutral | I won't promise a bed or a doctor I haven't seen myself
+1498 | reg=law|st=friendly,neutral | Avoid the county hospital, we lost a squad there
+1499 | reg=swat|st=friendly,neutral | Hospital is compromised, avoid
+1500 | reg=military|st=friendly,neutral | Hospital is a no-go, medical supplies are at our aid station
+1501 | reg=elite|st=friendly,neutral | Overrun
+1502 | reg=outlaw|st=friendly,neutral | Dead folks in the lobby, not worth the risk
+1503 | reg=raider|st=friendly,neutral | The hospital has drugs, and dozens of the dead on the floors, choose
+1504 | reg=gang|st=friendly,neutral | Go ahead, but don't expect me to dig you out
+1505 | reg=club|st=friendly,neutral | Stay away from the hospital, learned that the hard way
+1506 | reg=crime|st=friendly,neutral | I know a nurse who can help, she's not cheap
+1507 | reg=prison|st=friendly,neutral | Hospital? That's where they send you to die
+1508 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | T-the hospital? don't, don't go there, it's a nightmare, it's the first place it went bad
+1509 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Took my husband there with the fever and they sent us home... sent everybody home
+1510 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | There's a doctor in the next town, a vet actually, but he's all that's left, he does his best
+1511 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The county hospital is overrun, or empty, or both, I don't know, I heard screaming, so I left
+1512 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Maybe the little clinics? A nurse, a doctor, a cabinet of pills... that's about all there is
+1513 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Hospital's the last place you want to be, it's a trap, a tomb, a feeding ground
+1514 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I've been inside twice, and both times I almost didn't come out
+1515 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Try the small clinics, the ones in the strip malls, the ones nobody thinks about
+1516 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | If you need a doctor, there's one at the church, a retired man, kind, with shaky hands
+1517 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | There's pharmacies, too, and a couple of nurses holed up there, you might get lucky
+1518 | reg=civilian,family,worker,rescue|st=careful | Why? are you sick?!
+1519 | reg=civilian,family,worker,rescue|st=careful | Don't go there, or do, I don't care!
+1520 | role=rescue_medical | I used to work at the hospital, I won't go back, there's nothing there but what I left behind
+1521 | role=rescue_clergy | I visited the sick there every week, and now I can't bear to see it
+1522 | role=rescue_firefighter | We ran calls to the hospital for years, I know every corridor, and I wouldn't go near them now
+1523 | role=militia | The hospital's off limits, quarantined, sealed, or abandoned, take your pick
+1524 | reg=raider|st=neutral,careful | Hospital? Ha! Overrun, abandoned, a hell of a lot of rooms with a hell of a lot of dead
+1525 | reg=raider|st=neutral,careful | Nobody's home at the hospital, kid, unless you count the ones that bite
+1526 | reg=raider|st=neutral,careful | I went on day two, the whole parking lot was full of corpses, I left without looking back
+1527 | reg=raider|st=neutral,careful | Doctors? Dead or hiding, pick one, and neither's gonna help you
+1528 | reg=raider|st=neutral,careful | Clinic maybe, small ones sometimes survive, but I wouldn't bet your life
+1529 | reg=raider|st=hostile | You need a doctor? I'll be your surgeon!
+1530 | reg=raider|st=friendly | Honestly? I wish I knew, I broke my wrist last week and splinted it myself, I screamed for an hour
+1531 | reg=raider|st=friendly | There's a nurse in a church basement, I heard, but I don't know where
+1532 | reg=gang|st=neutral,careful | Hospital's closed, closed for business, closed for good
+1533 | reg=gang|st=neutral,careful | Went there when my cousin got hurt, nobody inside, nothing but flies
+1534 | reg=gang|st=neutral,careful | There's a doctor on the south side, used to run a free clinic, I wonder if he's alive
+1535 | reg=gang|st=hostile | Hospital? There's none for you!
+1536 | reg=gang|st=friendly | Man, I took my little sister there once, they were so kind, I hate that it's gone
+1537 | reg=club|st=neutral,careful | Try a vet clinic, they have bandages and sutures, I've seen worse
+1538 | reg=club|st=neutral,careful | Doc in our chapter sewed me up last month, no anesthetic, but it worked
+1539 | reg=club|st=hostile | Hospital? Not for you!
+1540 | reg=club|st=friendly | I hear there's a doctor at the courthouse, worth a try
+1541 | reg=crime|st=neutral,careful | Medical care is available privately, if you have the means
+1542 | reg=crime|st=neutral,careful | There is a physician I know, discreet, but not cheap
+1543 | reg=crime|st=friendly | I can introduce you, if you're in need
+1544 | reg=prison|st=neutral,careful | Hospital? No, no, no, don't send me there, they'd ask questions, they'd recognize me
+1545 | reg=prison|st=neutral,careful | The infirmary at the prison was bad enough, I'll never trust a doctor again
+1546 | reg=prison|st=hostile | Stop talking about hospitals!
+1547 | reg=prison|st=friendly | I think there's a clinic somewhere, I saw a sign, but I didn't dare go in
+1548 | reg=outlaw|st=neutral,careful | Hospitals are death traps, friend, too many people died inside, too many are still there
+1549 | reg=outlaw|st=neutral,careful | Herbs and clean cloth are better than any hospital these days
+1550 | reg=outlaw|st=neutral,careful | Old midwife up the holler, she can patch you, if she's alive
+1551 | reg=outlaw|st=friendly | I've got a few bandages, I'll show you how to use them
+1552 | reg=law|st=neutral,careful | The nearest functioning medical facility is at the courthouse, a nurse and two volunteers
+1553 | reg=law|st=neutral,careful | Hospital is quarantined, I strongly advise against entering
+1554 | reg=law|st=neutral,careful | We lost three officers in that building, stay away
+1555 | reg=law|st=neutral,careful | I don't have confirmation of an operating intake desk
+1556 | reg=law|st=hostile | Hospital is off limits, do not attempt to enter
+1557 | reg=law|st=friendly | Come with me, we'll get you to the nurse
+1558 | reg=military|st=neutral,careful | Medical care is available at the aid station, if you qualify
+1559 | reg=military|st=neutral,careful | The hospital has been sealed, avoid it
+1560 | reg=military|st=neutral,careful | The base hospital is for military only
+1561 | reg=military|st=hostile | Hospital is off limits to civilians
+1562 | reg=military|st=friendly | Let me call a medic, hold on
+1563 | role=soldier_green|st=neutral,careful | I don't know, they never let me in, I just guard the door
+1564 | role=militia|st=neutral,careful | Doc Hendricks has a table in his kitchen, he stitched my boy's leg last month
+1565 | role=militia|st=neutral,careful | Hospital's no use, but the vet is a mile away, he's good with bones
+1566 | role=militia|st=friendly | Come with me, I'll take you to the Doc
+1567 | st=friendly,neutral | I can't confirm a hospital that's still taking people
+1568 | st=careful | Don't follow a rumor into a crowded building on my account
+1569 | st=hostile | Your next stop isn't my concern
+1570 | reg=civilian,family|tmp=fresh|st=neutral,friendly | A hospital was where you went when you didn't know what else to do, I miss that certainty
+1571 | reg=military,swat,elite|st=neutral,careful | No confirmed receiving facility, don't treat that as an evacuation order
+1572 | reg=club,prison,outlaw|st=neutral,careful | A big medical sign isn't proof somebody's still inside helping
+1573 | reg=crime,gang,raider|st=careful,hostile | Keep your injuries to yourself around people you don't trust
+1574 | reg=family|tmp=seasoned|st=friendly | Doc Tandy's been working out of his own front room, don't know if he's still at it
+1575 | reg=worker|tmp=seasoned|st=friendly,neutral | Vet clinic, same sutures, same antibiotics, and nobody ever thinks of the vet
+1576 | role=rescue_medical|st=friendly | I'm what's left of the hospital, show me what's wrong and I'll tell you what I can do
+1577 | role=rescue_firefighter|st=friendly,neutral|world=vehicle,building | Ambulance bays got cleared first, the supply closet upstairs is still worth a look
+1578 | role=rescue_clergy|st=friendly | We laid people in the fellowship hall two days, I won't send you there, I'm sorry
+1579 | reg=civilian|tmp=seasoned|st=friendly,neutral | Dentist office, sounds crazy, gauze, gloves, numbing shots, nobody's been in one
+1580 | role=family_elder|st=friendly|mood=sad|world=building | My pill bottles are in the bathroom, take the antibiotics, I'm not gonna finish 'em
+1581 | role=law_sheriff|st=neutral | I drove a girl to the emergency room on the seventh, I'd not make that drive twice
+1582 | role=soldier_nco|tmp=veteran|st=neutral | Aid station's for unit personnel, I didn't write the rule and I can't bend it
+1583 | role=soldier_green|tmp=fresh|st=neutral,friendly | Our medic's got a bag and no sleep in three days, ask him nice, he'll look at you
+1584 | reg=elite|tmp=veteran|st=neutral | Hospitals are full of the sick, think about what that means before you walk in
+1585 | reg=club|st=neutral | Club's got a woman who was an ER nurse, she'll sew you, she won't be gentle
+1586 | role=crime_member|st=neutral | I know where the pharmacy stock went, that's a different talk with a price on it
+1587 | role=mercenary|st=neutral | I carry a clotting sponge and two bandages, they're expensive and they're mine
+1588 | reg=worker|tmp=seasoned|st=neutral | First aid cabinet in every plant in the county, better stocked than any house
+1589 | role=rescue_medical|st=neutral | Don't go to a hospital, go where an old person lived, that's where medicine is
+1590 | reg=civilian,family|tmp=fresh|st=careful|mood=fear | You hurt? Don't-- don't show me... I can't look at it... I'm sorry... I can't!
+1591 | role=civilian_loner|st=careful | I don't go where people go, sick people go to hospitals, do that arithmetic
+1592 | role=law_trooper|st=careful | I'm not escorting anybody, ask me when you're actually bleeding and I'll think harder
+1593 | reg=swat|st=careful | No confirmed medical site, I won't guess at one with somebody's life riding on it
+1594 | role=deserter|st=careful,neutral | There's a triage tent at the cordon, they take your name first, temperature second
+1595 | role=militia|st=careful | Glenda does the doctoring here and she don't see strangers, her rule, not mine
+1596 | reg=family|tmp=fresh|st=careful|mood=fear | My boy's got a fever and I can't tell if it's the sickness or just a fever... so
+1597 | reg=raider|tmp=predator|st=hostile | You're hurt? Aw, let me see, no, come here, let me see it
+1598 | reg=gang|tmp=predator|st=hostile | Ain't no hospital, there's a room with a bucket and somebody who owes you nothing
+1599 | role=raider_boss|tmp=predator|st=hostile|world=vehicle | I know where a doctor is, he works for us now, costs a truck to see him
+1600 | reg=prison|tmp=predator|st=hostile | Infirmary, yeah, I know what an infirmary is when nobody's watching
+1601 | reg=civilian|tmp=fresh|st=hostile | Don't ask me that, everybody who ever asked me that is dead, every one of 'em
+1602 | reg=civilian,worker|tmp=seasoned|st=hostile | There's no hospital, there's you, a needle, and whatever you can boil
+1603 | reg=club|st=neutral,careful | Nobody's staffing the hospital, {g:brother|sister}, it's a tomb now
+1604 | reg=civilian|tmp=fresh|st=friendly | There's a clinic in {town}, or there was, I wouldn't count on a doctor in it
+1605 | role=law_deputy|st=neutral | Last report I had, the hospital in {town} was full on the eighth, that's all I've got
+
+##### ASK_HOW_KILL #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "how do you kill them" / "how do i fight them" / "head shots"
+1606 | reg=law,swat|st=friendly,neutral|day=0,7 | Hit the head, bullet, bat, hammer, doesn't matter, the brain has to go
+1607 | reg=law,swat|st=friendly,neutral|day=0,7 | Aim for the head, anywhere else, they keep coming
+1608 | reg=law,swat|st=friendly,neutral|day=0,7 | Stab or smash the skull, don't hesitate, they aren't human anymore
+1609 | reg=law,swat|st=friendly,neutral|day=0,7 | One shot to the head, don't waste a second round if the first lands
+1610 | reg=law|st=friendly,neutral|day=0,7 | The head. You've got to hit the head
+1611 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The head! you have to hit the head, that's the only thing that works, I don't know why, just the head, the HEAD
+1612 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I hit one with a pan, in the chest, three times, it just kept coming, so I hit its head, and it stopped
+1613 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Hit hard and don't stop, that's the only advice I've got, hard and don't stop!
+1614 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I've never killed one, I've run from all of them, so don't ask me, ask someone braver
+1615 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | S-something heavy, a bat, a pipe, a hammer, and aim for the skull, and look away after, don't look at the face
+1616 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It took me four swings the first time, my arms were shaking so bad, you'd think I'd never held a bat
+1617 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Stab the temple, or the base of the skull, a friend showed me, but you've got to get close, and I can't get close
+1618 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Head shot, clean, quiet if you can, a knife through the ear if you're brave, a bat if you're strong
+1619 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Keep them off your arms, one at a time only, and for God's sake don't get bit
+1620 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Use the environment, a door, a table, a step, make them trip, then finish it
+1621 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Quiet works better, a blade, a hammer, a swing at the right spot, guns bring more
+1622 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Take the first one down fast... and the rest will hesitate, no, they won't, they never hesitate, just do it
+1623 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Just a chore now, you do it, clean up, wash, eat, sleep, like nothing happened
+1624 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Aim for the brain stem, the base of the skull, one blow, one chance
+1625 | reg=civilian,family,worker,rescue|st=friendly | Come on, I'll show you, watch my hands
+1626 | reg=civilian,family,worker,rescue|st=friendly | Ugly business... watch their hands, hit the head, forget everything else
+1627 | reg=civilian,family,worker,rescue|st=careful | Why? who are you planning to kill?!
+1628 | reg=civilian,family,worker,rescue|st=careful | I'm not telling a stranger how to take a life
+1629 | reg=civilian,family,worker,rescue|st=careful | Same way you'd handle anything coming at you, I'm watching you, so keep that in mind
+1630 | role=civilian_loner | Bow, if you've got one, or a good axe, or a wire if you can get behind them, they don't turn fast
+1631 | role=rescue_medical | Anatomy, my friend, the skull is thinnest at the temple, the brain stem is exposed from below, I wish I didn't know
+1632 | role=rescue_clergy | I pray for each one I put down, and I'm never sure it's enough
+1633 | role=rescue_firefighter | Axe, halligan, anything with an edge or a weight, the head is the target, and nothing else matters
+1634 | role=militia | Front sight, center mass- no, HEAD, always the head, and don't waste rounds
+1635 | role=rescue_medical|st=friendly,neutral | Destroy the brain, that's the only way I've seen, the temple, the base of the skull, the soft spot
+1636 | role=rescue_medical|st=friendly,neutral | I won't teach you how, but I'll say this, don't go for the heart, it doesn't work
+1637 | role=rescue_medical|st=careful | I heal, I don't kill, ask someone else
+1638 | role=civilian_loner|st=friendly,neutral | A bow... if you've got one, is silent
+1639 | role=civilian_loner|st=friendly,neutral | Hit the head, hit it hard, hit it once
+1640 | role=civilian_loner|st=careful | Figure it out
+1641 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad | You don't want to learn it...
+1642 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry | Hit them hard, in the head, and enjoy it a little, they took EVERYTHING
+1643 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear | I- I can't, I just can't, I close my eyes, I swing, I pray
+1644 | reg=civilian,family,worker,rescue|st=friendly|mood=warm | I'll show you, gently, gently, you'll get the hang of it
+1645 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | The head... the head... THE HEAD
+1646 | reg=raider|st=neutral,careful | You aim for the head, genius, the brain's the only thing that matters, the rest just keeps walking
+1647 | reg=raider|st=neutral,careful | Hit 'em hard and hit 'em once, don't waste time, don't waste bullets, a bat through the skull does it
+1648 | reg=raider|st=neutral,careful | You really gotta ask? Pointy end goes in the eye, then you twist, I've done it a hundred times
+1649 | reg=raider|st=neutral,careful | Stay calm, panic's what gets you bit, one, two, three, swing
+1650 | reg=raider|st=neutral,careful | Cut the legs first if you're scared, then finish it, they can't chase what can't stand
+1651 | reg=raider|st=neutral,careful | Something heavy, pipe or a wrench, guns are loud and noise brings more of 'em
+1652 | reg=raider|st=hostile | You wanna learn how to kill? Stand still, let me show you!
+1653 | reg=raider|st=friendly | Honestly? I hate it every time, the sound it makes, but you aim for the temple, it's thinnest there
+1654 | reg=raider|st=friendly | First time I did it, I threw up for an hour, you get used to it... you shouldn't, but you do
+1655 | reg=gang|st=neutral,careful | Headshot, always headshot, don't ask me twice
+1656 | reg=gang|st=neutral,careful | Use a bat if you got one, it's quiet and it works, swing like you're hitting a home run
+1657 | reg=gang|st=neutral,careful | Don't fight 'em in the open, back into a corner, make them come one at a time
+1658 | reg=gang|st=neutral,careful | My boy Terrence taught me, tire iron, never flinched once
+1659 | reg=gang|st=hostile | You wanna know how to kill? Come at me and find out!
+1660 | reg=gang|st=friendly | Keep it quick, don't make them suffer, I know they're dead but it still feels wrong
+1661 | reg=club|st=neutral,careful | Don't empty your magazine, one round, one skull, count 'em like gold
+1662 | reg=club|st=neutral,careful | Get a pole or a spear, keep 'em at arm's length, getting grabbed is the worst
+1663 | reg=club|st=hostile | Teach you? Grab something and find out the hard way
+1664 | reg=club|st=friendly | I'd tell you to be careful, but you already look like you know, keep your head about you
+1665 | reg=crime|st=neutral,careful | Efficiency is key, a single shot to the head, no theatrics
+1666 | reg=crime|st=neutral,careful | I prefer to delegate, but if I must, a sharp blade to the base of the skull
+1667 | reg=crime|st=neutral,careful | Avoid unnecessary violence, it attracts more problems than it solves
+1668 | reg=crime|st=friendly | If you want advice, never fight alone, always have an exit
+1669 | reg=prison|st=neutral,careful | Shank 'em in the back of the head, that's what we did in the yard, same principle
+1670 | reg=prison|st=neutral,careful | Hit 'em hard and run, don't stay to see if it worked
+1671 | reg=prison|st=neutral,careful | I don't kill, I avoid, but if I have to, I close my eyes and swing
+1672 | reg=prison|st=hostile | Don't ask me about killing, I can't stop thinking about it!
+1673 | reg=prison|st=friendly | It's terrible, I'm sorry, it's the worst thing, but you have to do it, quickly and cleanly
+1674 | reg=outlaw|st=neutral,careful | A hunter's trick: slow breath, steady hands, aim between the eyes, don't flinch
+1675 | reg=outlaw|st=neutral,careful | Take the head, always the head, leave the rest for the crows
+1676 | reg=outlaw|st=neutral,careful | Arrow or bolt, quiet and clean, a rifle's loud and draws the pack
+1677 | reg=outlaw|st=friendly | It never gets easy, friend, and it shouldn't, but you learn to do it right
+1678 | reg=law|st=neutral,careful | Center mass won't do it, aim for the head, I learned that the hard way
+1679 | reg=law|st=neutral,careful | Use a baton or a blunt weapon if you can, firearms attract attention
+1680 | reg=law|st=neutral,careful | Controlled breathing, steady stance, squeeze don't pull, same as range training
+1681 | reg=law|st=hostile | That's not a question you should be asking an officer!
+1682 | reg=law|st=friendly | It's the worst part of this, honestly, aim true and try not to look at their faces
+1683 | reg=military|st=neutral,careful | Double tap to the head, controlled pair, then reassess
+1684 | reg=military|st=neutral,careful | Conserve ammunition, use a blade at close range
+1685 | reg=military|st=neutral,careful | Maintain distance, fire from cover, fall back to reload
+1686 | reg=military|st=hostile | That's classified training, civilian
+1687 | reg=military|st=friendly | It's not pleasant, but you get used to the routine, aim small, miss small
+1688 | role=soldier_green|st=neutral,careful | They told us aim for the head, but when it's your friend, I-- I couldn't, I froze
+1689 | role=militia|st=neutral,careful | Shotgun or a good axe, either one works, aim for the neck
+1690 | role=militia|st=neutral,careful | We use pitchforks for the stragglers, long reach, quiet work
+1691 | role=militia|st=friendly | Pray first, then do it quickly, the Lord understands necessity
+1692 | reg=civilian,family|tmp=fresh|st=friendly,neutral | The head, you have to hit the head, I hit one in the chest with a shovel four times and it just kept... the head, please remember
+1693 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I don't kill them, I run, I'm sorry, I know that's no answer
+1694 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Somebody said you hit them hard in the head, like splitting wood, I've never split wood, have you?
+1695 | reg=family|tmp=fresh|st=friendly,neutral|sex=f | My husband said the brain, he used a hammer, I can't do it, I close my eyes, and then I can't
+1696 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Head, anything else just makes them mad, anything else is exercise
+1697 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Hammer, crowbar, bat, whatever's in your hand, swing at the temple and step back after, they fall toward you
+1698 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Knock 'em down first, then finish the head on the ground, standing up, they grab
+1699 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|day=5,9999 | Don't fight three, fight one, three times, back up till they string out in a line
+1700 | reg=civilian,family,worker,rescue|st=careful|day=6,9999 | You don't know how to kill them? Then how are you still alive? Something's off about you
+1701 | reg=civilian,family,worker,rescue|st=hostile | Same way I'll handle you if you don't back off
+1702 | reg=worker|st=friendly,neutral | Framing hammer, claw end if it's thin in the skull, flat end if it ain't, sorry, you asked
+1703 | reg=worker|st=friendly,neutral|world=vehicle | Tire iron, good long reach and it doesn't bend, aim high
+1704 | reg=rescue|role=rescue_medical|st=friendly,neutral | Brainstem, base of the skull, where it meets the neck, anything else and they keep coming, I learned that in the ER
+1705 | reg=rescue|role=rescue_firefighter|st=friendly,neutral|world=door | Fire axe does it, so does a pry bar, put your weight behind it like you're breaching a door
+1706 | reg=rescue|role=rescue_clergy|st=friendly,neutral | I don't, I help the ones who have to, I hold the light, and I say a word for whoever it was
+1707 | reg=law|tmp=seasoned,veteran|st=friendly,neutral | Shotgun at close range, head height, Handgun only if you can hold it steady, most folks can't
+1708 | reg=swat|st=friendly,neutral | Controlled pairs to the head, then move, standing still after you shoot is how they get you
+1709 | reg=law,swat|st=careful,hostile | I'm not training a stranger, step back
+1710 | reg=military|st=friendly,neutral | Head shot, single round, conserve ammo, anything else is a waste for both of you
+1711 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | Rifle's for distance, up close, use the stock or a blade, the noise brings more
+1712 | reg=military|role=soldier_green|st=friendly,neutral | Drill Sergeant said center mass for three months, center mass doesn't work on them, go for the head
+1713 | reg=elite | Head, Suppressed if you have it, don't shoot if you don't need to
+1714 | reg=military|st=careful,hostile | How I do it isn't your business, your business is keeping your distance
+1715 | reg=outlaw,raider,crime|st=friendly,neutral | Bat to the head, same as I'd do anybody, heh
+1716 | reg=prison|st=friendly,neutral | Sharp thing to the ear, learned that inside, never figured I'd use it on a dead guy
+1717 | reg=gang|st=friendly,neutral | Pop 'em in the head, save your bullets for folks who shoot back, though
+1718 | reg=club|st=friendly,neutral | Chain wrapped round your fist, upside the head, or just ride right over 'em
+1719 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Real easy, want me to show you on somebody?
+1720 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Same as a person, you'd be surprised how easy that is
+1721 | reg=raider,prison,gang|st=careful,hostile | Why, you planning on using it on us? Go ahead and try
+1722 | reg=civilian|tmp=fresh|st=friendly,neutral | Head, that's all I know, a woman at the gas station told me and she was right
+1723 | reg=worker|tmp=seasoned|st=neutral,friendly | Something heavy with a long handle, swing down, not across, across is how you miss
+1724 | role=rescue_medical|st=neutral | Skull's thicker than you'd think at the front, temple and the base are softer
+1725 | reg=civilian|tmp=seasoned|st=neutral|world=door | One at a time in a doorway, never in the open and never three at once
+1726 | role=soldier_nco|tmp=veteran|st=neutral | Aim small, a head at fifteen yards is a dinner plate, don't take it past that
+1727 | role=elite_delta|tmp=veteran|st=neutral | Close, quiet, committed, half a swing is worse than no swing at all
+1728 | reg=club|st=neutral|mood=funny | Don't use a bat, it bounces, ask me how I know, actually, don't
+1729 | role=militia|st=neutral|world=fence | We use a spear off the fence line, never let 'em inside arm's length, not once
+1730 | reg=raider,prison|tmp=predator|st=hostile | You'll figure it out, or you won't, and then you're somebody else's problem
+1731 | reg=worker,civilian|tmp=seasoned|st=neutral,friendly | Have you ever done one up close? Yes or no, it changes what I tell you
+1732 | role=law_deputy,rescue_medical|st=neutral|hour=16,5 | Before I answer, are you asking because you've got to do it tonight?
+1733 | role=soldier_nco,elite_delta,militia|st=neutral | Have you got a gun on you? The answer's different if you don't
+1734 | reg=club|st=neutral,careful | A hatchet works wonders, {g:brother|sister}, one clean blow to the crown
+1735 | reg=law|st=friendly,neutral | Center mass won't do it, {sir}, training doesn't apply, head shots only, and make each one count
+
+##### ASK_HOW_KILL · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1736 | NPC | class dismissed
+
+##### ASK_HOW_KILL · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1737 | NPC | ...but you will
+1738 | NPC | and you'll hate it
+
+##### ASK_HOW_KILL · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1739 | NPC | a knife through the ear, if you've got the nerve
+1740 | NPC | don't dance with them
+
+##### ASK_HOW_LONG #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "how long have you been out here" / "how long has it been" / "how long now"
+1741 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=0,3 | Three days? four? I've lost count, it's a blur, one long scream!
+1742 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=0,3 | Since Friday, only since Friday, can you believe it? it feels like a year
+1743 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=0,3 | Days, just days... feels like a year already, the nights especially
+1744 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=4,14 | A week, over a week, I stopped counting at nine, I'd rather not count
+1745 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=4,14 | Since the start, since it all went wrong, I haven't slept more than an hour at a time!
+1746 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=4,14 | Long enough that I've forgotten what a shower feels like
+1747 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|day=15,9999 | Weeks, I've lost track, long enough that the little things have started to feel normal
+1748 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|day=15,9999 | Too long, long enough to bury everyone I loved, and then a few more
+1749 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|day=15,9999 | Since the start, since the first scream... I quit counting days a while ago
+1750 | reg=civilian,family,worker,rescue|st=careful | Long enough to know not to trust you
+1751 | reg=civilian,family,worker,rescue|st=careful | Why? what do you care
+1752 | reg=civilian,family,worker,rescue|st=careful | Why do you want to know
+1753 | reg=civilian,family,worker,rescue|st=careful | Long enough to know better than to stand here jawing with you
+1754 | role=rescue_medical|st=friendly,neutral | Since the first patient... the first fever, the first night shift that never ended
+1755 | reg=civilian,family,worker,rescue|st=friendly,neutral | Feels like a month
+1756 | reg=civilian,family,worker,rescue|st=friendly,neutral | Long enough to forget what my kitchen smelled like
+1757 | reg=civilian,family,worker,rescue|st=friendly,neutral | Since the Fourth...
+1758 | reg=civilian,family,worker,rescue|st=friendly,neutral | Long enough to bury three people
+1759 | reg=civilian,family,worker,rescue|st=friendly,neutral | I can tell you the day
+1760 | reg=civilian,family,worker,rescue|st=friendly,neutral | A while
+1761 | reg=civilian,family,worker,rescue|st=friendly,neutral | Two weeks, maybe
+1762 | reg=civilian,family,worker,rescue|st=friendly,neutral | I keep a calendar on the wall
+1763 | reg=civilian,family,worker,rescue|st=friendly,neutral | Too long, and not long enough
+1764 | reg=civilian,family,worker,rescue|st=friendly,neutral | Since the first night
+1765 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Long enough to learn how to cook on a coat hanger
+1766 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Long enough to miss my mother-in-law, which tells you something
+1767 | reg=civilian,family,worker,rescue|st=friendly | Longer than I'd like, but shorter than I feared!!
+1768 | reg=raider|st=neutral,careful | Long enough to stop counting, you?
+1769 | reg=raider|st=neutral,careful | Since the first night, when everything went to hell
+1770 | reg=raider|st=hostile | Longer than you, and I plan to outlast you too
+1771 | reg=gang|st=hostile | Long enough to not care about you
+1772 | reg=club|st=neutral,careful | Since the Friday it started, I've been on the road
+1773 | reg=club|st=hostile | Long enough to be done with strangers
+1774 | reg=crime|st=neutral,careful | Since the beginning, I've been preparing
+1775 | reg=prison|st=neutral,careful | Since the walls came down
+1776 | reg=prison|st=hostile | Long enough not to trust the likes of you
+1777 | reg=outlaw|st=neutral,careful | Long enough to learn what not to do
+1778 | reg=law|st=neutral,careful | Since the first call came in, I haven't been home
+1779 | reg=law|st=hostile | That's not relevant to this conversation
+1780 | reg=military|st=neutral,careful | Since the quarantine order came down
+1781 | role=militia|st=neutral,careful | Since the news went off the air
+1782 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Since the ninth, I make a ballpoint mark on my arm every morning, I'm running out of arm
+1783 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Since the TV went to that beeping, Mama and me sat up all night watching the words roll by, then it was just snow
+1784 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=building | About a week up in the attic and two days out here, out here feels longer, somehow
+1785 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Long enough to forget what ice tastes like
+1786 | reg=civilian,family|tmp=seasoned|st=friendly,neutral|world=road | I count by what's run out, coffee went first, then batteries, then the folks down the road
+1787 | reg=civilian,family,worker,rescue|st=hostile | Too long to put up with questions, walk
+1788 | reg=rescue|st=friendly,neutral|world=wind | Since the first call on the ninth, haven't been home since, haven't showered since either, so stay upwind
+1789 | reg=law,swat|st=friendly,neutral | On duty since the first 10-33 came over the radio, stopped counting shifts after the fourth double
+1790 | reg=law,swat|st=friendly,neutral | I write the date in the duty log every morning, whether anybody reads it or not, somebody ought to keep the log
+1791 | reg=law,swat|st=careful,hostile | Long enough to spot trouble, stay where you are
+1792 | reg=military|tmp=fresh|st=friendly,neutral | We rolled out of Fort Knox the night the cordon went up, feels like a year, honest, it feels like a year
+1793 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Day count's in grease pencil on the dash, stopped looking at it
+1794 | reg=elite|st=friendly,neutral | Since insertion, details stay with me
+1795 | reg=military,elite|st=careful,hostile | Long enough, and that's all you get, step back
+1796 | reg=outlaw,crime|st=friendly,neutral | Out here? Hell, I been out here my whole life, everybody else just joined me
+1797 | reg=outlaw,crime|st=friendly,neutral | Since the law stopped coming around, best two weeks of business I ever had, and I ain't made a dime
+1798 | reg=prison|st=friendly,neutral | Since the day the guards unlocked the cells and ran, every day since has been a holiday
+1799 | reg=raider,gang,club|st=friendly,neutral|world=road | Long enough to own this stretch of road, you're standing on it
+1800 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Why you asking? You been following me that long?
+1801 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Longer than you've got left, if you keep standing there
+1802 | reg=civilian|tmp=fresh|st=friendly,neutral|world=door | Nine days, I've been marking the door frame with a carpenter's pencil
+1803 | reg=family|tmp=fresh|st=neutral|mood=sad | Since the fourth, we were eating watermelon in the yard on the fourth
+1804 | role=rescue_medical|st=neutral | I worked thirty-one hours straight and after that time quit meaning anything
+1805 | role=rescue_clergy|st=neutral,friendly | Long enough that I've quit saying next Sunday to people
+1806 | role=rescue_firefighter|st=neutral | Since the last call come in, that was the seventh, about four in the morning
+1807 | reg=civilian|tmp=seasoned|st=neutral | Two weeks, first three days were the worst, then it got quiet, which is worse
+1808 | role=family_elder|st=friendly,neutral|world=building | I've been in this house sixty-one years, so, sixty-one years
+1809 | role=law_deputy|st=neutral | On since the sixth, not on shift, on, there's no such thing as a shift now
+1810 | role=law_sheriff|st=neutral | Long enough to run out of paper for the log, that's how I measure it these days
+1811 | role=soldier_nco|tmp=veteran|st=neutral | Eleven days on the ground, nobody's relieved us and nobody's going to
+1812 | role=soldier_green|tmp=fresh|st=neutral | Got here on the fifth, I was supposed to go home Friday, it's past Friday, ain't it?
+1813 | reg=club|st=neutral|mood=grim|world=door | Since my brother-in-law came through the screen door, that was the tenth
+1814 | role=crime_member|st=neutral | Long enough to watch prices go from money to bullets to water, took nine days
+1815 | role=civilian_loner|st=careful | Longer than most, and that's all you're getting
+1816 | reg=civilian,family|tmp=fresh|st=careful | What day is it? No, really, what day is it, that's my answer to you
+1817 | reg=raider,outlaw|tmp=predator|st=hostile | Since about ten minutes after it started, we were ready before y'all were scared
+1818 | reg=gang|st=neutral,careful | Since day one, {g:man|lady}, I woke up and the whole block was screaming
+1819 | reg=raider|st=neutral,careful | Day {day}, and I've already outlasted a lot of people
+1820 | reg=raider|st=neutral,careful | Feels like a year, but it's been {day} days, give or take
+1821 | reg=raider|st=friendly | Day {day}, I can't believe it, you wouldn't either
+1822 | reg=gang|st=neutral,careful | Day {day}, still here, still standing
+1823 | reg=gang|st=friendly | Day {day}, {g:man|lady}, I'm so tired, aren't you?
+1824 | reg=club|st=neutral,careful | Day {day}, and the beer's running low
+1825 | reg=club|st=friendly | Day {day}, I need a shower and a steak
+1826 | reg=crime|st=neutral,careful | Day {day}, but who's counting
+1827 | reg=crime|st=friendly | Day {day}, and it's already the longest of my life
+1828 | reg=prison|st=neutral,careful | Day {day} out here, six years in there, which one's worse? Out here
+1829 | reg=prison|st=friendly | Day {day}, I've never been this free or this scared
+1830 | reg=outlaw|st=neutral,careful | Day {day}, I keep a tally on the barn wall
+1831 | reg=outlaw|st=friendly | Day {day}, I'm exhausted
+1832 | role=deserter|st=neutral,careful | Since I walked away, day {day}
+1833 | reg=law|st=neutral,careful | Day {day}, I've lost count of the hours
+1834 | reg=law|st=friendly | Day {day}, I haven't slept in what feels like a week
+1835 | role=law_sheriff|st=neutral,careful | Day {day}, and every one of them is a year
+1836 | reg=military|st=friendly | Day {day}, feels like forever
+1837 | role=soldier_green|st=neutral,careful | Day {day}? Is it? It feels like a month
+1838 | role=militia|st=neutral,careful | Day {day}, and we've held our ground every single one
+1839 | reg=civilian,family|tmp=fresh|st=friendly,neutral | It's {weekday}? Lord, I lost track when the power went out, I thought it was still the weekend
+1840 | reg=worker|st=friendly,neutral | My shift started on {date} and nobody ever came to relieve me, still on the clock, I guess
+1841 | reg=worker|tmp=seasoned|st=neutral | {day} days by my count, I lost two of 'em somewhere in the middle there
+1842 | role=elite_delta|tmp=veteran|st=neutral | Day {day}, I keep the count because the count is the only order left in it
+
+##### ASK_HOW_LONG · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1843 | NPC | it's been days
+1844 | NPC | I stopped counting at eight
+1845 | NPC | since the fireworks, I mean
+1846 | NPC | funny how that stuck
+1847 | NPC | and I'm not even sure that's the number
+1848 | NPC | and the hour
+1849 | NPC | and the minute, if you want, I remember it all
+1850 | NPC | don't ask me how long

@@ -1,0 +1,942 @@
+# ESKI31CR_1.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31CR_1.txt. Yalnızca N | Türkçe yaz. 1–370 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### ALifeCreatorAppearance.lua: giysi yuvası kutusu #####
+# Oluşturucu ekranı.
+1 | IGUI_ALifeUI_7c84697d5b36d515 | EYES
+2 | IGUI_ALifeUI_7c8868335c430037 | MASK
+3 | IGUI_ALifeUI_7c8405125b3092e4 | EARS
+4 | IGUI_ALifeUI_7c8903885c6651c6 | NECK
+5 | IGUI_ALifeUI_0e02cf161fdb5187 | SCARF
+6 | IGUI_ALifeUI_0b8822b8172f51a3 | TOP
+7 | IGUI_ALifeUI_393b0e5c52bb608a | JACKET
+8 | IGUI_ALifeUI_4c580e8f6bcf508d | AMMO STRAP
+9 | IGUI_ALifeUI_0d3ade555e834108 | HANDS
+10 | IGUI_ALifeUI_0e538d006816cfb9 | WRIST
+11 | IGUI_ALifeUI_402208041fc5478e | FINGERS
+12 | IGUI_ALifeUI_3bd522211b4b1961 | UNDERWEAR
+13 | IGUI_ALifeUI_0dcba46d6af0fbd3 | PANTS
+14 | IGUI_ALifeUI_0e096b4a21777755 | SOCKS
+15 | IGUI_ALifeUI_0e05c6e9208a7972 | SHOES
+16 | IGUI_ALifeUI_08327aa640b76f7d | LEFT ARM
+17 | IGUI_ALifeUI_2f0ac8241c87989c | RIGHT ARM
+18 | IGUI_ALifeUI_7701ac3f36ce96c9 | LEFT FOREARM
+19 | IGUI_ALifeUI_4426069817b0b6c0 | RIGHT FOREARM
+20 | IGUI_ALifeUI_0e855e231ec9be48 | LEFT HAND
+21 | IGUI_ALifeUI_10675b6b1a4ec666 | RIGHT HAND
+22 | IGUI_ALifeUI_6049d1844acff029 | LEFT WRIST
+23 | IGUI_ALifeUI_1e6b77cd7fe31724 | RIGHT WRIST
+24 | IGUI_ALifeUI_0e8b837a2044e6ab | LEFT SHIN
+25 | IGUI_ALifeUI_106d80c21bc9eec9 | RIGHT SHIN
+26 | IGUI_ALifeUI_42fdda1f65ba3e36 | LEFT GAITER
+27 | IGUI_ALifeUI_455449770e8734bc | RIGHT GAITER
+28 | IGUI_ALifeUI_7c82702e5acab326 | BELT
+29 | IGUI_ALifeUI_67f816f84cc9c6bd | HOLSTER
+30 | IGUI_ALifeUI_1616808d103c1cc4 | SHOULDER HOLSTER
+31 | IGUI_ALifeUI_53adbf1d70b0e75d | ANKLE HOLSTER
+32 | IGUI_ALifeUI_2b7cb6322c02b921 | FANNY PACK FRONT
+33 | IGUI_ALifeUI_6a090dff27d7f36a | FANNY PACK BACK
+34 | IGUI_ALifeUI_592becd82592b211 | NECKLACE
+35 | IGUI_ALifeUI_032c5f616366de8a | LONG NECKLACE
+36 | IGUI_ALifeUI_7c89301c5c68f84a | NOSE
+37 | IGUI_ALifeUI_0345b8f227a07e44 | BELLY BUTTON
+38 | IGUI_ALifeUI_0e8afbf82022dea1 | LEFT RING
+39 | IGUI_ALifeUI_106cf9401ba7e6bf | RIGHT RING
+40 | IGUI_ALifeUI_2c6d964b6d6a0916 | LEFT MIDDLE RING
+41 | IGUI_ALifeUI_4e72448408a6cf89 | RIGHT MIDDLE RING
+42 | IGUI_ALifeUI_0806bc013db87b3d | UNDERWEAR TOP
+43 | IGUI_ALifeUI_0f6497300c6a34fe | UNDERWEAR BOTTOM
+44 | IGUI_ALifeUI_59a8556e60688ae7 | LONG JOHNS TOP
+45 | IGUI_ALifeUI_5d87af0316fe7310 | LONG JOHNS BOTTOM
+46 | IGUI_ALifeUI_485ee8386a0f4685 | TANK TOP
+47 | IGUI_ALifeUI_51d714c8628836d8 | TSHIRT
+48 | IGUI_ALifeUI_48d96df96f56ef75 | SWEATER
+49 | IGUI_ALifeUI_3b20d66050e85e47 | SHOULDER PADS
+50 | IGUI_ALifeUI_3341143257eff2b4 | GORGET
+51 | IGUI_ALifeUI_74dcb60e7592bbc0 | CUIRASS
+52 | IGUI_ALifeUI_36cc34ea62402ae7 | CODPIECE
+53 | IGUI_ALifeUI_0cc47ee765a6e293 | APRON
+54 | IGUI_ALifeUI_7c8c3d915d331a57 | TAIL
+55 | IGUI_ALifeUI_52f27c3c537705b6 | FULL SUIT
+56 | IGUI_ALifeUI_52f1d55f53532241 | FULL ROBE
+57 | IGUI_ALifeUI_442efa7d0f95325f | LEFT GREAVE
+58 | IGUI_ALifeUI_468569d5386228d2 | RIGHT GREAVE
+59 | IGUI_ALifeUI_0e87396b1f3409f4 | LEFT KNEE
+60 | IGUI_ALifeUI_106936b31ab91212 | RIGHT KNEE
+61 | IGUI_ALifeUI_600e0a9f14cfbef8 | LEFT THIGH
+62 | IGUI_ALifeUI_1e2fb0e849e2e5f3 | RIGHT THIGH
+63 | IGUI_ALifeUI_35df35755748fc91 | LEFT SHOULDER
+64 | IGUI_ALifeUI_278edae16aff5596 | RIGHT SHOULDER
+65 | IGUI_ALifeUI_5f00afe40e097567 | LEFT ELBOW
+66 | IGUI_ALifeUI_1d22562d431c9c62 | RIGHT ELBOW
+67 | IGUI_ALifeUI_528f9ade5e4d013e | WEBBING
+68 | IGUI_ALifeUI_097a62565b23c125 | BREATHING GEAR
+69 | IGUI_ALifeUI_05bfc7234e5253fe | MAKE UP FULL FACE
+70 | IGUI_ALifeUI_561fd601150b0ec0 | MAKE UP EYES
+71 | IGUI_ALifeUI_64c86e136268f334 | MAKE UP EYES SHADOW
+72 | IGUI_ALifeUI_56236a0315f7030e | MAKE UP LIPS
+73 | IGUI_ALifeUI_708326223c89622f | MODDED A
+74 | IGUI_ALifeUI_708326233c896230 | MODDED B
+75 | IGUI_ALifeUI_708326243c896231 | MODDED C
+
+##### ALifeCreatorAppearance.lua:111 #####
+# Oluşturucu ekranı.
+76 | IGUI_ALifeUI_2a59c9a55356bfb0 | CUSTOM
+77 | IGUI_ALifeUI_11bac86a1bed8d04 | NATIVE ITEM COLOR
+
+##### ALifeCreatorAppearance.lua:123 #####
+# Oluşturucu ekranı.
+78 | IGUI_ALifeUI_0b8826f8172f6223 | Top
+
+##### ALifeCreatorAppearance.lua:124 #####
+# Oluşturucu ekranı.
+79 | IGUI_ALifeUI_7e5a9a401a8103b0 | TOP COLOR: NATIVE ITEM COLOR
+
+##### ALifeCreatorAppearance.lua:126 #####
+# Oluşturucu ekranı.
+80 | IGUI_ALifeUI_4298fcf143133d8b | NATIVE
+
+##### ALifeCreatorAppearance.lua:144 #####
+# Oluşturucu ekranı.
+81 | IGUI_ALifeUI_491bea3658b794b4 | CUSTOM COLOR
+
+##### ALifeCreatorAppearance.lua:160 #####
+# Oluşturucu ekranı.
+82 | IGUI_ALifeUI_7c89bbd75c71675b | None
+
+##### ALifeCreatorAppearance.lua:180 #####
+# Oluşturucu ekranı.
+83 | IGUI_ALifeUI_296c44cb6e99f9d8 | CHOOSE
+
+##### ALifeCreatorAppearance.lua:20 #####
+# Oluşturucu ekranı.
+84 | IGUI_ALifeUI_56dafc45585eee34 | CHARACTER APPEARANCE
+
+##### ALifeCreatorAppearance.lua:21 #####
+# Oluşturucu ekranı.
+85 | IGUI_ALifeUI_12a77ad81aaffc0b | Skin tone
+
+##### ALifeCreatorAppearance.lua:225 #####
+# Oluşturucu ekranı.
+86 | IGUI_ALifeUI_465801451da8f92e | OUTFIT
+87 | IGUI_ALifeUI_0cc5826865ea2ea0 | ARMOR
+88 | IGUI_ALifeUI_3df1581a4cb519de | LAYERS
+
+##### ALifeCreatorAppearance.lua:226 #####
+# Oluşturucu ekranı.
+89 | IGUI_ALifeUI_2f3ae6817f2a3c9a | EXTRAS
+90 | IGUI_ALifeUI_403ed3cd465929b3 | MAKEUP
+91 | IGUI_ALifeUI_0b87d17e172a566b | ALL
+
+##### ALifeCreatorAppearance.lua:37 #####
+# Oluşturucu ekranı.
+92 | IGUI_ALifeUI_7c86356b5b9fe8b9 | Hair
+
+##### ALifeCreatorAppearance.lua:41 #####
+# Oluşturucu ekranı.
+93 | IGUI_ALifeUI_43242a5469e54d65 | Bald / no hair
+
+##### ALifeCreatorAppearance.lua:43 #####
+# Oluşturucu ekranı.
+94 | IGUI_ALifeUI_686ae56d1a44d1b2 | CHOOSE HAIR
+
+##### ALifeCreatorAppearance.lua:44 #####
+# Oluşturucu ekranı.
+95 | IGUI_ALifeUI_0ce25fc57a08f621 | Beard
+
+##### ALifeCreatorAppearance.lua:48 #####
+# Oluşturucu ekranı.
+96 | IGUI_ALifeUI_50c0e8787401d745 | Clean shaven
+
+##### ALifeCreatorAppearance.lua:50 #####
+# Oluşturucu ekranı.
+97 | IGUI_ALifeUI_755d0fe1086c2886 | CHOOSE BEARD
+
+##### ALifeCreatorAppearance.lua:53 #####
+# Oluşturucu ekranı.
+98 | IGUI_ALifeUI_772e856d32888d77 | OUTFIT SETS
+
+##### ALifeCreatorAppearance.lua:66 #####
+# Oluşturucu ekranı.
+99 | IGUI_ALifeUI_2d3400964c3f512c | Enable this set for spawning
+
+##### ALifeCreatorAppearance.lua:80 #####
+# Oluşturucu ekranı.
+100 | IGUI_ALifeUI_20abdfac0cebd444 | PREVIEW VARIATION
+
+##### ALifeCreatorAppearance.lua:84 #####
+# Oluşturucu ekranı.
+101 | IGUI_ALifeUI_6ccd50db0d1adaf8 | BODY SLOTS
+
+##### ALifeCreatorBehavior.lua:10 #####
+# Oluşturucu ekranı.
+102 | IGUI_ALifeUI_0df3417c33d96be4 | Behavior profile
+
+##### ALifeCreatorBehavior.lua:15 #####
+# Oluşturucu ekranı.
+103 | IGUI_ALifeUI_30760f0d7f5b14e3 | Primary doctrine
+
+##### ALifeCreatorBehavior.lua:20 #####
+# Oluşturucu ekranı.
+104 | IGUI_ALifeUI_77aa0e003ec8bd0a | Combat ready
+
+##### ALifeCreatorBehavior.lua:27 #####
+# Oluşturucu ekranı.
+105 | IGUI_ALifeUI_14cb8a5c17b738ab | VOICE PROFILE
+
+##### ALifeCreatorBehavior.lua:28 #####
+# Oluşturucu ekranı.
+106 | IGUI_ALifeUI_23f2ae4e3e6bddf6 | Profile
+
+##### ALifeCreatorBehavior.lua:33 #####
+# Oluşturucu ekranı.
+107 | IGUI_ALifeUI_713e86fa3f294ff9 | Reaction
+
+##### ALifeCreatorBehavior.lua:38 #####
+# Oluşturucu ekranı.
+108 | IGUI_ALifeUI_6c9d451a29029dbe | PLAYTEST VOICE
+
+##### ALifeCreatorBehavior.lua:9 #####
+# Oluşturucu ekranı.
+109 | IGUI_ALifeUI_5cdd17dc602a2328 | BEHAVIOR & VOICE
+
+##### ALifeCreatorClothingView.lua:111 #####
+# Oluşturucu ekranı.
+110 | IGUI_ALifeUI_199f10f324591737 | any-season set
+
+##### ALifeCreatorClothingView.lua:359 #####
+# Oluşturucu ekranı.
+111 | IGUI_ALifeUI_0b8836b617309bb5 | YES
+
+##### ALifeCreatorClothingView.lua:86 #####
+# Oluşturucu ekranı.
+112 | IGUI_ALifeUI_291cdc19343dc469 | Show all items
+
+##### ALifeCreatorCombat.lua:12 #####
+# Oluşturucu ekranı.
+113 | IGUI_ALifeUI_2ab70f86389a10c2 | Health (HP)
+
+##### ALifeCreatorCombat.lua:13 #####
+# Oluşturucu ekranı.
+114 | IGUI_ALifeUI_0dd0fcea189db258 | Endurance
+115 | IGUI_ALifeUI_1b5d39533ffffa10 | Awareness
+
+##### ALifeCreatorCombat.lua:20 #####
+# Oluşturucu ekranı.
+116 | IGUI_ALifeUI_45d72476457d9977 | VITALITY & SKILLS
+
+##### ALifeCreatorCombat.lua:26 #####
+# Oluşturucu ekranı.
+117 | IGUI_ALifeUI_0417307b5891bb6f | Accuracy vs players
+
+##### ALifeCreatorCombat.lua:27 #####
+# Oluşturucu ekranı.
+118 | IGUI_ALifeUI_0da9a29a29b02370 | Accuracy vs zombies
+
+##### ALifeCreatorCombat.lua:32 #####
+# Oluşturucu ekranı.
+119 | IGUI_ALifeUI_4b4d1d6d48d38b6e | Very Low
+
+##### ALifeCreatorCombat.lua:33 #####
+# Oluşturucu ekranı.
+120 | IGUI_ALifeUI_5cde2e790cd033e7 | Moderate
+121 | IGUI_ALifeUI_34ee7e6e43b58e5e | Very High
+
+##### ALifeCreatorCombat.lua:43 #####
+# Oluşturucu ekranı.
+122 | IGUI_ALifeUI_2b416c096ef5fe7f | DAMAGE
+
+##### ALifeCreatorCombat.lua:52 #####
+# Oluşturucu ekranı.
+123 | IGUI_ALifeUI_19b013040c4de7ba | Weapon damage dealt
+
+##### ALifeCreatorCombat.lua:53 #####
+# Oluşturucu ekranı.
+124 | IGUI_ALifeUI_389c833d1c728994 | Incoming damage blocked
+
+##### ALifeCreatorCombat.lua:55 #####
+# Oluşturucu ekranı.
+125 | IGUI_ALifeUI_7c8816e55c245b17 | LOOT
+
+##### ALifeCreatorCombat.lua:56 #####
+# Oluşturucu ekranı.
+126 | IGUI_ALifeUI_732a95490d9db868 | Weapon drop chance
+
+##### ALifeCreatorCombat.lua:58 #####
+# Oluşturucu ekranı.
+127 | IGUI_ALifeUI_360432bc4ce7fa0f | Armor drop chance
+
+##### ALifeCreatorCombat.lua:59 #####
+# Oluşturucu ekranı.
+128 | IGUI_ALifeUI_529eb7f961f421e6 | Weapon condition
+
+##### ALifeCreatorCombat.lua:60 #####
+# Oluşturucu ekranı.
+129 | IGUI_ALifeUI_597fa7313d0b3aac | Armor condition
+
+##### ALifeCreatorCombat.lua:68 #####
+# Oluşturucu ekranı.
+130 | IGUI_ALifeUI_531569c36229fad7 | COMBAT SUPPORT
+
+##### ALifeCreatorCombat.lua:69 #####
+# Oluşturucu ekranı.
+131 | IGUI_ALifeUI_7b853d89662e5bbd | Calling permission
+
+##### ALifeCreatorCombat.lua:71 #####
+# Oluşturucu ekranı.
+132 | IGUI_ALifeUI_687cb96223aabace | Use faction setting
+133 | IGUI_ALifeUI_316061b874535a7c | Everyone / allow this NPC
+
+##### ALifeCreatorCombat.lua:72 #####
+# Oluşturucu ekranı.
+134 | IGUI_ALifeUI_56f99c9828ab8e67 | Radio operator
+135 | IGUI_ALifeUI_635cab8a0f4bee28 | Disabled
+
+##### ALifeCreatorCombat.lua:74 #####
+# Oluşturucu ekranı.
+136 | IGUI_ALifeUI_1fbb3bb46afa9ec7 | Delivery
+
+##### ALifeCreatorCombat.lua:76 #####
+# Oluşturucu ekranı.
+137 | IGUI_ALifeUI_0ccf155920ad0411 | Use faction delivery
+138 | IGUI_ALifeUI_3baf6a9d761490e4 | Ground vehicle
+
+##### ALifeCreatorCombat.lua:77 #####
+# Oluşturucu ekranı.
+139 | IGUI_ALifeUI_400b4e275b5fa369 | Ground / helicopter
+
+##### ALifeCreatorCombat.lua:79 #####
+# Oluşturucu ekranı.
+140 | IGUI_ALifeUI_688584060d32969b | Helicopter role
+
+##### ALifeCreatorCombat.lua:81 #####
+# Oluşturucu ekranı.
+141 | IGUI_ALifeUI_0eb4579603c63aac | Use faction role
+142 | IGUI_ALifeUI_0c52670d71b14682 | No helicopter
+
+##### ALifeCreatorCombat.lua:82 #####
+# Oluşturucu ekranı.
+143 | IGUI_ALifeUI_04c6a3890c1de594 | Squad insertion
+144 | IGUI_ALifeUI_11261f52474fdef3 | Spotlight
+
+##### ALifeCreatorCombat.lua:90 #####
+# Oluşturucu ekranı.
+145 | IGUI_ALifeUI_68d6e24d2505d29d | Defaults: Faction settings > Support
+
+##### ALifeCreatorCore.lua: giysi yuvası (ipucu, seçici başlığı) #####
+# Oluşturucu ekranı.
+146 | IGUI_ALifeUI_74440d1e5d3da14e | AmmoStrap
+147 | IGUI_ALifeUI_511ad28509c12cfe | LeftArm
+148 | IGUI_ALifeUI_33803e864eca5e7a | RightArm
+149 | IGUI_ALifeUI_2a1d42c025c6d62e | LeftForearm
+150 | IGUI_ALifeUI_596697d9380b0c15 | RightForearm
+151 | IGUI_ALifeUI_7478b2147ec5b330 | LeftHand
+152 | IGUI_ALifeUI_238b9e2e527a0ae9 | RightHand
+153 | IGUI_ALifeUI_04a7a3d068be4a47 | LeftWrist
+154 | IGUI_ALifeUI_161813153e072a9b | RightWrist
+155 | IGUI_ALifeUI_747ed76b0040dba6 | LeftShin
+156 | IGUI_ALifeUI_2391c38553f5334c | RightShin
+157 | IGUI_ALifeUI_7315f5f336b25dfd | LeftGaiter
+158 | IGUI_ALifeUI_32944ddd5afd25b5 | RightGaiter
+159 | IGUI_ALifeUI_7d98443b066d5926 | ShoulderHolster
+160 | IGUI_ALifeUI_403c0ceb3ba8c0d1 | AnkleHolster
+161 | IGUI_ALifeUI_3cc6c77c3f2d4632 | FannyPackFront
+162 | IGUI_ALifeUI_763216460d9bb210 | FannyPackBack
+163 | IGUI_ALifeUI_179409534e09fe9b | LongNecklace
+164 | IGUI_ALifeUI_3a0e329337d43f7a | BellyButton
+165 | IGUI_ALifeUI_747e4fe9001ed39c | LeftRing
+166 | IGUI_ALifeUI_23913c0353d32b42 | RightRing
+167 | IGUI_ALifeUI_3715a7a73dfec49c | LeftMiddleRing
+168 | IGUI_ALifeUI_3c68c5fc7a8ce51c | RightMiddleRing
+169 | IGUI_ALifeUI_6cc7a0c063e80a97 | UnderwearTop
+170 | IGUI_ALifeUI_3994b26e0412f407 | UnderwearBottom
+171 | IGUI_ALifeUI_7436caa81d39c2d1 | LongJohnsTop
+172 | IGUI_ALifeUI_559e7b7d43430b53 | LongJohnsBottom
+173 | IGUI_ALifeUI_30243b204c883e40 | TankTop
+174 | IGUI_ALifeUI_1ce7e35449d340ec | ShoulderPads
+175 | IGUI_ALifeUI_48060cd955aa3caa | FullSuit
+176 | IGUI_ALifeUI_480565fc55865935 | FullRobe
+177 | IGUI_ALifeUI_74471651608d5213 | LeftGreave
+178 | IGUI_ALifeUI_33c56e3b04d819de | RightGreave
+179 | IGUI_ALifeUI_747a8d5c7f2ffedc | LeftKnee
+180 | IGUI_ALifeUI_238d797652e45695 | RightKnee
+181 | IGUI_ALifeUI_046bdceb32be1916 | LeftThigh
+182 | IGUI_ALifeUI_15dc4c300806f96a | RightThigh
+183 | IGUI_ALifeUI_4c6d9c2220516c1d | LeftShoulder
+184 | IGUI_ALifeUI_64e19467793902a8 | RightShoulder
+185 | IGUI_ALifeUI_035e82302bf7cf85 | LeftElbow
+186 | IGUI_ALifeUI_14cef1750140afd9 | RightElbow
+187 | IGUI_ALifeUI_534cc4bb67d0decf | BreathingGear
+188 | IGUI_ALifeUI_5b2aa494275d38c2 | MakeUpFullFace
+189 | IGUI_ALifeUI_6172a6b05ae630c2 | MakeUpEyes
+190 | IGUI_ALifeUI_6228895e12e26765 | MakeUpEyesShadow
+191 | IGUI_ALifeUI_61763ab25bd22510 | MakeUpLips
+192 | IGUI_ALifeUI_353c45a96c6896dd | ModdedA
+193 | IGUI_ALifeUI_353c45aa6c6896de | ModdedB
+194 | IGUI_ALifeUI_353c45ab6c6896df | ModdedC
+
+##### ALifeCreatorCore.lua: sekme (string.upper) #####
+# Oluşturucu ekranı.
+195 | IGUI_ALifeUI_39aa30ce706989de | APPEARANCE
+196 | IGUI_ALifeUI_684b7973481f0ba3 | MODULES
+
+##### ALifeCreatorCore.lua:1029 #####
+# Oluşturucu ekranı.
+197 | IGUI_ALifeUI_7c8d68a95d78c6d7 | VEST
+
+##### ALifeCreatorCore.lua:1030 #####
+# Oluşturucu ekranı.
+198 | IGUI_ALifeUI_7c825df85ac9a25e | BACK
+
+##### ALifeCreatorCore.lua:1031 #####
+# Oluşturucu ekranı.
+199 | IGUI_ALifeUI_0b87ede2172c2611 | HAT
+
+##### ALifeCreatorCore.lua:1032 #####
+# Oluşturucu ekranı.
+200 | IGUI_ALifeUI_2820ff031d11499c | SIDEARM
+
+##### ALifeCreatorCore.lua:1033 #####
+# Oluşturucu ekranı.
+201 | IGUI_ALifeUI_5882158406bb148a | MELEE / BELT
+
+##### ALifeCreatorCore.lua:1095 #####
+# Oluşturucu ekranı.
+202 | IGUI_ALifeUI_240112791702781f | Use NPC profile
+203 | IGUI_ALifeUI_38aa82a51f53f978 | On by default
+204 | IGUI_ALifeUI_52806fa03e20d05e | Off by default
+
+##### ALifeCreatorCore.lua:1096 #####
+# Oluşturucu ekranı.
+205 | IGUI_ALifeUI_7f4d66ad64f0e0af | On for this NPC
+206 | IGUI_ALifeUI_66527f441663d34b | Off for this NPC
+
+##### ALifeCreatorCore.lua:1138 #####
+# Oluşturucu ekranı.
+207 | IGUI_ALifeUI_255337d004209a61 | APPLY 
+
+##### ALifeCreatorCore.lua:1256 #####
+# Oluşturucu ekranı.
+208 | IGUI_ALifeUI_461ecefb68cd6966 | ALLOWED
+209 | IGUI_ALifeUI_5d4b5056256fd7f9 | NOT SELECTED
+
+##### ALifeCreatorCore.lua:170 #####
+# Oluşturucu ekranı.
+210 | IGUI_ALifeUI_0b87f222172c3691 | Hat
+211 | IGUI_ALifeUI_7c84f5dd5b3f46b5 | Eyes
+212 | IGUI_ALifeUI_7c88f4935c4b71d7 | Mask
+213 | IGUI_ALifeUI_7c8491725b390484 | Ears
+214 | IGUI_ALifeUI_0d2897293fb71886 | Faces
+215 | IGUI_ALifeUI_7c898fe85c6ec366 | Neck
+216 | IGUI_ALifeUI_0e14e796242d7687 | Scarf
+
+##### ALifeCreatorCore.lua:171 #####
+# Oluşturucu ekranı.
+217 | IGUI_ALifeUI_3b9036fc08c45009 | Jacket
+218 | IGUI_ALifeUI_7c8df5095d813877 | Vest
+219 | IGUI_ALifeUI_0d4cf6d562d56608 | Hands
+220 | IGUI_ALifeUI_0e65a5806c68f4b9 | Wrist
+
+##### ALifeCreatorCore.lua:172 #####
+# Oluşturucu ekranı.
+221 | IGUI_ALifeUI_0d1c44c54657d007 | Fingers
+222 | IGUI_ALifeUI_305195b0502b20eb | Underwear
+223 | IGUI_ALifeUI_0dddbced6f4320d3 | Pants
+224 | IGUI_ALifeUI_0e1b83ca25c99c55 | Socks
+225 | IGUI_ALifeUI_0e17df6924dc9e72 | Shoes
+
+##### ALifeCreatorCore.lua:175 #####
+# Oluşturucu ekranı.
+226 | IGUI_ALifeUI_7c82fc8e5ad324c6 | Belt
+227 | IGUI_ALifeUI_34f253b9735c4f36 | Holster
+
+##### ALifeCreatorCore.lua:176 #####
+# Oluşturucu ekranı.
+228 | IGUI_ALifeUI_456dc1cc628e8b01 | Necklace
+229 | IGUI_ALifeUI_7c89bc7c5c7169ea | Nose
+
+##### ALifeCreatorCore.lua:1768 #####
+# Oluşturucu ekranı.
+230 | IGUI_ALifeUI_64a4d903582a279f | SIMILAR MODEL
+231 | IGUI_ALifeUI_2f7a9d0a001f235e | IN HAND
+
+##### ALifeCreatorCore.lua:1769 #####
+# Oluşturucu ekranı.
+232 | IGUI_ALifeUI_568f94002f75199f | PRIMARY
+
+##### ALifeCreatorCore.lua:1771 #####
+# Oluşturucu ekranı.
+233 | IGUI_ALifeUI_28c639af3b98c1a9 | SIMILAR
+
+##### ALifeCreatorCore.lua:178 #####
+# Oluşturucu ekranı.
+234 | IGUI_ALifeUI_542c3d6818912657 | Tshirt
+235 | IGUI_ALifeUI_15d3aaba15e97801 | Sweater
+
+##### ALifeCreatorCore.lua:179 #####
+# Oluşturucu ekranı.
+236 | IGUI_ALifeUI_35963cd20df8e233 | Gorget
+237 | IGUI_ALifeUI_41d6f2cf1c25444c | Cuirass
+238 | IGUI_ALifeUI_230e09de1f3c03ea | Codpiece
+239 | IGUI_ALifeUI_0cd6976769f90793 | Apron
+240 | IGUI_ALifeUI_7c8cc9f15d3b8bf7 | Tail
+
+##### ALifeCreatorCore.lua:181 #####
+# Oluşturucu ekranı.
+241 | IGUI_ALifeUI_1f89d79f04df89ca | Webbing
+
+##### ALifeCreatorCore.lua:192 #####
+# Oluşturucu ekranı.
+242 | IGUI_ALifeUI_7c88f3a65c4b6e3c | Male
+243 | IGUI_ALifeUI_32894894623e6363 | Female
+
+##### ALifeCreatorCore.lua:197 #####
+# Oluşturucu ekranı.
+244 | IGUI_ALifeUI_529aefd4349cba6f | Automatic  /  faction voice
+
+##### ALifeCreatorCore.lua:198 #####
+# Oluşturucu ekranı.
+245 | IGUI_ALifeUI_0de62a456ac2824a | Outlaw Survivor 1
+
+##### ALifeCreatorCore.lua:199 #####
+# Oluşturucu ekranı.
+246 | IGUI_ALifeUI_0de62a466ac2824b | Outlaw Survivor 2
+
+##### ALifeCreatorCore.lua:200 #####
+# Oluşturucu ekranı.
+247 | IGUI_ALifeUI_0de62a476ac2824c | Outlaw Survivor 3
+
+##### ALifeCreatorCore.lua:201 #####
+# Oluşturucu ekranı.
+248 | IGUI_ALifeUI_74ddf70a53559713 | Experienced Survivor 1
+
+##### ALifeCreatorCore.lua:202 #####
+# Oluşturucu ekranı.
+249 | IGUI_ALifeUI_74ddf70b53559714 | Experienced Survivor 2
+
+##### ALifeCreatorCore.lua:203 #####
+# Oluşturucu ekranı.
+250 | IGUI_ALifeUI_74ddf70c53559715 | Experienced Survivor 3
+
+##### ALifeCreatorCore.lua:204 #####
+# Oluşturucu ekranı.
+251 | IGUI_ALifeUI_2637cb9d59f012a5 | Paramilitary Survivor 1
+
+##### ALifeCreatorCore.lua:205 #####
+# Oluşturucu ekranı.
+252 | IGUI_ALifeUI_2637cb9e59f012a6 | Paramilitary Survivor 2
+
+##### ALifeCreatorCore.lua:206 #####
+# Oluşturucu ekranı.
+253 | IGUI_ALifeUI_2637cb9f59f012a7 | Paramilitary Survivor 3
+
+##### ALifeCreatorCore.lua:207 #####
+# Oluşturucu ekranı.
+254 | IGUI_ALifeUI_5f9eda6e139fa1f8 | Scientist 1
+
+##### ALifeCreatorCore.lua:208 #####
+# Oluşturucu ekranı.
+255 | IGUI_ALifeUI_5f9eda6f139fa1f9 | Scientist 2
+
+##### ALifeCreatorCore.lua:209 #####
+# Oluşturucu ekranı.
+256 | IGUI_ALifeUI_5f9eda70139fa1fa | Scientist 3
+
+##### ALifeCreatorCore.lua:210 #####
+# Oluşturucu ekranı.
+257 | IGUI_ALifeUI_0898d12647eb6f51 | Anarchist Survivor 1
+
+##### ALifeCreatorCore.lua:211 #####
+# Oluşturucu ekranı.
+258 | IGUI_ALifeUI_0898d12747eb6f52 | Anarchist Survivor 2
+
+##### ALifeCreatorCore.lua:212 #####
+# Oluşturucu ekranı.
+259 | IGUI_ALifeUI_0898d12847eb6f53 | Anarchist Survivor 3
+
+##### ALifeCreatorCore.lua:213 #####
+# Oluşturucu ekranı.
+260 | IGUI_ALifeUI_4e488d7274e352a3 | Military Soldier 1
+
+##### ALifeCreatorCore.lua:214 #####
+# Oluşturucu ekranı.
+261 | IGUI_ALifeUI_4e488d7374e352a4 | Military Soldier 2
+
+##### ALifeCreatorCore.lua:215 #####
+# Oluşturucu ekranı.
+262 | IGUI_ALifeUI_4e488d7474e352a5 | Military Soldier 3
+
+##### ALifeCreatorCore.lua:216 #####
+# Oluşturucu ekranı.
+263 | IGUI_ALifeUI_4fd948ba6ffe2d2f | Foreign Survivor 1
+
+##### ALifeCreatorCore.lua:217 #####
+# Oluşturucu ekranı.
+264 | IGUI_ALifeUI_4fd948bb6ffe2d30 | Foreign Survivor 2
+
+##### ALifeCreatorCore.lua:218 #####
+# Oluşturucu ekranı.
+265 | IGUI_ALifeUI_4fd948bc6ffe2d31 | Foreign Survivor 3
+
+##### ALifeCreatorCore.lua:219 #####
+# Oluşturucu ekranı.
+266 | IGUI_ALifeUI_43c72ee13097759f | Mercenary 1
+
+##### ALifeCreatorCore.lua:220 #####
+# Oluşturucu ekranı.
+267 | IGUI_ALifeUI_43c72ee2309775a0 | Mercenary 2
+
+##### ALifeCreatorCore.lua:2205 #####
+# Oluşturucu ekranı.
+268 | IGUI_ALifeUI_7c8bb8c05d114f2e | SCBA
+
+##### ALifeCreatorCore.lua:221 #####
+# Oluşturucu ekranı.
+269 | IGUI_ALifeUI_43c72ee3309775a1 | Mercenary 3
+
+##### ALifeCreatorCore.lua:222 #####
+# Oluşturucu ekranı.
+270 | IGUI_ALifeUI_43c72ee4309775a2 | Mercenary 4
+
+##### ALifeCreatorCore.lua:223 #####
+# Oluşturucu ekranı.
+271 | IGUI_ALifeUI_43c72ee5309775a3 | Mercenary 5
+
+##### ALifeCreatorCore.lua:224 #####
+# Oluşturucu ekranı.
+272 | IGUI_ALifeUI_43c72ee6309775a4 | Mercenary 6
+
+##### ALifeCreatorCore.lua:225 #####
+# Oluşturucu ekranı.
+273 | IGUI_ALifeUI_43c72ee7309775a5 | Mercenary 7
+
+##### ALifeCreatorCore.lua:226 #####
+# Oluşturucu ekranı.
+274 | IGUI_ALifeUI_43c72ee8309775a6 | Mercenary 8
+
+##### ALifeCreatorCore.lua:227 #####
+# Oluşturucu ekranı.
+275 | IGUI_ALifeUI_51a1b74b34f533ef | Law Enforcement - Team Lead
+
+##### ALifeCreatorCore.lua:228 #####
+# Oluşturucu ekranı.
+276 | IGUI_ALifeUI_3f5e805b7d8887d4 | Law Enforcement - Operator 1
+
+##### ALifeCreatorCore.lua:229 #####
+# Oluşturucu ekranı.
+277 | IGUI_ALifeUI_3f5e805c7d8887d5 | Law Enforcement - Operator 2
+
+##### ALifeCreatorCore.lua:230 #####
+# Oluşturucu ekranı.
+278 | IGUI_ALifeUI_3f5e805d7d8887d6 | Law Enforcement - Operator 3
+
+##### ALifeCreatorCore.lua:231 #####
+# Oluşturucu ekranı.
+279 | IGUI_ALifeUI_3f5e805e7d8887d7 | Law Enforcement - Operator 4
+
+##### ALifeCreatorCore.lua:232 #####
+# Oluşturucu ekranı.
+280 | IGUI_ALifeUI_5cec88970a19310a | American Survivor 1
+
+##### ALifeCreatorCore.lua:233 #####
+# Oluşturucu ekranı.
+281 | IGUI_ALifeUI_5cec88980a19310b | American Survivor 2
+
+##### ALifeCreatorCore.lua:234 #####
+# Oluşturucu ekranı.
+282 | IGUI_ALifeUI_5cec88990a19310c | American Survivor 3
+
+##### ALifeCreatorCore.lua:235 #####
+# Oluşturucu ekranı.
+283 | IGUI_ALifeUI_54f0294a6615a5ab | Russian Survivor 1
+
+##### ALifeCreatorCore.lua:236 #####
+# Oluşturucu ekranı.
+284 | IGUI_ALifeUI_54f0294b6615a5ac | Russian Survivor 2
+
+##### ALifeCreatorCore.lua:237 #####
+# Oluşturucu ekranı.
+285 | IGUI_ALifeUI_54f0294c6615a5ad | Russian Survivor 3
+
+##### ALifeCreatorCore.lua:238 #####
+# Oluşturucu ekranı.
+286 | IGUI_ALifeUI_161a442e0b7af085 | Foreign Female Survivor
+
+##### ALifeCreatorCore.lua:239 #####
+# Oluşturucu ekranı.
+287 | IGUI_ALifeUI_3fcdf6190990e69a | American Female Survivor
+
+##### ALifeCreatorCore.lua:242 #####
+# Oluşturucu ekranı.
+288 | IGUI_ALifeUI_0d45a05a53f25f79 | Guard
+
+##### ALifeCreatorCore.lua:243 #####
+# Oluşturucu ekranı.
+289 | IGUI_ALifeUI_0d4ef364635b3e3b | Heavy
+
+##### ALifeCreatorCore.lua:244 #####
+# Oluşturucu ekranı.
+290 | IGUI_ALifeUI_517d42bb456c6617 | Sniper
+291 | IGUI_ALifeUI_604d5f874da13892 | Scavenger
+
+##### ALifeCreatorCore.lua:245 #####
+# Oluşturucu ekranı.
+292 | IGUI_ALifeUI_1efd670c3900586b | Breacher
+
+##### ALifeCreatorCore.lua:246 #####
+# Oluşturucu ekranı.
+293 | IGUI_ALifeUI_2ec85cd64ee451dd | Driver
+
+##### ALifeCreatorCore.lua:247 #####
+# Oluşturucu ekranı.
+294 | IGUI_ALifeUI_63cbf95a072a72e6 | Quartermaster
+295 | IGUI_ALifeUI_3855fe407249a5e9 | Hunter
+
+##### ALifeCreatorCore.lua:2479 #####
+# Oluşturucu ekranı.
+296 | IGUI_ALifeUI_1742015712bac5ca | WEAPON ATTACHMENTS
+
+##### ALifeCreatorCore.lua:2493 #####
+# Oluşturucu ekranı.
+297 | IGUI_ALifeUI_70ee79d951a70873 | Weapon choice
+
+##### ALifeCreatorCore.lua:2509 #####
+# Oluşturucu ekranı.
+298 | IGUI_ALifeUI_05505bae5cf90b1d | PAGE 1 / 1
+
+##### ALifeCreatorCore.lua:2510 #####
+# Oluşturucu ekranı.
+299 | IGUI_ALifeUI_7388bf5349a84170 | 0 ATTACHED
+
+##### ALifeCreatorCore.lua:255 #####
+# Oluşturucu ekranı.
+300 | IGUI_ALifeUI_1ec1b8dc1114c723 | Recruit
+301 | IGUI_ALifeUI_1f0b98b057b029cd | Regular
+
+##### ALifeCreatorCore.lua:2561 #####
+# Oluşturucu ekranı.
+302 | IGUI_ALifeUI_0dcb84846aef1eb4 | PAGE 
+
+##### ALifeCreatorCore.lua:2587 #####
+# Oluşturucu ekranı.
+303 | IGUI_ALifeUI_01157e736378054e | ATTACHED - CLICK TO REMOVE
+
+##### ALifeCreatorCore.lua:2588 #####
+# Oluşturucu ekranı.
+304 | IGUI_ALifeUI_4ca733e36aa2a666 | UNVERIFIED MOD PART
+
+##### ALifeCreatorCore.lua:259 #####
+# Oluşturucu ekranı.
+305 | IGUI_ALifeUI_26a68b6a241c5b76 | Patrol / Scavenge
+306 | IGUI_ALifeUI_44db8e8419052397 | Scavenge
+
+##### ALifeCreatorCore.lua:261 #####
+# Oluşturucu ekranı.
+307 | IGUI_ALifeUI_23e41ed168fd46c1 | Assault
+308 | IGUI_ALifeUI_45197206522f0515 | Full Raid
+
+##### ALifeCreatorCore.lua:2611 #####
+# Oluşturucu ekranı.
+309 | IGUI_ALifeUI_576707f221306e2e | COMPATIBLE
+
+##### ALifeCreatorCore.lua:2615 #####
+# Oluşturucu ekranı.
+310 | IGUI_ALifeUI_0cfe3b5e7f2697fd | MODDED / UNSAFE
+
+##### ALifeCreatorCore.lua:2621 #####
+# Oluşturucu ekranı.
+311 | IGUI_ALifeUI_6a0a20b8399ff022 | REMOVE ALL
+
+##### ALifeCreatorCore.lua:2630 #####
+# Oluşturucu ekranı.
+312 | IGUI_ALifeUI_28ecd81073948464 | CANCEL
+
+##### ALifeCreatorCore.lua:2632 #####
+# Oluşturucu ekranı.
+313 | IGUI_ALifeUI_0cc4760d65a65b03 | APPLY
+
+##### ALifeCreatorCore.lua:264 #####
+# Oluşturucu ekranı.
+314 | IGUI_ALifeUI_35bbfc237a750913 | Decision module
+315 | IGUI_ALifeUI_7eaa8e852f31129c | Perception module
+
+##### ALifeCreatorCore.lua:265 #####
+# Oluşturucu ekranı.
+316 | IGUI_ALifeUI_372c5f3969e17647 | Movement module
+317 | IGUI_ALifeUI_61f8e42f6717b656 | Combat module
+
+##### ALifeCreatorCore.lua:266 #####
+# Oluşturucu ekranı.
+318 | IGUI_ALifeUI_487b92f45c8d0ec3 | Scavenging module
+319 | IGUI_ALifeUI_3b044e003520211e | Voice module
+
+##### ALifeCreatorCore.lua:2674 #####
+# Oluşturucu ekranı.
+320 | IGUI_ALifeUI_6e166d674c64ac32 | SELECT ITEM
+
+##### ALifeCreatorCore.lua:269 #####
+# Oluşturucu ekranı.
+321 | IGUI_ALifeUI_1651c7a425eea97a | Encounter module
+322 | IGUI_ALifeUI_61b16b652db2a2d5 | Raid module
+
+##### ALifeCreatorCore.lua:2693 #####
+# Oluşturucu ekranı.
+323 | IGUI_ALifeUI_62782930174b6f61 | Enable multiple options
+
+##### ALifeCreatorCore.lua:270 #####
+# Oluşturucu ekranı.
+324 | IGUI_ALifeUI_64c45d96332520ef | Relations module
+325 | IGUI_ALifeUI_1c0532b912c7af8e | Director module
+
+##### ALifeCreatorCore.lua:2729 #####
+# Oluşturucu ekranı.
+326 | IGUI_ALifeUI_231cd6852c881a20 | ACTIVE CHOICES
+
+##### ALifeCreatorCore.lua:2731 #####
+# Oluşturucu ekranı.
+327 | IGUI_ALifeUI_237ba62617d2ce7a | ATTACHMENTS
+
+##### ALifeCreatorCore.lua:274 #####
+# Oluşturucu ekranı.
+328 | IGUI_ALifeUI_275dbdb57368a6d7 | Allied
+
+##### ALifeCreatorCore.lua:2747 #####
+# Oluşturucu ekranı.
+329 | IGUI_ALifeUI_2414b44a228cd716 | SELECTED 0 / 4
+
+##### ALifeCreatorCore.lua:2769 #####
+# Oluşturucu ekranı.
+330 | IGUI_ALifeUI_6b4c8ff175dc6c74 | SELECTED 
+
+##### ALifeCreatorCore.lua:279 #####
+# Oluşturucu ekranı.
+331 | IGUI_ALifeUI_6b397a0a3f9df5de | Magazines
+
+##### ALifeCreatorCore.lua:281 #####
+# Oluşturucu ekranı.
+332 | IGUI_ALifeUI_1a00949b53ae2826 | Default (Mixed)
+
+##### ALifeCreatorCore.lua:282 #####
+# Oluşturucu ekranı.
+333 | IGUI_ALifeUI_0dabfefe3baf0156 | Mixed
+
+##### ALifeCreatorCore.lua:2822 #####
+# Oluşturucu ekranı.
+334 | IGUI_ALifeUI_246a1dc62076c40b | ACTIVE
+
+##### ALifeCreatorCore.lua:2844 #####
+# Oluşturucu ekranı.
+335 | IGUI_ALifeUI_790564e053de9f95 | SLOT EMPTY
+
+##### ALifeCreatorCore.lua:291 #####
+# Oluşturucu ekranı.
+336 | IGUI_ALifeUI_2c4b9890286af445 | Ambusher
+
+##### ALifeCreatorCore.lua:2910 #####
+# Oluşturucu ekranı.
+337 | IGUI_ALifeUI_32b38a810346b8f3 | NO ICON
+
+##### ALifeCreatorCore.lua:295 #####
+# Oluşturucu ekranı.
+338 | IGUI_ALifeUI_2670bd5e6ec119c7 | Follow orders
+339 | IGUI_ALifeUI_500b16372645ab42 | Hold stance
+
+##### ALifeCreatorCore.lua:296 #####
+# Oluşturucu ekranı.
+340 | IGUI_ALifeUI_0dddbb726f431b22 | Panic
+341 | IGUI_ALifeUI_4df9647f678eb957 | Fear of the dead
+
+##### ALifeCreatorCore.lua:297 #####
+# Oluşturucu ekranı.
+342 | IGUI_ALifeUI_339d12dd10e764bf | Gun fear
+
+##### ALifeCreatorCore.lua:298 #####
+# Oluşturucu ekranı.
+343 | IGUI_ALifeUI_6f147fb56925de4a | Withdraw
+344 | IGUI_ALifeUI_7c854ae35b5e2ccd | Flee
+
+##### ALifeCreatorCore.lua:299 #####
+# Oluşturucu ekranı.
+345 | IGUI_ALifeUI_3835d6ff111332d6 | Warn first
+
+##### ALifeCreatorCore.lua:300 #####
+# Oluşturucu ekranı.
+346 | IGUI_ALifeUI_51ee856f2fef7972 | Strafe
+347 | IGUI_ALifeUI_0e5e62df6aa8ed0c | Weave
+
+##### ALifeCreatorCore.lua:301 #####
+# Oluşturucu ekranı.
+348 | IGUI_ALifeUI_3a498fdc5786bbb9 | Door stack
+349 | IGUI_ALifeUI_0cfa4bc60cf32db7 | Cover
+
+##### ALifeCreatorCore.lua:302 #####
+# Oluşturucu ekranı.
+350 | IGUI_ALifeUI_61fe69bb0c1b4dfc | CQB sweep
+351 | IGUI_ALifeUI_79c252c552fce2b2 | Flanking
+
+##### ALifeCreatorCore.lua:303 #####
+# Oluşturucu ekranı.
+352 | IGUI_ALifeUI_200054dc60e8a483 | Melee footwork
+353 | IGUI_ALifeUI_2bc496cb2be23842 | Melee flank
+
+##### ALifeCreatorCore.lua:304 #####
+# Oluşturucu ekranı.
+354 | IGUI_ALifeUI_0d3920a4525576c6 | Axe breacher
+
+##### ALifeCreatorCore.lua:305 #####
+# Oluşturucu ekranı.
+355 | IGUI_ALifeUI_301b3c6432c58c21 | Melee caution
+
+##### ALifeCreatorCore.lua:3066 #####
+# Oluşturucu ekranı.
+356 | IGUI_ALifeUI_1dcd237267b68c9e | text only
+
+##### ALifeCreatorCore.lua:307 #####
+# Oluşturucu ekranı.
+357 | IGUI_ALifeUI_753c693f7d798c92 | Switch to melee vs zombies
+
+##### ALifeCreatorCore.lua:308 #####
+# Oluşturucu ekranı.
+358 | IGUI_ALifeUI_1cd3ab905e277dbe | Healing
+359 | IGUI_ALifeUI_6136431e678a89b1 | Home base
+
+##### ALifeCreatorCore.lua:309 #####
+# Oluşturucu ekranı.
+360 | IGUI_ALifeUI_50d60b60265f1555 | Search
+
+##### ALifeCreatorCore.lua:310 #####
+# Oluşturucu ekranı.
+361 | IGUI_ALifeUI_41390371673d1000 | Investigate
+362 | IGUI_ALifeUI_61e9ef8c55c8079c | Idle life
+
+##### ALifeCreatorCore.lua:311 #####
+# Oluşturucu ekranı.
+363 | IGUI_ALifeUI_1f0a02e2574a1451 | Regroup
+364 | IGUI_ALifeUI_30b0e46e22c6317a | Group march
+
+##### ALifeCreatorCore.lua:312 #####
+# Oluşturucu ekranı.
+365 | IGUI_ALifeUI_51a633c969b9a9af | Spread
+366 | IGUI_ALifeUI_7d2a4b1e455ad535 | Patrol rest
+
+##### ALifeCreatorCore.lua:313 #####
+# Oluşturucu ekranı.
+367 | IGUI_ALifeUI_3f8b0efe6457ba0c | Group plan
+
+##### ALifeCreatorCore.lua:315 #####
+# Oluşturucu ekranı.
+368 | IGUI_ALifeUI_3451fcad398272f4 | Rob players
+
+##### ALifeCreatorCore.lua:3345 #####
+# Oluşturucu ekranı.
+369 | IGUI_ALifeUI_330b05df7e64471a | Faction: 
+
+##### ALifeCreatorCore.lua:3431 #####
+# Oluşturucu ekranı.
+370 | IGUI_ALifeUI_00e7ee0e77ad3554 | BEHAVIOR  /  

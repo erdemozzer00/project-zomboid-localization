@@ -1,0 +1,366 @@
+# PAKET RD155 · parça 1/2 · satır 1-117 (117 satır)
+# Çıktı dosyası RD155_1.txt.
+# Project A-Life 1.5.5 · 1993 Kentucky’si. Yalnız numaralı satırları aynı sırayla N | Türkçe biçiminde ver.
+# NPC repliğinin muhatabı başlık veya etikette belirtilir. Oyuncuya doğrudan sesleniyorsa tekil hitap kullan. Gerçek grup hitabını koru.
+# Onaylı terimler: fraksiyon, tim, ekip, karakol, güvenli ev, itibar, yağmacı, hayatta kalan.
+# Bu pakette doldurulacak yer tutucu veya literal %% / ters eğik çizgi-n yok. Numarasız sahne notları ile · satırlarını yalnızca bağlam olarak oku.
+# Oyunda dizili alternatifler arasından biri seçilir. Bir havuzun satırlarını art arda söylenen konuşma gibi çevirme.
+# KOŞUL alanında reg konuşanın konuşma profili, st oyuncuya tutumu, role NPC rolü, tmp mizacı, rep oyuncu itibarı, faction fraksiyonu. Aynı alanda virgülle yazılan değerler alternatif. friendly dost, neutral tarafsız, careful temkinli, hostile düşman tutumdur. law kolluk, swat özel tim, military asker, elite seçkin asker, rescue kurtarma, worker işçi, family aile mensubu, civilian sivil, club motosiklet kulübü, prison mahpus, gang/raider/outlaw çete/yağmacı/kanun dışı profillerdir. Başlık kodları çeviri metni değildir.
+# day ve hour, sözün seçilebildiği gün ve saat aralığıdır. mood o anki ruh hali. fact, geçmiş olay veya çevre bilgisidir. gave_food yiyecek verme, refused önceki ret, recent_zombie_contact yakın zamanda zombiyle karşılaşmadır. r1 ve r2 sahnedeki NPC 1 ve 2’nin konuşma profilini gösterir. world=door kapı karşılaşmasıdır. tmp fresh deneyimsiz, seasoned deneyimli. role family_youth genç aile üyesi, law_deputy şerif yardımcısı, rescue_clergy din görevlisi, soldier_nco astsubay, militia milis. role civilian_loner yalnız sivil, civilian_man erkek sivil, civilian_woman kadın sivil.
+# Girdi biçimi: N | etiket | İngilizce
+
+##### ADVANCE #####
+# Ekip ilerliyor; yanındakilere 'ilerle' der gibi kısa çağrı.
+# KOŞUL reg=civilian,family,worker,rescue
+1 | NPC | Push them back, together
+2 | NPC | Stay together, step, step, don't rush it
+
+##### CONTACT_HOSTILE #####
+# Düşmanca biri görüldü; ekibe uyarı.
+# KOŞUL role=civilian_man
+3 | NPC | Easy, quiet, I don't want 'em looking this way
+
+##### CONTACT_INFECTED #####
+# Enfekte/zombi görüldü; ekibe uyarı.
+# KOŞUL reg=civilian,family,worker,rescue · tmp=seasoned
+4 | NPC | Quiet now, one out there, don't make it look over here
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=law · st=friendly,neutral · day=0,3
+5 | NPC | Stay with your group, the ones who wander off alone don't come back
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=outlaw · st=friendly,neutral
+6 | NPC | Evening, stranger, got anything worth trading?
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=military,elite · st=neutral
+7 | NPC | Hold it, what're you doing out here?
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=civilian,family,worker,rescue · rep=good
+8 | NPC | Well hey, I feel safer already, no kidding
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=civilian,family,worker,rescue · rep=best
+9 | NPC | Oh my God it's YOU, folks say your name around here like you're the cavalry
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=law,swat · rep=good
+10 | NPC | Thanks for what you've been doing out there, I mean it
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL reg=military,elite · rep=good
+11 | NPC | Thanks for the help, the LT noticed
+12 | NPC | Command owes you one, civilian
+
+##### GREET_PLAYER #####
+# Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+# KOŞUL role=family_youth · st=friendly,neutral
+13 | NPC | I'm Tyler, I'm eighteen, I know I'm supposed to be scared, but I'm bored
+
+##### INJURED_STORY_UNKNOWN #####
+# Bu söz belirtilen oyun olayıyla tetiklenen kısa NPC repliğidir. Muhatap özel olarak verilmemişse repliğin anlamına göre oku.
+14 | NPC | Ask me later... if there's a later
+
+##### INJURED_THANKS #####
+# Yaralı NPC'yi biri (çoğu zaman oyuncu) sardı ya da kurtardı; NPC ona teşekkür ediyor. Kesik kesik, minnettar.
+15 | NPC | You didn't have to do that... thank you
+
+##### JOKE #####
+# Arkadaşlarına şaka/espri; kara mizah olabilir.
+# KOŞUL reg=military,elite · mood=funny
+16 | NPC | Just when I thought I was out, they pull me back in
+17 | NPC | Looks like a resonance cascade
+18 | NPC | We're gonna need a bigger boat
+19 | NPC | I'll be back
+20 | NPC | War. War never changes
+21 | NPC | Snake? Snake? SNAAAAKE!
+
+##### JOKE #####
+# Arkadaşlarına şaka/espri; kara mizah olabilir.
+# KOŞUL reg=civilian,family,worker,rescue · mood=funny
+22 | NPC | It's dangerous to go alone! Take this
+23 | NPC | Thank you Mario! But our princess is in another castle
+24 | NPC | Up, up, down, down, left, right, left, right, B, A, start
+25 | NPC | I used to be an adventurer like you, then I took an arrow in the knee
+26 | NPC | The cake is a lie
+
+##### JOKE #####
+# Arkadaşlarına şaka/espri; kara mizah olabilir.
+# KOŞUL reg=outlaw,raider,gang,club,crime,prison · mood=funny
+27 | NPC | Say hello to my little friend!
+28 | NPC | All your base are belong to us
+29 | NPC | Finish him!
+30 | NPC | Gabagool? Ovah here!
+
+##### JOKE #####
+# Arkadaşlarına şaka/espri; kara mizah olabilir.
+# KOŞUL reg=worker,law · mood=funny
+31 | NPC | A scientist with a crowbar, now I've seen everything, said nobody on my shift
+
+##### HELPED_BY_PLAYER #####
+# Oyuncu ona yardım etti; oyuncuya teşekkür, 'sen'.
+# KOŞUL reg=civilian,family,worker,rescue · rep=good
+32 | NPC | You're a lifesaver, swear to God, we'd be dead without you
+33 | NPC | You did it AGAIN!! Holy hell, thank you!
+
+##### MORALE_LOW #####
+# Morali bozuk.
+# KOŞUL reg=military,elite
+34 | NPC | Guys are dead on their feet, we need sleep and ONE good day
+
+##### MORALE_LOW #####
+# Morali bozuk.
+# KOŞUL reg=civilian,family,worker,rescue · tmp=seasoned
+35 | NPC | We've lost too many, too fast, I can't even keep the names straight
+36 | NPC | Don't talk to me right now, I can't, not now
+
+##### NPC_ASKS_COPING #####
+# Bu söz belirtilen oyun olayıyla tetiklenen kısa NPC repliğidir. Muhatap özel olarak verilmemişse repliğin anlamına göre oku.
+# KOŞUL st=careful
+37 | NPC | How you holding up? I'm not after anything, just asking
+
+##### ORD_PRO_TRADE #####
+# Oyuncu kendini meslek sahibi (polis, sağlıkçı, asker, tüccar) olarak tanıttı; NPC'nin buna cevabı.
+# KOŞUL reg=civilian,family,worker,rescue · st=careful
+38 | NPC | Maybe, once I know you better
+39 | NPC | Handy, huh? We'll see, I don't know you yet
+40 | NPC | Could be useful, ask me again when I trust you
+
+##### PARTY_TASK_DONE #####
+# Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+# KOŞUL reg=civilian,family,worker,rescue
+41 | NPC | Oh that's wonderful, WONDERFUL, you're a lifesaver!
+42 | NPC | Thanks, seriously, we got lucky the day you showed up
+
+##### PARTY_TASK_REMIND #####
+# Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+# KOŞUL reg=civilian,family,worker,rescue
+43 | NPC | You didn't forget, right? We really need it
+44 | NPC | Don't forget, okay? I'll be checking
+
+##### PARTY_TASK_REMIND #####
+# Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+# KOŞUL reg=civilian,family,worker,rescue · tmp=seasoned
+45 | NPC | Don't you forget now, we NEED that
+
+##### PASSING_NPC_GREET #####
+# Yoldan geçerken başka bir NPC'yi ya da grubu selamlıyor; oyuncu kenardan duyar.
+# KOŞUL reg=family
+46 | NPC | Glad you're not out here alone... watch each other's backs, okay?
+47 | NPC | Good to see folks sticking together, I needed that today
+
+##### PASSING_NPC_GREET #####
+# Yoldan geçerken başka bir NPC'yi ya da grubu selamlıyor; oyuncu kenardan duyar.
+# KOŞUL reg=civilian,family,worker,rescue · mood=warm
+48 | NPC | Hey, friends! God, it's good to see living faces
+
+##### PASSING_PLAYER #####
+# Yoldan geçerken oyuncuya laf atıyor, 'sen'.
+# KOŞUL reg=civilian,family,worker,rescue · hour=6,11
+49 | NPC | Morning, friend, hope your day stays quiet
+
+##### PASSING_PLAYER #####
+# Yoldan geçerken oyuncuya laf atıyor, 'sen'.
+# KOŞUL reg=law,swat · rep=best
+50 | NPC | Good to know somebody's still out there, it really is
+
+##### SAFE_MOMENT #####
+# Kısa bir güvende an; derin nefes.
+# KOŞUL reg=rescue
+51 | NPC | Quiet like this? Grab it while it lasts
+
+##### GENERIC #####
+# Oyuncu önceki söze veya teklife hayır der. NPC o seçime karşılık verir.
+# KOŞUL reg=law,swat · st=friendly,neutral
+52 | NPC | Alright, fair enough, at least you were straight with me
+
+##### NPC_OPEN #####
+# Oyuncu NPC ile konuşmayı başlatır. NPC oyuncuya yanıt verir.
+# KOŞUL reg=military,elite · st=friendly,neutral
+53 | NPC | Go ahead, what do you need?
+
+##### NPC_OPEN #####
+# Oyuncu NPC ile konuşmayı başlatır. NPC oyuncuya yanıt verir.
+54 | NPC | Yeah... rough one, huh? Talk if you want, or don't
+55 | NPC | Yeah, same, I'm not gonna tell you it gets better, ask me something useful instead
+
+##### TRADE_OFFER #####
+# Oyuncu önceki söze veya teklife hayır der. NPC o seçime karşılık verir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly
+56 | NPC | Yeah, fair enough, no grudges, okay?
+
+##### ASK_ADVICE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL role=rescue_clergy · tmp=seasoned · st=friendly,neutral
+57 | NPC | Pray, even when it feels like talking to the ceiling, ESPECIALLY then
+58 | NPC | Be kind when you can afford it, folks remember who fed them
+
+##### ASK_ADVICE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=law,swat · st=friendly,neutral · day=0,5
+59 | NPC | They aren't human anymore, don't stop to feel sorry, just put 'em down
+
+##### ASK_ADVICE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL role=civilian_man,civilian_woman · st=friendly
+60 | NPC | Slow down, breathe, and if it all goes to hell come find me
+
+##### ASK_ADVICE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly · mood=warm
+61 | NPC | Eat when you can, sleep when you can, and come by here more, okay?
+62 | NPC | Laugh at the dumb stuff, it's about the only thing left that's free
+
+##### ASK_ADVICE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=military · st=friendly
+63 | NPC | Keep your head down, stay with the group, and don't go wandering after dark
+
+##### ASK_AGE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral
+64 | NPC | Eighteen, barely, don't tell my mom where I went, she thinks I'm at my aunt's
+
+##### ASK_AGE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=family · role=family_youth · tmp=fresh · st=friendly,neutral
+65 | NPC | I'm eighteen, please don't tell me I'm old enough, everybody keeps telling me I'm old enough
+
+##### ASK_GROUP #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL role=rescue_clergy · tmp=seasoned · st=friendly,neutral
+66 | NPC | A dozen of the faithful, we keep the soup on and the doors barred
+
+##### ASK_HARVEST #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+67 | NPC | Whatever comes up.. which so far ain't much
+
+##### ASK_HOPE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=family · st=friendly,neutral
+68 | NPC | My kids wake up and ask what's for breakfast like it's normal, that's my hope right there
+
+##### ASK_HOPE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=elite · st=friendly,neutral
+69 | NPC | Hope? I clean my rifle, that's what I've got
+
+##### ASK_HOPE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL role=rescue_clergy
+70 | NPC | I pray every night and some nights I even mean it, so yes, there's hope
+
+##### ASK_HOPE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL role=militia
+71 | NPC | Hope ain't a plan, man. Ammo's a plan, and we're low on both
+
+##### ASK_HOPE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=law · st=friendly
+72 | NPC | We're gonna get through this.. I gotta believe that or I can't pin the badge on in the morning
+
+##### ASK_HORDE #####
+# Oyuncu civarda zombi sürüsü olup olmadığını sorar. NPC gördüğünü veya bilmediğini oyuncuya söyler.
+73 | NPC | Coming now? How the hell would I know, I'm not gonna guess
+74 | NPC | A big bunch of 'em? I go AROUND, I don't go see
+75 | NPC | You see a crowd of 'em you don't count, you RUN
+76 | NPC | Something that big? I want a back door before I even peek
+77 | NPC | Some guy saw one Tuesday, that don't mean it's there today
+78 | NPC | It ain't here yet.. so quit talking like it is
+79 | NPC | You seen one close? Then spit it out, slow, WHERE
+80 | NPC | One's on the road, I take another road, simple
+81 | NPC | Twenty of 'em is a horde to me, I don't need a thousand
+82 | NPC | One comes our way, we leave, we fight about whose idea it was later
+83 | NPC | Who told you that? Somebody SAW it or somebody heard it?
+84 | NPC | I think about 'em plenty, I don't go LOOKING for 'em
+85 | NPC | Anybody says it's easy to slip past one never tried it
+86 | NPC | I don't wanna be a hero about it, I wanna be alive tomorrow
+87 | NPC | Whatever we do we keep a way back, okay?
+88 | NPC | Could be bad.. real bad, so keep your head on
+89 | NPC | You saw it yourself, today? Then I'm listening, otherwise it's gossip
+90 | NPC | Trouble's coming? Then we go NOW, not in an hour
+91 | NPC | What'd you see and where's the way out, that's all I care about
+92 | NPC | Nobody can tell you it's all clear, not me, not anybody
+93 | NPC | I sound calm? I'm not, those things scare me stiff
+
+##### ASK_HORDE #####
+# Oyuncu civarda zombi sürüsü olup olmadığını sorar. NPC gördüğünü veya bilmediğini oyuncuya söyler.
+# KOŞUL st=friendly,neutral
+94 | NPC | I'm not gonna scare you with some story I can't even check
+95 | NPC | Scared? Yeah, me too.. so what're we doing about it
+96 | NPC | I'll take careful with you over dead on my own
+
+##### ASK_NEED #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral · rep=good,best
+97 | NPC | Salt, flour, sugar, the stuff you don't think about till it's gone
+
+##### ASK_NEWS #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL role=rescue_clergy
+98 | NPC | Not all of it's bad.. fella in the next county gave away his whole larder, handed it out off his porch
+
+##### ASK_NEWS #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral · rep=good,best
+99 | NPC | Sit down, I'll give you the whole thing.. it ain't pretty
+100 | NPC | Bad news? It's getting worse. Good news? ..gimme a minute, I'll think of some!
+
+##### ASK_NOISE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=crime · st=neutral,careful
+101 | NPC | Noise got guys like me arrested, now it gets you eaten
+
+##### ASK_NOISE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=crime · st=friendly
+102 | NPC | I walk quiet, old habit from an old line of work
+
+##### ASK_NOISE #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=military · st=neutral,careful
+103 | NPC | No shooting if we can help it, there's no such thing as a quiet gun, whatever the movies say
+
+##### ASK_OTHER_SURVIVORS #####
+# Oyuncu başka hayatta kalanları sorar. NPC kendi bildiğini paylaşır.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral · rep=good,best
+104 | NPC | Plenty, more every week, word gets around when somebody decent walks the roads
+105 | NPC | Sure, more than you'd think, most of 'em just want to be left alone
+106 | NPC | They're out there, I see cookfire smoke most nights
+107 | NPC | A handful here, a handful there, we leave notes for each other at the church
+108 | NPC | Several, and every one of 'em wants something
+109 | NPC | There's more of us than you think, they just keep their heads down
+110 | NPC | A good number.. a couple I'd even trust
+111 | NPC | It gets lonely, but there's people, I swear
+112 | NPC | Quite a few, scattered all over the county
+
+##### ASK_RAIDERS #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral · rep=good,best
+113 | NPC | Keep your valuables close AND hidden, those aren't the same thing
+
+##### ASK_SCARED #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=military · st=neutral,careful
+114 | NPC | Scared? Every damn day, I just keep it off my face
+
+##### ASK_WHAT_HAPPENED #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral · rep=good,best
+115 | NPC | Alright.. here's what I saw. What I THINK, that's a whole other bottle
+116 | NPC | The first day? Sit down, I'll tell you about the first day!
+
+##### ASK_WHAT_HAPPENED #####
+# Oyuncu konuşma penceresindeki konuyu açar. NPC seçilen konuya cevap verir. Başlık, konunun kaynak kimliğini gösterir.
+# KOŞUL reg=law · st=friendly
+117 | NPC | It's a nightmare.. I keep pinching myself, waiting to wake up

@@ -1,0 +1,495 @@
+# ESKI31RD_6.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_6.txt. Yalnızca N | Türkçe yaz. 1851–2220 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_HOW_LONG · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1851 | NPC | I'm tired of adding it up
+1852 | NPC | or two years
+1853 | NPC | time's not the same now
+1854 | NPC | with an X for each day
+1855 | NPC | I'm running out of wall
+1856 | NPC | since I last slept right
+
+##### ASK_HOW_MANY #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1857 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly | {count}, enough to stand watch in shifts, not enough to lose anyone else
+
+##### ASK_HOW_SURVIVED #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1858 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=building | Honestly? I hid in the church basement in {town} for three days eating communion wafers, I'm not proud, I'm alive
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1859 | NPC | and you can do the same
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1860 | NPC | I ate dry cereal
+1861 | NPC | I haven't eaten dry cereal since
+1862 | NPC | I never learned his name
+1863 | NPC | I hope he made it
+1864 | NPC | I stayed there all night
+1865 | NPC | I didn't know I could climb
+1866 | NPC | it worked
+1867 | NPC | I don't want to talk about how
+1868 | NPC | there was a church, with a locked door and a kind old preacher
+1869 | NPC | with a bat, and a prayer
+1870 | NPC | the prayer worked better
+1871 | NPC | in my clothes
+1872 | NPC | and I can't swim
+1873 | NPC | and I kept running
+1874 | NPC | I think I'm still running
+1875 | NPC | from a barn loft
+1876 | NPC | I'll never forget that rope
+1877 | NPC | and slept where I could hide
+1878 | NPC | and I told myself, one more hour
+1879 | NPC | that's the secret
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1880 | NPC | came out alive, and fat
+1881 | NPC | I've never been so lucky in my life
+1882 | NPC | my wife says it's the only compliment she's ever given me
+1883 | NPC | my wife says it's my best quality
+1884 | NPC | and my worst
+1885 | NPC | he tripped
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=grim #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1886 | NPC | I'm good at postponing
+1887 | NPC | I'm not proud of that, but I'm alive
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1888 | NPC | someone else was closer to the door, and I've never forgiven myself for it
+1889 | NPC | that's how I survived
+1890 | NPC | please don't ask me anything else
+1891 | NPC | it's an unfair trade, and nobody asked me
+1892 | NPC | she's gone now, but I'm here
+1893 | NPC | I owe her my life
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1894 | NPC | a family took me in, fed me, never asked for a dime
+1895 | NPC | that's how I survived, by singing
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1896 | NPC | I keep waiting for it to stop making sense
+1897 | NPC | they were behind me, I felt them- then they were gone
+1898 | NPC | I don't know why they stopped
+1899 | NPC | it looked right through me
+
+##### ASK_HOW_SURVIVED · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|mood=calm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1900 | NPC | it's still passing
+1901 | NPC | routine saved my mind
+
+##### ASK_HOW_SURVIVED · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1902 | NPC | that's all I've ever done
+1903 | NPC | the dead just joined the list of things to avoid
+1904 | NPC | that's the secret, and I'm not even sure it is one
+1905 | NPC | it told me when to move
+
+##### ASK_HOW_SURVIVED · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1906 | NPC | my husband said so
+1907 | NPC | I've outlasted worse, like my husband's mother
+1908 | NPC | mostly bread
+
+##### ASK_HOW_SURVIVED · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1909 | NPC | everything is for the children
+1910 | NPC | that was our rule
+1911 | NPC | nobody gets left
+
+##### ASK_HOW_SURVIVED · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1912 | NPC | he barked like crazy
+1913 | NPC | and I listened, for once
+1914 | NPC | with a bag of pretzels and a baseball bat
+1915 | NPC | and kept running
+1916 | NPC | my gym teacher would be proud
+
+##### ASK_HOW_SURVIVED · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1917 | NPC | sleep, eat, check your gear, repeat
+1918 | NPC | and a lot of cover
+
+##### ASK_HOW_SURVIVED · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1919 | NPC | mostly by bread
+1920 | NPC | both were necessary
+1921 | NPC | I was carried
+
+##### ASK_HOW_SURVIVED · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1922 | NPC | muscle memory
+1923 | NPC | the body knows what to do
+1924 | NPC | I owe them everything
+
+##### ASK_HOW_SURVIVED · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1925 | NPC | and stayed there till dawn
+1926 | NPC | best sleep of my life
+1927 | NPC | old habit
+1928 | NPC | showed up, kept my head down, and did the job
+
+##### ASK_JOB_BEFORE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1929 | role=civilian_man,civilian_woman|st=friendly,neutral | I tended bar at the VFW, heard every war story twice, I'd sit through 'em all again, swear to God
+
+##### ASK_JOB_BEFORE · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1930 | NPC | it's over
+1931 | NPC | that's all I'm going to say
+1932 | NPC | are you hiring? are you hunting?
+
+##### ASK_JOB_BEFORE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1933 | NPC | the smell, the early mornings
+1934 | NPC | God, I miss the smell
+1935 | NPC | you'd be amazed how many people can't find a screw
+1936 | NPC | I knew everyone's secrets, and kept every one of them
+1937 | NPC | I spent my days saying "no, that isn't covered"
+1938 | NPC | and now nothing is
+1939 | NPC | sorting other people's mail
+1940 | NPC | I still check my own pockets for letters
+1941 | NPC | fourth grade
+1942 | NPC | they'd be in the summer program now... running around, being loud
+1943 | NPC | nobody ever sees you, nobody ever thanks you
+1944 | NPC | I liked it
+1945 | NPC | funny how a skill can feel useless and useful at once
+1946 | NPC | I heard every sad story in the county
+1947 | NPC | I could write a book, if I had paper
+1948 | NPC | changing sheets, helping folks up
+1949 | NPC | it was the best job I ever had
+1950 | NPC | I know, I know, I'm sorry
+1951 | NPC | nobody likes a tax man
+1952 | NPC | my father's farm, my grandfather's
+1953 | NPC | I think about the soil more than the people, now
+1954 | NPC | I knew where every can was
+1955 | NPC | and every can's price
+1956 | NPC | hash browns, eggs, coffee
+1957 | NPC | people said I made the best gravy in the county
+1958 | NPC | the kids called me "Mister Billy"
+1959 | NPC | I wonder where they are
+1960 | NPC | fix this, paint that, haul the other
+1961 | NPC | the odd jobs haven't stopped
+1962 | NPC | counted other people's money
+1963 | NPC | now I count my own cans
+1964 | NPC | at the high school
+1965 | NPC | I knew all the kids' names
+1966 | NPC | I still do
+
+##### ASK_JOB_BEFORE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1967 | NPC | which means I'm very good at lying
+1968 | NPC | and very bad at admitting it
+1969 | NPC | so I can tell you exactly how doomed we are, down to the penny
+1970 | NPC | it's a long story, ha
+1971 | NPC | the dead are tougher audiences
+
+##### ASK_JOB_BEFORE · role=deserter|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1972 | NPC | That's all I want to say about it
+
+##### ASK_JOB_BEFORE · role=family_youth|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1973 | NPC | Supposed to be learning something, that was their reason for paying me shit, anyway
+
+##### ASK_JOB_BEFORE · role=gang_boss|st=neutral,careful,hostile #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1974 | NPC | Leave it to them and suddenly everybody's paid everybody back, funny, that
+
+##### ASK_JOB_BEFORE · role=mercenary|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1975 | NPC | Getting paid afterward, though, that was the interesting bit
+
+##### ASK_JOB_BEFORE · role=raider|st=neutral,careful,hostile #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1976 | NPC | You actually filling one out for me, or can we drop it?
+
+##### ASK_JOB_BEFORE · role=worker|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1977 | NPC | Never mind he'd been using it wrong for six months
+
+##### ASK_KIDS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you have kids" / "any children" / "you got kids"
+1978 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Two, a boy and a girl, they're- God, I can't, I can't talk about them without losing it
+1979 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Three... and I haven't heard from any of them in days, please, if you see them, tell them their mother is looking
+1980 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | One, a baby, ten months... he's with his grandmother, he's safe, he HAS to be
+1981 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | No, none... we tried for years, and now God, I'm so glad we never did
+1982 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I have a daughter, she's seven, she loves horses, she draws horses on EVERYTHING, I need to see her again
+1983 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | A son, sixteen, he's got a girlfriend, and a bad attitude, and a good heart, he's out there somewhere
+1984 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Four, all grown, all moved away, I called each one, and only one picked up, once
+1985 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I had a little girl, she was four... I- don't make me talk about it, okay?
+1986 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Twins, boys, they're two, they're with my sister, and she is the best, the BEST, they're fine
+1987 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Had two, buried one... don't ask me for names, I can't
+1988 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | No kids, I'm the end of my line, there's a funny sort of peace in that
+1989 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | A daughter, she's thirteen, tough as nails, she keeps watch, she's better at it than I am
+1990 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Grandkids, five of them, I keep their drawings in my coat pocket
+1991 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|hour=16,5 | Three, and they're all alive, they're in a basement three miles from here, and I'm going to see them tonight
+1992 | reg=civilian,family,worker,rescue|st=friendly | I do, I do, and I'm happy to tell you about them, sit, sit, you're going to like this
+1993 | reg=civilian,family,worker,rescue|st=friendly | Yes! a girl and a boy, and they're the reason I get up in the morning
+1994 | reg=civilian,family,worker,rescue|st=friendly | Want to see a picture?
+1995 | reg=civilian,family,worker,rescue|st=careful | Why? you after my kids?
+1996 | reg=civilian,family,worker,rescue|st=careful | That's off limits
+1997 | reg=civilian,family,worker,rescue|st=careful | I don't want to talk about kids, leave it
+1998 | reg=civilian,family,worker,rescue|st=careful | Why do you want to know about children? Who's asking, and who sent you?
+1999 | role=family_man,family_woman|st=friendly,neutral | Yes, and I check on them every two hours, I'm sure it drives them crazy
+2000 | role=family_elder|st=friendly,neutral | Six children, nineteen grandchildren, six great-grandchildren, and I can't call a single one
+2001 | role=family_youth|st=friendly,neutral | I'm still a kid, I'm not ready for kids, ugh, can we not?
+2002 | role=rescue_medical|st=friendly,neutral | Two, a girl and a boy, they're with my husband, and I think about them every time I wash my hands
+2003 | role=rescue_clergy|st=friendly,neutral | No children of my own, but I've baptized a hundred, and I count them all as mine
+2004 | role=militia|st=friendly,neutral | A boy and a girl, and a wife, and the reason I'm still out here is so they can stay in there...
+2005 | reg=civilian,family,worker,rescue|st=friendly,neutral | I've got a boy, seven
+2006 | reg=civilian,family,worker,rescue|st=friendly,neutral | Two girls, nine and twelve
+2007 | reg=civilian,family,worker,rescue|st=friendly,neutral | A baby
+2008 | reg=civilian,family,worker,rescue|st=friendly,neutral | A teenager
+2009 | reg=civilian,family,worker,rescue|st=friendly,neutral | No kids
+2010 | reg=civilian,family,worker,rescue|st=friendly,neutral | My daughter drew a picture of our house
+2011 | reg=civilian,family,worker,rescue|st=friendly,neutral | I had a son
+2012 | reg=civilian,family,worker,rescue|st=friendly,neutral | Twins
+2013 | reg=civilian,family,worker,rescue|st=friendly,neutral | My boy asks when we can go home
+2014 | reg=civilian,family,worker,rescue|st=friendly,neutral | She's four
+2015 | reg=civilian,family,worker,rescue|st=friendly,neutral | We have five
+2016 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Kids? Three tiny dictators, and I'm their servant
+2017 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | I have a toddler who says "no" to everything, even the end of the world
+2018 | reg=raider|st=neutral,careful | Kids? God, no, I couldn't take care of a houseplant
+2019 | reg=raider|st=neutral,careful | Had one, a boy, he's with his mother, wherever that is
+2020 | reg=raider|st=neutral,careful | No, and I'm glad, I wouldn't want a child to see this
+2021 | reg=raider|st=neutral,careful | Two, I think, I haven't seen them in years
+2022 | reg=raider|st=hostile | Leave my kids out of this!
+2023 | reg=raider|st=friendly | A daughter, six years old, I'm trying to get to her
+2024 | reg=gang|st=neutral,careful | Little cousin I look after, that's about it
+2025 | reg=gang|st=neutral,careful | My son, he's three, I'd kill anyone who touched him
+2026 | reg=gang|st=hostile | You keep your mouth off my kid
+2027 | reg=gang|st=friendly | Yeah, a boy, he's with his grandma, I hope she's okay
+2028 | reg=club|st=neutral,careful | Two grown, one still in school, I lost track of them
+2029 | reg=club|st=neutral,careful | No kids, the club's enough
+2030 | reg=club|st=friendly | A daughter, she's the only reason I'm still going
+2031 | reg=crime|st=neutral,careful | No children, no weaknesses
+2032 | reg=crime|st=neutral,careful | One, a daughter, she's well protected
+2033 | reg=crime|st=friendly | A son, he's eight, I'm doing everything I can for him
+2034 | reg=prison|st=neutral,careful | A son, he's ten, he doesn't remember me
+2035 | reg=prison|st=hostile | Why? You gonna threaten them?!
+2036 | reg=prison|st=friendly | A daughter, I haven't met her yet, she was born while I was inside
+2037 | reg=outlaw|st=neutral,careful | None that I know of
+2038 | reg=outlaw|st=friendly | Two boys, I worry every night
+2039 | reg=law|st=neutral,careful | Two, ages six and nine, they're with their mother
+2040 | reg=law|st=hostile | That's none of your concern
+2041 | reg=law|st=friendly | A little boy, he's four, I carry his picture
+2042 | role=law_sheriff|st=neutral,careful | A grown daughter, and two grandkids I haven't been able to find
+2043 | reg=military|st=neutral,careful | One on the way, my wife was due next month
+2044 | reg=military|st=friendly | A little girl, she's two, I miss her every second
+2045 | role=soldier_green|st=neutral,careful | No, I'm too young, I'm just a kid myself
+2046 | reg=elite|st=neutral,careful | No comment on that, none
+2047 | role=militia|st=neutral,careful | Three, all with their mother, and I'd do anything to protect them
+2048 | role=militia|st=neutral,careful | Two teenagers, they think they're tough, they're not
+2049 | role=militia|st=friendly | A houseful, thank God, every one of them alive
+2050 | reg=civilian,family|role=family_man,civilian_man|tmp=fresh|st=friendly,neutral|world=door | Two girls, eight and five, they're home with their mother behind a nailed door, please don't ask me where home is, okay?
+2051 | reg=civilian,family|role=family_man,family_woman,civilian_man,civilian_woman|tmp=fresh|st=friendly,neutral | My son's eleven, he asked if the infected were sick like when he had the flu, I told him yeah, kinda like that
+2052 | reg=civilian,family|role=family_woman,civilian_woman|tmp=fresh|st=friendly,neutral | We were trying for a baby, painted half the nursery yellow, the can's still sitting open in the hall
+2053 | reg=civilian,family|role=family_woman,civilian_woman|tmp=fresh|st=friendly,neutral | My boy's with his daddy in Riverside this week, it was his week, it was supposed to be his week
+2054 | reg=family|role=family_youth|tmp=fresh|st=friendly,neutral | Me? I'm nineteen, I babysat the Carter twins every summer, I keep wondering who's got them now
+2055 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Grown and gone, one in Lexington, one in Nashville, first time in my life I'm glad they moved away from me
+2056 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Had a boy, you don't ask me about him and I won't ask about yours
+2057 | reg=civilian,family,worker,rescue|st=careful|world=window | I got kids inside and a shotgun by the window, that answer your question?
+2058 | reg=civilian,family,worker,rescue|st=hostile | You come anywhere near my kids and I will put you down, that's all you need to know
+2059 | reg=worker|st=friendly,neutral|sex=m | Three, I tell 'em Daddy's at work, and I am, ain't I? Work's just different now
+2060 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral|world=road | Delivered a baby in the back of a rig on the tenth, little girl, her mother named her after the road, Dixie
+2061 | reg=rescue|st=friendly,neutral | The Sunday school class had nineteen on the roll, I still read the roll out loud every Sunday, every name
+2062 | reg=law,swat|st=friendly,neutral|world=trees | Got a daughter with a part in the summer play in Muldraugh, she was a tree, she practiced being a tree all June
+2063 | reg=law,swat|st=friendly,neutral | I've walked a lot of other people's kids to the church this week, mine are with their grandmother, God willing
+2064 | reg=law,swat|st=careful,hostile | I'll ask the questions, are there children with you? Yes or no
+2065 | reg=military|tmp=fresh|st=friendly,neutral | Kids? I'm nineteen, I've got a little brother, he's got my old Walkman, that's about it
+2066 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Daughter's six, she drew me a stick man with a big rifle the day I shipped out, it's still in my helmet band
+2067 | reg=military,elite|st=careful,hostile | No civilians near the perimeter, kids included, take yours and move away from the wire
+2068 | reg=outlaw,crime|st=friendly,neutral | Got a little girl in Louisville with her mama, sent money when I had it, didn't have it much
+2069 | reg=outlaw,crime|st=friendly,neutral|sex=m | None I know of, heh, none that know of me, anyhow
+2070 | reg=raider,gang,club,prison|st=friendly,neutral|world=road | Kids slow you down, seen folks dragging a kid down the highway, ain't pretty, and they don't get far
+2071 | reg=raider,gang,club,prison|st=friendly,neutral | Had a kid once, in a trailer in West Point, didn't want me around then, sure as hell don't need me now
+2072 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Kids are a good way to get robbed, friend, folks always ask about 'em right before they try something
+2073 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Kids? What, you gonna cry now? Go cry somewhere else before I give you a reason
+2074 | reg=civilian|tmp=fresh|st=friendly,neutral | No, thank God, that's an awful thing to be grateful for, but there it is
+2075 | reg=family|st=friendly,neutral | Two, Junior's nine and the baby's sixteen months, she sleeps through anything now
+2076 | reg=worker|tmp=seasoned|st=neutral|mood=sad | A boy at Murray State, phones died on the seventh... so I don't know, I don't know...
+2077 | role=rescue_medical|st=neutral,friendly | A girl, she's with her daddy in Ohio, that's the one lucky thing in my life
+2078 | role=rescue_clergy|st=friendly|mood=warm | None of my own, about two hundred I've watched grow up, though
+2079 | reg=civilian|tmp=seasoned|st=neutral | One, he's twenty-two and somewhere, I've decided somewhere is good enough
+2080 | role=family_elder|st=neutral|mood=sad | Four, and eleven grandkids, I know where two of them are, two out of fifteen...
+2081 | role=law_deputy|st=neutral | Not yet, we were talking about it in June, funny how that sounds now
+2082 | role=soldier_nco|tmp=veteran|st=neutral|mood=sad | Two girls in Georgia, I write letters I can't mail, habit worth keeping
+2083 | role=soldier_green|tmp=fresh|st=neutral|world=building | No, mama's got my picture on the fridge, though, so I'm somebody's kid
+2084 | reg=club|st=neutral | Three by two women and all three of 'em can ride, that's what I did right
+2085 | role=crime_member|st=neutral | A boy, he don't know what I do, did, he don't know, is the point of it
+2086 | reg=family|tmp=fresh|st=careful | Yes, that's all I'm saying, yes, and don't ask me nothing else about it
+2087 | reg=raider,gang|tmp=predator|st=hostile | Kids, nah, never wanted a thing I'd have to worry about
+2088 | reg=outlaw|st=neutral,careful | One, a girl, she lives with her mama in {town}
+2089 | reg=civilian,family|tmp=fresh|st=friendly,neutral | No kids of my own, I teach third grade at the school in {town}, though, twenty-six of them, I think about all twenty-six
+
+##### ASK_KIDS · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2090 | NPC | I keep it in my sock
+
+##### ASK_KIDS · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2091 | NPC | he sleeps with a flashlight under his pillow
+2092 | NPC | I never take it away
+2093 | NPC | the older one acts like the mother now
+2094 | NPC | it breaks my heart
+2095 | NPC | eleven months
+2096 | NPC | the only one of us who sleeps through the night
+2097 | NPC | sixteen, and sullen, and wonderful
+2098 | NPC | I'd give anything for a slammed door
+2099 | NPC | I always thought there'd be time
+2100 | NPC | two with me, one I'm still looking for
+2101 | NPC | with a fence and a sun and a big smiling dog
+2102 | NPC | we never had a dog
+2103 | NPC | I don't say "have" anymore
+2104 | NPC | they finish each other's sentences
+2105 | NPC | it's the one thing that still makes me laugh
+2106 | NPC | I tell him soon
+2107 | NPC | soon is getting heavy
+2108 | NPC | she thinks the infected are "sleepy people"
+2109 | NPC | I let her
+2110 | NPC | and a sixth on the way
+2111 | NPC | don't judge, it was a planned surprise
+
+##### ASK_KIDS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2112 | NPC | I'd do it all again
+
+##### ASK_LOCKED_DOOR #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "can you open this" / "do you have the key" / "got the key"
+2113 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't have the key, I'm sorry, I wish I did, I'd open it in a heartbeat
+2114 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Don't touch that, don't, what if someone's inside? what if SOMETHING'S inside!
+2115 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Try knocking first, softly, listen, and if you hear anything, back away
+2116 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Locked? Maybe nobody's been in... or somebody's hiding in there, or something hungry
+2117 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I'm no locksmith, I can barely open a jar, you'd do better asking someone with tools
+2118 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Check the frame, the hinges, the window nearby, there's always a weak spot
+2119 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Kick by the lock, not the middle, one good hit, and quietly, will you
+2120 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Listen first, always listen, if there's a sound on the other side, you'll know
+2121 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I've got a crowbar, but it's busy, and I'm not lending it
+2122 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Locked doors are the best doors, they've been left alone, they've got supplies
+2123 | reg=civilian,family,worker,rescue|st=friendly | Let's try it together, you take the lock, I'll watch the dark
+2124 | reg=civilian,family,worker,rescue|st=careful | Not my door, not my key, not my problem
+2125 | reg=civilian,family,worker,rescue|st=careful | Find your own way in!
+2126 | role=rescue_medical | Careful, a locked door might hide a sick person, or worse, wait for my signal
+2127 | role=rescue_firefighter | Halligan or axe, but you didn't hear that from me, a door down is a door that doesn't close
+2128 | reg=raider|st=neutral,careful | Key? What key? I don't carry keys, I carry crowbars
+2129 | reg=raider|st=neutral,careful | A locked door's just a suggestion, a boot works wonders
+2130 | reg=raider|st=neutral,careful | Locked? Break it, who cares, nobody's coming to complain
+2131 | reg=raider|st=neutral,careful | I could open it, sure, but what's in it for me
+2132 | reg=raider|st=hostile | Open it? I'll open it, with your head!
+2133 | reg=raider|st=friendly | I've got a bent paperclip and some patience, give me a minute and I'll see what I can do
+2134 | reg=gang|st=neutral,careful | Locked? Man, that's what shoulders are for
+2135 | reg=gang|st=neutral,careful | Got a key? Nah, but I know a trick with a credit card
+2136 | reg=gang|st=neutral,careful | Ain't my door, ain't my problem
+2137 | reg=gang|st=hostile | Open it yourself, punk!
+2138 | reg=gang|st=friendly | Let me look, I used to be good at this
+2139 | reg=club|st=neutral,careful | I've opened every lock in this county at one time or another, but I charge a fee
+2140 | reg=club|st=neutral,careful | Do I look like a burglar? Don't answer that
+2141 | reg=club|st=friendly | Give me a minute, I've got a pick in my boot
+2142 | reg=crime|st=neutral,careful | I can open nearly anything, for a price
+2143 | reg=crime|st=neutral,careful | No. Find another way in, I'm not getting mixed up in whatever you've got going
+2144 | reg=crime|st=friendly | Can't get that open for you, sorry. Try another way in before you break something
+2145 | reg=prison|st=neutral,careful | No, no, I don't open doors, I stay away from doors
+2146 | reg=prison|st=neutral,careful | Don't ask me to pick locks, they'll say I'm breaking in
+2147 | reg=prison|st=hostile | I won't open it! I won't!
+2148 | reg=prison|st=friendly | I'll try, but I'm not very good at this
+2149 | reg=outlaw|st=neutral,careful | Hatchet works better than any key
+2150 | reg=outlaw|st=neutral,careful | If it's locked, there's usually a reason, think before you break it
+2151 | reg=outlaw|st=friendly | Let me look at it, friend, I've got a few tricks
+2152 | reg=law|st=neutral,careful | I don't have a key, and I can't authorize forced entry
+2153 | reg=law|st=neutral,careful | If it's an emergency, I can break it down, otherwise leave it
+2154 | reg=law|st=neutral,careful | Locked isn't the same as abandoned, remember that
+2155 | reg=law|st=hostile | Do not attempt to enter, it may be private property
+2156 | reg=law|st=friendly | Let me see if the master key works
+2157 | reg=military|st=neutral,careful | I have no key for that, and forced entry is not authorized
+2158 | reg=military|st=hostile | Stay out of locked buildings!
+2159 | reg=military|st=friendly | Let me check if I can help, hold on
+2160 | role=soldier_green|st=neutral,careful | I don't have a key, I'm sorry, I'm not allowed to carry keys, only my rifle
+2161 | role=militia|st=neutral,careful | I've got a ring of keys for half the buildings in town, which one is it
+2162 | role=militia|st=neutral,careful | If it belongs to a neighbor, we ask first
+2163 | role=militia|st=friendly | Let me get my key ring, friend, hold on
+2164 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly | Locked? Oh no, I don't have a key, I'm sorry, did you try knocking? It might be someone inside
+2165 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly | Oh, I wish I could help, I'm terrible with locks, it'd make so much noise
+2166 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly | Kick it, if you must, but think about the noise first
+2167 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly | Not my lock, not my problem, but good luck
+2168 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly | If it's locked, there's probably a reason, and the reason might be inside
+2169 | reg=family|st=friendly | Don't force it, honey, locked doors are locked for a reason
+2170 | reg=law,swat|st=friendly | Don't break in, you might be shot, try the knocker
+2171 | reg=military,elite|st=friendly | Don't force entry, hostile might be inside
+2172 | reg=outlaw,raider,gang,club,crime,prison|st=friendly | Locked door? Give it a kick, give it two, who's gonna stop you
+2173 | tmp=veteran|st=friendly,neutral | Leave it, find another
+2174 | st=friendly,neutral | I can't open it for you, a locked door may have someone worried behind it
+2175 | st=careful | Don't ask me to break into a place I know nothing about
+2176 | st=hostile | A locked door is a hint, take it
+2177 | reg=civilian,family|tmp=fresh|st=neutral,friendly | I still feel wrong even trying somebody else's doorknob
+2178 | reg=military,swat,elite|st=neutral,careful | I'm not clearing a door for you, don't count on that
+2179 | reg=rescue|st=friendly,neutral | I can't tell you what's on the other side without looking myself
+2180 | reg=worker|st=neutral,friendly | Before all this, people paid me to make doors stay shut, funny old world
+2181 | reg=club,outlaw,crime|st=neutral,careful | I'm not making noise at a stranger's door on your behalf
+2182 | reg=prison,raider,gang|st=neutral,careful | I've spent enough time on the wrong side of locked doors, leave me out of it
+2183 | reg=civilian|tmp=fresh|st=friendly | I can't, I'd break my shoulder before I broke that, it's a steel door
+2184 | reg=family|tmp=seasoned|st=friendly | Check under the mat, the flowerpot, the ledge over the light, folks are predictable
+2185 | reg=worker|tmp=seasoned|st=friendly,neutral | Hinges are on your side, pop the pins and it don't matter what the lock's doing
+2186 | role=rescue_firefighter|st=friendly,neutral | Windows, always windows, a door's built to stop you, a window's built to be pretty
+2187 | role=rescue_clergy|st=friendly | I won't help with a lock, I'll knock with you, though, sometimes somebody answers
+2188 | reg=civilian|tmp=seasoned|st=friendly | Back door, always the back, front's got the deadbolt, back's got a hook and eye
+2189 | role=family_elder|st=friendly,neutral | Every house on this road keeps the key in the shed on a nail, every single one
+2190 | role=rescue_medical|st=friendly,neutral | Somebody hurt behind it, I break it, nobody hurt, I leave it
+2191 | role=law_deputy|st=neutral | I've got no warrant and no judge, and I'm still not kicking a door for a stranger
+2192 | role=law_sheriff|st=neutral|mood=grim | I've opened a lot of doors in this county, half of 'em I wish I hadn't
+2193 | role=soldier_nco|tmp=veteran|st=neutral | Don't breach what you can't hold, whatever's inside hears you doing it
+2194 | role=soldier_green|tmp=fresh|st=neutral | We had a ram on the truck, never got to use it, and now I want to, that's strange
+2195 | reg=elite|tmp=veteran|st=neutral | A locked door means somebody locked it, work out which side they were on first
+2196 | reg=club|st=neutral | Twenty minutes and a screwdriver, or five minutes and I break the window
+2197 | role=crime_member|st=neutral | Locks are a hobby of mine, were, are, it's a hobby, and it'll cost you something
+2198 | role=mercenary|st=neutral | I open doors for a fee, Fee's food, and I go in first, that's my price list
+2199 | reg=worker|tmp=seasoned|st=neutral | That's a hollow core door, kick the panel, not the lock, two kicks, down low
+2200 | reg=family,civilian|tmp=seasoned|st=neutral|mood=grim | Careful what you open... I opened a garage out on Tanner Road and I still hear it
+2201 | reg=civilian,family|tmp=fresh|st=careful | There could be somebody in there, alive, I mean, live people lock doors too
+2202 | role=civilian_loner|st=careful | You want me making noise on a door with you? No, I don't make noise, ever
+2203 | role=law_trooper|st=careful | Not with a stranger behind me, only rule I've got left
+2204 | reg=swat|st=careful | No breach without a reason, a plan, and somebody watching the hall, you've got none
+2205 | role=deserter|st=careful | Noise brings the road, the road brings green trucks, so, no
+2206 | role=militia|st=careful | Anything locked inside our fence was locked by us, leave it, and I'll leave you
+2207 | reg=family|tmp=fresh|st=careful|mood=fear | My neighbor's door's been shut since the sixth, I don't want to know, I don't
+2208 | reg=raider|tmp=predator|st=hostile | I love a locked door, means somebody thought there was something worth locking
+2209 | reg=gang|tmp=predator|st=hostile | I got a key, it's about four foot long and it takes two hands, Ha
+2210 | role=raider_boss|tmp=predator|st=hostile | Doors ain't the hard part, deciding about whoever's behind 'em, that's the work
+2211 | reg=prison|tmp=predator|st=hostile | I been on the wrong side of a locked door four years, you want my opinion on locks?
+2212 | reg=civilian|tmp=fresh|st=hostile | Open it yourself, everybody in this county wants somebody else to go first
+2213 | reg=civilian,worker|tmp=seasoned|st=hostile | No, the last door I opened for somebody, I got nothing and they got everything
+2214 | reg=raider|st=neutral,careful | Open it yourself, {g:pal|lady}, I'm not your locksmith
+2215 | reg=club|st=neutral,careful | Locked doors are meant to be opened, {g:brother|sister}, with the right persuasion
+
+##### ASK_LOOT_SPOT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2216 | reg=worker|tmp=seasoned|st=friendly,neutral | Vending machines, break rooms, every shop floor in {town} has a break room
+2217 | role=soldier_green|tmp=fresh|st=neutral | We ate a whole case of cracker packs out of a machine in {town}, sorry about that
+
+##### ASK_LOOT_SPOT · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2218 | NPC | preferably me
+
+##### ASK_LOOT_SPOT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2219 | NPC | hunting cabins, tool sheds, storm cellars
+2220 | NPC | there's always something in the pantry...

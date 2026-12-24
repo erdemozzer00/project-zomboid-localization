@@ -1,0 +1,435 @@
+# ESKI31RD_20.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_20.txt. Yalnızca N | Türkçe yaz. 7031–7400 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_DESTINATION · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7031 | NPC | she's all of eighty-four, and sharp as a tack
+
+##### ASK_DESTINATION · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7032 | NPC | the baby has a fever
+7033 | NPC | I can't think about it
+
+##### ASK_DESTINATION · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7034 | NPC | he's got a basement and a ping-pong table
+7035 | NPC | and a dog that likes me
+
+##### ASK_DESTINATION · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7036 | NPC | east fence, then north, then home
+7037 | NPC | I'm late for shift change
+
+##### ASK_DESTINATION · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7038 | NPC | it's what I do
+7039 | NPC | there's a service at noon, whether anyone comes or not
+
+##### ASK_DESTINATION · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7040 | NPC | rig needs checking, radio too
+7041 | NPC | there's always a call
+
+##### ASK_DESTINATION · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7042 | NPC | there's a cot, a stove, and a lock
+7043 | NPC | to check the fence
+7044 | NPC | it's a habit
+7045 | NPC | maybe there's diesel
+7046 | NPC | maybe there's trouble
+
+##### ASK_DIRECTIONS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "where is muldraugh" / "how do i get to" / "which way to"
+7047 | reg=civilian,family,worker,rescue|st=friendly,neutral | No idea, honestly, I never learned the roads, I always had someone drive me
+7048 | reg=civilian,family,worker,rescue|st=friendly,neutral | You'd better ask someone who's been there lately, I can't send you into that blind
+7049 | reg=civilian,family,worker,rescue|st=friendly,neutral | Past the water tower, then turn at the church, I think, I could be wrong, don't quote me
+7050 | reg=civilian,family,worker,rescue|st=careful | Figure it out, I'm not a tour guide!
+7051 | reg=civilian,family,worker,rescue|st=careful | I don't give directions to strangers, folks follow you right back the same way
+7052 | role=civilian_loner | Follow the power lines, they run straight there, you won't get lost
+7053 | role=worker | Take the old highway, then the county road, then left at the feed store, you can't miss it
+7054 | reg=raider|st=neutral,careful | Directions cost extra, you got anything shiny?
+7055 | reg=gang|st=neutral,careful | Follow the highway, then cut through the park, it's quicker, but don't blame me if you die
+7056 | reg=gang|st=hostile | Find your own way, I'm not a map!
+7057 | reg=crime|st=neutral,careful | I could tell you, but it's not free information
+7058 | reg=prison|st=neutral,careful | I only know the way out, not the way anywhere
+7059 | reg=prison|st=neutral,careful | Ask someone else, I get lost walking to the bathroom
+7060 | reg=prison|st=hostile | Don't ask me for directions, I don't know where anything is!
+7061 | reg=outlaw|st=neutral,careful | I'd go around, if I were you, the main road is crawling
+7062 | reg=outlaw|st=friendly | I'll walk you part of the way, if you want
+7063 | role=militia|st=neutral,careful | Take the farm road, it's longer but safer
+7064 | reg=civilian,family|tmp=fresh|st=friendly|world=road | Stay off the main road and follow the railroad tracks, that's what I'd do, could we walk together part of the way?
+7065 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Railroad tracks are your friend, no traffic jams on a rail line, and you can see a long way down it
+7066 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=water | If you get turned around, find the river, the Ohio's the north edge of everything, hard to stay lost with it in sight
+7067 | reg=civilian,family,worker,rescue|st=hostile | Figure it out yourself, away from me is a good start
+7068 | reg=worker|st=friendly,neutral|world=cars,road | Go by the rail line, crossing arms are all stuck down, so the cars piled up at the roads, but the tracks are clear
+7069 | reg=law,swat|st=careful,hostile | I'm not a tour guide, step back
+7070 | reg=elite | Rail line runs clear most of the way, use it
+7071 | reg=military|st=careful,hostile | Your route is back the way you came, move
+7072 | reg=prison|st=friendly,neutral|world=vehicle,window,road | Don't ask me, I came in on a bus with the windows painted over, only road I know goes to the prison
+7073 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Directions? Sure, empty your pockets, then walk that way
+7074 | reg=raider,gang,prison|st=careful,hostile | Get lost, that's a direction
+7075 | reg=civilian|tmp=fresh|st=friendly,neutral | I'm from Riverside, I don't know this end of the county better than you do
+7076 | reg=family|tmp=seasoned|st=friendly,neutral | Follow the power lines, they go where the towns are and there's no cars on 'em
+7077 | reg=worker|tmp=seasoned|st=neutral | 31W runs north and south through the whole thing, find that and you ain't lost
+7078 | role=law_deputy|st=neutral | Ask me which way and I'll tell you, ask me if it's clear and I got nothing
+7079 | role=soldier_nco|tmp=veteran|st=neutral|world=water | I'll orient you, north's that way, the river's north, the base is south of that
+7080 | role=elite_delta|tmp=veteran|st=neutral | Move by terrain, not by signs, half the signs are down and the rest lie now
+7081 | role=family_elder|st=friendly,neutral|mood=funny|world=building | Go to the second cattle gate and turn where the mailbox used to be, everybody knew it
+7082 | reg=club|st=neutral|world=road | I know every road in three counties, I know which ones hide a ditch, too
+7083 | reg=raider,gang|tmp=predator|st=hostile | Directions? Sure, go straight and don't come back, best advice you'll get free
+7084 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}? Oh... that's a hike, and I wouldn't try it on foot, not without a map and a miracle
+7085 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}? I haven't been that way since before, I couldn't tell you what's between here and there
+7086 | reg=civilian,family,worker,rescue|st=friendly,neutral | I've heard it's rough, {town}, a lot of the dead, a lot of fires, I'd think twice
+7087 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}? Long way around, skip the main road and the bridge, and don't trust anybody too friendly
+7088 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}... hmm, that's a day's walk, maybe two, if you're quick and lucky, and I don't like your odds
+7089 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}? I wouldn't, but if you must, go slow, stay off the roads, and bring a friend
+7090 | reg=civilian,family,worker,rescue|st=friendly,neutral | I've never been to {town}, but I hear it's lovely, or it was, or it will be, I don't know
+7091 | reg=civilian,family,worker,rescue|st=careful | {town}? That way, and don't come back
+7092 | reg=civilian,family,worker,rescue|st=careful | {destination}'s that way, so you go that way, and I'll go this way
+7093 | role=civilian_loner | {town}? I know a back way... through the woods, across the creek, it's longer, but safer...
+7094 | role=militia | {town}? That's inside the cordon, or outside, I can't remember, check with the sheriff
+7095 | reg=raider|st=neutral,careful | {town}? Sure, I'll tell you, take the first road, then the next, you can't miss it, easy
+7096 | reg=raider|st=neutral,careful | {town} is that way, probably, who cares if I'm wrong, you're the one walking
+7097 | reg=raider|st=neutral,careful | {town}, it's far, and every mile is full of people like me
+7098 | reg=raider|st=neutral,careful | You want {town}? Walk until you hit something that bites, then turn around
+7099 | reg=raider|st=hostile | Directions to {town}? Directions to the ground, how about that!
+7100 | reg=raider|st=friendly | {town}? That way, I think, I'd go with you but I'm needed here
+7101 | reg=gang|st=neutral,careful | {town}? Man, I don't go that direction, ask somebody else
+7102 | reg=gang|st=neutral,careful | {town} is a long way, and the road's not safe
+7103 | reg=gang|st=neutral,careful | {town}? Wrong side of the tracks, as they say
+7104 | reg=gang|st=friendly | {town}, {g:man|lady}, I could take you if I wasn't busy, honestly
+7105 | reg=club|st=neutral,careful | {town}? Head north till you hit the water tower, then west, you'll see the signs
+7106 | reg=club|st=neutral,careful | It's a long ride to {town}, {g:brother|sister}, bring supplies
+7107 | reg=club|st=neutral,careful | {town}? I know it well, not safe anymore, though
+7108 | reg=club|st=hostile | You want {town}? Better learn to walk, because I'm not drawing you a map
+7109 | reg=club|st=friendly | {town}, sure, I'll draw you a map, got a pen?
+7110 | reg=crime|st=neutral,careful | {town} is that direction, though I'd advise against it
+7111 | reg=crime|st=neutral,careful | I know several routes to {town}, none of them recommended
+7112 | reg=crime|st=friendly | {town}? Huh, let me think a sec
+7113 | reg=prison|st=neutral,careful | {town}? I don't know, I can't tell directions anymore
+7114 | reg=prison|st=friendly | {town}, I think it's that way, but don't go on my word alone
+7115 | reg=outlaw|st=neutral,careful | {town}? Follow the creek until it forks, then take the ridge, avoid the roads
+7116 | reg=outlaw|st=neutral,careful | {town} is a day's walk, if you're careful, two if you're smart
+7117 | role=deserter|st=neutral,careful | {town}? There's a roadblock on the way, avoid it
+7118 | reg=law|st=neutral,careful | {town} is that way, but the road is closed, you'd have to take a detour
+7119 | reg=law|st=neutral,careful | I can't recommend traveling to {town}, it's unsafe
+7120 | reg=law|st=neutral,careful | {town}? Follow Main Street out of town, and you'll hit the county road
+7121 | reg=law|st=hostile | {town} is off limits, return to your shelter
+7122 | reg=law|st=friendly | {town}? Sure, I'll sketch you a map
+7123 | role=law_sheriff|st=neutral,careful | I'd advise against going to {town} right now, there are reports of trouble
+7124 | reg=military|st=neutral,careful | {town} is in a restricted zone, travel is prohibited
+7125 | reg=military|st=neutral,careful | {town} is north, but the roads are closed
+7126 | reg=military|st=neutral,careful | You are not cleared to travel to {town}
+7127 | reg=military|st=hostile | Civilian travel to {town} is prohibited, turn around
+7128 | reg=military|st=friendly | {town}? I can show you a safe route, give me a minute
+7129 | role=soldier_nco|st=neutral,careful | {town}, forget it, nobody's going there
+7130 | role=soldier_green|st=neutral,careful | {town}? Um, I think it's north? Or maybe east? I'm sorry
+7131 | role=mercenary|st=neutral,careful | {town} is a long way, I charge by the mile
+7132 | role=militia|st=neutral,careful | {town}? We don't go that way, too many dead on the road
+7133 | role=militia|st=friendly | {town}, friend, I'll draw you a map, and a prayer, it'll help
+7134 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=road | {destination}? Oh gosh, follow the highway, I think. 31W goes through most everything, I'm sorry, I always just drove it
+7135 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=road | My uncle lives in {destination}, you take the highway, then there's a Baptist church and you turn... I'm sorry, I can't think straight
+7136 | reg=civilian,family|tmp=fresh|st=friendly,neutral | {destination} is that way, I'm pretty sure, sun goes down over there, so... yes, that way
+7137 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=road | From {town}? Pick up 31W and stay on the shoulder, when you see signs for {destination}, get off the road and cut through the fields
+7138 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral|world=road | Bridge at West Point is blocked, if {destination}'s past it, you're not getting there, otherwise take the back roads
+7139 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|day=8,9999|world=road | Take the county roads to {destination}, longer, but you won't find a crowd around every bend
+7140 | reg=worker|st=friendly,neutral|world=cars | Drove a delivery route to {destination} for years. 31W, then second left after the feed store, watch for wrecks on the curve
+7141 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral|world=vehicle,road | Ambulance route to {destination} was the highway, but the highway's all wrecks now, take the county road and add an hour
+7142 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=road | I've driven to every funeral in this county for twenty years. {destination} is down the old road past the cemetery, Fitting, I suppose
+7143 | reg=law,swat|st=friendly,neutral|world=road | {sir}, from {town} you want 31W, stay off it where you can and parallel it on the side roads, watch the overpasses
+7144 | reg=law|st=friendly,neutral|day=5,9999|world=road | {destination}? Take the county route, Highway's got an unmarked roadblock about halfway, that's not ours
+7145 | reg=law|role=law_trooper,law_deputy|st=friendly,neutral|world=road | I worked every mile of 31W, go to {destination} by the back roads, but keep the highway in earshot so you don't lose it
+7146 | reg=military|st=friendly,neutral|world=road | Negative on the highway, parallel it on secondary roads to {destination}, avoid the bridge
+7147 | reg=military|tmp=fresh,seasoned|st=friendly,neutral | {destination} is past our line of sight, that's all I've got, stay off the main route
+7148 | reg=outlaw,raider,crime|st=friendly,neutral|world=road | {destination}? Sure, take the highway, right down the middle, nobody'll bother you, heh
+7149 | reg=gang|st=friendly,neutral | Head to {destination} on the railroad, nobody patrols the rails, not even the Army
+7150 | reg=club|st=friendly,neutral|world=water,road | Ride the river road to {destination}, no bike? Walk it, then, still the prettiest road in Kentucky
+7151 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | The way to {destination} goes right through us, toll's steep
+
+##### ASK_DRINK #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "got any booze" / "want a beer" / "got any whiskey"
+7152 | reg=civilian,family,worker,rescue|st=friendly,neutral | Got half a bottle of wine, don't tell the kids
+7153 | reg=civilian,family,worker,rescue|st=friendly,neutral | A drink? We drank the last of the whiskey on Tuesday, sorry
+7154 | reg=civilian,family,worker,rescue|st=friendly,neutral | Booze? Oh, honey, I wish, there's a bottle somewhere in the county with my name on it
+7155 | reg=civilian,family,worker,rescue|st=friendly,neutral | Whiskey? I've been dreaming about it, a shot, a sip, a single drop
+7156 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'm teetotal, always was, but I understand if you aren't, the world's a lot to take sober
+7157 | reg=civilian,family,worker,rescue|st=friendly,neutral | A beer? Ha! what I wouldn't give for a cold beer on a hot day
+7158 | reg=civilian,family,worker,rescue|st=friendly,neutral | Got a little moonshine, from a neighbor, it'd strip paint, but it'd also dull the edges
+7159 | reg=civilian,family,worker,rescue|st=friendly,neutral | Nope, nothing, the shelves are bare, and so's my throat
+7160 | reg=civilian,family,worker,rescue|st=friendly,neutral | No drinking, no, we need our heads clear, but I've been tempted
+7161 | reg=civilian,family,worker,rescue|st=careful | I don't share, not with strangers
+7162 | reg=civilian,family,worker,rescue|st=careful | Drink? from me? no
+7163 | reg=civilian,family,worker,rescue|st=careful | We don't have any, and we wouldn't share if we did
+7164 | reg=law|st=friendly,neutral | On duty, not a drop, but there's a flask in a locker at the station
+7165 | reg=law|st=careful | No drinking, move on
+7166 | reg=military,swat,elite|st=friendly,neutral | No, we don't carry booze out here
+7167 | reg=military,swat,elite|st=careful | Prohibited, move along
+7168 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Pass the bottle, don't wipe the neck, it's rude
+7169 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral|world=vehicle | Got a jar of homebrew, it'll peel paint off a truck
+7170 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Drink? Buy your own
+7171 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | You want a drink? I'll give you a drink of this boot
+7172 | st=friendly,neutral | I've got water, that's all I've got
+7173 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=20,5 | We finished the last bottle two nights ago, and it was a good night
+7174 | role=rescue_clergy | Wine for communion only... I'm afraid, and it's nearly gone
+7175 | role=civilian_loner | Home brew... from the shed, tastes like regret, but it warms you up
+7176 | reg=raider|st=neutral,careful | Booze? Now you're talking, but I'm not sharing, find your own
+7177 | reg=raider|st=neutral,careful | I'd kill for a beer, the whole damn county ran dry on day two
+7178 | reg=raider|st=neutral,careful | Whiskey's gone, beer's gone, and I'm sober as a priest, it's terrible
+7179 | reg=raider|st=neutral,careful | You want a drink? Everyone does, and nobody has one
+7180 | reg=raider|st=neutral,careful | Bottle I had went to a good cause, an amputation, or something like that
+7181 | reg=raider|st=neutral,careful | Liquor store on Dixie Highway? We took it, we been drunk since Sunday, you ain't invited
+7182 | reg=raider|st=hostile | Drink? I'll drink to your funeral!
+7183 | reg=raider|st=friendly | I've got half a bottle, honestly, I was saving it, but come on, let's share
+7184 | reg=gang|st=neutral,careful | Man, you think I'd be sober if I had a drink
+7185 | reg=gang|st=neutral,careful | The liquor store got hit on the first night, ain't nothing left
+7186 | reg=gang|st=neutral,careful | Last forty ounce went three days ago, I cried
+7187 | reg=gang|st=hostile | Drink up, because it's your last!
+7188 | reg=gang|st=friendly | I've got half a bottle, let's split it
+7189 | reg=club|st=neutral,careful | Whiskey's the first thing to go, and the last thing you miss
+7190 | reg=club|st=neutral,careful | Found a bottle of moonshine, don't ask where, it's worse than gasoline
+7191 | reg=club|st=neutral,careful | Clubhouse bar's for members and their old ladies, you're neither
+7192 | reg=club|st=hostile | Want a drink? Try the ground!
+7193 | reg=crime|st=neutral,careful | I keep a bottle of fine bourbon for special occasions, this isn't one
+7194 | reg=crime|st=neutral,careful | Alcohol is easy to find, if you know where to look
+7195 | reg=crime|st=friendly | Let's drink to survival, perhaps later
+7196 | reg=prison|st=neutral,careful | I don't drink anymore, saw what it did to my cellmate
+7197 | reg=prison|st=neutral,careful | I'd kill for a drink, honestly, it's the only thing that makes the walls quiet
+7198 | reg=prison|st=hostile | Don't offer me a drink, I'll lose it!
+7199 | reg=prison|st=friendly | If you've got one, I'll take it, I don't care what it is
+7200 | reg=outlaw|st=neutral,careful | Moonshine's the real thing, I can show you where it's made
+7201 | reg=outlaw|st=neutral,careful | Drink water, it's safer, but if you must, I've got a flask
+7202 | role=deserter|st=neutral,careful | I drank enough to forget the first three nights, I don't want to remember anymore
+7203 | reg=law|st=neutral,careful | Alcohol is not permitted on duty
+7204 | reg=law|st=neutral,careful | I'd love a drink, but I'm on watch
+7205 | reg=law|st=hostile | No drinking, this is a serious situation
+7206 | reg=law|st=friendly | After my shift, friend, I'll buy you one
+7207 | role=law_sheriff|st=neutral,careful | There's a bottle in my desk drawer, I haven't touched it in twenty years
+7208 | reg=military|st=hostile | No alcohol, that is an order
+7209 | reg=military|st=friendly | I wish, friend, I really wish
+7210 | role=soldier_nco|st=neutral,careful | Water for you, soldier, nothing stronger
+7211 | role=soldier_green|st=neutral,careful | I've never had a drink, I'm scared of what it would do
+7212 | reg=elite|st=neutral,careful | Never on the job
+7213 | role=mercenary|st=neutral,careful | Alcohol is currency, I don't give it away
+7214 | role=militia|st=neutral,careful | Home brew in the cellar, but only for medicine
+7215 | role=militia|st=neutral,careful | A little for the nerves, friend, the pastor looks the other way
+7216 | role=militia|st=friendly | Come to supper, we'll share a jar
+7217 | reg=civilian|tmp=fresh|st=friendly | There's a bottle of peach schnapps from a Christmas party in eighty-nine, I was saving it for, well, nothing, I guess
+7218 | reg=family|tmp=fresh|st=neutral,friendly | We don't keep liquor in the house, my wife's a Baptist, was, is, I don't know how to say it anymore
+7219 | reg=civilian,family|tmp=fresh|st=neutral,careful | I'm not drinking and neither should you, we have to stay sharp, please
+7220 | reg=civilian,family|tmp=fresh|st=hostile | Get away from me, you smell like you already found some
+7221 | reg=civilian|tmp=seasoned|st=friendly | Half a fifth of bourbon, one swallow each, and then we cap it, you in?
+7222 | reg=civilian,worker|tmp=seasoned|st=neutral,careful | Drunks don't last, buried two already who thought otherwise
+7223 | reg=family|role=family_elder|st=friendly|world=trees | My late husband's still is back in the woods behind the shed, don't tell the sheriff, oh, who cares now
+7224 | reg=worker|st=friendly | Cooler in my truck had a six-pack, it's warm as bathwater, want one anyway?
+7225 | reg=rescue|role=rescue_medical|st=neutral,careful | Alcohol cleans wounds, you want to drink my wound cleaner? No
+7226 | reg=rescue|role=rescue_clergy|st=neutral,friendly | Communion wine, it's not mine to give, and I've been tempted too, let's both leave it
+7227 | reg=rescue|role=rescue_firefighter|st=friendly|world=building | There's a case of beer in the station fridge that nobody claims, fridge is off, still
+7228 | reg=law|tmp=veteran|st=friendly|world=vehicle | We confiscated a trunk of moonshine the Thursday before, evidence room's locked, Tempting, isn't it
+7229 | reg=law,swat|st=careful,hostile|world=vehicle | You drunk? Step away from the car, right now
+7230 | reg=swat,elite|st=neutral | No alcohol on operations, move along
+7231 | reg=military|tmp=veteran|st=friendly | Canteen's got something in it that isn't water, just one pull, you didn't see it
+7232 | reg=military|st=careful,hostile | Get out of here before I think you're drunk and dangerous
+7233 | reg=outlaw|st=neutral|world=storm | Best white lightning in Knox County, and I don't give it away, let's deal
+7234 | reg=outlaw|st=friendly | Pass the jar, have a sip, don't wipe the rim, it's rude
+7235 | reg=raider,prison|tmp=predator|st=hostile | Oh you want a drink? Open up, I'll pour it right down your throat till you choke
+7236 | reg=gang|st=neutral,friendly | Forty-ouncer, one sip, then you owe the block, that's how it works
+7237 | reg=club|st=friendly | Pour yourself a shot, citizen, we drink to whoever isn't here
+7238 | reg=prison|st=friendly,neutral | Pruno, oranges, sugar, a garbage bag, six years I dreamed about real whiskey, you get pruno
+7239 | reg=civilian|tmp=fresh|st=friendly,neutral | There's a bottle in the cabinet I'm saving for something, this ain't it, not yet
+7240 | reg=family|st=friendly,neutral|mood=funny | Finished the last beer on the sixth, warm, too, worst beer and the best beer
+7241 | reg=worker|tmp=seasoned|st=neutral | Half a fifth in the toolbox, it's for cuts, that's what I keep telling myself
+7242 | role=rescue_medical|st=neutral | Don't, not for nerves, not for pain, not out here, I've seen where that goes
+7243 | role=rescue_clergy|st=friendly,neutral | I keep a bottle for folks who need it worse than a sermon, happens a lot lately
+7244 | reg=civilian|tmp=seasoned|st=neutral | Liquor's for trade, not drinking, anybody drinking theirs won't have theirs long
+7245 | role=law_deputy|st=neutral | I've poured out four bottles this week, I wanted every single one of 'em
+7246 | role=law_sheriff|st=neutral|mood=funny | Not on duty, I've been on duty since the sixth, so ask me again in about a year
+7247 | role=soldier_nco|tmp=veteran|st=neutral | Not a drop till somebody relieves me, and nobody is relieving me
+7248 | reg=club|st=neutral | Case in the shop we're rationing, two a man, Saturdays, it's a whole ceremony
+7249 | role=crime_member|st=neutral | I've got whiskey, and whiskey buys more than bullets right now, think on that
+7250 | role=family_elder|st=friendly,neutral|mood=sad|world=building | Blackberry wine in the cellar my sister put up in '89, she ain't here to object
+7251 | role=deserter|st=careful,neutral | Had a pint the first night I walked off, haven't touched it since, can't afford to
+7252 | reg=raider,gang|tmp=predator|st=hostile | We got plenty, come drink with us, no? Smart, that's real smart of you
+7253 | reg=club|st=neutral,careful | {g:Brother|Sister}, nothing would make me happier than a cold beer
+7254 | reg=law|tmp=seasoned|st=neutral,friendly | {sir}, I'm going to need you to not be intoxicated in public, I realize how that sounds right now
+7255 | reg=military|tmp=fresh|st=friendly,neutral | We're not allowed any, {g:man|lady}, I'd kill for a cold beer though, figure of speech
+
+##### ASK_EVACUATION #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is there an evacuation" / "how do we get out" / "is the quarantine still up"
+7256 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The evacuation was on the sixth, buses, school buses, the whole line, we missed it, we were at my sister's, we missed it
+7257 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | They said buses would come... we waited all day, they never came
+7258 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The roads out are blocked, soldiers, concrete barriers, a bulldozer pushed a car across, I saw it
+7259 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Quarantine, they call it quarantine, like we're a ship, like we're sick, like we're the problem
+7260 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | We tried to leave, we TRIED, they turned us around at the checkpoint, said nobody gets out
+7261 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I heard a convoy took the old people and the sick, but the rest of us, we're on our own
+7262 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | We packed every single thing, and the radio said stand by for further instructions... that was days ago
+7263 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Evacuation? I heard buses, but I never saw one, did you? Please say you saw one
+7264 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | They said evacuation, then the roadblocks went up, now I don't know what to believe
+7265 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Maybe they'll come back for us, maybe, that's what I tell myself
+7266 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Evac's over, whoever got out, got out, and whoever didn't, didn't
+7267 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | There was one, they said, early, people lined up at the high school, I wasn't one of them
+7268 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The line is still up... they say, a ring around the county, no one in, no one out
+7269 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Some folks slipped through, back roads, farm trails, I've heard they made it to Indiana
+7270 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The only way out is by river... and the river's no safer
+7271 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I think the quarantine was meant to keep it in, not keep us safe
+7272 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Evacuation? The only thing that got evacuated was my patience
+7273 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | They said buses, then more buses, then nothing, so I'm not holding my breath
+7274 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=0,3 | T-they said evacuate, then they said shelter in place, then they said evacuate, I don't know which is right
+7275 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|day=0,3 | We're waiting for the evacuation notice, they said it would come by radio
+7276 | reg=civilian,family,worker,rescue|st=careful | You want out? get in line, behind everyone else
+7277 | reg=civilian,family,worker,rescue|st=careful | Evacuation? ha! try it, see where it gets you
+7278 | reg=civilian,family,worker,rescue|st=careful | If I knew a way out, do you think I'd be standing here? Keep your distance
+7279 | role=militia | Quarantine line is a cordon around the county, thin in places, but deadly, don't try to cross
+7280 | role=militia | Orders were to hold, no one passes, I heard them shoot, I heard the screams
+7281 | role=rescue_medical | Evacuation prioritized the critical, and the critical left, those of us who stayed are the stubborn ones
+7282 | role=civilian_loner | I know the trails, I could get you out, but I wouldn't, the other side isn't any better
+7283 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 | They said to wait for the buses, so I'm waiting
+7284 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 | I've packed a bag, two bags, and I'm ready to go the minute they say
+7285 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 | I think we missed it...
+7286 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 | The buses came and went on the sixth
+7287 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 | The evacuation was ages ago
+7288 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 | Nobody's evacuating now, they're just trying to survive
+7289 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear | We missed it, we MISSED it, oh God, we're trapped
+7290 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad | My mother was on the last bus
+7291 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry | They called it an evacuation and left half the county behind, damn them
+7292 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Evacuation? I was too stubborn to leave
+7293 | reg=raider|st=neutral,careful | Evacuation? The roads closed on day two, anyone who tried got turned around or shot
+7294 | reg=raider|st=neutral,careful | Last buses left Friday night, packed so full people were hanging off the sides
+7295 | reg=raider|st=neutral,careful | I tried to get out, the Army told me go back, I said no, they raised their rifles, so I went back
+7296 | reg=raider|st=neutral,careful | Why leave? I got everything I need right here
+7297 | reg=raider|st=neutral,careful | Evacuate to where? Louisville's worse, Fort Knox is sealed, there's nowhere left
+7298 | reg=raider|st=neutral,careful | You wait for an evacuation, you'll be waiting till you're dead, and then you'll be the thing they're evacuating from
+7299 | reg=raider|st=friendly | I heard there was one at the high school, but when I got there it was only bodies... I'm so sorry
+7300 | reg=raider|st=friendly | God, I wish there was one, I'd take it in a heartbeat
+7301 | reg=gang|st=neutral,careful | They said evacuate, then closed the exits, make it make sense
+7302 | reg=gang|st=neutral,careful | Our neighborhood never got a bus, just a recording telling us to stay put
+7303 | reg=gang|st=neutral,careful | Everyone ran toward the interstate, nobody came back
+7304 | reg=gang|st=neutral,careful | My aunt stood on that corner for six hours waiting for a bus that never came
+7305 | reg=gang|st=hostile | Evacuation? We ain't going nowhere, you are
+7306 | reg=gang|st=friendly | If there's an evacuation, I'm on the first truck, no shame
+7307 | reg=club|st=neutral,careful | Quarantine line at the river, Army turned everybody around, no exceptions
+7308 | reg=club|st=neutral,careful | I rode to the line to see for myself, they had machine guns, I turned around
+7309 | reg=club|st=neutral,careful | They said evacuate, they closed the roads, then they went home, brilliant
+7310 | reg=club|st=hostile | Nobody's evacuating anywhere, so stop asking
+7311 | reg=crime|st=neutral,careful | There was an evacuation order on the first day, followed by a countermand on the second
+7312 | reg=crime|st=neutral,careful | I know people who tried to leave, none of them have returned
+7313 | reg=crime|st=neutral,careful | Whoever planned it didn't consider how many people live here
+7314 | reg=crime|st=friendly | I would pay almost anything for a way out, but nobody's selling
+7315 | reg=prison|st=neutral,careful | They evacuated the staff, left the inmates in their cells, that's how it was
+7316 | reg=prison|st=neutral,careful | Evacuation, ha, I'm the evacuation, I got myself out
+7317 | reg=prison|st=neutral,careful | The warden said nobody was going anywhere, then he was gone himself
+7318 | reg=prison|st=hostile | I'm not going anywhere with you!
+7319 | reg=prison|st=friendly | Please, if you hear of one, come get me, I'll do anything
+7320 | reg=outlaw|st=neutral,careful | No evacuation, they sealed it up tight, it's a cage
+7321 | reg=outlaw|st=neutral,careful | I tried the back roads, they had spikes laid across them, flat tires and nowhere to go
+7322 | reg=outlaw|st=neutral,careful | Deputies told us to leave, then another set told us we couldn't, nobody knows what's going on
+7323 | reg=outlaw|st=friendly | If you find a way out, take me with you, I'm begging
+7324 | role=deserter|st=neutral,careful | The order was to hold everybody in, I couldn't do it, so I left
+7325 | reg=law|st=neutral,careful | The governor's evacuation order was issued, then rescinded within hours
+7326 | reg=law|st=neutral,careful | Roads are blocked by the Army, we can't pass either
+7327 | reg=law|st=neutral,careful | We've been told no evacuation is planned
+7328 | reg=law|st=neutral,careful | I've been telling people to stay put, and I don't know if I'm lying
+7329 | reg=law|st=hostile | No one is authorized to leave, please return to your location
+7330 | reg=law|st=friendly | I wish I had better news, I really do
+7331 | role=law_sheriff|st=neutral,careful | The state ordered us to hold the county, so that's what I'm doing
+7332 | reg=military|st=neutral,careful | Quarantine is in effect, no one enters or leaves
+7333 | reg=military|st=neutral,careful | There is no evacuation plan at this time
+7334 | reg=military|st=neutral,careful | Orders are clear, nobody leaves, I don't like them either
+7335 | reg=military|st=hostile | Turn back immediately, this area is closed
+7336 | reg=military|st=friendly | I hope they open a route soon, I really do, folks deserve to get out
+7337 | role=soldier_nco|st=neutral,careful | Nobody's leaving until the situation is under control, and it isn't
+7338 | role=soldier_green|st=neutral,careful | I don't know, nobody tells me anything, I just stand here and watch people get turned away
+7339 | reg=elite|st=neutral,careful | No one is leaving, that is the policy
+7340 | role=militia|st=neutral,careful | We heard the evacuation call on the radio, then we heard the shooting at the roadblock
+7341 | role=militia|st=neutral,careful | We stayed, the ones who left never came back
+7342 | role=militia|st=friendly | If there's a way out, we'd take it, but we've got a lot of people
+7343 | reg=family|st=friendly,neutral | We waited by the road for two days, nobody came, now we're here
+7344 | reg=law,swat|st=friendly,neutral | There was an order, but it fell apart, I'm sorry
+7345 | reg=military,elite|st=friendly,neutral | Evacuation is not in effect, remain in place
+7346 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Evacuation? They left us to rot, that's the evacuation
+7347 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,9|world=cars,door | They said buses would come to the school Monday, we packed a suitcase for everybody, the suitcases are still by the door
+7348 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=fence,road | We tried to get out Saturday, soldiers pulled a fence across the road and told everybody to turn around, somebody didn't
+7349 | reg=civilian,family|st=friendly,neutral|day=8,9999 | Evacuation was a rumor that got a lot of people killed at the roadblocks, please don't go up there
+7350 | reg=civilian,family|tmp=fresh|st=friendly,neutral|sex=f|hour=16,5 | My husband drove up to the bridge to see if they were letting folks through, said he'd be back before dark, he's just late
+7351 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=fence | Quarantine's up, Army's on the line, and anybody who tries the fence gets turned around, or turned
+7352 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | There was an evacuation, it just wasn't for us
+7353 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|day=8,9999 | Only way out of this county right now is the slow way, and that's in a bag
+7354 | reg=civilian,family,worker|st=careful | Evacuation's what folks say when they want your truck, what is it you want?
+7355 | reg=civilian,family,worker,rescue|st=hostile|world=road | You want out? There's the road, go try it
+7356 | reg=worker|st=friendly,neutral | I was hauling a load to Elizabethtown when they shut 31W south, trooper told me to park it, rig's still sitting on the shoulder
+7357 | reg=worker|st=friendly,neutral|world=cars | Buses came for the folks at the nursing home in Rosewood, nobody came for the ones working the night shift
+7358 | reg=rescue|role=rescue_medical,rescue_clergy|st=friendly,neutral | We moved our patients to a staging area by the base on day two, I never found out if the staging area got moved
+7359 | reg=rescue|role=rescue_firefighter|st=friendly,neutral | We had evac routes drawn up for a chemical spill, nobody drew one for this, nobody could have
+7360 | reg=law|tmp=fresh,seasoned|st=friendly,neutral|day=0,7 | Stay put and wait for official notice, I know, I know exactly how that sounds
+7361 | reg=law,swat|st=careful,hostile | Nobody is leaving through here, turn around
+7362 | reg=military|st=friendly,neutral | Quarantine is active, nobody crosses the line, and that includes me
+7363 | reg=military|st=friendly,neutral|day=0,10 | Civilian evac is suspended pending further orders, I can't give you a date
+7364 | reg=military|role=deserter | Only evacuation I saw was officers' families going out the back gate at night, that's when I quit saluting
+7365 | reg=elite | Quarantine is holding, you're on the inside of it
+7366 | reg=military,elite|st=careful,hostile | Come near the line and you'll be fired on, standing order, nothing I can do
+7367 | reg=outlaw,raider,crime|st=friendly,neutral | They're gonna let the county rot and then burn what's left, I'm getting mine before they do
+7368 | reg=prison|st=friendly,neutral | Nobody evacuates a prison, they lock it and walk off, we found the key on a guard's belt
+7369 | reg=gang,club|st=friendly,neutral | Way out is through Louisville, and Louisville's gone, so I guess we live here now
+7370 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile|world=road | Evacuation's closed, so's the road you're on
+7371 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Only way you're leaving is the way we say you are
+7372 | reg=raider,prison,crime|st=hostile | Want out? We can arrange that for you, permanent arrangement
+7373 | reg=civilian|tmp=fresh|st=friendly,neutral|world=vehicle | There was a bus at the school on the fifth, one bus, it went and never came back
+7374 | reg=family|st=neutral|world=vehicle | They said stage at the county line, we staged, six hours in a car with two kids
+7375 | reg=worker|tmp=seasoned|st=neutral|world=road | Every road north's got something across it, every one, I've tried four of 'em
+7376 | role=rescue_firefighter|st=neutral|mood=grim | We ran evac two days, then they told us quit bringing people, that's all I'll say
+7377 | role=rescue_clergy|st=neutral | Evacuate to where? That's the question nobody at that checkpoint could answer
+7378 | role=law_deputy|st=neutral | Official word on the eighth was shelter in place, no word at all since the eighth
+7379 | role=soldier_nco|tmp=veteran|st=neutral|world=building | The corridor's closed, quit calling it an evacuation and start calling it a line
+7380 | role=elite_delta|tmp=veteran|st=neutral | There's no evacuation, there's a cordon, those are opposite things
+7381 | role=deserter|st=careful|mood=grim | They processed folks at the line two days, I won't say what processed means
+7382 | reg=raider,gang|tmp=predator|st=hostile|world=road | Everybody running for the same three roads, that's why we sit on the roads
+7383 | reg=civilian,family|tmp=fresh|st=hostile | There ain't no evacuation! That's what the whole county found out on the eighth!
+7384 | reg=raider|st=hostile | Evacuation's over, {g:pal|lady}, you missed your chance!
+7385 | reg=club|st=friendly | I'd leave in a second if the road was open, {g:brother|sister}
+7386 | reg=law|st=friendly,neutral | Quarantine's still in effect, {sir}, I've got no authority to let anybody through, and neither does anybody you'll meet
+7387 | reg=law,swat|st=friendly,neutral | There was an orderly evacuation plan for {town}, it lasted about as long as it took folks to panic
+7388 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,6 | They're doing it town by town, I heard. {town} is supposed to be next, next when, nobody says
+
+##### ASK_EVACUATION · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7389 | NPC | if you weren't on it, you weren't on it
+
+##### ASK_EVACUATION · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7390 | NPC | the evacuation, I mean
+7391 | NPC | nobody told us
+7392 | NPC | we were asleep
+
+##### ASK_EVACUATION · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7393 | NPC | look how that turned out
+
+##### ASK_EVACUATION · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7394 | NPC | I waved
+7395 | NPC | I haven't heard
+
+##### ASK_FAMILY #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7396 | reg=raider|st=friendly | Yeah, a sister in {town}, I'm worried sick about her, you?
+7397 | reg=civilian,family|role=family_man,civilian_man|tmp=fresh|st=friendly,neutral | My wife's name is Darlene, red hair, teller at the bank in {town}, if you run across her, would you tell her I went to her sister's?
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7398 | NPC | and they're none of your business
+7399 | NPC | what's it to you, my family?
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7400 | NPC | the phone just rings

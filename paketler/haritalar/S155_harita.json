@@ -1,0 +1,550 @@
+{
+ "_paket": "S155",
+ "_grup": "guncelleme_155",
+ "_dosya": "Sandbox",
+ "_baslik": "1.5.5 Sandbox ayarları",
+ "_noktalama": false,
+ "_noktalama_haric": [
+  "OYUNCU"
+ ],
+ "_satir_sonu": true,
+ "_parcalar": [
+  [
+   1,
+   59
+  ]
+ ],
+ "satirlar": {
+  "1": [
+   "Sandbox_ProjectALife.PresetServer",
+   "Server size",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "AYAR"
+   ]
+  ],
+  "2": [
+   "Sandbox_ProjectALife.PresetServer_tooltip",
+   "How A-Life plans for the player count. Auto picks the tier from the most players seen online (up to 4 Solo/Co-op, up to 16 Small, up to 50 Large, more Huge). Solo/Co-op: classic limits, one world roll, as in single player. Small/Large/Huge: NPC limits per player group grow with its players, the server cap drops under load (opt-in), an encounter roll per group (2/3/4 per pass), raids rotate between groups, far groups fold away into offline squads that return when a player walks near, with a bigger world census and offline squad cap. Single player always plays like Solo/Co-op.\nDefault Auto (1).",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "İPUCU"
+   ]
+  ],
+  "3": [
+   "Sandbox_ProjectALife.PresetServer_option1",
+   "Auto",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "SEÇENEK"
+   ]
+  ],
+  "4": [
+   "Sandbox_ProjectALife.PresetServer_option2",
+   "Solo / Co-op",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "SEÇENEK"
+   ]
+  ],
+  "5": [
+   "Sandbox_ProjectALife.PresetServer_option3",
+   "Small server (up to 16)",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "SEÇENEK"
+   ]
+  ],
+  "6": [
+   "Sandbox_ProjectALife.PresetServer_option4",
+   "Large server (up to 50)",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "SEÇENEK"
+   ]
+  ],
+  "7": [
+   "Sandbox_ProjectALife.PresetServer_option5",
+   "Huge server (up to 100)",
+   [
+    "42.20/media/sandbox-options.txt:34",
+    "ProjectALife.PresetServer",
+    "SEÇENEK"
+   ]
+  ],
+  "8": [
+   "Sandbox_ProjectALife.ClusterLinkTiles",
+   "[Expert] Player group join distance (tiles)",
+   [
+    "42.20/media/sandbox-options.txt:2880",
+    "ProjectALife.ClusterLinkTiles",
+    "AYAR"
+   ]
+  ],
+  "9": [
+   "Sandbox_ProjectALife.ClusterLinkTiles_tooltip",
+   "Players closer than this count as one group when A-Life plans NPCs around them. 0 takes it from Server size: 180, Huge 160.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2880",
+    "ProjectALife.ClusterLinkTiles",
+    "İPUCU"
+   ]
+  ],
+  "10": [
+   "Sandbox_ProjectALife.LedgerFoldRoom",
+   "[Expert] Offline room for folded groups",
+   [
+    "42.20/media/sandbox-options.txt:2886",
+    "ProjectALife.LedgerFoldRoom",
+    "AYAR"
+   ]
+  ],
+  "11": [
+   "Sandbox_ProjectALife.LedgerFoldRoom_tooltip",
+   "Extra rows in the offline squad list for far groups the server folds away, on top of the normal cap. 0 takes it from Server size: Solo/Co-op 0, Small 24, Large 60, Huge 100.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2886",
+    "ProjectALife.LedgerFoldRoom",
+    "İPUCU"
+   ]
+  ],
+  "12": [
+   "Sandbox_ProjectALife.ClusterPerExtraPlayer",
+   "[Expert] NPCs added per extra player in a group",
+   [
+    "42.20/media/sandbox-options.txt:2892",
+    "ProjectALife.ClusterPerExtraPlayer",
+    "AYAR"
+   ]
+  ],
+  "13": [
+   "Sandbox_ProjectALife.ClusterPerExtraPlayer_tooltip",
+   "On a server (Small and up) each player group may hold Max hostile NPCs plus this many for every player after the first, up to the group cap. 0 takes it from Server size: Solo/Co-op 0, Small 3, Large 2, Huge 2.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2892",
+    "ProjectALife.ClusterPerExtraPlayer",
+    "İPUCU"
+   ]
+  ],
+  "14": [
+   "Sandbox_ProjectALife.ClusterMaxCap",
+   "[Expert] NPC cap per player group",
+   [
+    "42.20/media/sandbox-options.txt:2898",
+    "ProjectALife.ClusterMaxCap",
+    "AYAR"
+   ]
+  ],
+  "15": [
+   "Sandbox_ProjectALife.ClusterMaxCap_tooltip",
+   "Most live and nearby NPCs one player group can hold on a server (Small and up). 0 takes it from Server size: no fixed limit, it grows with the group's players up to the server cap (Solo/Co-op = Max hostile NPCs; with cluster_dynamic_cap off Small 40, Large 36, Huge 32).\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2898",
+    "ProjectALife.ClusterMaxCap",
+    "İPUCU"
+   ]
+  ],
+  "16": [
+   "Sandbox_ProjectALife.ClusterFloorCap",
+   "[Expert] Smallest NPC share per player group",
+   [
+    "42.20/media/sandbox-options.txt:2904",
+    "ProjectALife.ClusterFloorCap",
+    "AYAR"
+   ]
+  ],
+  "17": [
+   "Sandbox_ProjectALife.ClusterFloorCap_tooltip",
+   "When the server cap is shared out between player groups, no group gets less than this. 0 takes it from Server size: Small 8, Large 6, Huge 5.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2904",
+    "ProjectALife.ClusterFloorCap",
+    "İPUCU"
+   ]
+  ],
+  "18": [
+   "Sandbox_ProjectALife.ClusterRaidFloor",
+   "[Expert] Smallest raid and group room for a raid",
+   [
+    "42.20/media/sandbox-options.txt:2910",
+    "ProjectALife.ClusterRaidFloor",
+    "AYAR"
+   ]
+  ],
+  "19": [
+   "Sandbox_ProjectALife.ClusterRaidFloor_tooltip",
+   "On a server (Small and up) a natural raid starts only at a player group with at least this much NPC room and is never smaller than this, up to the raid maximum. Hostile Scouts use the smaller of this and their own minimum. 0 takes it from Server size: 4 on every tier.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2910",
+    "ProjectALife.ClusterRaidFloor",
+    "İPUCU"
+   ]
+  ],
+  "20": [
+   "Sandbox_ProjectALife.CensusPerCluster",
+   "[Expert] World census added per extra player group",
+   [
+    "42.20/media/sandbox-options.txt:2916",
+    "ProjectALife.CensusPerCluster",
+    "AYAR"
+   ]
+  ],
+  "21": [
+   "Sandbox_ProjectALife.CensusPerCluster_tooltip",
+   "On a server (Small and up) the world census is Census Size plus this for every player group after the first, never more than 4 times Census Size. A smaller size is used only after it held for 6 game hours. 0 takes it from Server size: Small 40, Large 30, Huge 25. With Preset_ExplicitValues on, 0 means no growth.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2916",
+    "ProjectALife.CensusPerCluster",
+    "İPUCU"
+   ]
+  ],
+  "22": [
+   "Sandbox_ProjectALife.OfflineSquadCapScalePercent",
+   "[Expert] Offline squad cap percent on a server",
+   [
+    "42.20/media/sandbox-options.txt:2922",
+    "ProjectALife.OfflineSquadCapScalePercent",
+    "AYAR"
+   ]
+  ],
+  "23": [
+   "Sandbox_ProjectALife.OfflineSquadCapScalePercent_tooltip",
+   "On a server (Small and up) the Offline Squad Cap is multiplied by this percent, so more player groups keep squads in the offline list. 0 takes it from Server size: Small 150, Large 200, Huge 250. 100 changes nothing.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2922",
+    "ProjectALife.OfflineSquadCapScalePercent",
+    "İPUCU"
+   ]
+  ],
+  "24": [
+   "Sandbox_ProjectALife.PopulationServerHardCap",
+   "[Expert] Server-wide NPC cap",
+   [
+    "42.20/media/sandbox-options.txt:2928",
+    "ProjectALife.PopulationServerHardCap",
+    "AYAR"
+   ]
+  ],
+  "25": [
+   "Sandbox_ProjectALife.PopulationServerHardCap_tooltip",
+   "Most live NPCs on the whole server, shared by all player groups. When it is reached new spawns wait; nobody is removed. 0 takes it from Server size: Solo/Co-op = Max hostile NPCs, Small 120, Large 200, Huge 260.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2928",
+    "ProjectALife.PopulationServerHardCap",
+    "İPUCU"
+   ]
+  ],
+  "26": [
+   "Sandbox_ProjectALife.ClusterPerfBudgetMs",
+   "[Expert] A-Life server time budget (ms per tick)",
+   [
+    "42.20/media/sandbox-options.txt:2934",
+    "ProjectALife.ClusterPerfBudgetMs",
+    "AYAR"
+   ]
+  ],
+  "27": [
+   "Sandbox_ProjectALife.ClusterPerfBudgetMs_tooltip",
+   "On a server (Small and up) A-Life measures its own server time per tick (10 ticks a second, averaged every 10 seconds). Only when Lowest server NPC cap under load is set to 1-99, the server-wide NPC cap is lowered step by step above this budget; new spawns and wake-ups wait, nobody is removed. 0 takes it from Server size: Small 8, Large 10, Huge 12.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2934",
+    "ProjectALife.ClusterPerfBudgetMs",
+    "İPUCU"
+   ]
+  ],
+  "28": [
+   "Sandbox_ProjectALife.ClusterPerfMinPercent",
+   "[Expert] Lowest server NPC cap under load (percent)",
+   [
+    "42.20/media/sandbox-options.txt:2940",
+    "ProjectALife.ClusterPerfMinPercent",
+    "AYAR"
+   ]
+  ],
+  "29": [
+   "Sandbox_ProjectALife.ClusterPerfMinPercent_tooltip",
+   "How far the server-wide NPC cap may drop while A-Life is over its time budget, in percent of the cap. 0 takes it from Server size: 100 on every size, so A-Life never cuts NPCs, it only measures its time. Lower it only to trade NPC count for server time. The cap never goes below one normal group (Travelling survivor limit) and climbs back 5 percent a minute once the load is low; nobody is removed, new spawns wait.\nDefault 0.",
+   [
+    "42.20/media/sandbox-options.txt:2940",
+    "ProjectALife.ClusterPerfMinPercent",
+    "İPUCU"
+   ]
+  ],
+  "30": [
+   "Sandbox_ProjectALife.RaidArea_Tiles",
+   "[Expert] Raid area size (tiles)",
+   [
+    "42.20/media/sandbox-options.txt:3748",
+    "ProjectALife.RaidArea_Tiles",
+    "AYAR"
+   ]
+  ],
+  "31": [
+   "Sandbox_ProjectALife.RaidArea_Tiles_tooltip",
+   "After an automatic raid or hostile group hits a spot, the area within this many tiles of it rests, so a crowded base is not hit again and again. One rest covers everyone inside it. 0 rests only the exact spot. Admin raids ignore it.\nDefault 200.",
+   [
+    "42.20/media/sandbox-options.txt:3748",
+    "ProjectALife.RaidArea_Tiles",
+    "İPUCU"
+   ]
+  ],
+  "32": [
+   "Sandbox_ProjectALife.RaidArea_BigDays",
+   "[Expert] Area rest after a big attack (game days)",
+   [
+    "42.20/media/sandbox-options.txt:3754",
+    "ProjectALife.RaidArea_BigDays",
+    "AYAR"
+   ]
+  ],
+  "33": [
+   "Sandbox_ProjectALife.RaidArea_BigDays_tooltip",
+   "After a full-scale raid, a base raid or an outpost war party reaching a player, no other big attack targets that area for this long, and no smaller hostile group either. 0 turns this rest off.\nDefault 4.",
+   [
+    "42.20/media/sandbox-options.txt:3754",
+    "ProjectALife.RaidArea_BigDays",
+    "İPUCU"
+   ]
+  ],
+  "34": [
+   "Sandbox_ProjectALife.RaidArea_SmallHours",
+   "[Expert] Area rest after a small attack (game hours)",
+   [
+    "42.20/media/sandbox-options.txt:3760",
+    "ProjectALife.RaidArea_SmallHours",
+    "AYAR"
+   ]
+  ],
+  "35": [
+   "Sandbox_ProjectALife.RaidArea_SmallHours_tooltip",
+   "After Hostile Scouts, a revenge group or assassins hit a spot, no other small hostile group targets that area for this long. 0 turns this rest off.\nDefault 12.",
+   [
+    "42.20/media/sandbox-options.txt:3760",
+    "ProjectALife.RaidArea_SmallHours",
+    "İPUCU"
+   ]
+  ],
+  "36": [
+   "Sandbox_ProjectALife.OutpostsBuildSpeed",
+   "Outpost build speed",
+   [
+    "42.20/media/sandbox-options.txt:2283",
+    "ProjectALife.OutpostsBuildSpeed",
+    "AYAR"
+   ]
+  ],
+  "37": [
+   "Sandbox_ProjectALife.OutpostsBuildSpeed_tooltip",
+   "Instant: an outpost is built and manned as soon as its ground is loaded, with a short stutter. Paced: a few objects at a time, with pauses while you are close or watching.\nDefault Instant (1).",
+   [
+    "42.20/media/sandbox-options.txt:2283",
+    "ProjectALife.OutpostsBuildSpeed",
+    "İPUCU"
+   ]
+  ],
+  "38": [
+   "Sandbox_ProjectALife.OutpostsBuildSpeed_option1",
+   "Instant",
+   [
+    "42.20/media/sandbox-options.txt:2283",
+    "ProjectALife.OutpostsBuildSpeed",
+    "SEÇENEK"
+   ]
+  ],
+  "39": [
+   "Sandbox_ProjectALife.OutpostsBuildSpeed_option2",
+   "Paced",
+   [
+    "42.20/media/sandbox-options.txt:2283",
+    "ProjectALife.OutpostsBuildSpeed",
+    "SEÇENEK"
+   ]
+  ],
+  "40": [
+   "Sandbox_ProjectALife.HeliMusicS7",
+   "Helicopter flyby: music track 7 weight",
+   [
+    "42.20/media/sandbox-options.txt:477",
+    "ProjectALife.HeliMusicS7",
+    "AYAR"
+   ]
+  ],
+  "41": [
+   "Sandbox_ProjectALife.HeliMusicS7_tooltip",
+   "Relative chance of flyby music track 7. Chances are the weights divided by their sum. 0 never plays it.\nDefault 25.",
+   [
+    "42.20/media/sandbox-options.txt:477",
+    "ProjectALife.HeliMusicS7",
+    "İPUCU"
+   ]
+  ],
+  "42": [
+   "Sandbox_ProjectALife.CensusArrivalsLate_tooltip",
+   "Sets the replacement arrival rate after the early period. Arrivals gradually fall from the early rate to this one; they only replace losses.\nDefault 3.0.",
+   [
+    "42.20/media/sandbox-options.txt:1074",
+    "ProjectALife.CensusArrivalsLate",
+    "İPUCU"
+   ]
+  ],
+  "43": [
+   "Sandbox_ProjectALife.CarDriveByCleanupSeconds",
+   "Drive-by cleanup (seconds)",
+   [
+    "42.20/media/sandbox-options.txt:640",
+    "ProjectALife.CarDriveByCleanupSeconds",
+    "AYAR"
+   ]
+  ],
+  "44": [
+   "Sandbox_ProjectALife.CarDriveByCleanupSeconds_tooltip",
+   "A drive-by car that drove on is removed with its crew once no player was near it for this long. A car you used stays.\nDefault 180.",
+   [
+    "42.20/media/sandbox-options.txt:640",
+    "ProjectALife.CarDriveByCleanupSeconds",
+    "İPUCU"
+   ]
+  ],
+  "45": [
+   "Sandbox_ProjectALife.MeleeHpOnlyBelow",
+   "[Expert] Light melee hits: HP only under this percent of max HP",
+   [
+    "42.20/media/sandbox-options.txt:3254",
+    "ProjectALife.MeleeHpOnlyBelow",
+    "AYAR"
+   ]
+  ],
+  "46": [
+   "Sandbox_ProjectALife.MeleeHpOnlyBelow_tooltip",
+   "A melee hit on an NPC that takes less than this share of its max HP may add no wound, only HP loss. 0 = default (25).",
+   [
+    "42.20/media/sandbox-options.txt:3254",
+    "ProjectALife.MeleeHpOnlyBelow",
+    "İPUCU"
+   ]
+  ],
+  "47": [
+   "Sandbox_ProjectALife.MeleeHpOnlyChance",
+   "[Expert] Light melee hits: HP only chance",
+   [
+    "42.20/media/sandbox-options.txt:3260",
+    "ProjectALife.MeleeHpOnlyChance",
+    "AYAR"
+   ]
+  ],
+  "48": [
+   "Sandbox_ProjectALife.MeleeHpOnlyChance_tooltip",
+   "Chance in percent that a light melee hit adds no bruise, scratch or cut. 0 = default (60).",
+   [
+    "42.20/media/sandbox-options.txt:3260",
+    "ProjectALife.MeleeHpOnlyChance",
+    "İPUCU"
+   ]
+  ],
+  "49": [
+   "Sandbox_ProjectALife.Safehouse_KeepOut",
+   "Keep NPCs out of your base",
+   [
+    "42.20/media/sandbox-options.txt:2163",
+    "ProjectALife.Safehouse_KeepOut",
+    "AYAR"
+   ]
+  ],
+  "50": [
+   "Sandbox_ProjectALife.Safehouse_KeepOut_tooltip",
+   "Uninvited non-hostile NPCs do not walk into or through recognised bases (SP/co-op) and claimed safehouses. Raiders, companions, captives, visitors and radio help are not affected.\nDefault on.",
+   [
+    "42.20/media/sandbox-options.txt:2163",
+    "ProjectALife.Safehouse_KeepOut",
+    "İPUCU"
+   ]
+  ],
+  "51": [
+   "Sandbox_ProjectALife.Safehouse_KeepOutTiles",
+   "Base keep-out margin (tiles)",
+   [
+    "42.20/media/sandbox-options.txt:2169",
+    "ProjectALife.Safehouse_KeepOutTiles",
+    "AYAR"
+   ]
+  ],
+  "52": [
+   "Sandbox_ProjectALife.Safehouse_KeepOutTiles_tooltip",
+   "Extra distance around a base that uninvited non-hostile NPCs also stay out of.\nDefault 6.",
+   [
+    "42.20/media/sandbox-options.txt:2169",
+    "ProjectALife.Safehouse_KeepOutTiles",
+    "İPUCU"
+   ]
+  ],
+  "53": [
+   "Sandbox_ProjectALife.KidnapTakePlayer",
+   "NPCs can take you prisoner",
+   [
+    "42.20/media/sandbox-options.txt:1204",
+    "ProjectALife.KidnapTakePlayer",
+    "AYAR"
+   ]
+  ],
+  "54": [
+   "Sandbox_ProjectALife.KidnapTakePlayer_tooltip",
+   "Hostile crews can take a badly hurt player and hold him for a while. Your carried items go into a bag in that room and you can always get out. Single player only, not tested yet.\nDefault off.",
+   [
+    "42.20/media/sandbox-options.txt:1204",
+    "ProjectALife.KidnapTakePlayer",
+    "İPUCU"
+   ]
+  ],
+  "55": [
+   "Sandbox_ProjectALife.LoadoutsModdedGunShare",
+   "Modded gun share (percent)",
+   [
+    "42.20/media/sandbox-options.txt:66",
+    "ProjectALife.LoadoutsModdedGunShare",
+    "AYAR"
+   ]
+  ],
+  "56": [
+   "Sandbox_ProjectALife.LoadoutsModdedGunShare_tooltip",
+   "Chance to replace an eligible vanilla roster gun with a compatible gun from an installed mod. Does not change how many NPCs carry guns or override custom NPC loadouts.\nDefault 20.",
+   [
+    "42.20/media/sandbox-options.txt:66",
+    "ProjectALife.LoadoutsModdedGunShare",
+    "İPUCU"
+   ]
+  ],
+  "57": [
+   "Sandbox_ProjectALife.ShowAdminTools_tooltip",
+   "The admin console, spawn panel, encounter list, outpost builder and raid setup in the right-click menu. Diagnostics is not needed to see them. Turn this off for a clean right-click menu; the Creator (Insert key) and world status (Home key) stay on their keys and the pause menu. Admins on a server are unaffected.\nDefault on.",
+   [
+    "42.20/media/sandbox-options.txt:4661",
+    "ProjectALife.ShowAdminTools",
+    "İPUCU"
+   ]
+  ],
+  "58": [
+   "Sandbox_ProjectALife.PhonesFrequency_tooltip",
+   "How often phones ring in a game week. Carried Cell Phones: at most 2 a week on Low, 4 on Medium, 7 on High. Office desk phones: the same again, counted on their own. House phones in the first week: about 3, 5 or 7. Performance mode Lighter or Performance keeps this at Low.\nDefault Low (1).",
+   [
+    "42.20/media/sandbox-options.txt:4441",
+    "ProjectALife.PhonesFrequency",
+    "İPUCU"
+   ]
+  ],
+  "59": [
+   "Sandbox_ProjectALife.PhonesRarity_tooltip",
+   "How often a plain zombie body carries a Cell Phone that can ring and be answered. Never an A-Life survivor. Low: about 1 body in 167. Medium: 1 in 67. High: 1 in 33.\nDefault Low (1).",
+   [
+    "42.20/media/sandbox-options.txt:4448",
+    "ProjectALife.PhonesRarity",
+    "İPUCU"
+   ]
+  ]
+ }
+}

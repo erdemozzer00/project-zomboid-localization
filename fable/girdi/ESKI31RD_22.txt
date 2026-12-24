@@ -1,0 +1,477 @@
+# ESKI31RD_22.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_22.txt. Yalnızca N | Türkçe yaz. 7771–8140 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_FORT_KNOX · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7771 | NPC | I think about them
+7772 | NPC | nobody agrees
+7773 | NPC | from miles away
+7774 | NPC | I think they're searching
+7775 | NPC | and they check
+
+##### ASK_FORT_KNOX · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7776 | NPC | the joke writes itself
+7777 | NPC | I'd say we're ahead
+7778 | NPC | and not one of us can buy a biscuit
+
+##### ASK_FORT_KNOX · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7779 | NPC | never came out
+
+##### ASK_FORT_KNOX · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7780 | NPC | my dad took me to the museum
+
+##### ASK_GOD #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you believe in god" / "do you pray" / "is this gods punishment"
+7781 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Believe in God? I did, I do, I don't know, ask me tomorrow, ask me when I've slept
+7782 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I prayed every night, still do, even mad at Him... maybe because I'm mad at Him
+7783 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't think this is punishment, I think it's just, it's just an awful thing that happened to us
+7784 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | God doesn't do this, people do, or maybe nature, but not God, I can't believe it
+7785 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I used to go to church every Sunday, now I just sit on the floor and talk to the ceiling
+7786 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | If God's out there, He's got a lot to answer for
+7787 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I've buried too many to believe, but not enough to stop praying
+7788 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Some nights my faith burns bright, some nights the batteries are dead, but I keep carrying it
+7789 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I don't pray anymore, I just do the next right thing, it's close enough
+7790 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Punishment? maybe, we've been cruel to each other for a long time
+7791 | reg=civilian,family,worker,rescue|st=careful | That's a personal question!!
+7792 | reg=civilian,family,worker,rescue|st=careful | Keep your religion to yourself
+7793 | reg=civilian,family,worker,rescue|st=careful | Don't ask me about God
+7794 | reg=civilian,family,worker,rescue|st=careful | That's between me and Him
+7795 | reg=civilian,family,worker,rescue|st=careful | What I believe is my business, why are you asking?
+7796 | role=rescue_clergy | I do believe, and I also doubt, both are true, and God can handle both
+7797 | role=rescue_clergy | God didn't do this... I believe that with all my heart, and He's in it with us
+7798 | role=rescue_clergy | I prayed for answers... and I got silence, but silence isn't absence, sometimes it's just listening
+7799 | role=rescue_medical | I've seen what happens to a body, and I've seen the soul leave one, and I can't tell you there's nothing there
+7800 | role=militia | God's on every side of every war, I stick to the part I can control
+7801 | reg=civilian,family,worker,rescue|st=friendly,neutral | I pray, but I can't say if anybody listens
+7802 | reg=civilian,family,worker,rescue|st=friendly,neutral | I used to be sure
+7803 | reg=civilian,family,worker,rescue|st=friendly,neutral | My mother said God doesn't give you more than you can handle
+7804 | reg=civilian,family,worker,rescue|st=friendly,neutral | I talk to Him
+7805 | reg=civilian,family,worker,rescue|st=friendly,neutral | I believe, but I'm angry about it
+7806 | reg=civilian,family,worker,rescue|st=friendly,neutral | I don't go to church anymore
+7807 | reg=civilian,family,worker,rescue|st=friendly,neutral | The faith I have is small
+7808 | reg=civilian,family,worker,rescue|st=friendly,neutral | I think He's weeping
+7809 | reg=civilian,family,worker,rescue|st=friendly,neutral | I won't say it's punishment
+7810 | reg=civilian,family,worker,rescue|st=friendly,neutral | I prayed for a sign
+7811 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | God and I are on speaking terms
+7812 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | I figure if there's a God, He's got a sense of humor, heh
+7813 | reg=civilian,family,worker,rescue|st=friendly | Pray with me, if you like
+7814 | reg=raider|st=neutral,careful | God? He took a vacation, and I don't blame him, he saw what was coming
+7815 | reg=raider|st=neutral,careful | Maybe He's punishing us, but if so, I'm having a damn good time
+7816 | reg=raider|st=neutral,careful | I don't pray, I plan, and my plans work better than prayers
+7817 | reg=raider|st=neutral,careful | The preacher at my mother's church said this was the end times, and I laughed, but I'm not laughing now
+7818 | reg=raider|st=neutral,careful | There's no God, pal, only guns and luck
+7819 | reg=raider|st=hostile | Don't preach to me, I'll put you in the ground right now!
+7820 | reg=raider|st=friendly | I pray every night, honestly, I know I shouldn't, I've done terrible things, but I do
+7821 | reg=raider|st=friendly | My grandmother said God watches over fools and drunks, I qualify for both
+7822 | reg=gang|st=neutral,careful | God left this neighborhood a long time ago, I don't expect Him back
+7823 | reg=gang|st=neutral,careful | My mama prays every day, and I tell her it don't do nothing
+7824 | reg=gang|st=neutral,careful | I ain't saying there's no God, I'm saying He's got a lot of explaining to do
+7825 | reg=gang|st=neutral,careful | If there is a God, He's watching and doing nothing, which is worse than not being there
+7826 | reg=gang|st=hostile | Don't talk to me about God, my homeboys are dead because of Him!
+7827 | reg=club|st=neutral,careful | I'm a sinner, I know it, but I still pray, can't hurt
+7828 | reg=club|st=neutral,careful | The Lord works in mysterious ways, but this is a little much, even for Him
+7829 | reg=club|st=neutral,careful | Our chaplain read from Revelation, it was a little too on the nose
+7830 | reg=club|st=hostile | God's got nothing to do with this, it's men and what they do
+7831 | reg=crime|st=neutral,careful | Faith is a private matter, I keep mine to myself
+7832 | reg=crime|st=neutral,careful | I believe in outcomes, God or no God
+7833 | reg=crime|st=neutral,careful | I was raised Catholic, and some of it stuck
+7834 | reg=crime|st=friendly | I have prayed, yes, though I doubt He's listening to me in particular
+7835 | reg=prison|st=neutral,careful | I found Jesus in prison, then lost Him again when the lights went out
+7836 | reg=prison|st=neutral,careful | I pray, but I think He's busy
+7837 | reg=prison|st=neutral,careful | In lockup I prayed all the time, for nothing, nobody answered, now it's worse
+7838 | reg=prison|st=hostile | Don't preach to me, I've heard it all!
+7839 | reg=prison|st=friendly | I pray every night, please let me wake up, please let me be free, please let me be forgiven
+7840 | reg=outlaw|st=neutral,careful | I figure He's up there, just taking a long coffee break
+7841 | reg=outlaw|st=neutral,careful | Raised Baptist, still believe, though I don't go to church anymore
+7842 | reg=outlaw|st=neutral,careful | The woods taught me more about God than any church ever did
+7843 | reg=outlaw|st=friendly | Honestly? I talk to Him out loud when no one's around, just in case
+7844 | role=deserter|st=neutral,careful | I've asked God for forgiveness every night, so far He hasn't answered
+7845 | reg=law|st=neutral,careful | I've seen things that shook my faith, and I've seen things that restored it, just not lately
+7846 | reg=law|st=neutral,careful | Chaplain at the department used to say God doesn't give us more than we can bear, I'd like to have a word with him
+7847 | reg=law|st=neutral,careful | I pray before every shift, still do
+7848 | reg=law|st=hostile | My faith is my business, and I'd thank you to respect that
+7849 | reg=law|st=friendly | I pray for everyone I can't save, it's a long list
+7850 | role=law_sheriff|st=neutral,careful | I go to the same church I've gone to my whole life, and I sit in the same pew, even when it's empty
+7851 | reg=military|st=neutral,careful | Chaplain's gone, but I still say a prayer at night
+7852 | reg=military|st=neutral,careful | I'm not a religious man, but I find myself praying more than I used to
+7853 | reg=military|st=neutral,careful | God and country, that's what they taught us, but one of them isn't answering
+7854 | reg=military|st=hostile | Religion is not a topic I'll discuss with civilians
+7855 | reg=military|st=friendly | I pray for my family, and for you, too
+7856 | role=soldier_nco|st=neutral,careful | God doesn't care about this war, soldier, but I'd keep praying anyway
+7857 | role=soldier_green|st=neutral,careful | I pray all the time now... please God, please just let me go home, please
+7858 | reg=elite|st=neutral,careful | Nobody on my team prays out loud
+7859 | role=mercenary|st=neutral,careful | I've seen God in a lot of foreign places, none of them were pretty
+7860 | role=militia|st=neutral,careful | Church has been our anchor since this began, we sing every Sunday, loud as we can
+7861 | role=militia|st=neutral,careful | Pastor Ellis says this is a test, and the Lord is watching to see who helps their neighbor
+7862 | role=militia|st=neutral,careful | I don't question God, but I sure do question what He's thinking
+7863 | role=militia|st=friendly | We pray every night as a family, and it helps, it really does
+7864 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I pray every night, lately I just list names, I figure He knows the rest
+7865 | reg=civilian,family|tmp=fresh|st=friendly,neutral | My mother would say this is Revelation, I hope she's wrong, I think she'd hope so too
+7866 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Yes, I have to, if I don't, then all of this is just, it's just this
+7867 | reg=civilian,family|role=family_woman,civilian_woman|tmp=fresh|st=friendly,neutral | I used to, I asked Him to spare my husband and He didn't, so we're not talking right now, him and me
+7868 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | I offered Him the farm, my good shotgun and ten years off the end, guess the line was busy
+7869 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Believe in Him, sure, trust Him? We're working on it, me and Him
+7870 | reg=civilian,family,worker,rescue|st=hostile | God's not here, friend, just me, and I'm not the forgiving one
+7871 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=road | I held a service in the Baptist church parking lot on Sunday, seven people came, seven's a good number
+7872 | reg=rescue|role=rescue_clergy|st=friendly,neutral | Punishment? No, God doesn't bite people, folks will blame Him anyway, and I'll sit with them when they do
+7873 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral|world=cars | Seen too many wrecks on the interstate to be sure of much, but I say a little something when I close their eyes
+7874 | reg=worker|st=friendly,neutral | Grandpa said God works like a second shift, somebody's always on, you just don't see 'em, I hope that's so
+7875 | reg=law,swat|st=friendly,neutral | I'm a Methodist, I pray before every shift, lately it's a longer prayer
+7876 | reg=law,swat|st=friendly,neutral | I believe in God and a twelve-gauge, which one comes first depends on the day
+7877 | reg=law,swat|st=careful,hostile | Say your prayers from where you are, don't come closer
+7878 | reg=military|tmp=fresh|st=friendly,neutral | My grandma sewed a little cross into my duffel, I touch it before every patrol, is that stupid?
+7879 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Folks say you won't find an atheist in a foxhole, I've served with some, good soldiers, both kinds
+7880 | reg=elite|st=friendly,neutral | Faith, sure... and a clean weapon never hurt either
+7881 | reg=military,elite|st=careful,hostile | Pray on the move, you can't stay here
+7882 | reg=outlaw,crime|st=friendly,neutral | Grew up in a tent revival family, handled snakes at nine years old, then one bit me, so
+7883 | reg=outlaw,crime|st=friendly,neutral | Punishment? If God wanted to punish Knox County, He'd have started with me, I'm still here, so
+7884 | reg=prison|st=friendly,neutral|world=door | Prayed plenty in the pen, nobody answered, then the cell doors came open on their own, make of that what you want
+7885 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Preaching at me? I got my own church, and you ain't a member
+7886 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | You'll be meeting Him soon enough, ask Him yourself
+7887 | reg=civilian|tmp=fresh|st=friendly,neutral | I prayed on the sixth, I don't know what I was asking for, just less of it
+7888 | reg=family|st=neutral,friendly | We say grace over canned corn, feels stupid and we do it anyway
+7889 | reg=worker|tmp=seasoned|st=neutral | I believe in Him, I'd just like a word with Him about the scheduling
+7890 | role=rescue_medical|st=neutral | I've seen too much plain bad luck to call any of it a plan
+7891 | role=rescue_clergy|st=friendly,neutral | Folks keep asking if He did this, I tell 'em I'd ask Him the same question
+7892 | role=rescue_firefighter|st=neutral|world=door | I pray at doors, not out loud, just before I go through one
+7893 | reg=civilian|tmp=seasoned|st=neutral,friendly | Raised Baptist, still Baptist enough to feel bad about not going
+7894 | role=family_elder|st=friendly,neutral | I've said the same prayer every night since 1941, I ain't changing it now
+7895 | role=law_deputy|st=neutral|mood=grim | I say the words at funerals, said 'em nine times this month
+7896 | role=soldier_nco|tmp=veteran|st=neutral | There's no atheists in a ditch, that's an old line and it's mostly true
+7897 | role=soldier_green|tmp=fresh|st=neutral | Got a cross my grandma gave me, my hand's been on it since the fifth
+7898 | role=elite_delta|tmp=veteran|st=neutral | I don't discuss it, that ain't a no
+7899 | reg=club|st=neutral | God and me have an understanding, he leaves me be, I don't complain loud
+7900 | role=crime_member|st=neutral | I'd say something clever, but my mother would hear it somehow, no comment
+7901 | reg=raider,prison|tmp=predator|st=hostile | If He's watching, He's had a hundred chances to stop me, ain't taken one yet
+7902 | reg=civilian,family|tmp=fresh|st=hostile | I quit on the ninth, that's between me and Him and it ain't your business
+7903 | reg=gang|st=friendly | I pray, {g:man|lady}, I'm not ashamed, I pray for my people every night
+7904 | reg=club|st=friendly | I pray, {g:brother|sister}, I pray more than I ever did, and it helps
+7905 | reg=raider,gang,club|st=friendly,neutral | God? Hahaha, God clocked out, {g:man|lady}, I'm running the place now
+
+##### ASK_GOD · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7906 | NPC | it's easier with two
+
+##### ASK_GOD · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7907 | NPC | I pray anyway...
+7908 | NPC | it's a good habit
+7909 | NPC | now I'm just hoping
+7910 | NPC | hoping counts, I think
+7911 | NPC | I told her she's got Him mixed up with the electric company
+7912 | NPC | mostly yell
+7913 | NPC | He hasn't answered, but He hasn't hung up
+7914 | NPC | I carry it with me instead
+7915 | NPC | the size of a mustard seed, as they say
+7916 | NPC | and about as dry
+7917 | NPC | but I'm not sure whether I'm projecting
+7918 | NPC | we did this to ourselves, or somebody did
+7919 | NPC | and got a sparrow
+7920 | NPC | I'm taking it
+
+##### ASK_GOD · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7921 | NPC | mostly me speaking, him ignoring
+7922 | NPC | He made me, after all
+
+##### ASK_GOT_COLD #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you have a cold" / "you sound rough" / "you sound sick"
+7923 | NPC | No, I'm alright, why, do I sound bad
+7924 | NPC | Sniffling, mostly, keep a little distance
+7925 | NPC | Nope, healthy as a horse
+7926 | NPC | If I had, I wouldn't tell you, no offense
+7927 | reg=civilian,family,worker,rescue|tmp=fresh | Don't ask that, nobody wants to hear it, in this world
+7928 | reg=civilian,family,worker,rescue|tmp=seasoned | Only the kind in my head, Lack of sleep
+7929 | reg=civilian,family,worker,rescue | Cough drops and a good coat, that's my secret
+7930 | reg=law,swat | Doing fine, now if I could just find a clean pair of socks
+7931 | reg=military,elite | Medically fit, next question
+7932 | reg=outlaw,raider,gang,club,crime,prison|tmp=predator | Don't ask me nothing that personal
+7933 | reg=civilian,family,worker,rescue|st=friendly,neutral | A little sniffle
+7934 | reg=civilian,family,worker,rescue|st=friendly,neutral | I sound rough, don't I?
+7935 | reg=civilian,family,worker,rescue|st=friendly,neutral | No, just dry
+7936 | reg=civilian,family,worker,rescue|st=careful | I'm not sick
+7937 | reg=raider|st=neutral,careful | I've got a cough, so what, you gonna report me?
+7938 | reg=raider|st=neutral,careful | Yeah, a little, mind your business
+7939 | reg=gang|st=neutral,careful | Little sniffle, nothing serious
+7940 | reg=prison|st=neutral,careful | I-- no, I'm not sick, I'm fine, I promise
+7941 | reg=outlaw|st=neutral,careful | A touch of something, friend, it'll pass
+7942 | reg=law|st=neutral,careful | A minor cold, nothing to worry about
+7943 | reg=military|st=neutral,careful | A common cold, medic is aware
+7944 | role=militia|st=neutral,careful | A touch, neighbor, my wife's tea is working
+7945 | reg=club|st=neutral,careful | A bit of a cold, {g:brother|sister}, I'll live
+
+##### ASK_GOT_COLD · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7946 | NPC | I've been coughing
+7947 | NPC | nothing serious
+7948 | NPC | my throat is scratchy
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7949 | NPC | you and me and everyone like us
+7950 | NPC | we're the government
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7951 | NPC | and a long time ago
+7952 | NPC | "everything's under control"
+7953 | NPC | I haven't heard from him since
+7954 | NPC | he said, "I'm from the government, and I'm here to help"
+7955 | NPC | I laughed out loud
+7956 | NPC | or they're hoping we'll forget them
+7957 | NPC | behind a desk, behind a gun, behind a sign saying "closed"
+7958 | NPC | I want a refund
+7959 | NPC | and now neither do I
+7960 | NPC | then they locked the doors from outside
+7961 | NPC | and a promise is only as good as who made it
+7962 | NPC | and that's the scariest thing I've said today
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7963 | NPC | I keep wondering how calm he is
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7964 | NPC | there are people, and there are rules, and that's all
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7965 | NPC | it's the silence that scares me
+7966 | NPC | that tells you something
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7967 | NPC | with no forwarding address
+7968 | NPC | has been for a while
+
+##### ASK_GOVERNMENT · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7969 | NPC | for this?
+
+##### COLDQ_FREEZING · reg=civilian,family,worker,rescue|tmp=fresh #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+7970 | NPC | I'm fine, no, I'm not, I'm so cold
+
+##### COLDQ_SICK · reg=civilian,family,worker,rescue|tmp=fresh #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+7971 | NPC | Yeah, and a fever, I think, don't tell the others
+
+##### COME_WITH_ME #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Birlikte gitme teklifi açılmıştı.
+7972 | reg=law|st=neutral,careful | I'll follow you out as far as {street}, then you and me talk about why
+
+##### COMPLIMENT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+7973 | NPC | I needed that
+7974 | NPC | you're not just saying that?
+7975 | NPC | I'll hold on to that all day
+7976 | NPC | you've made my week
+7977 | NPC | you're making me blush
+7978 | NPC | I'll take any compliment I can get
+
+##### COMPLIMENT · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+7979 | NPC | I clean up nice
+7980 | NPC | except past the gate
+
+##### DEMAND_ITEMS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+7981 | reg=civilian,family|tmp=fresh|st=hostile | No! I'll scream! I'll scream and every one of those things in {town} will come running!
+
+##### DOOR_KNOCK #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+7982 | reg=civilian,family,worker,rescue | Knock, knock, anybody home? Please, we're not dangerous
+7983 | reg=civilian,family,worker,rescue | Hello? Hello? It's me, a traveler, I need help
+7984 | reg=civilian,family,worker,rescue | Excuse me, I'm sorry, is anyone there?
+7985 | reg=civilian,family,worker,rescue | Please, if there's someone in there, answer me
+7986 | reg=outlaw,raider,gang,club,crime,prison | Knock, knock, open up, friendly visit
+7987 | reg=outlaw,raider,gang,club,crime,prison | Come on, open up, I'm getting impatient
+7988 | reg=law,swat | Police, open up, routine check
+7989 | reg=military,elite | Soldiers, open the door
+
+##### DOOR_LEAVE_REPLY #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Oyuncu kapıyı açmadı, yabancıya gitmesini söyledi; yabancının buna cevabı (anlayış, kırgınlık ya da öfke).
+7990 | reg=civilian,family,worker,rescue|fact=refused | Oh... okay, I understand, I'm sorry to have bothered you, I'll go
+7991 | reg=civilian,family,worker,rescue|fact=refused | Alright, I'm leaving, I'm leaving, thank you for hearing me out, at least
+7992 | reg=civilian,family,worker,rescue|fact=refused | That's alright, I'd say no too, take care
+7993 | reg=civilian,family,worker,rescue|fact=refused | Alright, I'll go... hope things get better for you
+7994 | reg=civilian,family,worker,rescue|fact=refused | I'm sorry for knocking, I'm sorry, I'm just... I'm so tired, goodbye
+7995 | reg=civilian,family,worker,rescue|fact=refused | I'll go, but if you hear someone calling for help, it might be me
+7996 | reg=civilian,family,worker,rescue|fact=refused | That's alright, better safe than sorry, take care
+7997 | reg=civilian,family,worker,rescue|fact=refused | Okay, I'll go, thanks for listening
+7998 | reg=civilian,family,worker,rescue|fact=refused | I'll go, God keep you, and sorry again
+7999 | reg=civilian,family,worker,rescue|fact=rude | Wow, okay, no need to be like that, I only asked a question, jeez
+8000 | reg=civilian,family,worker,rescue|fact=rude | Charming, real charming, I hope the dead find you before I do
+8001 | reg=civilian,family,worker,rescue|fact=rude | Well, that was nice, thanks a lot, remind me to be kind to you next time
+8002 | reg=civilian,family,worker,rescue|fact=rude | I'm going, I'm going, no need to bite my head off
+8003 | reg=civilian,family,worker,rescue|fact=rude | Well, that's the last time I knock on this door
+8004 | reg=civilian,family,worker,rescue|fact=rude | Wow, I only asked, no need for language
+8005 | reg=civilian,family,worker,rescue|fact=rude | Fine, fine, I'm leaving, I hope you choke on your own pride
+8006 | reg=civilian,family,worker,rescue|fact=rude | Charming, just charming
+8007 | reg=civilian,family,worker,rescue|fact=rude | Ouch, okay, message received
+8008 | reg=law,swat|fact=refused | Understood, I'll leave you be, stay safe, lock up behind me
+8009 | reg=law,swat|fact=refused | Got it, lock up behind me
+8010 | reg=law,swat|fact=rude | That's no way to talk to an officer, but I'll go, I'll go
+8011 | reg=law,swat|fact=rude | That's no way to talk to a deputy, but I'll leave, for now
+8012 | reg=military,elite|fact=refused | Understood, we'll move on
+8013 | reg=military,elite|fact=refused | Acknowledged, moving on
+8014 | reg=military,elite|fact=rude | Noted, uncooperative resident, moving on
+8015 | reg=military,elite|fact=rude | Noted, disrespect logged
+8016 | reg=outlaw,raider,gang,club,crime,prison|fact=refused | Fine, you want to do it the hard way, we'll be back
+8017 | reg=outlaw,raider,gang,club,crime,prison|fact=refused | Suit yourself, but you'll be sorry later
+8018 | reg=outlaw,raider,gang,club,crime,prison|fact=refused | Suit yourself, but we'll be back, and we won't knock
+8019 | reg=outlaw,raider,gang,club,crime,prison|fact=rude | Hahaha, you've got guts, you'll need them, believe me
+8020 | reg=civilian,family,worker,rescue | I'll go, take care
+8021 | reg=civilian,family,worker,rescue | I'll be going
+8022 | reg=civilian,family,worker,rescue|fact=rude | Screw you too, {g:buddy|lady}, I'm leaving anyway
+8023 | reg=outlaw,raider,gang,club,crime,prison|fact=rude | Big mistake, {g:pal|lady}, big mistake, we'll remember this house
+8024 | reg=outlaw,raider,gang,club,crime,prison|fact=rude | You'll regret that tone, {g:pal|lady}
+
+##### DOOR_LEAVE_REPLY · reg=law,swat|fact=refused #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8025 | NPC | {sir}, we'll move along, you take care
+
+##### DOOR_SEARCH_REFUSE #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8026 | reg=civilian,family,worker,rescue|fact=visit_search_refused | No, no, I won't be searched, I'm a decent person, I don't deserve that
+8027 | reg=civilian,family,worker,rescue|fact=visit_search_refused | I'm not letting you touch my things, forget it, I'll go
+8028 | reg=civilian,family,worker,rescue|fact=visit_search_refused | Absolutely not, that's an insult, I came to ask for help, not to be treated like a criminal
+8029 | reg=civilian,family,worker,rescue|fact=visit_search_refused | You want to search me? No way, I'm leaving
+8030 | reg=civilian,family,worker,rescue|fact=visit_search_refused | Not a chance, my bag, my business, goodbye
+8031 | reg=civilian,family,worker,rescue|fact=visit_search_refused | Absolutely not, I'm not being frisked on a stranger's doorstep
+8032 | reg=civilian,family,worker,rescue|fact=visit_search_refused | No way, I came for help, not for humiliation
+8033 | reg=civilian,family,worker,rescue|fact=visit_search_refused | You can forget it, I'll leave before I let you touch my bag
+8034 | reg=civilian,family,worker,rescue|fact=visit_search_refused | Nope, nope, nope, search me and I scream
+8035 | reg=law,swat|fact=visit_search_refused | You do NOT search an officer, are you out of your mind!
+8036 | reg=law,swat|fact=visit_search_refused | I'm an officer, you do not search me
+8037 | reg=military,elite|fact=visit_search_refused | Negative, I do not submit to searches
+8038 | reg=outlaw,raider,gang,club,crime,prison|fact=visit_search_refused | Search me? Ha, that'll be the day
+8039 | reg=outlaw,raider,gang,club,crime,prison|fact=visit_search_refused | Touch me and I'll bite your hand off
+8040 | fact=visit_search_refused | No, I'm not giving you permission to search me
+8041 | fact=visit_search_refused | We can talk from here, no search
+8042 | fact=visit_search_refused | I'm not letting you go through my things
+8043 | fact=visit_search_refused | I'd rather leave than have you rummage through my gear
+8044 | fact=visit_search_refused | That wasn't permission, leave my things alone
+8045 | reg=outlaw,raider,gang,club,crime,prison|fact=visit_search_refused | Touch me and you'll lose a hand, {g:pal|lady}
+
+##### DOOR_SEARCH_YES #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8046 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Go ahead, check what you want, I've got nothing to hide, nothing at all
+8047 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Search me, fine, I understand why, everybody's scared
+8048 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Sure, go ahead, pockets, bag, whatever, just don't be rough
+8049 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | You've checked me, are we done?
+8050 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Check- I got a knife, it's for opening cans, honest
+8051 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Go on, search, I got nothing to hide... sorry for the trouble
+8052 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Here, check my bag, go ahead
+8053 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Take your time, go through it all, I've nothing to hide
+8054 | reg=civilian,family,worker,rescue|st=friendly,neutral|fact=visit_searched | Alright, search me, but be gentle, I'm ticklish
+8055 | reg=civilian,family,worker,rescue|fact=visit_hidden_weapon | There's a knife, I carry it for the road, I wasn't gonna use it, honest!
+8056 | reg=civilian,family,worker,rescue|fact=visit_hidden_weapon | You found it, it's just for protection, I didn't want to scare you
+8057 | reg=civilian,family,worker,rescue|fact=visit_hidden_weapon | I got a knife, it's for protection, I wasn't gonna use it
+8058 | reg=civilian,family,worker,rescue|fact=visit_hidden_weapon | You found it, fine, it's just a little blade, please don't be mad
+8059 | reg=civilian,family,worker,rescue|fact=visit_bitten | Wait, wait, don't, it's not what you think, please, it's just a scratch, a scratch!
+8060 | reg=civilian,family,worker,rescue|fact=visit_bitten | No, no, please, don't look at that, I can explain, I can, please...
+8061 | reg=civilian,family,worker,rescue|fact=visit_bitten | Oh God, you saw it... please, it's not... I'm not... please let me explain
+8062 | reg=civilian,family,worker,rescue|fact=visit_bitten | No, no, don't look, don't look at that, please, please, it's not what it looks like
+8063 | reg=civilian,family,worker,rescue|fact=visit_bitten | Oh God, you saw... hang on, there's a reason for that
+8064 | reg=civilian,family,worker,rescue|fact=visit_counting | Fine, search, but I'm only counting the doors, don't read into it
+8065 | reg=civilian,family,worker,rescue|fact=visit_scam | Search me all you want, you won't find anything, I'm an honest man
+8066 | reg=law,swat|st=friendly,neutral|fact=visit_searched | Search me if you must, you'll find a badge, a gun, and a bad attitude
+8067 | reg=law,swat|st=friendly,neutral|fact=visit_searched | Search if you must, you'll find nothing illegal
+8068 | reg=military,elite|st=friendly,neutral|fact=visit_searched | Search authorized, proceed, you'll find nothing but gear
+8069 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral|fact=visit_searched | Heh, go ahead, but keep your hands out of my pockets, I'm ticklish
+8070 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral|fact=visit_searched | Search me, search me, you'll find nothing, I'm a saint
+8071 | st=careful|fact=visit_searched | Check my pockets, then we are done
+8072 | st=careful|fact=visit_searched | Keep it quick, I do not want to stay here
+8073 | st=careful|fact=visit_searched | Alright, look, but do not take anything
+8074 | st=careful|fact=visit_searched | Go on, I want this over with
+8075 | st=careful|fact=visit_searched | Look for yourself, I have nothing else to say
+8076 | fact=visit_searched | Have you seen what you needed to see?
+8077 | fact=visit_searched | You've had a look, what worries you
+8078 | fact=visit_searched | Can I have a little room now?
+8079 | fact=visit_searched | Anything there you want to ask me about?
+8080 | fact=visit_searched | What happens now that you've looked
+
+##### DOOR_THANKS #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8081 | reg=civilian,family,worker,rescue|fact=gave_food | Oh, you have no idea what this means to us
+8082 | reg=civilian,family,worker,rescue|fact=gave_food | Thank you, thank you, I'll remember this, I'll remember your kindness always
+8083 | reg=civilian,family,worker,rescue|fact=gave_food | Oh my... I can't believe it, thank you, truly, thank you
+8084 | reg=civilian,family,worker,rescue|fact=gave_food | You're an angel, you really are, I won't forget this
+8085 | reg=civilian,family,worker,rescue|fact=gave_food | Thank you, friend, I'll make it up to you, I will, somehow
+8086 | reg=civilian,family,worker,rescue|fact=gave_food | I'm crying, sorry, I'm crying, it's just... nobody's been kind in so long
+8087 | reg=civilian,family,worker,rescue|fact=gave_food | Thank you... I haven't eaten this good in a week!
+8088 | reg=civilian,family,worker,rescue|fact=gave_food | You saved me, I mean it, I'll remember your face and your kindness
+8089 | reg=civilian,family,worker,rescue|fact=gave_food | I'm crying, sorry, it's just... a stranger, giving me something, in these times
+8090 | reg=civilian,family,worker,rescue|fact=gave_food | I'll pay you back, someday, somehow, I will
+8091 | reg=civilian,family,worker,rescue|fact=gave_food | Thank you, truly, you've no idea what this means
+8092 | reg=civilian,family,worker,rescue|fact=gave_food | Lord love you and your house
+8093 | reg=civilian,family,worker,rescue|fact=fair_trade | Pleasure doing business with you, honest folks are rare these days
+8094 | reg=civilian,family,worker,rescue|fact=fair_trade | Good deal... come find me if you need anything else
+8095 | reg=civilian,family,worker,rescue|fact=fair_trade | Thanks, friend, you're one of the good ones
+8096 | reg=civilian,family,worker,rescue|fact=fair_trade | That's the way to do it, no tricks, no games, thank you
+8097 | reg=civilian,family,worker,rescue|fact=fair_trade | Nice doing business with you
+8098 | reg=civilian,family,worker,rescue|fact=fair_trade | Pleasure, pleasure, you're an honest sort, rare these days
+8099 | reg=civilian,family,worker,rescue|fact=fair_trade | Thanks, friend, if you need anything else, I'm along this road
+8100 | reg=civilian,family,worker,rescue|fact=fair_trade | Nice doing business, come find me again
+8101 | reg=civilian,family,worker,rescue|fact=fair_trade | That's the way trading should be, thank you
+8102 | reg=civilian,family,worker,rescue|fact=fair_trade | You drive a fair bargain, I like that
+8103 | reg=family|fact=gave_food | Bless you, dear, may the Lord keep you and yours
+8104 | reg=family|fact=gave_food | Bless your heart, dear, hope your pantry never goes empty
+8105 | reg=law,swat|fact=fair_trade | Noted, I'll remember your house, thanks
+8106 | reg=law,swat|fact=fair_trade | Noted, thank you
+8107 | reg=outlaw,raider,gang,club,crime,prison|fact=fair_trade | Ha, nice doing business, kid, you've got a head for it
+8108 | reg=outlaw,raider,gang,club,crime,prison|fact=fair_trade | Ha, you're alright, kid, nice doing business
+8109 | reg=civilian,family,worker,rescue | Thanks a lot, really
+8110 | reg=civilian,family,worker,rescue | Thanks, take care now
+
+##### DOOR_WEAPONS_EMPTY #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8111 | st=friendly|fact=visit_weapons_down | I'm empty-handed, easy
+8112 | st=friendly|fact=visit_weapons_down | See? Empty hands, I just want to talk
+8113 | st=friendly|fact=visit_weapons_down | No weapon in my hands, no trouble
+8114 | st=friendly|fact=visit_weapons_down | I've got nothing in my hands, you're alright
+8115 | st=friendly|fact=visit_weapons_down | Hands are empty, I'm not here for a fight
+8116 | st=neutral|fact=visit_weapons_down | Nothing in my hands
+8117 | st=neutral|fact=visit_weapons_down | Empty hands, look for yourself
+8118 | st=neutral|fact=visit_weapons_down | I'm not holding a weapon
+8119 | st=neutral|fact=visit_weapons_down | There's nothing to put away, my hands are empty
+8120 | st=neutral|fact=visit_weapons_down | Look at my hands, nothing there
+8121 | st=neutral|fact=visit_weapons_down | No weapon in my hands, we're just talking
+8122 | st=careful|fact=visit_weapons_down | My hands are empty, don't start
+8123 | st=careful|fact=visit_weapons_down | Look, nothing in my hands, keep back
+8124 | st=careful|fact=visit_weapons_down | I'm empty-handed, you keep yours down too
+8125 | st=careful|fact=visit_weapons_down | Nothing to put away, what else do you want
+8126 | st=careful|fact=visit_weapons_down | No weapon in my hands, don't try anything
+8127 | st=careful|fact=visit_weapons_down | Empty hands, that's all you're getting
+
+##### DOOR_WEAPONS_FIREARM #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8128 | st=friendly|fact=visit_weapons_down | Alright, I'll put {weapon} away, no trouble
+8129 | st=friendly|fact=visit_weapons_down | Yeah, putting {weapon} away, I don't want a fight
+8130 | st=friendly|fact=visit_weapons_down | Sure, give me a second with {weapon}
+8131 | st=friendly|fact=visit_weapons_down | Easy, I'll put {weapon} away
+8132 | st=friendly|fact=visit_weapons_down | I get it, I'll keep {weapon} out of my hands
+8133 | st=friendly|fact=visit_weapons_down | Fair enough, putting {weapon} away now
+8134 | st=neutral|fact=visit_weapons_down | Alright, putting {weapon} away
+8135 | st=neutral|fact=visit_weapons_down | Fine, I'll put {weapon} away while we talk
+8136 | st=neutral|fact=visit_weapons_down | {weapon} goes away, alright?
+8137 | st=neutral|fact=visit_weapons_down | Okay, I'll keep {weapon} put away
+8138 | st=neutral|fact=visit_weapons_down | I'll put {weapon} away, just don't get any ideas
+8139 | st=neutral|fact=visit_weapons_down | Putting {weapon} away, we're just talking
+8140 | st=careful|fact=visit_weapons_down | Fine, {weapon} goes away, keep your distance

@@ -1,0 +1,381 @@
+# ESKI31IG_5.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31IG_5.txt. Yalnızca N | Türkçe yaz. 1481–1850 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### IG_UI #####
+# Oyun içi arayüz metni.
+1481 | IGUI_ALifeUI_747f5a560330ec1e | Biker clubs
+1482 | IGUI_ALifeUI_50ba12a0304c43aa | Leagues
+1483 | IGUI_ALifeUI_5f453fb67de8a705 | Prison crews
+1484 | IGUI_ALifeUI_0defa9760e09c489 | RADIO
+1485 | IGUI_ALifeUI_3141a1e429d76e91 | They notice what you did out there
+1486 | IGUI_ALifeUI_426ac1c81d8b43b1 | They see you hurt and react
+1487 | IGUI_ALifeUI_30b1bc5f09929360 | They see you as someone useful
+1488 | IGUI_ALifeUI_63468e836e4a1cef | Easy talk about the dark
+1489 | IGUI_ALifeUI_7f672a355521df56 | A friend tells you where you stand
+1490 | IGUI_ALifeUI_4ed3c8270826ba18 | Needs a real bond with them
+1491 | IGUI_ALifeUI_1d2672c743713765 | Main menu
+1492 | IGUI_ALifeUI_45509ff36cd10c14 | Radio check
+1493 | IGUI_ALifeUI_663036a3575d2afd | Boil it, always boil it
+1494 | IGUI_ALifeUI_7282e29d52a4e6f7 | A-Life marks
+1495 | IGUI_ALifeUI_0efc7d7564d5e946 | No marks yet. Right-click the ground and pick Mark point here
+1496 | IGUI_ALifeUI_0d008a0263a32aa7 | What goes here, how many, which faction, style
+1497 | IGUI_ALifeUI_2dde7cfd6b148c72 | Delete
+1498 | IGUI_ALifeUI_3f86b6767da1dd7a | Copy all
+1499 | IGUI_ALifeUI_29f78cfe4bfd56c8 | Export to file
+1500 | IGUI_ALifeUI_1ac47a3e4b27a3df | Clear marks
+1501 | IGUI_ALifeUI_63ab9d734994126e | One line per mark, ready to paste into chat
+1502 | IGUI_ALifeUI_3ac2a1b771c7bb36 | Writes alife_marks.txt into the Zomboid Lua folder
+1503 | IGUI_ALifeUI_50d3296c75fd6d97 | Pick a mark first
+1504 | IGUI_ALifeUI_6c628f5d6bc1ee08 | Deleted M{n}
+1505 | IGUI_ALifeUI_013b61ab7dd24392 | Copied {n} marks, paste them into chat
+1506 | IGUI_ALifeUI_274232ed72948518 | Nothing to copy yet
+1507 | IGUI_ALifeUI_5799c31437c05fd0 | The clipboard is not available here, use Export to file
+1508 | IGUI_ALifeUI_597e211948c9b4da | Wrote {n} marks to alife_marks.txt in the Zomboid Lua folder
+1509 | IGUI_ALifeUI_5e10f4bb7aa2b0ac | Nothing to export yet
+1510 | IGUI_ALifeUI_7f1a5d0043591cf7 | Could not write the file
+1511 | IGUI_ALifeUI_4d47fa4441f91e6a | Nothing to clear
+1512 | IGUI_ALifeUI_37a60f6d4137d1f8 | Sure? Click again
+1513 | IGUI_ALifeUI_630c265e39f2adf7 | This removes every mark
+1514 | IGUI_ALifeUI_50f017ee0db49e0c | All marks cleared
+1515 | IGUI_ALifeUI_1b6ac91e386ba4d9 | Corner A is set at {x},{y},{z}, now pick corner B
+1516 | IGUI_ALifeUI_493377da1079f4f1 | No square to mark
+1517 | IGUI_ALifeUI_03670c357decda1f | Too many marks, export and clear some
+1518 | IGUI_ALifeUI_73575bb54bdc53f6 | Marked M{n} at {x},{y},{z}
+1519 | IGUI_ALifeUI_4689f9c520daaa9e | Copied M{n}: {text}
+1520 | IGUI_ALifeUI_6b1274ea0e76dff4 | Marked M{n}, but the clipboard is not available here
+1521 | IGUI_ALifeUI_3eea7aae52d68689 | Corner A at {x},{y},{z}, now pick corner B
+1522 | IGUI_ALifeUI_712b13872d14cb3c | Pick corner A first
+1523 | IGUI_ALifeUI_01855b1e34326aa4 | Marked M{n}, area {w}x{h}
+1524 | IGUI_ALifeUI_33da986c645c568f | The builder refused to open
+1525 | IGUI_ALifeUI_47b88eb728f5d9a9 | Builder area set from M{n}
+1526 | IGUI_ALifeUI_127dfac9681fafe7 | The stamp refused to open
+1527 | IGUI_ALifeUI_0da783453a9b0569 | Marks
+1528 | IGUI_ALifeUI_4af05e412a866da7 | Mark here
+1529 | IGUI_ALifeUI_4b8feea1131a3167 | Copy coordinates
+1530 | IGUI_ALifeUI_15f0cd6364a33392 | Mark area: corner A
+1531 | IGUI_ALifeUI_15f0cd6464a33393 | Mark area: corner B
+1532 | IGUI_ALifeUI_1d6e1b0a5d13899b | Marks: open list ({n})
+1533 | IGUI_ALifeUI_7c1778c2624c7c30 | Builder: open window
+1534 | IGUI_ALifeUI_0f0ac2ff25bad656 | Builder: capture area here
+1535 | IGUI_ALifeUI_65959fd85af9664e | Builder: capture marked area M{n}
+1536 | IGUI_ALifeUI_52204e923da289ee | Builder: stamp blueprint here
+1537 | IGUI_ALifeUI_3d410f8c7c763254 | That is not an A-Life NPC
+1538 | IGUI_ALifeUI_61f2efbe1f78b374 | Squad deselected
+1539 | IGUI_ALifeUI_3a1df0341554db24 | Logged {label}, nothing was executed
+1540 | IGUI_ALifeUI_04732694407ec6ce | The plan is full, delete some entries
+1541 | IGUI_ALifeUI_6e1eedc77efbb06d | Could not log that
+1542 | IGUI_ALifeUI_08bc85335c5bbcd2 | Select a squad first
+1543 | IGUI_ALifeUI_37dfe1b4520ebec2 | No tile to send them to
+1544 | IGUI_ALifeUI_6d47332247f46e12 | No tile to build on
+1545 | IGUI_ALifeUI_5bdfab9928a2edbd | Running is off. Turn on the row gmtools_execute to run entries
+1546 | IGUI_ALifeUI_2020cf731be51f95 | {label} cannot be run yet, it stays a note
+1547 | IGUI_ALifeUI_470a64302cd9d684 | Running {label}
+1548 | IGUI_ALifeUI_4f920529412780d4 | Admin only
+1549 | IGUI_ALifeUI_59a5469f4ef92808 | GM tools are off
+1550 | IGUI_ALifeUI_348b885d333a10c6 | Running is off. Turn on the row gmtools_execute
+1551 | IGUI_ALifeUI_34b831773ff08c14 | That NPC has no squad
+1552 | IGUI_ALifeUI_72af152f7b3496cb | That squad is gone
+1553 | IGUI_ALifeUI_1ed670b77cc45197 | Too many orders, cancel one first
+1554 | IGUI_ALifeUI_3424038b4f0b3d7f | Too many placed emplacements, remove one first
+1555 | IGUI_ALifeUI_1c03791f4bc6e0f7 | No room there, the ground is blocked
+1556 | IGUI_ALifeUI_7cd322644586ee36 | That tile is not valid
+1557 | IGUI_ALifeUI_195c43954d1625e2 | That squad has no order
+1558 | IGUI_ALifeUI_6506a4734bc16ddf | Refused: {why}
+1559 | IGUI_ALifeUI_7c9abc9e6098d138 | move
+1560 | IGUI_ALifeUI_788046105ad050ca | defend
+1561 | IGUI_ALifeUI_7297d6a271704610 | attack
+1562 | IGUI_ALifeUI_64c1ba3875e082cd | free fire
+1563 | IGUI_ALifeUI_12c70e7e4a7288d5 | disband
+1564 | IGUI_ALifeUI_3fcf76a014bd7a83 | Squad {id} spawned, {n} x {name}. Selected
+1565 | IGUI_ALifeUI_252aff7310688e5c | Squad {id} selected, {n} x {name}
+1566 | IGUI_ALifeUI_2a5e4506249340d2 | Squad {id}: {kind} at {x},{y}
+1567 | IGUI_ALifeUI_0b9a27a863c6924d | All GM orders cleared
+1568 | IGUI_ALifeUI_714be56b7a21888a | Order cancelled
+1569 | IGUI_ALifeUI_743299486d3cd988 | Placing {what}, {n} props
+1570 | IGUI_ALifeUI_3ed9c32473749d25 | Emplacements removed
+1571 | IGUI_ALifeUI_5679edd74b0ca147 | Machine gun nest
+1572 | IGUI_ALifeUI_74487a6b73a2b452 | Sniper nest
+1573 | IGUI_ALifeUI_70efbb5c14068c4d | Barricade line
+1574 | IGUI_ALifeUI_7855a3b762e170bf | Checkpoint
+1575 | IGUI_ALifeUI_6069906743851e2c | Facing north
+1576 | IGUI_ALifeUI_63df005062f591f8 | Facing east
+1577 | IGUI_ALifeUI_60c417af1b4a76ef | Facing south
+1578 | IGUI_ALifeUI_63e8f02665601302 | Facing west
+1579 | IGUI_ALifeUI_034bfd0b4940bfc1 | Facing the other mark
+1580 | IGUI_ALifeUI_0cddad18115aba1c | Until cancelled
+1581 | IGUI_ALifeUI_10ef307563d2743f | {n} h
+1582 | IGUI_ALifeUI_78d4331d684903d5 | GM: show selected squad ({n})
+1583 | IGUI_ALifeUI_35e12c2124b5f6a1 | GM: deselect
+1584 | IGUI_ALifeUI_55db6b145d072389 | Squad: move here
+1585 | IGUI_ALifeUI_2039b421529b01bc | Squad: defend this place
+1586 | IGUI_ALifeUI_5b416bb51a82cf19 | Squad: attack this place
+1587 | IGUI_ALifeUI_0b5099567037c4be | Squad: hold fire
+1588 | IGUI_ALifeUI_4e9ab06a54762ecb | Squad: free fire
+1589 | IGUI_ALifeUI_6832c31f584f984e | Squad: disband orders
+1590 | IGUI_ALifeUI_6c9c6042457724d6 | Orders last
+1591 | IGUI_ALifeUI_09d1216f18d283c9 | Target for orders
+1592 | IGUI_ALifeUI_73a579673f92c2aa | The clicked tile
+1593 | IGUI_ALifeUI_5aee2be30f759266 | Mark M{n} at {x},{y}
+1594 | IGUI_ALifeUI_1400ac787cc0675f | {n} tiles long
+1595 | IGUI_ALifeUI_4fb20e88518eac47 | Crew faction: {name}
+1596 | IGUI_ALifeUI_005973b935ead6c1 | GM
+1597 | IGUI_ALifeUI_38fa97471af57069 | Spawn NPCs here...
+1598 | IGUI_ALifeUI_05f487e57f54e337 | GM: select this squad
+1599 | IGUI_ALifeUI_7567089b3b52eaf5 | GM: plan ({n})
+1600 | IGUI_ALifeUI_3896a97b1430631b | GM: clear all orders
+1601 | IGUI_ALifeUI_0e1ce7c52612e900 | Squad
+1602 | IGUI_ALifeUI_4081b3b745bd5268 | Leader
+1603 | IGUI_ALifeUI_3600bc1976c3c6ea | Gunner
+1604 | IGUI_ALifeUI_632ca6f87f5a3240 | Hold position
+1605 | IGUI_ALifeUI_7c8bebb65cfa9728 | Roam
+1606 | IGUI_ALifeUI_7c8378085af466bc | Camp
+1607 | IGUI_ALifeUI_7c868b265ba527fe | Hunt
+1608 | IGUI_ALifeUI_79b323ba2add8fa6 | Faction
+1609 | IGUI_ALifeUI_4ae1ed3026edff20 | Mark M{n}
+1610 | IGUI_ALifeUI_7c97d3ab5feaaccb | here
+1611 | IGUI_ALifeUI_0ae66bea1a70a9aa | No tile to spawn on
+1612 | IGUI_ALifeUI_7c7492f864dc7f53 | GM spawn
+1613 | IGUI_ALifeUI_3e5652240cfb747a | Search factions
+1614 | IGUI_ALifeUI_74136e393cf36afe | GM FACTION
+1615 | IGUI_ALifeUI_3a41990c604a35a4 | GM SPAWN PLAN
+1616 | IGUI_ALifeUI_0b882e9317301728 | WHO
+1617 | IGUI_ALifeUI_2f4366bb4fba34d6 | Loading factions from the server
+1618 | IGUI_ALifeUI_3de185ca2ea90692 | No faction matches
+1619 | IGUI_ALifeUI_731d442d4d5bde3a | BEHAVIOUR
+1620 | IGUI_ALifeUI_7d04eb7419c38568 | HOW MANY
+1621 | IGUI_ALifeUI_3520a47a17911dea | max {n}
+1622 | IGUI_ALifeUI_130f1e2825735d4c | WHO IS IT
+1623 | IGUI_ALifeUI_4f90414877a2c894 | STANCE
+1624 | IGUI_ALifeUI_16dc18590e77aebd | Use faction
+1625 | IGUI_ALifeUI_1347a396209bae28 | GM plan
+1626 | IGUI_ALifeUI_0b33f70557193e66 | Note for the selected entry
+1627 | IGUI_ALifeUI_13358b161c498928 | GM PLAN
+1628 | IGUI_ALifeUI_17f9933f32f33c40 | running is ON
+1629 | IGUI_ALifeUI_57392572276bbd51 | log only, nothing is executed
+1630 | IGUI_ALifeUI_26a992750f87a37c | SELECTED SQUAD
+1631 | IGUI_ALifeUI_457ba82f1ce2da2f | None. Right-click an NPC: GM, select this squad
+1632 | IGUI_ALifeUI_3e30b209615e83e0 | {id}  {name}  faction {faction}  {n} members, {live} loaded
+1633 | IGUI_ALifeUI_608ddde81303bfc6 | Live order: {kind} at {x},{y}
+1634 | IGUI_ALifeUI_317a99d461ee0f43 | PLAN ({n})
+1635 | IGUI_ALifeUI_7827ba0e6bdf8ca9 | Empty. Pick something in the GM right-click menu
+1636 | IGUI_ALifeUI_0512c5fc48d72f83 | Set note
+1637 | IGUI_ALifeUI_44ae04ac7f6e5255 | Run all
+1638 | IGUI_ALifeUI_56ef188c422c3f7d | LIVE ORDERS
+1639 | IGUI_ALifeUI_72dbf02113e7b9d1 | No live orders
+1640 | IGUI_ALifeUI_4ebd1178654392f1 | {h} h left
+1641 | IGUI_ALifeUI_2065e61c235f2be0 | until cancelled
+1642 | IGUI_ALifeUI_7770a1d94a5c7c4f | {id} {name}: {kind} at {x},{y}  {near}/{n} there  {left}
+1643 | IGUI_ALifeUI_47ffd4d378a54f40 | PLACED
+1644 | IGUI_ALifeUI_1975859b1c9f076c | Nothing placed
+1645 | IGUI_ALifeUI_39d4213e6ca9f693 | {what} at {x},{y} facing {dir}, {state}
+1646 | IGUI_ALifeUI_4e876cf82c75ac6b | Remove
+1647 | IGUI_ALifeUI_6452a48c5b76f3ff | Clear all live orders
+1648 | IGUI_ALifeUI_174088af5162bac5 | Note saved
+1649 | IGUI_ALifeUI_6aeb0d0c420b921b | Click an entry first
+1650 | IGUI_ALifeUI_6832367962a53dec | Copied {n} lines
+1651 | IGUI_ALifeUI_7e7699b875c23884 | Nothing to copy
+1652 | IGUI_ALifeUI_150c28916cf1cb83 | Written to Zomboid/Lua/alife_scenario.txt
+1653 | IGUI_ALifeUI_7bd0fe520da4bb56 | Nothing to export
+1654 | IGUI_ALifeUI_5cbb6ee129b8847e | Cleared {n} entries
+1655 | IGUI_ALifeUI_416f640b48b9bf56 | Ran {n} entries
+1656 | IGUI_ALifeUI_0d4691d73f866d3d | Contact added
+1657 | IGUI_ALifeUI_18bb2aa95203e01c | Contact updated
+1658 | IGUI_ALifeUI_76d1223f6bb6f1bc | Saves a contact and marks their home
+1659 | IGUI_ALifeUI_342c06e30d367bb9 | Confirm
+1660 | IGUI_ALifeUI_018d1d635751e1a8 | No loadout issues
+1661 | IGUI_ALifeUI_3e3064e73816508a | Choose a preset from the roster, or create a new member for this faction.
+1662 | IGUI_ALifeUI_6ed6232f501fb8c0 | Acquaintance
+1663 | IGUI_ALifeUI_0d8a67f4193cc6aa | Known
+1664 | IGUI_ALifeUI_584f832a7c4c1c9e | Trusted
+1665 | IGUI_ALifeUI_7c828df95ab2ac6f | Ally
+1666 | IGUI_ALifeUI_7c8bed195cfa9cc1 | Role
+1667 | IGUI_ALifeUI_38729ba3718b9b75 | Last seen
+1668 | IGUI_ALifeUI_0dc150d04e097d34 | Notes
+1669 | IGUI_ALifeUI_3811df7f2daaf14a | Pinned on the map
+1670 | IGUI_ALifeUI_77d2b0ee7d52814f | Open the map first
+1671 | IGUI_ALifeUI_5bee177e0fef34a7 | No place to pin
+1672 | IGUI_ALifeUI_23467e7f110794e6 | Preview
+1673 | IGUI_ALifeUI_3aa598e1378af2df | Contacts
+1674 | IGUI_VehicleNameALifeHeli | Huey
+1675 | IGUI_VehicleNameALifeBlackHawk | Black Hawk
+1676 | IGUI_ALifeUI_695965646c3b81ff | Diagnostic rows: {on} of {total} on
+1677 | IGUI_ALifeUI_5ec04dba5ddf5e40 | {group}, led by {leader}. {count} with you.
+1678 | IGUI_ALifeUI_7c87889c5be82aa0 | Job:
+1679 | IGUI_ALifeUI_692cbf276b0d3501 | No job right now. Ask: What should I do?
+1680 | IGUI_ALifeUI_0dddcdf76f442cfd | Party
+1681 | IGUI_ALifeUI_5843db7a23fdb4d6 | Marker on your map
+1682 | IGUI_ALifeUI_53be2d8161260f8c | No marker on your map
+1683 | IGUI_ALifeUI_44026cce0dbc3595 | Last seen: {when}
+1684 | IGUI_ALifeUI_5e5985d955c7f631 | Outside
+1685 | IGUI_ALifeUI_0e01c1f6125be989 | Radio
+1686 | IGUI_ALifeUI_7c88f4725c4b7154 | Mark
+1687 | IGUI_ALifeUI_4ce9b67645a16c1d | News from your base
+1688 | IGUI_ALifeUI_4d87919616896f0a | Asked the server for your standing.
+1689 | IGUI_ALifeUI_71654f79020d96a0 | The world map is not available right now.
+1690 | IGUI_ALifeUI_6180d4547d6fcd3e | Marker removed from your map.
+1691 | IGUI_ALifeUI_5337dc184d875c68 | Select a note first.
+1692 | IGUI_ALifeUI_4ba5988f25b2e460 | Show on map
+1693 | IGUI_ALifeUI_3159693437a74c59 | Remove marker
+1694 | IGUI_ALifeUI_4af5d7d92bdd6d01 | Mark read
+1695 | IGUI_ALifeUI_7efdb4b00b088ec6 | Mark all read
+1696 | IGUI_ALifeUI_0e1691a150101135 | Field Radio
+1697 | IGUI_ALifeUI_746d5621157ca58a | Field Radio Log
+1698 | IGUI_ALifeUI_0b880c40172dfdd1 | OFF
+1699 | IGUI_ALifeUI_0b87d45c172a93db | BAT
+1700 | IGUI_ALifeUI_0b882b36172fd7b1 | VOL
+1701 | IGUI_ALifeUI_45e890af640752c6 | Hey, good to see somebody alive
+1702 | IGUI_ALifeUI_53f60e316897a0b6 | Got anything to eat? I'm running low
+1703 | IGUI_ALifeUI_22b942267c5f533e | They tell you what keeps them busy
+1704 | IGUI_ALifeUI_3ddcf332266757de | They say what they have or want
+1705 | IGUI_ALifeUI_49492b4e185cf292 | They tell you who lives nearby
+1706 | IGUI_ALifeUI_0cde1d9963c38e46 | They describe the way there
+1707 | IGUI_ALifeUI_1fc74dd31a702c1d | They say if you are welcome
+1708 | IGUI_ALifeUI_05c628f25e32fd58 | They only tell people they know
+1709 | IGUI_ALifeUI_4c56fea849294e09 | They name a real crew if one is moving
+1710 | IGUI_ALifeUI_3c134e1467e27ee5 | They say what they need
+1711 | IGUI_ALifeUI_6997692806250c47 | What do you need most?
+1712 | IGUI_ALifeUI_7af560a0647b3889 | They say what they would swap for
+1713 | IGUI_ALifeUI_3281278b2c8a8a77 | They point you to other traders
+1714 | IGUI_ALifeUI_7eaf6a485ec3b421 | They tell you who to look for
+1715 | IGUI_ALifeUI_65d9aa4609ef9a56 | They warn you about the wrong kind of company
+1716 | IGUI_ALifeUI_5a8eccc534cd72d7 | Skip the difficulty cards in game modes
+1717 | IGUI_ALifeUI_60d73c893bd6eed0 | The difficulty and population cards open after the spawn point in every single player game mode. Tick this to go straight to character creation with the game mode settings. Custom sandbox always shows them
+1718 | IGUI_ALifeUI_4696b17925894914 | Spawn test companions (4)
+1719 | IGUI_ALifeUI_1b08bd3f62fe8544 | Recruit all test companions
+1720 | IGUI_ALifeUI_29bf2ce0004ce718 | Clear a house
+1721 | IGUI_ALifeUI_52d3d0364e922120 | Empty a house of the dead so the group can use it
+1722 | IGUI_ALifeUI_21d5e06b074de9bb | Pays for emptying a building of the dead
+1723 | IGUI_ALifeUI_2ec56a7c11cec292 | Escort to the next town
+1724 | IGUI_ALifeUI_45eae0275006b398 | Walk the road with a traveller until the far marker
+1725 | IGUI_ALifeUI_627d2a1e43d5a80a | Pays for getting someone there alive
+1726 | IGUI_ALifeUI_2933172a6b254fe6 | Fetch medicine
+1727 | IGUI_ALifeUI_275550c21c6730a4 | Bring antibiotics and bandages for a sick patient
+1728 | IGUI_ALifeUI_65175d8224c6e529 | Pays for bringing pills and bandages
+1729 | IGUI_ALifeUI_30dc43805c78f491 | Bring water
+1730 | IGUI_ALifeUI_7415176058b8801b | Carry clean drinking water back to a dry camp
+1731 | IGUI_ALifeUI_7180431152359767 | Pays for clean water bottles
+1732 | IGUI_ALifeUI_4945df0e614b75c6 | Fix the generator
+1733 | IGUI_ALifeUI_7447f3a51009d68c | Find wire and a screwdriver to get a generator running
+1734 | IGUI_ALifeUI_65f1adf93bf1b2da | Pays for carrying in repair parts
+1735 | IGUI_ALifeUI_65a15d4179a4e1f2 | Recover a lost crate
+1736 | IGUI_ALifeUI_0015b0ed2f9cfe89 | Bring back a crate lost on the road
+1737 | IGUI_ALifeUI_78e632d73d7cf8c4 | Pays for bringing back lost cargo
+1738 | IGUI_ALifeUI_626ad7cf52ce3d37 | Scout a road
+1739 | IGUI_ALifeUI_2c1f5674416e0d27 | Walk out and report what is on the road
+1740 | IGUI_ALifeUI_31e835022b47a7b6 | Pays for a report on what is ahead
+1741 | IGUI_ALifeUI_1aafaf6d1c2b9ff5 | Deliver a message
+1742 | IGUI_ALifeUI_6e729a0d0a7eb42d | Carry a written message to another camp
+1743 | IGUI_ALifeUI_68f9d8b40e155d25 | Pays for carrying a word to someone
+1744 | IGUI_ALifeUI_7455e1f77b55c002 | Haul planks for the fence
+1745 | IGUI_ALifeUI_62a9ffd61f734ee9 | Bring planks and nails to patch a fence
+1746 | IGUI_ALifeUI_12f48efb1970fcb6 | Pays for carrying planks and nails
+1747 | IGUI_ALifeUI_1ab110f51fcb3764 | Hunt for food
+1748 | IGUI_ALifeUI_67cedfb621e55a61 | Bring fresh meat to a camp that lives on cans
+1749 | IGUI_ALifeUI_69345f910d08896c | Pays for fresh meat
+1750 | IGUI_ALifeUI_5c9de97b22dfb0ae | Find a missing person
+1751 | IGUI_ALifeUI_54482ed6189b1cc9 | Follow the last known trail and bring back proof
+1752 | IGUI_ALifeUI_6fdb13d024e0904e | Pays for finding someone who didn't come back
+1753 | IGUI_ALifeUI_14db00105cf90cf8 | Guard the gate
+1754 | IGUI_ALifeUI_273ea19d2275e98d | Hold the gate against whatever comes
+1755 | IGUI_ALifeUI_571dc64b1b8cf946 | Pays for holding the gate through the watch
+1756 | IGUI_ALifeUI_5885b9046b43d7c7 | Burn the pile
+1757 | IGUI_ALifeUI_21312c79106dd012 | Stack planks on the pile and light it
+1758 | IGUI_ALifeUI_5c0809f04a65a73f | Pays for clearing a pile of the dead
+1759 | IGUI_ALifeUI_66a8d1cf25d5ed85 | Salvage a car battery
+1760 | IGUI_ALifeUI_1dfd272b5e26f1e1 | Find a working car battery
+1761 | IGUI_ALifeUI_76e60f4541bfdc13 | Pays for a working car battery
+1762 | IGUI_ALifeUI_28f35cfa33e643f4 | Bring medical aid
+1763 | IGUI_ALifeUI_56f5326670096752 | Carry dressings to a wounded person and treat them
+1764 | IGUI_ALifeUI_27d3ba1d3be6e011 | Pays for bringing medical help
+1765 | IGUI_ALifeUI_014598c83a65f0b2 | Get back what was stolen
+1766 | IGUI_ALifeUI_76a2084237bfc6c1 | Take back goods from the crew that raided the group
+1767 | IGUI_ALifeUI_6927b89e1c637cdb | Pays for retrieving stolen goods
+1768 | IGUI_ALifeUI_027ddd675ee42b66 | Trade run
+1769 | IGUI_ALifeUI_75cda9407bd8aac6 | Carry a crate to another camp and bring something back
+1770 | IGUI_ALifeUI_7629adfc2cbfe096 | Pays for carrying a trade between two camps
+1771 | IGUI_ALifeUI_4d6e0eea5b6895be | Hunt a roaming pack
+1772 | IGUI_ALifeUI_2e5f77235a858c0c | Track down the pack that keeps turning up on the road
+1773 | IGUI_ALifeUI_6eb30598110d7921 | Pays for hunting down a roaming pack
+1774 | IGUI_ALifeUI_08264fc761175f7d | Light the beacon
+1775 | IGUI_ALifeUI_322ef59c3487130f | Carry a light up high and set a signal fire
+1776 | IGUI_ALifeUI_6e5f5460741f14fd | Pays for lighting a signal fire
+1777 | IGUI_ALifeUI_60709ebd5ea5f45f | Restore the power
+1778 | IGUI_ALifeUI_243282ad124533d3 | Take wire and a screwdriver to a dead breaker box
+1779 | IGUI_ALifeUI_125c1f6d1f2ee06d | Pays for fixing a dead line
+1780 | IGUI_ALifeUI_4e0636aa359c5ef6 | Find a radio part
+1781 | IGUI_ALifeUI_684fde3b04272f7f | Find electronics to get a radio talking again
+1782 | IGUI_ALifeUI_4e0c9be159b72c1b | Pays for finding electronic parts
+1783 | IGUI_ALifeUI_082136af6da72f0c | Rescue a trapped survivor
+1784 | IGUI_ALifeUI_22a5a1d92a70509b | Get a pinned survivor out of a building full of the dead
+1785 | IGUI_ALifeUI_2a776671538de954 | Pays for getting a survivor out alive
+1786 | IGUI_ALifeUI_77e4f80b02748d19 | Guard the harvest
+1787 | IGUI_ALifeUI_410dc8495ef72252 | Watch the crops until the last row is in
+1788 | IGUI_ALifeUI_63e67d9b59ef9944 | Pays for watching a garden through the day
+1789 | IGUI_ALifeUI_5718b4e60e35afe3 | Meet a contact
+1790 | IGUI_ALifeUI_5c1e5b8d2ada405f | Hand a note to a contact at a quiet spot
+1791 | IGUI_ALifeUI_4ef638cb7973485e | Pays for showing up where a contact waits
+1792 | IGUI_ALifeUI_377dc4ed5edca529 | Silence the alarm
+1793 | IGUI_ALifeUI_0ea4f57836c34572 | Shut off an alarm that is pulling the dead in
+1794 | IGUI_ALifeUI_4f4d55b55da5f320 | Pays for shutting off a noisy alarm
+1795 | IGUI_ALifeUI_35c34d962fcf8049 | Check on a neighbor
+1796 | IGUI_ALifeUI_690a5d3a00ca6060 | Knock on a door and report what you find
+1797 | IGUI_ALifeUI_11dd6c0716640572 | Pays for checking that a neighbor is alive
+1798 | IGUI_ALifeUI_2ce50bef1102f176 | Find clean cloth
+1799 | IGUI_ALifeUI_47924b596d362ff7 | Bring sheets and rags for dressings
+1800 | IGUI_ALifeUI_644953b020d6b5f3 | Pays for bringing sheets and rags
+1801 | IGUI_ALifeUI_730dcb225cb5e127 | Lure a horde away
+1802 | IGUI_ALifeUI_0df4b0224be8f7d1 | Make noise far from the road and slip away
+1803 | IGUI_ALifeUI_7273af3e1a2ecb35 | Pays for drawing a horde off with noise
+1804 | IGUI_ALifeUI_1dd5f1555935c3f6 | Run the radio relay
+1805 | IGUI_ALifeUI_79ae54f27cf84895 | Set a radio up on high ground so a warning reaches the next camp
+1806 | IGUI_ALifeUI_3d5873bb46215df7 | Pays for setting up a radio link
+1807 | IGUI_ALifeUI_4ce91edd1be4e7ac | Check the old lookout
+1808 | IGUI_ALifeUI_512fd96851642091 | Climb to a silent lookout and report who is up there
+1809 | IGUI_ALifeUI_3c8126606d168395 | Pays for climbing up and reporting
+1810 | IGUI_ALifeUI_223140de5303d8e4 | Safer, steadier pay
+1811 | IGUI_ALifeUI_7838ddf1711d7116 | Riskier, better pay and more thanks
+1812 | IGUI_ALifeUI_278a749e2bfd10bb | Done now, smaller pay, more thanks
+1813 | IGUI_ALifeUI_7ad6c8271f36711c | Not for me
+1814 | IGUI_ALifeUI_490a3f5155236241 | They find someone else
+1815 | IGUI_ALifeUI_5a6b250960bea96c | Ask how it stands
+1816 | IGUI_ALifeUI_5098fad43db61aa1 | I'm out. Find someone else
+1817 | IGUI_ALifeUI_57afce0a6ad9cd93 | Gives the job up and costs you some trust
+1818 | IGUI_ALifeUI_194e384e34286544 | Sound: distant shots
+1819 | IGUI_ALifeUI_42bc2afe594a3894 | Sound: distant scream
+1820 | IGUI_ALifeUI_5a406eac0c3e581b | Sound: church bells
+1821 | IGUI_ALifeUI_6400509915e55152 | Sound: ringing phone
+1822 | IGUI_ALifeUI_7c9b47f760bb1abb | none
+1823 | IGUI_ALifeUI_0e5c800a6a24a7a5 | Water
+1824 | IGUI_ALifeUI_613a737054fc18b6 | Starving
+1825 | IGUI_ALifeUI_3855c8a772464522 | Hungry
+1826 | IGUI_ALifeUI_214f29bf300bc29e | Needs food
+1827 | IGUI_ALifeUI_1538161871196742 | Prisoner
+1828 | IGUI_ALifeUI_3c3ad9905fffdfc2 | Prisoners
+1829 | IGUI_ALifeUI_3a84efc329219b4f | unknown
+1830 | IGUI_ALifeUI_7a4ab0591805548e | They might hand over a little food or meds
+1831 | IGUI_ALifeUI_241788c15b22f701 | Ask too often and they get sick of you
+1832 | IGUI_ALifeUI_77a291e66e5737f3 | Who they are and what they did before
+1833 | IGUI_ALifeUI_3b9c30693a49049c | Strangers keep it short
+1834 | IGUI_ALifeUI_7d2e181079cb0bad | Real groups nearby, marked if they trust you
+1835 | IGUI_ALifeUI_2efbf2132fe53df4 | Wary people may steer you wrong
+1836 | IGUI_ALifeUI_23f7790635bd3f1a | How long they've lasted, how they're holding up
+1837 | IGUI_ALifeUI_39ecbdea6767dbb6 | Raids, helicopters, shootings they heard about
+1838 | IGUI_ALifeUI_0219487932730bfd | Strangers only give you scraps
+1839 | IGUI_ALifeUI_209457e43ffb7384 | Local threats and what happened lately
+1840 | IGUI_ALifeUI_5824931653fd7408 | Places nobody has been into lately
+1841 | IGUI_ALifeUI_7d84f58b1bd5d666 | Juggernaut
+1842 | IGUI_ALifeUI_1c2b16967ef0d7d8 | They're waiting at your gate, go out to it
+1843 | IGUI_ALifeUI_15ca02b6575a51b5 | Your fence has no gate they can reach
+1844 | IGUI_ALifeUI_5e72e4896ca75f69 | Bring it back for the promised pay
+1845 | IGUI_ALifeUI_6c2eb0b85d06fab0 | They tell you what they'll pay
+1846 | IGUI_ALifeUI_2f32b8b728031d89 | Streamer Mode
+1847 | IGUI_ALifeUI_6bd97f9f40fad6d6 | On: A-Life skips music that may be copyrighted. Sounds and voices stay. The same switch is in the journal settings
+1848 | IGUI_ALifeUI_0b880c2f172dcad6 | New
+1849 | IGUI_ALifeUI_6006607c4cba7cae | Helicopter
+1850 | IGUI_ALifeUI_0b883c421730b155 | You

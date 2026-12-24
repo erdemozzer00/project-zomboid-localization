@@ -1,0 +1,519 @@
+# ESKI31RD_21.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_21.txt. Yalnızca N | Türkçe yaz. 7401–7770 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7401 | NPC | I'm trying not to panic
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7402 | NPC | I've made peace with not knowing
+7403 | NPC | that's my ritual
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7404 | NPC | now I just hope
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7405 | NPC | I'll never forgive them!
+7406 | NPC | that was Sunday
+7407 | NPC | I've been walking ever since
+7408 | NPC | I hope he's happy
+7409 | NPC | I hope he's alive
+7410 | NPC | God, I hope he's alive
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7411 | NPC | I'd give anything to be inspected
+7412 | NPC | if he's out there, he's probably fine, he's too dumb to die
+7413 | NPC | that's why I'm good at this
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7414 | NPC | please, let me go my way, okay?
+7415 | NPC | I'm still holding the lighter he left
+7416 | NPC | he quit in March
+7417 | NPC | the twelve-year-old held the door shut
+7418 | NPC | I won't say more
+7419 | NPC | I dug it myself
+7420 | NPC | it took all day, and she'd have said I did it crooked
+7421 | NPC | I called his name till I lost my voice
+7422 | NPC | now I call it in my head
+7423 | NPC | I say her name every night
+7424 | NPC | out loud, doesn't matter who hears
+7425 | NPC | I never made it to them
+7426 | NPC | I'll carry that one a long time
+7427 | NPC | she doesn't know I'm not coming
+7428 | NPC | or maybe she does
+7429 | NPC | he made me promise, and I kept the promise
+7430 | NPC | I don't talk about how
+7431 | NPC | no one will tell me where
+7432 | NPC | I write him letters, in my head
+7433 | NPC | it's just me now
+7434 | NPC | I count the chairs
+7435 | NPC | it smells like her
+7436 | NPC | I refuse to wash it
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7437 | NPC | she's in a basement three streets over, drawing dogs
+7438 | NPC | I check on her every sunset
+7439 | NPC | he said we'll celebrate if we have to do it in a cellar!
+7440 | NPC | I believe him
+7441 | NPC | it's the best sermon I hear
+7442 | NPC | she's up in Indiana, and she's fine, I know she's fine, she's too stubborn to die
+7443 | NPC | every night we do it
+7444 | NPC | and I love him more than my own life
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7445 | NPC | I've called out the window... I've walked the streets, I've asked everyone
+7446 | NPC | please, if you see him, he's tall, he wears a green cap
+7447 | NPC | she doesn't have a car, she doesn't have a phone that works
+7448 | NPC | I need to get to her, I need to
+7449 | NPC | I should've taken her
+7450 | NPC | I should've taken her with me
+
+##### ASK_FAMILY · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|mood=grim #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7451 | NPC | it works about half the time
+7452 | NPC | there's two of us left, my sister and me
+
+##### ASK_FAMILY · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7453 | NPC | my daughter's in Ohio
+7454 | NPC | my grandson's in the Army
+7455 | NPC | four left, I think
+7456 | NPC | I count the cards
+
+##### ASK_FAMILY · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7457 | NPC | they're at home, I think
+7458 | NPC | I hope
+7459 | NPC | our parents were away
+
+##### ASK_FARM #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "any farms around" / "can we grow food" / "is there a farm"
+7460 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Farms? There are farms, a few, out past the highway, but they're guarded, don't just walk up
+7461 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | My uncle has a farm, cattle and corn, he's got a shotgun and a bad attitude
+7462 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I'd try, but I don't know how to farm, I don't even have a plant, I killed my cactus
+7463 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Can we grow food? In the middle of this? I want to say yes, but I'm too tired to hope!
+7464 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | A garden, a little one, tomatoes, beans, we're trying, the rabbits keep eating it
+7465 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | We've got a plot out back, potatoes, onions, beans, it's slow, but it's food
+7466 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Farms are the future, if there is one, because canned goods run out, and soil doesn't
+7467 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Folks with land and a well are kings now... just saying
+7468 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Plant now, harvest in the fall, and pray the frost holds off
+7469 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Seeds are hard to find, and harder to keep, guard them like gold
+7470 | reg=civilian,family,worker,rescue|st=friendly | Come help us tend the garden, we can always use hands, and there's always something to share
+7471 | reg=civilian,family,worker,rescue|st=careful | What I grow is my own business
+7472 | reg=civilian,family,worker,rescue|st=careful | Go farm somewhere else
+7473 | role=civilian_loner | Hunting beats farming, but I keep a few rows of corn, in case
+7474 | role=family_man,family_woman | We've been farmers for four generations, and we're not stopping now
+7475 | role=family_elder | My late husband's garden, honey, still produces, tomatoes like softballs
+7476 | role=worker | Plant's got a greenhouse, half-broken, but a few tomatoes survived
+7477 | reg=raider|st=neutral,careful | Farms? Sure, plenty of them, and plenty of people guarding them with shotguns
+7478 | reg=raider|st=neutral,careful | Growing food? Ha! You can barely keep yourself alive and you want to plant corn
+7479 | reg=raider|st=neutral,careful | Farms were my favorite targets, full pantries, fat livestock, scared families
+7480 | reg=raider|st=neutral,careful | There's a dairy up the road, cows are gone, but the silo's full, if you can get past the dogs
+7481 | reg=raider|st=neutral,careful | Seeds are worth more than gold, if you find any, don't tell anyone
+7482 | reg=raider|st=hostile | Farms are mine, so back off!
+7483 | reg=raider|st=friendly | I grew up on a farm, honestly, I miss the smell of cut hay, I miss the morning
+7484 | reg=raider|st=friendly | You can plant potatoes, they're easy, they don't need much, I'll show you
+7485 | reg=gang|st=neutral,careful | Farm? Man, I'm from the city, I wouldn't know a tomato from a turnip
+7486 | reg=gang|st=neutral,careful | We hear there's a farm near the county line, growing tomatoes, I'd love one
+7487 | reg=gang|st=neutral,careful | Growing food is smart, if you've got time, we don't
+7488 | reg=gang|st=hostile | Farms? Not interested in your garden!
+7489 | reg=gang|st=friendly | My uncle had a little garden, collards and tomatoes, I helped him sometimes, good times
+7490 | reg=club|st=neutral,careful | Farm out past the quarry took in some bikers, no trouble, they fed us a week
+7491 | reg=club|st=neutral,careful | Farms are the future, if there's a future
+7492 | reg=club|st=hostile | Farms? Not for you!
+7493 | reg=club|st=friendly | We had a community garden in the old clubhouse lot, until the dead tore it up
+7494 | reg=crime|st=neutral,careful | Agriculture is a long-term investment, and I'm not certain we have long
+7495 | reg=crime|st=neutral,careful | There are farms with surplus, and they trade, at rates
+7496 | reg=crime|st=friendly | I'll put you in touch with a farmer I know, he's reasonable
+7497 | reg=prison|st=neutral,careful | I don't know a farm around here, I wouldn't even know what to ask a farmer, if we found one
+7498 | reg=prison|st=neutral,careful | They had a prison farm, I worked it, tomatoes, beans, I miss that, strange, huh?
+7499 | reg=prison|st=hostile | Don't ask me to grow anything!
+7500 | reg=prison|st=friendly | I'd love to, honestly, planting something that grows is the opposite of dying
+7501 | reg=outlaw|st=neutral,careful | Farms are the best bet, but they're guarded, and the guards are jumpy
+7502 | reg=outlaw|st=neutral,careful | I can plant, if I had seed, I know soil, I know weather
+7503 | reg=outlaw|st=friendly | Plenty of old farmsteads, some with gardens gone wild, you can still pick tomatoes
+7504 | reg=law|st=neutral,careful | Farm owners have been cooperating with the department, sharing produce when they can
+7505 | reg=law|st=neutral,careful | The county extension office is coordinating a few community gardens
+7506 | reg=law|st=neutral,careful | A farm isn't public supplies, someone may still own and defend it
+7507 | reg=law|st=hostile | Farm properties are private, do not trespass
+7508 | reg=law|st=friendly | There's a farm near the courthouse that's taking volunteers, I'll introduce you
+7509 | reg=military|st=neutral,careful | Agricultural production is outside my area of responsibility
+7510 | reg=military|st=neutral,careful | Farms are under protection, do not enter without permission
+7511 | reg=military|st=hostile | Stay off farm property!
+7512 | reg=military|st=friendly | I grew up on a farm, it's the hardest honest work there is
+7513 | role=soldier_green|st=neutral,careful | I wish I could farm, I'd be good at it, my grandpa had a huge garden
+7514 | role=militia|st=neutral,careful | We farm sixty acres, corn, beans, tobacco, and a lot of prayer
+7515 | role=militia|st=neutral,careful | Planting season's passed, but we've got a fall garden going, cabbage and turnips
+7516 | role=militia|st=friendly | Come help us with the harvest, friend, we'd welcome the hands
+7517 | st=friendly,neutral | I can't name a farm that's safe or willing to take you in
+7518 | st=careful | People living out there may not appreciate uninvited company
+7519 | st=hostile | Find somebody else's fence to lean on
+7520 | reg=civilian,family|tmp=fresh|st=neutral,friendly | I thought country people would know what to do, I bet they're just as tired as us
+7521 | reg=military,swat,elite|st=neutral,careful | I can't point you toward a farm we've checked
+7522 | reg=rescue|st=friendly,neutral | Remote doesn't mean safe, it can also mean nobody hears you calling
+7523 | reg=worker|st=neutral,friendly | Working a farm is work, funny how people leave that bit out of their escape plans
+7524 | reg=club,outlaw,prison|st=neutral,careful|world=building | Long driveway gives whoever lives there plenty of time to see you coming
+7525 | reg=raider,gang,crime|st=careful,hostile|world=road | Barns look peaceful from the road, so do a lot of bad ideas
+7526 | reg=civilian|tmp=fresh|st=friendly | There's tobacco and corn all over out there, neither one's food you can eat today
+7527 | reg=family|tmp=seasoned|st=friendly | Beans and tomatoes are in, corn's another month, and I ain't sure we've got a month
+7528 | reg=worker|tmp=seasoned|st=friendly,neutral|world=generator | You want a place with a hand pump and a generator, Tractors don't run on hope
+7529 | role=rescue_clergy|st=friendly | The Kelso place fed four families in July, they'd want another pair of hands, I'd think
+7530 | role=rescue_firefighter|st=friendly,neutral | Watch the silos, a man drowns in grain in about a minute and nobody ever hears it
+7531 | reg=civilian|tmp=seasoned|st=friendly | Chickens, find chickens, everything else out there is a full-time job
+7532 | role=family_elder|st=friendly|mood=warm | I've put up green beans every August since I was knee-high, I'll show you how if you stay
+7533 | role=rescue_medical|st=friendly,neutral | Farms have wells, and well water's the cleanest thing left, boil it anyway
+7534 | role=law_deputy|st=neutral | Folks out there'll meet you at the end of the drive with a shotgun, politely
+7535 | role=law_sheriff|st=neutral|world=fence | I've answered four calls on farm gates this month, two were about a fence
+7536 | role=soldier_nco|tmp=veteran|st=neutral|world=road | Open ground, long sight lines, one road in, good country to hold, bad to leave
+7537 | role=soldier_green|tmp=fresh|st=neutral | My uncle's got a hog farm out past Ekron, I keep thinking about the smell, that's crazy
+7538 | reg=elite|tmp=veteran|st=neutral | Farms have fuel and water and a barn loft to see from, folks fight over that
+7539 | reg=club|st=neutral | Baled hay for two dollars an hour as a kid, I'd do it again for a plate of anything
+7540 | role=crime_member|st=neutral | Farm folks don't take cash, bring diesel or shells
+7541 | role=mercenary|st=neutral|world=building | Farms hire guns now, room, board, and you stand on a roof all night, I've done worse
+7542 | reg=worker|tmp=seasoned|st=neutral | Anything with a windmill has water without power, that's the only thing that matters
+7543 | reg=family,civilian|tmp=seasoned|st=neutral | You can grow it, you can't guard it, cut it and eat it with four people, I've tried
+7544 | reg=civilian|tmp=fresh|st=careful | I don't know farming, I worked at a bank, I'm useless out there and I know it
+7545 | role=civilian_loner|st=careful | Open ground, you can see a mile out there, and so can every single thing else
+7546 | role=law_trooper|st=careful|hour=16,5 | Don't walk up a farm drive after dark, that's how a decent man gets shot by a decent man
+7547 | reg=swat|st=careful | Long approach, no cover, I'd not go up that drive without somebody expecting me
+7548 | role=deserter|st=careful,neutral | Army was buying cattle at gunpoint out past Ekron on the eighth, farms know that now
+7549 | role=militia|st=careful | You want in, you pull the same hours as the rest of us, Wanda decides that, not me
+7550 | reg=family|tmp=fresh|st=careful | There's a farm a few miles out, I ain't been brave enough to walk up and knock
+7551 | reg=raider|tmp=predator|st=hostile | Farms are our grocery store, we go Sundays, don't be standing in one on a Sunday
+7552 | reg=gang|tmp=predator|st=hostile|world=road | Country folks, all them guns and one road out, we're working on that problem
+7553 | role=raider_boss|tmp=predator|st=hostile | I let a farm keep half, that's generous, ask anybody I've let keep half
+7554 | reg=prison|tmp=predator|st=hostile | I picked beans on a work detail, last time I touched dirt on purpose
+7555 | reg=civilian|tmp=fresh|st=hostile | Go be a farmer then, everybody's got a plan and not one of 'em includes me
+7556 | reg=civilian,worker,family|tmp=seasoned|st=hostile | Corn don't come in till September, ask me what we eat between now and September
+7557 | reg=club|st=neutral,careful | Growing food takes time, {g:brother|sister}, and nobody's giving us time
+
+##### ASK_FAVORITE_FOOD #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what is your favorite food" / "what would you eat right now" / "whats your favourite food"
+7558 | role=family_man|st=friendly,neutral,careful | Leftover meatloaf, on bread, bit of ketchup, better the next day, if you ask me
+7559 | role=family_woman|st=friendly,neutral,careful|world=building | Tomato sandwich, salt, mayonnaise, eat it over the sink before it goes everywhere
+7560 | role=family_elder|st=friendly,neutral,careful | Peaches in a bowl, not out of a can, well, they can COME from a can, I just want a bowl
+7561 | role=family_youth|st=friendly,neutral,careful|world=building | Pizza, burn-the-roof-of-your-mouth hot, I'd eat it too fast again, I know I would
+7562 | role=civilian_man|st=friendly,neutral,careful | Mashed potatoes, make a little hole for the gravy... ah, now you've got me thinking about it
+7563 | role=civilian_woman|st=friendly,neutral,careful | Corn on the cob, butter running down your wrists, yeah, that
+7564 | role=elite_operator|st=friendly,neutral,careful | Bread and cheese, good bread, not complicated
+7565 | role=elite_delta|st=neutral,careful | Something hot, still hot when I get to the end
+7566 | role=mercenary|st=neutral,careful | Dinner on someone else's money, without having to earn it telling stories
+7567 | role=outlaw|st=neutral,careful | Fried catfish, that crunchy bit round the edges, yeah, I could go for that
+7568 | role=raider|st=careful,hostile | Whatever the other guy wanted, tastes better when he's pissed off
+7569 | role=raider_boss|st=careful,hostile | Biggest portion, don't particularly care what's in it
+7570 | role=law_sheriff|st=friendly,neutral,careful | Country ham biscuit, little mustard, a biscuit that holds together, mind you
+7571 | role=law_officer|st=friendly,neutral,careful | Grilled cheese, brown edges, no reports on the table while I'm eating
+7572 | role=law_sergeant|st=friendly,neutral,careful | Roast chicken, Sunday dinner, I'd like to sit through one of those again
+7573 | role=law_trooper|st=friendly,neutral,careful | Diner hash browns, tried making 'em myself, never got 'em right
+7574 | role=law_corrections|st=friendly,neutral,careful|world=building | Anything I can finish without hearing keys in the corridor
+7575 | role=swat_lead|st=friendly,neutral,careful | Stew, hot bowl and enough time to eat it
+7576 | role=swat_operator|st=friendly,neutral,careful|world=hot | Baked potato, cut it open while it's hot, plenty of butter, nothing complicated
+7577 | role=soldier|st=friendly,neutral,careful | Fried chicken, somebody saying go on, have another piece
+7578 | role=soldier_nco|st=friendly,neutral,careful|world=building | Ham and beans, left on the stove half the day
+7579 | role=soldier_green|st=friendly,neutral,careful | Thick milkshake, the kind where you give up on the straw and find a spoon
+7580 | role=deserter|st=friendly,neutral,careful|world=door | Noodles in a bowl, and not looking at the door every time I take a bite
+7581 | role=militia|st=friendly,neutral,careful | Barbecue, enough napkins that they don't expect you to be neat about it
+7582 | role=civilian_loner|st=friendly,neutral,careful | Fried potatoes, Crisp at the edges, don't need anybody telling me how their mother made them
+7583 | role=worker|st=friendly,neutral,careful | Pork chop, a big one, and let me sit down long enough to eat the damn thing
+7584 | role=rescue_firefighter|st=friendly,neutral,careful | Chili, nobody at the hall agreed on what went in it, ate it anyway
+7585 | role=rescue_medical|st=friendly,neutral,careful | Warm bread, tear a piece off, take my time, not eat it walking
+7586 | role=rescue_clergy|st=friendly,neutral,careful | Apple cobbler, I like the corner bit that sticks to the pan
+7587 | role=law_deputy|st=friendly,neutral,careful | Sausage and eggs, on a plate, at a table, that's important
+7588 | role=gang_member|st=neutral,careful | Fries out of somebody else's bag, grab 'em quick while they're still hot
+7589 | role=gang_boss|st=neutral,careful,hostile | Steak, my own steak, not everybody picking bits off
+7590 | role=biker|st=neutral,careful | Onion rings, a whole plate, not three sad ones next to a burger
+7591 | role=biker_boss|st=neutral,careful | Ribs, take my time, let somebody else do the talking for once
+7592 | role=crime_member|st=neutral,careful | Omelet, nothing fancy, just cooked right
+7593 | role=prisoner|st=neutral,careful | Toast, done how I like it, you get tired of someone deciding all that for you
+7594 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Pizza! pizza, any pizza, with pepperoni, extra cheese, I'd cry, I'd actually cry
+7595 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | A cheeseburger, with a milkshake, and fries, and ketchup, a lot of ketchup
+7596 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | My mom's lasagna, I used to complain about the leftovers, and now I'd eat them cold
+7597 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Fried chicken, the Sunday kind, with biscuits, and honey, and gravy
+7598 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Anything hot, honestly, I'd eat a boiled shoe, if it was hot
+7599 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Ice cream! vanilla, chocolate, strawberry, I don't care, I'd eat it out of the carton
+7600 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Spaghetti, simple, plain, with butter, and I'd eat three plates
+7601 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Cornbread and beans, nothing fancy, nothing better
+7602 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | A cold glass of sweet tea, and a ham sandwich, that's my dream
+7603 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | My wife's apple pie, hot out of the oven, with a scoop on top...
+7604 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Steak, medium rare, a baked potato, and a salad I'll never touch
+7605 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Biscuits and gravy, Sunday morning, the kids at the table
+7606 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Fresh tomatoes, warm from the sun, with salt, nothing else
+7607 | reg=civilian,family,worker,rescue|st=friendly | When this is over, I'm making you my famous chili, deal?
+7608 | reg=civilian,family,worker,rescue|st=friendly | You know what I'd love? a picnic, with fried chicken, potato salad, and nobody trying to eat us
+7609 | reg=civilian,family,worker,rescue|st=friendly | I'll make it for you someday
+7610 | reg=civilian,family,worker,rescue|st=careful | What's it to you?!
+7611 | reg=civilian,family,worker,rescue|st=careful | Food? You're asking about food
+7612 | reg=civilian,family,worker,rescue|st=careful | I'm not talking food with somebody who might be looking to take mine
+7613 | role=rescue_clergy|st=friendly,neutral | The communion bread, believe it or not, the sweet kind, my grandmother baked
+7614 | reg=civilian,family,worker,rescue|st=friendly,neutral | My mother's fried chicken
+7615 | reg=civilian,family,worker,rescue|st=friendly,neutral | A tomato sandwich, in July, with salt, on white bread
+7616 | reg=civilian,family,worker,rescue|st=friendly,neutral | Biscuits and gravy
+7617 | reg=civilian,family,worker,rescue|st=friendly,neutral | Corn on the cob, buttered, salted, in August
+7618 | reg=civilian,family,worker,rescue|st=friendly,neutral | Ice cream
+7619 | reg=civilian,family,worker,rescue|st=friendly,neutral | Chocolate cake
+7620 | reg=civilian,family,worker,rescue|st=friendly,neutral | A cheeseburger and fries
+7621 | reg=civilian,family,worker,rescue|st=friendly,neutral | Macaroni and cheese from a box
+7622 | reg=civilian,family,worker,rescue|st=friendly,neutral | Peach cobbler
+7623 | reg=civilian,family,worker,rescue|st=friendly,neutral | My granny's pot roast
+7624 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Anything I don't have to cook
+7625 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Food? Any food
+7626 | reg=raider|st=neutral,careful | Favorite food? A steak, medium rare, with a loaded baked potato, just the thought makes me cry
+7627 | reg=raider|st=neutral,careful | Fried chicken, my aunt's recipe, crispy outside, juicy inside, I'd kill for a drumstick
+7628 | reg=raider|st=neutral,careful | Whatever isn't out of a can, honestly
+7629 | reg=raider|st=neutral,careful | A whole pizza, crust and all, and then I'd start on a second one
+7630 | reg=raider|st=hostile | My favorite food is the heart of anybody who asks me that again!
+7631 | reg=raider|st=friendly | My mama's chicken and dumplings, I'd walk through fire for a bowl
+7632 | reg=gang|st=neutral,careful | Mac and cheese, baked, with the crispy top, my grandma's recipe
+7633 | reg=gang|st=neutral,careful | Fried catfish, hot sauce, collard greens, I'm drooling just thinking about it
+7634 | reg=gang|st=neutral,careful | Pizza, a large pepperoni, extra cheese, let me die happy
+7635 | reg=gang|st=friendly | My sister's peach cobbler, you haven't lived until you've tasted it
+7636 | reg=club|st=neutral,careful | Biscuits and gravy at a roadside diner, 6 a.m., hungover, heaven
+7637 | reg=club|st=neutral,careful | A bacon cheeseburger and a cold beer, that's the dream
+7638 | reg=club|st=neutral,careful | Ribs, slow cooked, smoky, falling off the bone
+7639 | reg=club|st=friendly | My mother's apple pie, I'd trade my bike for a slice
+7640 | reg=crime|st=neutral,careful | A well-aged ribeye, a glass of red, and a quiet table in the corner
+7641 | reg=crime|st=neutral,careful | Oysters, a dozen, with lemon, I miss them terribly
+7642 | reg=crime|st=friendly | Spaghetti and meatballs, my grandmother's recipe, Sunday dinner
+7643 | reg=prison|st=neutral,careful | Anything hot, honestly, after the stuff they fed us, I'd eat shoe leather if it was hot
+7644 | reg=prison|st=neutral,careful | A grilled cheese sandwich and tomato soup, simple, comforting
+7645 | reg=prison|st=friendly | Pancakes, I used to make them for my daughter every Saturday
+7646 | reg=outlaw|st=neutral,careful | Fresh venison, roasted over an open fire, salted, nothing better
+7647 | reg=outlaw|st=neutral,careful | Fried trout, caught that morning, with cornbread, that's heaven
+7648 | reg=outlaw|st=friendly | My granny's stew, vegetables from the garden, a bit of ham hock
+7649 | reg=law|st=neutral,careful | A hot meal that I don't have to eat standing up
+7650 | reg=law|st=neutral,careful | Chili, my wife's, five-alarm, I get misty thinking about it
+7651 | reg=law|st=friendly | Doughnuts, don't laugh, it's a cop cliche for a reason
+7652 | reg=military|st=neutral,careful | A real steak, not whatever the mess hall calls steak
+7653 | reg=military|st=neutral,careful | A hot shower and a hot meal, in that order
+7654 | reg=military|st=friendly | My mom's meatloaf, mashed potatoes, green beans, nothing fancy
+7655 | role=soldier_green|st=neutral,careful | Mac and cheese, the kind from the box, with hot dogs cut up in it
+7656 | role=militia|st=neutral,careful | Fresh biscuits with sorghum, straight from the oven
+7657 | role=militia|st=neutral,careful | A big ham dinner after church, with all the sides
+7658 | role=militia|st=friendly | Fried chicken, mashed potatoes, gravy, green beans from the garden
+7659 | reg=civilian,family|tmp=fresh|st=friendly,neutral | A Hot Brown from downtown Louisville, turkey, bacon, that cheese sauce, oh, don't make me think about it
+7660 | reg=civilian,family|tmp=fresh|st=friendly,neutral | My grandmother's chicken and dumplings, I never got the recipe, I kept meaning to ask her
+7661 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Anything hot that isn't out of a can, I'd eat a gas station hot dog off the roller right now and cry
+7662 | reg=civilian,family|tmp=fresh|st=friendly | I've got a can of peaches I've been saving, you want to split it? It's a special occasion if I say it is
+7663 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Soup beans and cornbread with raw onion on top, poor man's supper, rich man's supper now
+7664 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Country ham biscuit with red-eye gravy, I'd trade a box of shells for one, if anybody's making them
+7665 | reg=civilian,family,worker,rescue|st=hostile | Whatever you're carrying, keep asking and I'll find out
+7666 | reg=rescue|st=friendly,neutral | Catfish Friday at the fire hall, fried in a turkey pot out back, four dollars a plate, pie included
+7667 | reg=worker|st=friendly,neutral|world=vehicle | Fried bologna sandwich with mustard, eaten on the tailgate at lunch break, don't laugh, that's heaven
+7668 | reg=law,swat|st=friendly,neutral | Biscuits and gravy at the diner on Main, the waitress always slipped the deputies an extra biscuit
+7669 | reg=law,swat|st=friendly,neutral | Burgoo at the church picnic, nobody ever tells you what's in it, probably better not to know
+7670 | reg=law,swat|st=careful,hostile | Not the time for small talk, state your business
+7671 | reg=military|tmp=fresh|st=friendly,neutral | Pizza, any pizza, frozen pizza, I'd eat it frozen
+7672 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Anything that doesn't come in a brown plastic pouch
+7673 | reg=elite|st=friendly,neutral | Hot, and sitting down
+7674 | reg=military,elite|st=careful,hostile | Food isn't your business at this checkpoint
+7675 | reg=outlaw,crime|st=friendly,neutral | Squirrel gravy over biscuits, don't make that face, you'd eat it and ask for seconds
+7676 | reg=outlaw,crime|st=friendly,neutral | Barbecued mutton out of Owensboro, worth the drive, well, it was
+7677 | reg=outlaw,crime|st=friendly|world=vehicle | Got a pan of cornbread cooling in the truck, made it in a skillet over a trash can fire, want a square?
+7678 | reg=raider,gang,club|st=friendly,neutral | Whatever I take off people, tastes better when it's free
+7679 | reg=prison|st=friendly,neutral | Prison chili, hahaha, nah, anything on God's earth but prison chili
+7680 | reg=outlaw,raider,gang,club,crime,prison|st=careful | You asking 'cause you're hungry, or 'cause you're casing me?
+7681 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Yours, hand it over and I'll tell you if it's my favorite
+7682 | reg=raider|st=friendly | Pancakes, {g:man|lady}, big stack, maple syrup, butter melting, I dream about it almost every night
+
+##### ASK_FAVORITE_FOOD · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7683 | NPC | when this is over
+
+##### ASK_FAVORITE_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7684 | NPC | the crispy bits
+7685 | NPC | I'd eat the skin and leave the meat
+7686 | NPC | don't judge, it's the best thing on earth
+7687 | NPC | Sunday morning
+7688 | NPC | the whole house smelling of sausage
+7689 | NPC | any pizza, every pizza
+7690 | NPC | cold, creamy, melting down my wrist
+7691 | NPC | the dense kind, with the fudge frosting
+7692 | NPC | and a milkshake... the kind you have to eat with a spoon first
+7693 | NPC | the orange kind
+7694 | NPC | don't laugh
+7695 | NPC | warm, with a scoop on top
+7696 | NPC | I cry thinking about it
+7697 | NPC | with carrots so soft they melted
+7698 | NPC | big, fluffy, with real syrup
+
+##### ASK_FAVORITE_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7699 | NPC | I'm not picky, I'm hungry
+
+##### ASK_FAVORITE_FOOD · role=crime_member|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7700 | NPC | People rush 'em, don't know why that annoys me so much
+
+##### ASK_FOOD #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7701 | reg=civilian|tmp=seasoned|st=neutral,careful | Everybody asks me that, the houses on {street} ain't all been picked yet, start at the blue one
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7702 | NPC | and if I did, I wouldn't tell you
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7703 | NPC | come back when I've got something!
+7704 | NPC | you've done so much for us
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7705 | NPC | and I'm eating slow
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7706 | NPC | there's not much to share
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7707 | NPC | I've got a crust of bread and a prayer
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7708 | NPC | I ate it
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7709 | NPC | the occasion is "tomorrow"
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7710 | NPC | I'm sorry, I have nothing
+7711 | NPC | the kids come first, and there's barely enough for them
+7712 | NPC | I can't share it, I'm sorry
+7713 | NPC | my belly's been growling since Tuesday
+7714 | NPC | ask me again when I've got more than I need
+
+##### ASK_FOOD · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7715 | NPC | try the farms, the gardens, the cellars
+7716 | NPC | I'm hungry too
+7717 | NPC | a third of a can, three times a day
+
+##### ASK_FOOD · reg=civilian,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7718 | NPC | Somebody hadn't eaten, I'd just... open the drawer
+7719 | NPC | Don't have any now, sorry, I'm going on
+
+##### ASK_FOOD · reg=civilian,worker|st=neutral|world=building #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7720 | NPC | Ah, fuck, sorry
+7721 | NPC | You only asked, can't spare anything, that's all
+
+##### ASK_FOOD · reg=club,crime|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7722 | NPC | I'm not gonna hit you for asking, Jesus
+7723 | NPC | Just not sharing, leave it there
+
+##### ASK_FOOD · reg=family,civilian|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7724 | NPC | Listen to me, that's not gonna feed you, is it
+7725 | NPC | I haven't got anything to give you, sorry
+
+##### ASK_FOOD · reg=family|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7726 | NPC | Wash your hands, sit down, I'll put something on...
+7727 | NPC | Can't, though, got nothing to offer you
+
+##### ASK_FOOD · reg=family|st=neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7728 | NPC | Person, fuck, sorry
+7729 | NPC | I'm just tired, didn't mean it like that
+
+##### ASK_FOOD · reg=worker,civilian|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7730 | NPC | Would've taken you to lunch, any excuse to get out of work, heh
+7731 | NPC | Can't offer food now, though
+
+##### ASK_FOOD · role=family_elder|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7732 | NPC | I mean...
+7733 | NPC | No, I'm sorry, can't spare food, wish you hadn't had to ask me
+7734 | NPC | Sorry, keep calling everybody that
+7735 | NPC | I haven't got a meal for you, wish I did, sweetheart, oh, there I go again
+
+##### ASK_FOOD · role=rescue_clergy|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7736 | NPC | Could pray with you, but I... that's not what you asked for
+7737 | NPC | I'm sorry, really am
+
+##### ASK_FOOD · role=soldier_green|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7738 | NPC | Uh, that wasn't an order, sorry
+7739 | NPC | I mean I haven't got one to give you
+
+##### ASK_FOOD · st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7740 | NPC | Forget I said that, being an ass
+7741 | NPC | Can't spare food, sorry
+
+##### ASK_FOOD · st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7742 | NPC | Can't, though
+7743 | NPC | I'm sorry, I know you're hungry
+7744 | NPC | Wait, I didn't mean you had to leave
+7745 | NPC | You can still tell me how you're doing
+
+##### ASK_FOOD · st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7746 | NPC | Nah, don't know why I said hang on
+7747 | NPC | Can't spare any, sorry
+7748 | NPC | No, you've probably tried everything I can think of
+7749 | NPC | Can't feed you, I'm sorry, I'll shut up
+
+##### ASK_FOOD · st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7750 | NPC | You know what, you know how rationing works, don't need me explaining it
+7751 | NPC | Nothing spare, sorry
+
+##### ASK_FOOD · tmp=fresh|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7752 | NPC | No, no, sorry, wasn't thinking
+7753 | NPC | Can't give you any food, sorry I said that
+7754 | NPC | I'm not angry, I'm--
+7755 | NPC | Gonna start crying, please, just talk about something else
+
+##### ASK_FOOD · tmp=fresh|st=neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7756 | NPC | Hey, sorry, didn't mean to snap
+7757 | NPC | You can ask, I just can't share any
+
+##### ASK_FORT_KNOX · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7758 | NPC | I took my kids on a field trip once
+
+##### ASK_FORT_KNOX · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+7759 | NPC | nobody gets in
+7760 | NPC | nobody cares about gold now
+7761 | NPC | a soldier pointed his rifle at my chest
+7762 | NPC | I turned around
+7763 | NPC | I haven't heard from him
+7764 | NPC | fences, towers, searchlights
+7765 | NPC | I hope it holds
+7766 | NPC | some give up and go home
+7767 | NPC | some don't go home
+7768 | NPC | and nobody else
+7769 | NPC | I'd send mine, if I had any
+7770 | NPC | on a clear night

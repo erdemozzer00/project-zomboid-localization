@@ -1,0 +1,480 @@
+# ESKI31RD_18.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_18.txt. Yalnızca N | Türkçe yaz. 6291–6660 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_COLD_FEEL #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "are you cold" / "are you freezing" / "you warm enough"
+6291 | reg=civilian,family,worker,rescue | Why, do I look it
+6292 | reg=civilian,family,worker,rescue | Enough that I'm counting how many blankets are left
+6293 | reg=civilian,family,worker,rescue|tmp=seasoned | Let's say I'm thinking about fire more than I should
+6294 | reg=civilian,family,worker,rescue|tmp=fresh | Always, I haven't been warm since the Event
+6295 | role=rescue_clergy | Cold's nothing, ask me about Sunday school in a drafty church
+6296 | reg=law,swat | Cold enough that I'll put on every layer I have
+6297 | reg=law,swat|tmp=seasoned | It's part of the job, doesn't mean I like it
+6298 | reg=military,elite | Freezing, yeah, but I'm still going out there
+6299 | reg=military,elite|tmp=veteran | Cold's no big deal, I just keep moving and keep my socks dry
+6300 | reg=outlaw,raider,gang,club,crime,prison | I've been colder, not often
+6301 | reg=outlaw,raider,gang,club,crime,prison|tmp=predator | What do you care? Keep walking
+6302 | reg=civilian,family,worker,rescue|st=friendly,neutral | Not cold, no
+6303 | reg=civilian,family,worker,rescue|st=friendly,neutral | Cold? I'm freezing
+6304 | reg=civilian,family,worker,rescue|st=friendly,neutral | Warm enough
+6305 | reg=civilian,family,worker,rescue|st=careful | I'm fine!!
+6306 | reg=raider|st=neutral,careful | Cold? Ask me when I'm not freezing, I'm cranky and I'm shaking
+6307 | reg=gang|st=neutral,careful | Yeah, and walking isn't helping much
+6308 | reg=club|st=neutral,careful | Cold? A little, nothing a drink wouldn't fix
+6309 | reg=prison|st=neutral,careful | Cold, yes, always cold, my hands are blocks of ice
+6310 | reg=outlaw|st=neutral,careful | Cold enough, I don't stop walking
+6311 | reg=law|st=neutral,careful | It's chilly, but I'll manage
+6312 | reg=military|st=neutral,careful | Cold, yes, but within tolerance
+6313 | role=militia|st=neutral,careful|world=building | A bit, friend, come near the stove
+
+##### ASK_COLD_FEEL · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6314 | NPC | the wind is sharp
+6315 | NPC | I'm just tired
+6316 | NPC | my teeth are chattering
+6317 | NPC | ask me again when the wind picks up
+
+##### ASK_CORPSES #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what do you do with the bodies" / "should i burn them" / "should we burn the bodies"
+6318 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Burn them? I don't know, I don't want to think about it, I can't, I just can't
+6319 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | We put them in the ground, the ones we could, with a prayer, with a flower, with a name
+6320 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Leave them, don't touch them, don't LOOK at them, just walk away
+6321 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Bury them, deep, with a stone on top, because I can't stand the thought of them coming back
+6322 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know what's right, I don't know what's wrong, I just know the smell is unbearable
+6323 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | My neighbor, I covered him with a sheet, and I said a prayer, and I left, I left him
+6324 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Burn or bury, doesn't matter, so long as the head is done, so they can't get up
+6325 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Dispose of them downwind, away from camp, away from water, away from where the kids play
+6326 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Piles are bad, scatter them, and take the heads, and burn the heads
+6327 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Don't leave a body whole, unless you're sure it's dead, and sure it stays dead
+6328 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I'd rather not sleep beside a pile of bodies. Moving them is another risk, so think it through first
+6329 | reg=civilian,family,worker,rescue|st=friendly | Don't really like talking about it... we move them when we can
+6330 | reg=civilian,family,worker,rescue|st=careful | Not my business, and not yours
+6331 | reg=civilian,family,worker,rescue|st=careful | Find a shovel, and a strong stomach
+6332 | reg=civilian,family,worker,rescue|st=careful | Don't touch that one, I don't know what killed it, and I don't know you, move away
+6333 | reg=civilian,family,worker,rescue|st=careful | Why are you so interested in bodies? Back up
+6334 | role=rescue_clergy | Every body deserves a prayer... and a place, even now, especially now...
+6335 | role=rescue_medical | Handle with gloves, wash with bleach, burn what you can, bury the rest deep
+6336 | role=rescue_firefighter | Fire's the cleanest way, but fire draws attention, so we dig, and we dig deep
+6337 | role=militia | Biohazard, so each one gets logged, tagged and sealed before it goes in the ground
+6338 | reg=raider|st=neutral,careful | Bodies? I search 'em, take what's useful, and leave the rest for the flies
+6339 | reg=raider|st=neutral,careful | Leave 'em where they fall, they're not my problem, bury them if you've got time to waste
+6340 | reg=raider|st=neutral,careful | Burn 'em, if you've got fuel, otherwise just stay away
+6341 | reg=raider|st=neutral,careful | Stab 'em in the head first, then walk away, make sure they don't get up
+6342 | reg=raider|st=neutral,careful | Most of 'em are already gone, the ones that aren't, you finish
+6343 | reg=raider|st=hostile | You wanna see what I do with bodies? Stay here and find out!
+6344 | reg=raider|st=friendly | I bury them, if I can, it feels right, even though it's pointless
+6345 | reg=raider|st=friendly | Honestly, I say a few words over them, just in case
+6346 | reg=gang|st=neutral,careful | Bodies attract the dead, so you burn 'em or you bury 'em
+6347 | reg=gang|st=neutral,careful | Pile 'em somewhere far away, downwind, don't ask me why
+6348 | reg=gang|st=neutral,careful | We cover 'em with a sheet and say a prayer
+6349 | reg=gang|st=hostile | Corpses? I'll make you one!
+6350 | reg=gang|st=friendly | Man, I had to bury my cousin, I still can't talk about it
+6351 | reg=club|st=neutral,careful | We give our dead a proper send-off, a fire, a few words, a bottle
+6352 | reg=club|st=neutral,careful | Shoot 'em in the head before they rise, that's the kindest thing
+6353 | reg=club|st=hostile | Leave the dead out of this!
+6354 | reg=club|st=friendly | We bury ours with their colors, always
+6355 | reg=crime|st=neutral,careful | Disposal is a matter of discretion, and I have standards
+6356 | reg=crime|st=neutral,careful | Fire is the cleanest option, though conspicuous
+6357 | reg=crime|st=friendly | I make arrangements, it's the least I can do
+6358 | reg=prison|st=neutral,careful | I-- I don't touch them, I can't, I can't look at them
+6359 | reg=prison|st=neutral,careful | Leave them, leave them, don't wake them
+6360 | reg=prison|st=hostile | Don't talk to me about dead people!
+6361 | reg=prison|st=friendly | I covered one with my jacket once, I still think about it
+6362 | reg=outlaw|st=neutral,careful | Bury them deep, away from water, mark the spot, say a word
+6363 | reg=outlaw|st=neutral,careful | Fire works best, but the smell carries
+6364 | reg=outlaw|st=friendly | I carry a small shovel for that reason, no one should be left in the open
+6365 | reg=law|st=neutral,careful | Bodies should be reported, tagged, and, if possible, buried
+6366 | reg=law|st=neutral,careful | Burning is recommended to prevent reanimation
+6367 | reg=law|st=neutral,careful | We have a disposal detail, but they're overwhelmed
+6368 | reg=law|st=hostile | Do not touch the bodies, it's a biohazard
+6369 | reg=law|st=friendly | I try to give each one a name, if I know it, it feels more respectful
+6370 | reg=military|st=neutral,careful | Remains are to be incinerated per protocol
+6371 | reg=military|st=neutral,careful | Mark the location and report it, a team will handle disposal
+6372 | reg=military|st=hostile | Do not touch remains, report them immediately
+6373 | reg=military|st=friendly | We bury what we can, it's the least we owe 'em
+6374 | role=soldier_green|st=neutral,careful | I don't want to look at them, I close my eyes every time, I'm sorry
+6375 | role=militia|st=neutral,careful | We bury ours in the churchyard, with a prayer, like Christians
+6376 | role=militia|st=neutral,careful | The unknown ones, we burn, out past the east field
+6377 | role=militia|st=friendly | Every one deserves a funeral, friend, even now
+6378 | reg=civilian,family|tmp=fresh|st=friendly,neutral | We couldn't bury Mrs. Bell, ground's too hard in this heat, we put a sheet over her in the garage, is that okay?
+6379 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I don't touch them, I don't look at them, I go the long way around, I know that's no answer, I'm sorry
+6380 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Somebody ought to say something over them, nobody does, I said the Lord's Prayer over a man on Elm yesterday
+6381 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=window,building | Man next door burned his wife in the backyard, I watched from the window, he sat by it all night
+6382 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=wind | Burn them if you can spare the fuel, drag them downwind if you can't, never leave them near your water
+6383 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Check the head first, always the head, then the pockets
+6384 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Bodies bring flies, flies bring sickness, and the smell brings the curious, get 'em away from where you sleep
+6385 | reg=civilian,family|tmp=seasoned,veteran|st=friendly|day=10,9999 | Twenty-two, that's how many I've burned since the ninth, I'm not telling you for any reason, just so the number's somewhere
+6386 | reg=civilian,family,worker,rescue|st=hostile | You'll be one of them if you keep bothering me
+6387 | reg=worker|st=friendly,neutral | We took the backhoe from the county yard and dug a long trench, nobody wanted to run the machine, so I did
+6388 | reg=worker|st=friendly,neutral | Lime from the feed store helps with the smell, bags are fifty pounds, takes two people
+6389 | reg=rescue|role=rescue_medical|st=friendly,neutral | Gloves, always, stay away from the mouth and open wounds, burn them if you can, well away from water
+6390 | reg=rescue|role=rescue_firefighter|st=friendly,neutral | We burn in a gravel lot, away from buildings, keep a bucket line if you've got the people
+6391 | reg=rescue|role=rescue_clergy|st=friendly,neutral | I write down what's in the wallet, name, address, then we bury or burn, somebody might come asking someday
+6392 | reg=law,swat|st=friendly,neutral | Check the head before you get close, some of them are only resting
+6393 | reg=law,swat|st=careful,hostile | Stay away from the bodies, and stay away from me
+6394 | reg=military|st=friendly,neutral | Burn detail runs twice a day on the line, diesel and a pit, don't breathe the smoke
+6395 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | Near the perimeter we burn them, out here, leave them, you don't have the fuel or the time
+6396 | reg=elite | Confirm at the head, leave them, move
+6397 | reg=military|st=careful,hostile | Not your concern, distance
+6398 | reg=outlaw,raider,crime|st=friendly,neutral | Go through their pockets, dead folks don't need wallets, watches, rings, lighters
+6399 | reg=prison|st=friendly,neutral | We dragged a dead guard into a cell and locked it, seemed fair, heh
+6400 | reg=gang|st=friendly,neutral|world=road | Leave 'em in the road, Warns folks off our blocks
+6401 | reg=club|st=friendly,neutral|world=water | Throw 'em in the river, river's been taking everything else
+6402 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Leave 'em, we'll have a fresh one to leave real shortly
+6403 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Why, you want to join the pile?
+6404 | reg=civilian|tmp=fresh|st=neutral|world=road | I dragged two out of the road with a rake, couldn't get any closer than that
+6405 | reg=family|tmp=seasoned|st=neutral|mood=grim | We burned ours in the barrel out back, kids stayed inside, that's all I'll say
+6406 | reg=worker|tmp=seasoned|st=neutral|world=wind | Burn 'em downwind and burn 'em hot, a half-burnt pile is worse than leaving it
+6407 | role=rescue_medical|st=neutral | Don't touch them, gloves if you must, then burn the gloves, I'm serious
+6408 | role=rescue_clergy|st=neutral|mood=sad | I say a name over every one I can find a name for, it takes a long while now
+6409 | role=rescue_firefighter|st=neutral|world=door | Don't burn inside a building, I've watched it go three doors down in ten minutes
+6410 | role=law_deputy|st=neutral|mood=sad | We were told photograph and tag, I've got a roll of film and nowhere to send it
+6411 | role=soldier_nco|tmp=veteran|st=neutral | Pits and lime, away from the water, that's the procedure, nobody's got lime
+6412 | role=elite_delta|tmp=veteran|st=neutral | Leave them, hauling bodies makes noise and spreads infection and gets you nothing
+6413 | role=family_elder|st=neutral|mood=sad|world=road | I put a sheet over the Kelso boy in the road, somebody took it, I put another
+6414 | reg=raider,gang|tmp=predator|st=hostile | We leave 'em where they drop, good advertising, folks tend to go the other way
+6415 | reg=club|st=neutral,careful | Leave 'em alone, {g:brother|sister}, they've earned their rest, unless they get back up
+6416 | reg=law|st=friendly,neutral | {sir}, I used to call the coroner, now I note the location in my book and move on, there's too many
+6417 | role=civilian_loner|st=careful|mood=grim | There's twelve in a row in the ditch on {street}, somebody laid 'em out neat
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6418 | NPC | I truly do
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6419 | NPC | he took it himself
+6420 | NPC | we buried him Thursday
+6421 | NPC | I say, if there is, it's behind a locked door
+6422 | NPC | and a bigger gun
+6423 | NPC | bleach, whiskey, prayer
+6424 | NPC | nothing works, nothing at all
+6425 | NPC | she cried
+6426 | NPC | that was my answer
+6427 | NPC | somebody would have said something
+6428 | NPC | someone would be waving a flag
+6429 | NPC | including me
+6430 | NPC | the bite, or the world?
+6431 | NPC | neither one's in stock
+6432 | NPC | there's only time, and company
+6433 | NPC | she's still alive
+6434 | NPC | but so is her garlic, so who knows
+6435 | NPC | last month
+6436 | NPC | it was for a different thing, I think
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6437 | NPC | I'm clinging to that
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6438 | NPC | I make my own, small ones
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6439 | NPC | soon is a long word
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6440 | NPC | it won't fix this, but it fixes me
+6441 | NPC | works for everything but this
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6442 | NPC | and I wouldn't use it
+6443 | NPC | not now, not for her
+
+##### ASK_CURE · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6444 | NPC | and when it comes, I'll share it with you
+
+##### ASK_DANGER #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6445 | reg=rescue|role=rescue_firefighter|st=friendly,neutral|world=building,fire | Gas leaks, half the houses in {town} have a stove knob turned with no flame, Sniff before you strike a match indoors
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6446 | NPC | I haven't decided yet
+6447 | NPC | and nobody I'd tell you about
+6448 | NPC | follow the next person who asks me
+6449 | NPC | you worry about yourself
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6450 | NPC | avoid the center of town, the river road, and anything with a red door
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6451 | NPC | I saw a man cross a field at dusk once
+6452 | NPC | I didn't see him cross the rest
+6453 | NPC | and don't trust one that's too noisy, either
+6454 | NPC | the middle ones are fine
+6455 | NPC | it's what people turn into when they're hungry
+6456 | NPC | the door will betray you, the weapon won't
+6457 | NPC | I did, once
+6458 | NPC | I don't want to talk about the next three days
+6459 | NPC | you'll thank me, or you won't, and you'll be too dead to say so
+6460 | NPC | when they go quiet, you've got about a minute
+6461 | NPC | they don't tire, you do
+6462 | NPC | a friendly stranger is the most dangerous thing out here
+6463 | NPC | even when you think you're safe
+6464 | NPC | don't go in
+6465 | NPC | I learned that the hard way
+6466 | NPC | I don't count on the dark to keep me hidden
+6467 | NPC | there's more broken glass than you'd think
+6468 | NPC | a dog going silent means something's closer
+6469 | NPC | it's a rule, and a good one
+6470 | NPC | the dead have good ears, the living have better
+6471 | NPC | nothing good travels on the main road
+6472 | NPC | somebody's moving, and you don't know who
+6473 | NPC | somebody locked it for a reason
+6474 | NPC | you know what that means
+6475 | NPC | it's a trap
+6476 | NPC | always a trap
+6477 | NPC | the stairs creaked, and something upstairs answered
+6478 | NPC | I took the window, and I'm still picking glass out of my hands
+6479 | NPC | he had a smile on his face, he found cans
+6480 | NPC | there was one behind the door too, he didn't smile after that
+6481 | NPC | one bit my brother, and it wasn't even a dead one, just a scared one
+6482 | NPC | I almost went
+6483 | NPC | then I saw the shotgun barrel on the swing behind her
+6484 | NPC | a family of five did
+6485 | NPC | I heard the rest from a neighbor...
+6486 | NPC | I walked right into six of them standing in it
+6487 | NPC | like they were waiting for a bus
+6488 | NPC | honestly the nails get you more than the dead do
+6489 | NPC | I put one through my boot, and I was three miles from help
+6490 | NPC | he was bait
+6491 | NPC | he cried when I wouldn't follow him
+6492 | NPC | I felt sick
+6493 | NPC | listening to them walk over my head
+6494 | NPC | it's the silence right after, when you wait to see who heard
+6495 | NPC | a rusty nail, infection, a fever, three days
+6496 | NPC | nobody even bit him
+6497 | NPC | he ran from the dead and straight into a nest
+6498 | NPC | bad luck compounds
+6499 | NPC | someone put a plank over one, and it didn't hold
+6500 | NPC | that's all I'll say
+6501 | NPC | you can't see what's in it, and neither can your dog
+6502 | NPC | I sat there till dawn, knuckles white
+6503 | NPC | nothing, and I almost lost my mind
+6504 | NPC | it was a raccoon
+6505 | NPC | I'm still not sure I'm over it
+6506 | NPC | somebody's inside, and they swept it for a reason
+6507 | NPC | very calm, very orderly
+6508 | NPC | I lay in a ditch for two hours after they passed
+6509 | NPC | don't be brave, be boring
+6510 | NPC | it crunches
+6511 | NPC | and everything within a hundred yards knows
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6512 | NPC | people do stupid things when they panic
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6513 | NPC | they're slow to wake, not gone
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6514 | NPC | and desperate people are armed
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6515 | NPC | killed a boy that way, a sixteen-year-old, went out for water
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6516 | NPC | I think it's my own
+6517 | NPC | I hope it's my own
+6518 | NPC | the other end's tied to the bed
+6519 | NPC | I know how it sounds
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6520 | NPC | second biggest? My driving
+6521 | NPC | neither one is working these days
+6522 | NPC | and I'm an expert on being scared
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6523 | NPC | ten feet from the door
+6524 | NPC | ten feet
+6525 | NPC | that's the danger, in the end
+6526 | NPC | the choosing
+
+##### ASK_DANGER · reg=civilian,family,worker,rescue|st=friendly|hour=16,5 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6527 | NPC | I know this stretch, I've lost enough to learn it
+
+##### ASK_DANGER · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6528 | NPC | stand clear of standing water
+6529 | NPC | and downstream of any town
+6530 | NPC | the dead get restless at dusk, same as deer
+6531 | NPC | the woods talk, when they're right
+6532 | NPC | never walk a road when a ditch will do
+6533 | NPC | a pack of them is worse than a pack of the dead
+6534 | NPC | they're the real danger
+6535 | NPC | nowhere to hide, nowhere to run
+6536 | NPC | they look like shelter
+6537 | NPC | they're graves
+
+##### ASK_DANGER · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6538 | NPC | and then trusting a stranger
+6539 | NPC | and watch where you look, there's worse
+6540 | NPC | nothing good walks after supper
+6541 | NPC | always have
+
+##### ASK_DANGER · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6542 | NPC | a curious child is the most endangered thing alive
+6543 | NPC | never mind the heat, close them
+6544 | NPC | especially friendly ones
+
+##### ASK_DANGER · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6545 | NPC | like, everything, everywhere, always
+6546 | NPC | those are the rules, I watch movies
+6547 | NPC | that's weird... right? that's a sign
+
+##### ASK_DANGER · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6548 | NPC | a dropped canteen could cost a squad
+6549 | NPC | always ambush
+
+##### ASK_DANGER · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6550 | NPC | it's the one thing we can fight with prayer
+6551 | NPC | I've buried good men who thought they were invincible
+6552 | NPC | it's an enemy that comes quietly
+6553 | NPC | it's what happens to us watching them
+
+##### ASK_DANGER · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6554 | NPC | those are fire words, but they apply to every room now
+6555 | NPC | it kills before the flames do
+6556 | NPC | smell it... and run...
+6557 | NPC | a chimney for the dead
+6558 | NPC | don't use them
+6559 | NPC | if you're up there, know your way down
+
+##### ASK_DANGER · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+6560 | NPC | a spinning blade doesn't care that the world ended
+6561 | NPC | a closed shop with a leak will put you to sleep, and you won't wake up
+6562 | NPC | cuts from rusty metal will kill you slow
+6563 | NPC | downed lines in the wet
+6564 | NPC | stay clear
+6565 | NPC | shelves, pallets, beams
+6566 | NPC | they come down without warning
+
+##### ASK_DATE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what day is it" / "whats the date" / "what is the date"
+6567 | reg=civilian,family,worker,rescue|st=careful | What's it to you
+6568 | reg=civilian,family,worker,rescue|st=careful | Look at a calendar, if you can find one
+6569 | reg=civilian,family,worker,rescue|st=careful | Look at a calendar
+6570 | reg=raider|st=hostile | It's the day you die, how's that for a date
+6571 | reg=club|st=hostile | Date's none of your business
+6572 | reg=prison|st=hostile | Why do you want to know the date?!
+6573 | reg=civilian,family,worker,rescue|st=hostile | It's the day you leave me alone, go
+6574 | reg=military|st=careful,hostile | The date's irrelevant, distance isn't, keep yours
+6575 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | It's the day you ran into us
+6576 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Don't matter what day it is, matters what's in your bag
+6577 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It's {weekday}, I think, {date}, it ALL runs together, though, it feels like Friday was yesterday
+6578 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | {weekday}... {date}, don't ask me what year, I'd say 1993, but I'm not sure of anything
+6579 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | {date}, I think, it's the kind of thing you'd never forget, and I did, in two days
+6580 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | {weekday}, which I only know because I marked it on my arm with a pen, look
+6581 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know... {weekday}? {date}? I lost count somewhere around the second night!
+6582 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It's {weekday}, the {date}, and I keep thinking somebody's going to come and say it was all a drill
+6583 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {weekday}, {date}, give or take, I keep a tally on the wall, one mark a day, it's all I've got
+6584 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {date}... same as always, just another day in a long string of them
+6585 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {weekday}... I think, you lose track, but there's a rhythm to it, even now
+6586 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | By my count it's {weekday}... {date}, but the calendar is a liar these days...
+6587 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {weekday}, and nothing changes, nothing changes at all
+6588 | reg=civilian,family,worker,rescue|st=friendly | {weekday}, {date}. Don't ask me why I still keep track, but I do
+6589 | reg=civilian,family,worker,rescue|st=friendly | It's {weekday}, my friend, if I'm right, and I usually am!
+6590 | reg=civilian,family,worker,rescue|st=careful | {date}, now go
+6591 | reg=civilian,family,worker,rescue|st=careful | {weekday}, {date}
+6592 | reg=civilian,family,worker,rescue|st=careful | {date}, that's all you get, keep moving
+6593 | reg=civilian,family,worker,rescue|st=careful | {weekday}, why, you got somewhere to be? Then go be there
+6594 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 | It's been, what, three days? four? it's {weekday}, {date}, the day everything fell apart, plus a few
+6595 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 | Just {weekday}, {date}, ordinary, normal, and yet nothing is
+6596 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,9999 | {weekday}, {date}, weeks in, and it feels like years
+6597 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,9999 | By my count it's {date}, and we're still here, and that's something
+6598 | reg=raider|st=neutral,careful | It's {weekday}, {date}, why, you gonna send a card
+6599 | reg=raider|st=neutral,careful | {date}, or around it, the calendar doesn't matter when the world's ending
+6600 | reg=raider|st=neutral,careful | Day {day} of the worst vacation ever, that's what it is
+6601 | reg=raider|st=neutral,careful | {weekday}, I think, they all look the same now
+6602 | reg=raider|st=neutral,careful | It's {date}, in case you want to remember when you died
+6603 | reg=raider|st=friendly | {date}, I think, I've been counting, it's been {day} days since everything broke
+6604 | reg=gang|st=neutral,careful | {weekday}, {date}, why you need to know
+6605 | reg=gang|st=neutral,careful | It's {date}, {g:man|lady}, day {day} of this nightmare
+6606 | reg=gang|st=neutral,careful | {weekday}, don't you know
+6607 | reg=gang|st=hostile | It's {weekday}, and you're not welcome
+6608 | reg=gang|st=friendly | {date}, I've been keeping track on the wall
+6609 | reg=club|st=neutral,careful | {weekday}, {date}, same as yesterday, only worse
+6610 | reg=club|st=neutral,careful | It's {date}, {g:brother|sister}, but who needs a calendar when the world's gone to hell
+6611 | reg=club|st=neutral,careful | Day {day}, and I'm still counting
+6612 | reg=club|st=friendly | {date}, I think, my head's a little foggy
+6613 | reg=crime|st=neutral,careful | It is {weekday}, {date}
+6614 | reg=crime|st=neutral,careful | {date}, and there's work to be done
+6615 | reg=crime|st=neutral,careful | My calendar says {weekday}, though it hardly matters
+6616 | reg=crime|st=friendly | {date}, my friend, I always track the days
+6617 | reg=prison|st=neutral,careful | {date}, I think, I counted the days in lockup, I still count them
+6618 | reg=prison|st=neutral,careful | {weekday}, maybe, I can't tell anymore
+6619 | reg=prison|st=neutral,careful | Day {day} of freedom, and I'm still waiting for it to feel good
+6620 | reg=prison|st=friendly | {date}, I believe, it's been {day} days, I counted
+6621 | reg=outlaw|st=neutral,careful | {weekday}, {date}, near enough
+6622 | reg=outlaw|st=neutral,careful | I scratch the days on a tree, today's {day}
+6623 | reg=outlaw|st=neutral,careful | It's {date}, if my tally's right
+6624 | reg=outlaw|st=friendly | It's {date}, friend, the days run together, but I keep count
+6625 | role=deserter|st=neutral,careful | {date}, and I've been gone {day} days
+6626 | reg=law|st=neutral,careful | Today is {weekday}, {date}, put that in your diary
+6627 | reg=law|st=neutral,careful | Today is {date}, day {day} of the emergency
+6628 | reg=law|st=neutral,careful | {weekday}, {date}, mark it for the report
+6629 | reg=law|st=hostile | The date is {date}, and you need to explain your presence
+6630 | reg=law|st=friendly | It's {weekday}, {date}, friend, can I help you with anything?
+6631 | role=law_sheriff|st=neutral,careful | Day {day}, {date}, and I've buried more neighbors than I care to count
+6632 | reg=military|st=neutral,careful | {weekday}, {date}, oh-nine-hundred hours
+6633 | reg=military|st=neutral,careful | Current date is {date}, day {day} of Operation Containment
+6634 | reg=military|st=hostile | Date is {date}, that's all you need to know
+6635 | reg=military|st=friendly | It's {date}, friend, hang in there
+6636 | role=soldier_nco|st=neutral,careful | Day {day}, and we're still standing
+6637 | role=soldier_green|st=neutral,careful | Is it {weekday}? I thought it was... I lost track, it's {date}, right?
+6638 | role=mercenary|st=neutral,careful | {weekday}, {date}, and payday's long overdue
+6639 | role=militia|st=neutral,careful | {weekday}, {date}, we mark the days on the barn wall
+6640 | role=militia|st=neutral,careful | It's day {day}, and we're still here
+6641 | role=militia|st=friendly | It's {date}, neighbor, God willing there'll be a tomorrow
+6642 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=building | It's {weekday}, {date}, I mark the calendar on the fridge every morning, Mama always did that
+6643 | reg=family|tmp=fresh|st=friendly,neutral | {date}, I think, my girl's birthday is next week, she'll be nine, we're still having a cake, we are
+6644 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=1,6 | It's only {weekday}? It feels like a month since Friday
+6645 | reg=civilian,family|tmp=fresh|st=friendly,neutral|hour=4,11|world=road | {weekday}, trash day, I actually put the can out at the curb this morning, I don't know why I did that
+6646 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=building | {weekday}, {date}, day {day} since it started, I keep count on the wall with a nail
+6647 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | {date}, rent would be due soon, if anybody was collecting
+6648 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | {weekday}, days only matter now for counting how long the food will last
+6649 | reg=worker|st=friendly,neutral | {weekday}, {date}, payday was supposed to be Friday, that check isn't coming
+6650 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | {date}, I date every bandage I put on, so yes, I know, day {day}
+6651 | reg=rescue|role=rescue_clergy|st=friendly,neutral | {weekday}, {date}, if it's Sunday, come by the church, service is at ten and we keep it short
+6652 | reg=law,swat|st=friendly,neutral | {weekday}, {date}, {sir}, day {day} of the incident, as far as my notebook goes
+6653 | reg=law|st=friendly,neutral | It's {date}, still keeping the incident log current, force of habit
+6654 | reg=law,swat|st=careful,hostile | It's {date}, and it's the day you back up
+6655 | reg=military|st=friendly,neutral | {date}, day {day} on the line
+6656 | reg=military|tmp=fresh,seasoned|st=friendly,neutral | Today's {weekday}, {date}, we lose track too, I've got it written on my helmet band
+6657 | reg=elite | {date}, day {day}
+6658 | reg=outlaw,raider,crime|st=friendly,neutral | {weekday}? Every day's Saturday now, friend
+6659 | reg=prison|st=friendly,neutral | {date}, I had thirteen hundred days left on my sentence, now I got none, best {weekday} of my life
+6660 | reg=gang|st=friendly,neutral | {date}, who cares? Nobody's checking the calendar but you

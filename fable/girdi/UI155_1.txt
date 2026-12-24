@@ -1,0 +1,84 @@
+# PAKET UI155 · parça 1/1 · satır 1-57 (57 satır)
+# Çıktı dosyası UI155_1.txt.
+# Project A-Life 1.5.5 · 1993 Kentucky’si. Yalnız numaralı satırları aynı sırayla N | Türkçe biçiminde ver.
+# ETİKET düğme, menü veya kısa alan adıdır. BİLDİRİM oyuncuya gösterilen kısa durum metni. İPUCU açıklamadır. Başlık ve düğme metni kısa kalsın.
+# Süslü parantezli alanları aynen koru. Bu dosyada literal ters eğik çizgi-n veya %% bulunmuyor. Frekans için kaynakta ayrı yazılan MHz’yi koru.
+# Onaylı terimler arasında Oluşturucu, fraksiyon, karakol, itibar, Tanılama, Saha Bandı, Dünya durumu ve kare var.
+# Girdi biçimi: N | etiket | İngilizce
+
+##### Oluşturucu #####
+# Çok oyunculuda Oluşturucu, fraksiyon ve NPC şablonlarını sunucudan eşitler. İlk bildirim eşitleme tamamlanana dek bekletir, ikincisi eşitlenemeyen yerel düzenlemelerin atıldığını söyler.
+# {slot} kıyafet yuvasının görünen adı, {name} o yuvada çakışmaya yol açan eşyanın görünen adı. Bu kalıp bir kıyafet çakışma etiketidir.
+1 | BİLDİRİM | SYNCING WITH THE SERVER - TRY AGAIN IN A MOMENT
+2 | BİLDİRİM | UNSYNCED EDITS WERE DROPPED
+3 | ETİKET | {slot}: {name}
+
+##### Telsiz #####
+# Bildirimler telsiz çağrısı geldiğinde veya cevap verme imkânı yokken görünür. Harita eki bulunan varyantta yer yine işaretlenir.
+# {mhz} konuşma kanalının MHz cinsinden görünen frekansı. {station}, zaten görünen istasyon adı veya kanal başlığıdır. Field Band = Saha Bandı. Telsizin elde tutulması ile kemere takılması iki gerçek seçenektir.
+4 | İPUCU | Voices on the air at {mhz} MHz. Turn your radio on, pick the Field Band preset, keep it in your hands or on your belt
+5 | İPUCU | Someone is on the radio. Turn it on, tune to {mhz} MHz (Field Band preset) and hold it in your hands or wear it on your belt
+6 | BİLDİRİM | Can't answer the call
+7 | İPUCU | You hear the call but can't answer. A walkie or ham radio with the mic on, tuned to {mhz} MHz, lets you reply. The place is marked on your map anyway
+8 | İPUCU | You hear the call but can't answer. A walkie or ham radio with the mic on, tuned to {mhz} MHz, lets you reply
+9 | İPUCU | You hear the call but your mic is muted. Unmute it, keep the radio on {mhz} MHz, and you can reply. The place is marked on your map anyway
+10 | İPUCU | You hear the call but your mic is muted. Unmute it, keep the radio on {mhz} MHz, and you can reply
+11 | İPUCU | People call you on the Field Band, {mhz} MHz. Knox County Radio and the band chatter are listen-only. To answer a call you need a walkie or ham radio with the mic on, and the replies show in the answer bar at the bottom of the screen.
+12 | ETİKET | {station} (broadcast)
+
+##### Dünya haritası #####
+# Dünya haritasında sağ tık menüsündeki işaret gösterme ayarı ve silme işlemi. Görev seçeneği yalnızca görev işaretlerini gösterir. Grup işi başlığı harita işareti ve fare üzeri bilgi için.
+13 | ETİKET | A-Life map markers
+14 | ETİKET | Tasks only
+15 | ETİKET | Remove all A-Life markers
+16 | ETİKET | A group job is here
+
+##### Esir menüsü ve araç koltukları #####
+# Oyuncu esir bir NPC’ye sağ tıklar. Odayı kilitleme, araç koltuğuna bindirme/indirme, esirin kaçmasına tepki ve sorgu seçenekleri bulunur.
+# They / them, bu menüde seçilmiş tek esir NPC’yi işaret eder. Resolve, esirin sorguya direnme gücüdür. {n}, sunucunun gönderdiği sayısal direnç değeri. Seat etiketinin sonuna koltuk numarası oyun tarafından ayrıca eklenir.
+# Give them a moment, esir işlemi veya yaralı NPC yanıtı hâlâ beklemedeyken görülebilen kısa bildirimdir.
+17 | ETİKET | The room is too big
+18 | ETİKET | The room is not closed
+19 | ETİKET | Unlock the room
+20 | ETİKET | Lock in this room
+21 | ETİKET | Put prisoner in
+22 | ETİKET | Grab them
+23 | ETİKET | Interrogate
+24 | ETİKET | Threaten
+25 | ETİKET | Beat
+26 | ETİKET | Cut
+27 | ETİKET | Resolve
+28 | ETİKET | Resolve: {n}
+29 | ETİKET | You need a knife in your hand
+30 | ETİKET | Give them a moment
+31 | BİLDİRİM | They are running
+32 | BİLDİRİM | They cannot name a place right now
+33 | BİLDİRİM | They have no place to show
+34 | BİLDİRİM | They already told you all
+35 | ETİKET | Take prisoner out
+36 | ETİKET | Front passenger seat
+37 | ETİKET | Rear left seat
+38 | ETİKET | Rear right seat
+39 | ETİKET | Rear seat
+40 | ETİKET | Seat
+41 | ETİKET | Stop the car first
+42 | ETİKET | That seat is not free
+43 | ETİKET | The door is blocked
+44 | ETİKET | Bring them closer to the car
+45 | ETİKET | They are in a car
+46 | ETİKET | You need something to tie them with
+47 | ETİKET | Let them go
+
+##### Yönetici ve tanılama ayarları #####
+# A-Life seçeneklerinde Tanılama ve Yönetici araçları ayrı anahtarlar. İşaret kutusu yazılarıyla açıklamalar birbirini tutmalı. REC manevra kaydının düğme/işlev adı. Dünya durumu, Oluşturucu ve Tanılama mevcut arayüz terimleri.
+# Sağ tık menüsü ayarına atıf yaparken onaylı A-Life'ı sağ tık menüsünde göster etiketini kullan.
+48 | ETİKET | Diagnostic and admin tools
+49 | ETİKET | Diagnostic tools: ON/OFF
+50 | İPUCU | Ticked is ON. Off by default and does no diagnostic work while off. On: logs, traces, dumps, flight recorder and performance tools, and the game runs slower. Needs debug mode, or admin rights on a server. Report a bug works either way
+51 | İPUCU | Ticked is ON. Off by default and does no diagnostic work while off. On: logs, traces, dumps, flight recorder and performance tools, and the game runs slower. In multiplayer the server accepts it only from an admin
+52 | ETİKET | Admin tools: ON/OFF
+53 | İPUCU | Ticked is ON. On by default. Off: removes the spawn and edit rows from the right-click menu, the admin console, GM tools and their overlays
+54 | İPUCU | Off by default. Shows the test companion, actor editor, removal and reset rows while Admin tools are ON. Admins and debug mode always see them
+55 | İPUCU | Diagnostic tools switch off by themselves when the game starts and after 30 minutes. The admin rows in the right-click menu also need Show A-Life in the right-click menu
+56 | İPUCU | Adds World Status, Report a bug and the Discord link to the right-click menu, plus the admin tools while Admin tools are ON. NPC talk is always available
+57 | ETİKET | REC needs Diagnostic tools ON

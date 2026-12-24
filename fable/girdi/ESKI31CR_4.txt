@@ -1,0 +1,384 @@
+# ESKI31CR_4.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31CR_4.txt. Yalnızca N | Türkçe yaz. 1111–1471 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### faction_registry.alife: attireNames.B açıklama (kıyafet dolabı satırı) #####
+# Oluşturucu ekranı.
+1111 | IGUI_ALifeUI_26d9a3001119c9a2 | summer short-sleeve shirts and sun hats
+1112 | IGUI_ALifeUI_6c0c159a6e3b40a7 | summer straw hats and white tees
+1113 | IGUI_ALifeUI_470fba3706dbed13 | summer work tees and hi-vis
+1114 | IGUI_ALifeUI_25852ed500bcca71 | summer straw hats and polo shirts
+1115 | IGUI_ALifeUI_296e492056696dfd | summer polos, visors and sport shorts
+1116 | IGUI_ALifeUI_7bb10358385d202f | summer department tees and station caps
+1117 | IGUI_ALifeUI_4b387e481c9aa23d | summer boonie hats, tees and bandanas
+1118 | IGUI_ALifeUI_533cc6603ca6f8ce | summer olive drab tees and army caps
+1119 | IGUI_ALifeUI_416c90d431b6b242 | summer tees, straw hats and rolled jeans
+1120 | IGUI_ALifeUI_2bd67d3933fb4dcd | summer straw hats and work aprons
+1121 | IGUI_ALifeUI_5086acd327b36f7c | summer civilian watch
+1122 | IGUI_ALifeUI_3c9745c67bdca5d3 | summer straw hats, tees and work boots
+1123 | IGUI_ALifeUI_639c6d1b15706b55 | summer tees, sunglasses and bandanas
+1124 | IGUI_ALifeUI_3d1838d550ad20a2 | summer caps, tees and rubber boots
+1125 | IGUI_ALifeUI_6543cafe6969f43a | summer sun dresses, aprons and straw hats
+1126 | IGUI_ALifeUI_07162ce7221d3711 | summer boonie hats, tees and overalls
+1127 | IGUI_ALifeUI_49cf160f48a7d4e2 | summer short sleeves, sun hats and canvas sneakers
+1128 | IGUI_ALifeUI_137ca6af251eb621 | summer band tees, aviators and red caps
+1129 | IGUI_ALifeUI_6c1bd0ac363b2e5a | summer white shirts, ties and fedoras
+1130 | IGUI_ALifeUI_404ac90874fbab60 | summer tees, caps and hi-vis vests
+1131 | IGUI_ALifeUI_5295c02c38c85d28 | summer band tees, bandanas and sunglasses
+1132 | IGUI_ALifeUI_2c1e36da037e9e3a | summer tees and sun hats
+1133 | IGUI_ALifeUI_4b2acd957674462d | summer fishing hats and bank tees
+1134 | IGUI_ALifeUI_6431338a0af5d551 | summer sooty tees and dungarees
+1135 | IGUI_ALifeUI_40cf473d2731b92c | summer band tees, shades and hi-vis
+1136 | IGUI_ALifeUI_6833a421741526f3 | summer silks and breeches
+
+##### faction_registry.alife: attireNames.C açıklama (kıyafet dolabı satırı) #####
+# Oluşturucu ekranı.
+1137 | IGUI_ALifeUI_5f59f83f299d341c | autumn flannel, hi-vis vests and gloves
+1138 | IGUI_ALifeUI_1e98df3e0c6edbb9 | autumn field jackets and caps
+1139 | IGUI_ALifeUI_752c58ae0054b839 | autumn field jackets and black gloves
+1140 | IGUI_ALifeUI_5b8390c52d8cdaa0 | autumn police and sheriff jackets
+1141 | IGUI_ALifeUI_7c1e93f641989854 | autumn station jackets and helmets
+1142 | IGUI_ALifeUI_2b45c1c8372ac658 | autumn flannel, leather and hunting vests
+1143 | IGUI_ALifeUI_550aa03412b27831 | autumn police jackets and sweaters
+1144 | IGUI_ALifeUI_2bfb9519782de050 | autumn sheriff jackets and western boots
+1145 | IGUI_ALifeUI_66ffc5203300881d | autumn police and brown work jackets
+1146 | IGUI_ALifeUI_19a51d533c5cb776 | autumn black leather jackets and sweaters
+1147 | IGUI_ALifeUI_2bf5bf5f00c42abf | autumn ranger jackets and hunting layers
+1148 | IGUI_ALifeUI_3d6abd2e0ca98936 | autumn suit jackets and waistcoats
+1149 | IGUI_ALifeUI_0702c5e75eb88cbd | autumn jumpsuits under beanies and gloves
+1150 | IGUI_ALifeUI_76399daa65d9b41c | autumn field jackets and work gloves
+1151 | IGUI_ALifeUI_3268e5ab226e588e | autumn field jackets and gloves
+1152 | IGUI_ALifeUI_4e2919846af7c454 | autumn jackets and plate vests
+1153 | IGUI_ALifeUI_1ed444ab67945c5e | autumn flannels and field jackets
+1154 | IGUI_ALifeUI_37930c870db44cc5 | autumn turnout coats and helmets
+1155 | IGUI_ALifeUI_324e60072ac512b8 | autumn navy ambulance jackets
+1156 | IGUI_ALifeUI_39a9b89d00e696ef | autumn white coats and navy jackets
+1157 | IGUI_ALifeUI_6a7cd5593cfb90a1 | autumn navy jackets and red scarves
+1158 | IGUI_ALifeUI_7061ff3c239148b2 | autumn leather jackets, flannel and knits
+1159 | IGUI_ALifeUI_607401467abadc34 | autumn flannel, vests and lineman gloves
+1160 | IGUI_ALifeUI_59ed1f2d6c26dc39 | autumn flannel, waistcoats and leather
+1161 | IGUI_ALifeUI_7f704eb14dd3a860 | autumn leather vests and flannel
+1162 | IGUI_ALifeUI_31a0971765590088 | autumn flannel, vests and wool
+1163 | IGUI_ALifeUI_4df725c5258b16f2 | autumn flannel, slickers and rubber boots
+1164 | IGUI_ALifeUI_56390a72010d4368 | autumn suit jackets, cardigans and gloves
+1165 | IGUI_ALifeUI_18314f861212b3f0 | autumn waistcoats, suit jackets and scarves
+1166 | IGUI_ALifeUI_658d716902c31a0b | autumn camo, orange vests and flannel
+1167 | IGUI_ALifeUI_64d9af8b09c2e618 | autumn flannel, vests and knits
+1168 | IGUI_ALifeUI_50bcc55638b14df6 | autumn station jackets, helmets and work boots
+1169 | IGUI_ALifeUI_58db1a955e0c13de | autumn leather jackets, felt hats and turtlenecks
+1170 | IGUI_ALifeUI_255787417f67df54 | autumn coveralls, flannel and foreman vests
+1171 | IGUI_ALifeUI_02bf358c7b81a6be | autumn flannel, knits and barn jackets
+1172 | IGUI_ALifeUI_33ae0c7a4a42fccf | autumn flannel, jackets and hard hats
+1173 | IGUI_ALifeUI_38d2a568369b5266 | autumn flannel, varsity jackets and leather vests
+1174 | IGUI_ALifeUI_724957a43e86f1fa | autumn flannel, barn coats and ponchos
+1175 | IGUI_ALifeUI_109537491e2c670b | autumn varsity jackets and canvas vests
+1176 | IGUI_ALifeUI_15e5a6112d6a27b2 | autumn flannel, leather and plank armour
+1177 | IGUI_ALifeUI_6e9fa1254d67e4fb | autumn leather, flannel and fingerless gloves
+1178 | IGUI_ALifeUI_641c153a518570ba | autumn hoodies, varsity jackets and boots
+1179 | IGUI_ALifeUI_3bb2cf4f333ae0d2 | autumn flannel, coveralls and leather
+1180 | IGUI_ALifeUI_2a8f4de2164e93a7 | autumn hoodies under jerseys and helmets
+1181 | IGUI_ALifeUI_4edee68e0f009a7a | autumn patched hunting vests and flannel
+1182 | IGUI_ALifeUI_7d10924832d821e2 | autumn flannel, trucker vests and leather
+1183 | IGUI_ALifeUI_7b71e3bd4c34989e | autumn flannel, hunting vests and camo
+1184 | IGUI_ALifeUI_74c9d7111aef4573 | autumn flannel, field jackets and vests
+1185 | IGUI_ALifeUI_6cc0e1826be6c44b | autumn jumpers and varsity jackets
+1186 | IGUI_ALifeUI_5e7d6c4206f6c21c | autumn flannel, leather vests and felt hats
+1187 | IGUI_ALifeUI_244b133e60984a7e | autumn flannel, orange deck vests and slickers
+1188 | IGUI_ALifeUI_1c89f19c3841ee3a | autumn patched leather, flannel and fingerless gloves
+1189 | IGUI_ALifeUI_41e65a852204a9cf | autumn leather, flannel and olive drab
+1190 | IGUI_ALifeUI_49159f156c4ba215 | autumn leather jackets and waistcoats
+1191 | IGUI_ALifeUI_08ab92145ed2c3f3 | autumn hunting vests and cowboy hats
+1192 | IGUI_ALifeUI_28d2f7f7059568db | autumn waistcoats and brown leather
+1193 | IGUI_ALifeUI_74011cb56b04d5be | autumn leather, varsity jackets and boots
+1194 | IGUI_ALifeUI_7172c92749d4e977 | autumn navy jackets, hoodies and boots
+1195 | IGUI_ALifeUI_78e89fd4397917fa | autumn varsity jackets, hoodies and boots
+1196 | IGUI_ALifeUI_4de7f93819e899df | autumn waistcoats and long leather coats
+1197 | IGUI_ALifeUI_0edd628207d418f0 | autumn rain hats and rubber boots
+1198 | IGUI_ALifeUI_085c2f023f73dcb0 | autumn police jackets and army boots
+1199 | IGUI_ALifeUI_4f8d0f110b847429 | autumn police and navy jackets
+1200 | IGUI_ALifeUI_33c354df19e31329 | autumn coveralls, vests and balaclavas
+1201 | IGUI_ALifeUI_779d81c3669199fd | autumn issue jackets and sweaters
+1202 | IGUI_ALifeUI_5326ef302e383f28 | autumn white coats and dark jackets
+1203 | IGUI_ALifeUI_3a618f28660cfca1 | autumn jumpsuits over long sleeves
+1204 | IGUI_ALifeUI_2a68e17324c0c428 | autumn jumpsuits over long-sleeve tees
+1205 | IGUI_ALifeUI_79de657f0d3004dd | autumn jumpsuits, beanies and gloves
+1206 | IGUI_ALifeUI_277c63c70c19d4e5 | autumn navy jackets and sweaters
+1207 | IGUI_ALifeUI_2662f8794e5e341c | autumn leather jackets and western boots
+1208 | IGUI_ALifeUI_5b15918b40cd1ded | autumn field jackets and hunting camo
+1209 | IGUI_ALifeUI_2f162ade1a448222 | autumn flannels and work jackets
+1210 | IGUI_ALifeUI_4c32cf9a36dd7f5e | autumn ranger jackets and flannel
+1211 | IGUI_ALifeUI_510a3a24290e7e03 | autumn coveralls and leather gloves
+1212 | IGUI_ALifeUI_36ef744c122430d5 | autumn navy jackets and scrubs shirts
+1213 | IGUI_ALifeUI_21f50daf2ddfd336 | autumn flannels and varsity jackets
+1214 | IGUI_ALifeUI_78fc81b5169bf80c | autumn flannel, leather and coveralls
+1215 | IGUI_ALifeUI_30e1edca48d7ded8 | autumn flannel, hunter orange and slickers
+1216 | IGUI_ALifeUI_5a096e4f500e2729 | autumn flannel and foreman vests
+1217 | IGUI_ALifeUI_6dd25203078a062c | autumn rain gear, flannel and coveralls
+1218 | IGUI_ALifeUI_184f67426b199cea | autumn flannel, slickers and rubber gloves
+1219 | IGUI_ALifeUI_434e00ee6482de80 | autumn flannel, overalls and gauntlets
+1220 | IGUI_ALifeUI_6d0483212b1a263d | autumn flannel, aprons and wool caps
+1221 | IGUI_ALifeUI_556390930739578f | autumn flannel, work vests and black jackets
+1222 | IGUI_ALifeUI_4feece3e623bdbd2 | autumn ponchos and flannel on the route
+1223 | IGUI_ALifeUI_46524dd86f31d569 | autumn argyle knits and varsity jackets
+1224 | IGUI_ALifeUI_239345061cf61482 | autumn jumpers and brown leather
+1225 | IGUI_ALifeUI_13e209d7531dbd37 | autumn harvest vests and plaid
+1226 | IGUI_ALifeUI_3f961fea4897b289 | autumn coveralls and work gloves
+1227 | IGUI_ALifeUI_250b3707326176e0 | autumn flannel and jumpers behind the line
+1228 | IGUI_ALifeUI_07ba03040f516883 | autumn knits and navy jackets
+1229 | IGUI_ALifeUI_46d8e7be540a74bc | autumn plaid, vests and rain hats
+1230 | IGUI_ALifeUI_375ac02343493aa1 | autumn varsity jackets and hoodies
+1231 | IGUI_ALifeUI_0991de1c17e9d4c6 | autumn flannel and waistcoats
+1232 | IGUI_ALifeUI_4c01cafe1c67e86a | autumn leather, flannel and boots
+1233 | IGUI_ALifeUI_5965a36b487383c3 | autumn orange vests and plaid
+1234 | IGUI_ALifeUI_7661c7683fc712f8 | autumn suits, navy blazers and sweaters
+1235 | IGUI_ALifeUI_50fe7a94344d0a79 | autumn flannel, hunting vests and heavy socks
+1236 | IGUI_ALifeUI_5785907c2788ffdf | autumn cardigans and navy jackets
+1237 | IGUI_ALifeUI_01cb72ee05ba27e7 | autumn knits, felt hats and navy jackets
+1238 | IGUI_ALifeUI_14f70a2a165cf1da | autumn hoodies, varsity jackets and sneakers
+1239 | IGUI_ALifeUI_432ad54031075798 | autumn flannel, cardigans and navy jackets
+1240 | IGUI_ALifeUI_1e4bf16f6922ed11 | autumn varsity jackets, flannel and boots
+1241 | IGUI_ALifeUI_5d1e6202455f283b | autumn sweaters, flannel and hi-vis
+1242 | IGUI_ALifeUI_789cf6426eac7b9c | autumn flannel, slickers and wellies
+1243 | IGUI_ALifeUI_22c42ac96239f345 | autumn sweaters, navy jackets and rubber boots
+1244 | IGUI_ALifeUI_43879de20cef5747 | autumn knits, leather jackets and berets
+1245 | IGUI_ALifeUI_34c81a9e2918b943 | autumn flannel, leather jackets and cowboy boots
+1246 | IGUI_ALifeUI_261d44ed4a44c34c | autumn flannel, waistcoats and knits
+1247 | IGUI_ALifeUI_297303ff6be1be3a | autumn jumpers and navy jackets
+1248 | IGUI_ALifeUI_5597789809dcd19b | autumn flannel, knits and varsity jackets
+1249 | IGUI_ALifeUI_544ea0a565eeb952 | autumn coveralls, flannel and tire plates
+1250 | IGUI_ALifeUI_1cbf6aa14b8828b2 | autumn flannel, dark jackets and hunting vests
+1251 | IGUI_ALifeUI_2487886e639eb628 | autumn flannel, hide coats and leather vests
+1252 | IGUI_ALifeUI_41b519f020aab45c | autumn flannel, aprons and gas masks
+1253 | IGUI_ALifeUI_4a3f0a91423ca2e1 | autumn coveralls and welding gloves
+1254 | IGUI_ALifeUI_18bfe2a5485b70f0 | autumn patrol jackets and mismatched badges
+1255 | IGUI_ALifeUI_1ade74a347c7ed8c | autumn flannel and hunting jackets
+1256 | IGUI_ALifeUI_7fc0a94d4a704db7 | autumn hunting vests and field jackets
+1257 | IGUI_ALifeUI_4b6dc6750a0bd587 | autumn field jackets under the vest
+1258 | IGUI_ALifeUI_3b9990a318b00f7d | autumn sweaters, navy jackets and walking shoes
+1259 | IGUI_ALifeUI_3c21573b5abfd2a7 | autumn flannel, varsity jackets and boots
+1260 | IGUI_ALifeUI_72bf1a6b260372ca | autumn plaid, leather and patch vests
+1261 | IGUI_ALifeUI_5cde7bd648b4b83f | autumn flannel, leather jackets and work boots
+1262 | IGUI_ALifeUI_092c26b720d2811a | autumn red flannel, leather vests and work gloves
+1263 | IGUI_ALifeUI_4d8629ae4523a459 | autumn varsity jackets, flannel and sneakers
+1264 | IGUI_ALifeUI_7bd16f8d10f1ba00 | autumn field jackets, hunting vests and flannel
+1265 | IGUI_ALifeUI_4bff530932c12e98 | autumn flannel, hunting vests and leather
+1266 | IGUI_ALifeUI_316c4cb87e82994b | autumn waistcoats and school jackets
+1267 | IGUI_ALifeUI_27bab310603750f7 | autumn leather vests and plaid
+1268 | IGUI_ALifeUI_547eb74f6524f08b | autumn flannel and trucker vests
+1269 | IGUI_ALifeUI_226d58c03f71b451 | autumn knits and plaid
+1270 | IGUI_ALifeUI_5b0e2f3329fc6942 | autumn cardigans, varsity jackets and flannel
+1271 | IGUI_ALifeUI_48667fd075a83288 | autumn flannel, vests and leather jackets
+1272 | IGUI_ALifeUI_065511af237d19b1 | autumn navy jackets and flannel
+1273 | IGUI_ALifeUI_6e057a46621c035a | autumn flannel, hunting vests and slickers
+1274 | IGUI_ALifeUI_38a32761209fafb8 | autumn flannel, aprons and barn coats
+1275 | IGUI_ALifeUI_3427f75f3b758c82 | autumn flannel, hunter orange and aprons
+1276 | IGUI_ALifeUI_2077266745ffb1f1 | autumn civilian watch
+1277 | IGUI_ALifeUI_246406ed37ce63e2 | autumn flannel and leather jackets
+1278 | IGUI_ALifeUI_659794dd704c8d66 | autumn flannel and khaki hunting vests
+1279 | IGUI_ALifeUI_4f3e92fe6b523a93 | autumn flannel and field jackets
+1280 | IGUI_ALifeUI_681700444185707c | autumn flannel and cardigans
+1281 | IGUI_ALifeUI_1bbf3e6f1aa45ae4 | autumn flannel and leather aprons
+1282 | IGUI_ALifeUI_3d10011344c4428e | autumn flannel and hunting vests
+1283 | IGUI_ALifeUI_029a4d7847c3d11b | autumn plaid and black leather
+1284 | IGUI_ALifeUI_70a5265b496694ce | autumn black overcoats and plaid
+1285 | IGUI_ALifeUI_210930c623b359cb | autumn navy jackets and plaid
+1286 | IGUI_ALifeUI_08363de029f7686b | autumn flannel and black leather
+1287 | IGUI_ALifeUI_2aef85b049bd995d | autumn flannel and jackets
+1288 | IGUI_ALifeUI_5d7e25d968df8b8d | autumn rain hats and ponchos
+1289 | IGUI_ALifeUI_34a20a4b70a7b2c9 | autumn flannels and black jackets
+1290 | IGUI_ALifeUI_097dd8de7e7a2197 | autumn denim, leather and hi-vis
+1291 | IGUI_ALifeUI_27a983b021ca8903 | autumn silks under barn jackets
+
+##### faction_registry.alife: attireNames.D açıklama (kıyafet dolabı satırı) #####
+# Oluşturucu ekranı.
+1292 | IGUI_ALifeUI_5c37a29f24645bb6 | winter padded coats, wool hats and thick gloves
+1293 | IGUI_ALifeUI_69ad7ca9237417ef | winter greatcoats, wool hats and mufflers
+1294 | IGUI_ALifeUI_3c2768f06a5d79ff | winter jackets, wool hats and striped scarves
+1295 | IGUI_ALifeUI_0f32db4928676827 | winter turnout coats and watch caps
+1296 | IGUI_ALifeUI_518e2fa35b8050f2 | winter padded coats, scarves and wool hats
+1297 | IGUI_ALifeUI_5021714a055b0c82 | winter jackets, wool hats and blue-and-white scarves
+1298 | IGUI_ALifeUI_6431ef977394d54a | winter sheepskin, wool hats and striped scarves
+1299 | IGUI_ALifeUI_767df5e66fd93e2e | winter jackets, wool hats and red-and-white scarves
+1300 | IGUI_ALifeUI_7993fa525b18a29f | winter navy and sheepskin, wool hats and scarves
+1301 | IGUI_ALifeUI_38ab755828fcbe55 | winter ranger jackets, wool hats and scarves
+1302 | IGUI_ALifeUI_2226331c5b8fb851 | winter leather coats, scarves and gloves
+1303 | IGUI_ALifeUI_4124bee32e1ab2a5 | winter stolen coats, wool hats and scarves
+1304 | IGUI_ALifeUI_7d1479ce189ac415 | winter field coats, hard hats and mufflers
+1305 | IGUI_ALifeUI_6bc49bb525fb50ea | winter greatcoats and wool hats
+1306 | IGUI_ALifeUI_78f18f7c251c2c07 | winter police jackets, scarves and gloves
+1307 | IGUI_ALifeUI_2127006051167d9c | winter padded coats, wool hats and gloves
+1308 | IGUI_ALifeUI_08af9cfc5412a6bf | winter turnout coats, wool hats and scarves
+1309 | IGUI_ALifeUI_3aafb18c44ecac03 | winter navy jackets, wool hats and scarves
+1310 | IGUI_ALifeUI_795111dc4534df51 | winter overcoats, wool hats and scarves
+1311 | IGUI_ALifeUI_6d60dcb34085eead | winter padded coats, wool hats and red-and-white scarves
+1312 | IGUI_ALifeUI_6611fd490b66b2c1 | winter long coats, striped scarves and wool hats
+1313 | IGUI_ALifeUI_3a0956cb165116e0 | winter sheepskin, wool hats and scarves
+1314 | IGUI_ALifeUI_0fbe50bf45214836 | winter sheepskin, red-white scarves and boots
+1315 | IGUI_ALifeUI_59d2c56b75059378 | winter sheepskin, long coats and riding boots
+1316 | IGUI_ALifeUI_7e95a97c4868c12e | winter black overcoats, wool hats and scarves
+1317 | IGUI_ALifeUI_6c55b1e667816169 | winter sheepskin, long coats and wool hats
+1318 | IGUI_ALifeUI_67c8f3691b539f15 | winter camo padded coats, wool hats and gloves
+1319 | IGUI_ALifeUI_17d0126c7854ffc7 | winter navy coats, blue-white scarves and boots
+1320 | IGUI_ALifeUI_0e7996690694a1c7 | winter turnout coats, scarves and wool hats
+1321 | IGUI_ALifeUI_5803823b7082155d | winter long coats, red-white scarves and boots
+1322 | IGUI_ALifeUI_2b6c5e5d699d70d1 | winter padded coats, gloves and wool hats
+1323 | IGUI_ALifeUI_1121eae218d6109f | winter sheepskin, scarves and farm-call boots
+1324 | IGUI_ALifeUI_74c4ce57211114ea | winter padded coats and wool hats
+1325 | IGUI_ALifeUI_71eef9b0455e94e7 | winter sheepskin, padded jackets and knit caps
+1326 | IGUI_ALifeUI_0ebc54f20abd110c | winter padded coats over dungarees, wool hats
+1327 | IGUI_ALifeUI_1e7fcf8621d474b8 | winter padded jackets, wool hats and scarves
+1328 | IGUI_ALifeUI_35261cf362a1cbdf | winter sheepskin, wool hats and padded trousers
+1329 | IGUI_ALifeUI_6f438d5d686bd0a4 | winter sheepskin, the cut, wool hats and scarves
+1330 | IGUI_ALifeUI_2e187713431b108c | winter jackets, wool hats and scarves
+1331 | IGUI_ALifeUI_47220a1a624248af | winter padded coats, wool hats and black gloves
+1332 | IGUI_ALifeUI_2dfe48c926caef18 | winter varsity jackets, wool hats and hockey pads
+1333 | IGUI_ALifeUI_427ae4bc7d126100 | winter sheepskin, officer coat and wool hats
+1334 | IGUI_ALifeUI_49eb4f40195050c2 | winter sheepskin, padded coats and wool hats
+1335 | IGUI_ALifeUI_462dd136243b551f | winter hunting coats, wool hats and gloves
+1336 | IGUI_ALifeUI_7aec3e4871b16acd | winter wool coats, scarves and gloves
+1337 | IGUI_ALifeUI_3fd3503848d311d5 | winter sheepskin, scarves and wool hats
+1338 | IGUI_ALifeUI_4bc4363628fe55fd | winter padded coats, wool hats and scarves
+1339 | IGUI_ALifeUI_0c6eebc6584b5d5f | winter sheepskin, the cut, cowboy hats and scarves
+1340 | IGUI_ALifeUI_4c92d3ac4388a9f2 | winter sheepskin, the cut, wool hats and white scarves
+1341 | IGUI_ALifeUI_69cf3e65370e97cd | winter long leather and sheepskin coats
+1342 | IGUI_ALifeUI_3c3903e00a0592e2 | winter padded camo, sheepskin and wool hats
+1343 | IGUI_ALifeUI_70e31dc562d52fce | winter sheepskin, white scarves and boots
+1344 | IGUI_ALifeUI_24ae51bb6aff6dad | winter coats, wool hats and black scarves
+1345 | IGUI_ALifeUI_449c63803cd03ad6 | winter coats, wool hats and scarves
+1346 | IGUI_ALifeUI_03172abc4a1d8749 | winter coats, red scarves and wool hats
+1347 | IGUI_ALifeUI_1de4bbdc4f413a9e | winter coats, blue scarves and wool hats
+1348 | IGUI_ALifeUI_6cda9ad64fe70205 | winter jackets, wool hats and black-and-white scarves
+1349 | IGUI_ALifeUI_0b79daf11da50986 | winter police jackets, watch caps and scarves
+1350 | IGUI_ALifeUI_5c543b5c36141ba2 | winter police jackets, wool hats and red-and-white scarves
+1351 | IGUI_ALifeUI_7f8427ce78e50416 | winter coats from the property room
+1352 | IGUI_ALifeUI_073b961547ca58ed | winter guard shirts and padded jackets
+1353 | IGUI_ALifeUI_7e5daab00431352a | winter deer-camp coats, wool hats and scarves
+1354 | IGUI_ALifeUI_2f236e8a75e063eb | winter padded coats, wool hats and mufflers
+1355 | IGUI_ALifeUI_0b7ae40350d05063 | winter field coats, wool hats and gloves
+1356 | IGUI_ALifeUI_26c0a33f0fefd472 | winter greatcoats, wool hats and scarves
+1357 | IGUI_ALifeUI_68b0c3664e9076d6 | winter sheepskin, padded coats and ear muffs
+1358 | IGUI_ALifeUI_1d24f38f0d56236d | winter padded coats and padded trousers
+1359 | IGUI_ALifeUI_051b06773319b61c | winter padded coats, wool hats and wellies
+1360 | IGUI_ALifeUI_2f559b7f76056886 | winter sheepskin, wool hats and back-step gloves
+1361 | IGUI_ALifeUI_5948a3513cb2d270 | winter padded coats and rubber boots
+1362 | IGUI_ALifeUI_176dffbc1651e37a | winter long coats, scarves and gloves
+1363 | IGUI_ALifeUI_6bd2a5a33587bbca | winter pruning coats and wool hats
+1364 | IGUI_ALifeUI_04c4e10936d47a61 | winter padded coats and work boots
+1365 | IGUI_ALifeUI_6e85f94a3465542f | winter overcoats, scarves and leather gloves
+1366 | IGUI_ALifeUI_46428f4c571080c7 | winter padded coats and blue-striped scarves
+1367 | IGUI_ALifeUI_28d48af343a7800d | winter padded coats and work gloves
+1368 | IGUI_ALifeUI_59c206482098da73 | winter long coats, wool hats and black boots
+1369 | IGUI_ALifeUI_6088e6bb3ead1aeb | winter camo padded coats and sheepskin hats
+1370 | IGUI_ALifeUI_445567993c583a9e | winter padded jackets, wool hats and warm trousers
+1371 | IGUI_ALifeUI_77f41ab30608f054 | winter wool coats, white scarves and gloves
+1372 | IGUI_ALifeUI_08efa4d629043cb7 | winter padded jackets, beanies and scarves
+1373 | IGUI_ALifeUI_4a665ced6f5235cb | winter coats, scarves and wool hats
+1374 | IGUI_ALifeUI_7b84dc286406bd96 | winter long coats, striped scarves and gloves
+1375 | IGUI_ALifeUI_2ab66b6a23d845be | winter padded coats, red scarves and wool hats
+1376 | IGUI_ALifeUI_2ab34cf97543b4e1 | winter coats, red-white scarves and boots
+1377 | IGUI_ALifeUI_7e90ac3860d346a7 | winter long coats, white scarves and gloves
+1378 | IGUI_ALifeUI_60ea5aa122b705f6 | winter coats, striped scarves and boots
+1379 | IGUI_ALifeUI_2965ccee4a8e0bb8 | winter sheepskin, varsity jackets and wool hats
+1380 | IGUI_ALifeUI_753e056f23b3f7ce | winter sheepskin, hide coats and fur hats
+1381 | IGUI_ALifeUI_391158c139410f89 | winter leather and sheepskin with respirators
+1382 | IGUI_ALifeUI_7bacfeab623951ad | winter sheepskin, wool hats and scrap armour
+1383 | IGUI_ALifeUI_25377dca46b4254a | winter uniform jackets over turtlenecks
+1384 | IGUI_ALifeUI_66834e3147ffd514 | winter greatcoats, berets and wool hats
+1385 | IGUI_ALifeUI_363c5658636a00e2 | winter greatcoats, wool hats and black gloves
+1386 | IGUI_ALifeUI_7e95afab253f3cab | winter sheepskin, wool hats and gloves for the cab
+1387 | IGUI_ALifeUI_372b853b7907f351 | winter barn coats, sheepskin and wool hats
+1388 | IGUI_ALifeUI_7e5c224c3e8cf6f9 | winter varsity jackets, beanies and scarves
+1389 | IGUI_ALifeUI_67837ab03f2a8059 | winter army coats, wool hats and scarves
+1390 | IGUI_ALifeUI_54eb1f285a0743ba | winter padded coats, sheepskin and wool hats
+1391 | IGUI_ALifeUI_23f1e2a2506bb2b5 | winter sheepskin coats and wool hats
+1392 | IGUI_ALifeUI_057432eb01554570 | winter padded coats, knit hats and striped scarves
+1393 | IGUI_ALifeUI_3b5803495605a927 | winter turnout coats, scarves and gloves
+1394 | IGUI_ALifeUI_02b136f7396fca17 | winter padded hunting coats and wool hats
+1395 | IGUI_ALifeUI_4d836887268d05a9 | winter sheepskin over dungarees
+1396 | IGUI_ALifeUI_2ec30a3f66ce5a6e | winter civilian watch
+1397 | IGUI_ALifeUI_2455a72a0440942c | winter padded coats, plaid and wool
+1398 | IGUI_ALifeUI_08899b507c71c458 | winter padded coats, striped scarves and boots
+1399 | IGUI_ALifeUI_1570efaf522bae0b | winter padded coats, striped scarves and wool hats
+1400 | IGUI_ALifeUI_5833d61467c043f9 | winter padded coats, scarves and boots
+1401 | IGUI_ALifeUI_3d78427b77d3447b | winter wool coats, white scarves and boots
+1402 | IGUI_ALifeUI_0394eb5f23653616 | winter sheepskin, padded coats and wool scarves
+1403 | IGUI_ALifeUI_12d976576d80cbcf | winter padded coats, red scarves and boots
+1404 | IGUI_ALifeUI_3780c3441c218020 | winter black coats, striped scarves and gloves
+1405 | IGUI_ALifeUI_354c73634acbae2b | winter padded coats, black scarves and wool hats
+1406 | IGUI_ALifeUI_5dbbe22351cb7412 | winter padded coats, black scarves and boots
+1407 | IGUI_ALifeUI_0544be5c5f712102 | winter coats and wool hats
+1408 | IGUI_ALifeUI_1c2686a3166fab5f | winter padded coats, blue scarves and boots
+1409 | IGUI_ALifeUI_05fe3bce36cf07d3 | winter padded coats, scarves and lamp helmets
+1410 | IGUI_ALifeUI_475d2bba05168261 | winter padded coats, hi-vis and wool hats
+1411 | IGUI_ALifeUI_434ad1150bbb8d73 | winter barn coats, scarves and riding boots
+
+##### kalıp (birleşik yazı) #####
+# Oluşturucu ekranı.
+1412 | IGUI_ALifeUI_0e5643a67416b627 | {x} choices
+1413 | IGUI_ALifeUI_634730e472bcdbb4 | {x} COLOR: CUSTOM
+1414 | IGUI_ALifeUI_65ebab0c4a88df9e | {x} COLOR: NATIVE ITEM COLOR
+1415 | IGUI_ALifeUI_26c5c3e730940443 | {x} makeup
+1416 | IGUI_ALifeUI_7c22ffc428adf1f8 | {x} (CONTINUED)
+1417 | IGUI_ALifeUI_3923f22e2ffe7ef4 | {n} item
+1418 | IGUI_ALifeUI_5da2386f0f3afaf2 | {n} items
+1419 | IGUI_ALifeUI_754bfb8e6a407257 | COLLIDES WITH {x}
+1420 | IGUI_ALifeUI_2cac7666457684e6 | Custom ({x})
+1421 | IGUI_ALifeUI_318426ad05a48e15 | {n} weight
+1422 | IGUI_ALifeUI_5b455bf648f480f9 | {n} SPAWN OPTIONS
+1423 | IGUI_ALifeUI_3c5f7f4d066e9e75 | {n} ATTACHED TO THIS WEAPON
+1424 | IGUI_ALifeUI_5d11fbff02ef50d9 | {n} audio
+1425 | IGUI_ALifeUI_3a56cca72e369af1 | Faction voice sample: {x}
+1426 | IGUI_ALifeUI_20ea0ab70b824085 | AUDIO {x}
+1427 | IGUI_ALifeUI_5156bf837d83cd67 | AUDIO UNAVAILABLE {x}
+1428 | IGUI_ALifeUI_143ef96f2e0d24e8 | TEXT {x}
+1429 | IGUI_ALifeUI_186a61f847f592ca | World: {n}
+1430 | IGUI_ALifeUI_2aaff8e4749471ab | {x} CLEARED
+1431 | IGUI_ALifeUI_4ff4235e7d6d4dad | Lone survivors: {x}
+1432 | IGUI_ALifeUI_1c624da402559d56 | Groups: {n}-{m}
+1433 | IGUI_ALifeUI_50de788158213918 | Lone {x} / Groups {n}-{m}
+1434 | IGUI_ALifeUI_7881116166136a4f | Lone size (1-{n})
+1435 | IGUI_ALifeUI_3eaff9391e477436 | Group size ({n}-{m})
+1436 | IGUI_ALifeUI_08b8367f07ecc802 | {n} of {m} outpost kinds
+1437 | IGUI_ALifeUI_78f9cc2333c259c6 | {n} selected
+1438 | IGUI_ALifeUI_097cb81216cf8413 | {n} MAG
+1439 | IGUI_ALifeUI_3913baa72c3097c1 | {n} MAGS
+1440 | IGUI_ALifeUI_39216f902f704dd2 | {n} each
+1441 | IGUI_ALifeUI_5e66c6514faa33d5 | {n} total
+1442 | IGUI_ALifeUI_221949f808b2a350 | {n} preset
+1443 | IGUI_ALifeUI_65428973736992fb | {n} presets
+1444 | IGUI_ALifeUI_5ec0d2dc6d9551fe | {n}, NPCS: {m}
+1445 | IGUI_ALifeUI_3e651689602a559e | FACTIONS: {n}, NPCS: {m}
+1446 | IGUI_ALifeUI_391486532c56d0d7 | {n} NPCS
+1447 | IGUI_ALifeUI_3c99ea0965136080 | {n} FAILED
+1448 | IGUI_ALifeUI_45549dee38ccb71e | {n} ITEMS MISSING
+1449 | IGUI_ALifeUI_6beb007b0ae150bc | APPLY {x} TO FACTION
+1450 | IGUI_ALifeUI_368d36ff3082dada | APPLIED {x} TO ALL MEMBERS
+1451 | IGUI_ALifeUI_7ff8bfcc467a123f | MOVE TO {x}
+1452 | IGUI_ALifeUI_6fe08c0b53745f3f | {n} TEMPLATES
+1453 | IGUI_ALifeUI_4d23d80c01f59f56 | {n} RANDOM WEIGHT
+1454 | IGUI_ALifeUI_172b05ac130464c0 | {n}/4 seasons
+1455 | IGUI_ALifeUI_6234a1bb351892b8 | {x}: no clothing data
+1456 | IGUI_ALifeUI_5516abad61805698 | CATALOG ERROR: {x}
+
+##### parça (ayraçla bölünen birleşik yazı) #####
+# Oluşturucu ekranı.
+1457 | IGUI_ALifeUI_2caef245095faf2f | Custom
+1458 | IGUI_ALifeUI_0782671b1072378b | Built-in override
+1459 | IGUI_ALifeUI_740a11b6364da116 | NPC Preset
+1460 | IGUI_ALifeUI_719e7be2459ee680 | CODE COPIED
+1461 | IGUI_ALifeUI_3121c1975f15dbac | PASTE IT ON DISCORD
+1462 | IGUI_ALifeUI_2ce910eb779e4fbc | FULL LIST IN CONSOLE.TXT
+1463 | IGUI_ALifeUI_0e5ef51119b6c85f | MISSING ITEMS
+1464 | IGUI_ALifeUI_2457769028a96b16 | FACTION PACK IMPORTED
+1465 | IGUI_ALifeUI_7fdff5292839f040 | four distinct seasonal outfits
+1466 | IGUI_ALifeUI_12b1ae9e0700ff4c | incomplete or fewer distinct outfits
+1467 | IGUI_ALifeUI_04535b8f67827f75 | PREVIEW ONLY
+1468 | IGUI_ALifeUI_1c2e00015e530adc | events still follow sandbox triggers
+1469 | IGUI_ALifeUI_39426fda7d4c6921 | primary firearm
+1470 | IGUI_ALifeUI_59c554db41605744 | secondary firearm
+1471 | IGUI_ALifeUI_16d01ec125b1e94c | melee weapon

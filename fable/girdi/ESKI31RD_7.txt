@@ -1,0 +1,537 @@
+# ESKI31RD_7.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_7.txt. Yalnızca N | Türkçe yaz. 2221–2590 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_LOOT_SPOT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2221 | NPC | cookies, usually
+2222 | NPC | people hide money and guns and, sometimes, cans
+2223 | NPC | those church ladies stock for a siege
+2224 | NPC | feed, tools, sometimes whiskey
+2225 | NPC | coats, boots, and occasionally treasure
+2226 | NPC | old men hoard
+2227 | NPC | folks stop looking, and miss things
+2228 | NPC | canned goods, freezers, tools
+2229 | NPC | the back rooms, not the shelves
+2230 | NPC | bring a flashlight, and a strong stomach
+2231 | NPC | soap, bleach, hangers, you'd be surprised
+2232 | NPC | even the ones that look empty
+2233 | NPC | the bottom drawer, the pantry, the top of the fridge
+2234 | NPC | pet food is people food, in a pinch
+2235 | NPC | hooks, line, knives, sometimes beer
+2236 | NPC | screwdrivers, pliers, duct tape, the holy trinity
+2237 | NPC | you'd be amazed what kids hide
+2238 | NPC | needles, thread, scissors, all useful
+2239 | NPC | umbrellas, jackets, sometimes a bag of mints
+2240 | NPC | their cupboards are deep, and so are their drawers
+2241 | NPC | I feel awful saying so
+2242 | NPC | aspirin, bandages, razors
+2243 | NPC | people always forget the bathroom
+2244 | NPC | lift the boards, folks hide things
+2245 | NPC | a coffee can of screws, once, with a roll of cash
+2246 | NPC | rubber bands, batteries, matches, string
+2247 | NPC | the real ones, not the ones on the street
+2248 | NPC | I once found a box of crackers in one...
+2249 | NPC | people throw things up there and forget
+2250 | NPC | canning jars, sometimes whiskey
+2251 | NPC | every one, every coat, every pocket
+2252 | NPC | there's a thermos, a candy bar, a deck of cards, sometimes a flask
+2253 | NPC | hooks, line, a knife, sometimes a sandwich bag of tobacco
+2254 | NPC | kids keep gum, change, notes
+2255 | NPC | don't read the notes
+2256 | NPC | folks stop checking, and you shouldn't
+
+##### ASK_LOOT_SPOT · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2257 | NPC | that's my rule
+2258 | NPC | it hasn't worked yet
+2259 | NPC | I once found three dollars and a very old jelly bean... heh
+2260 | NPC | bottomless, and terrifying
+2261 | NPC | we found a dollar and a fossilized french fry
+
+##### ASK_LOOT_SPOT · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2262 | NPC | stocked, empty, forgotten
+2263 | NPC | line, hooks, a stove, sometimes a bottle
+2264 | NPC | nobody checks those
+2265 | NPC | folks hid cash and tins
+2266 | NPC | cellars, wells, sometimes silver
+
+##### ASK_LOOT_SPOT · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2267 | NPC | there's usually a pantry
+2268 | NPC | people hide candy
+2269 | NPC | juice boxes, crackers, sometimes a flashlight
+
+##### ASK_LOOT_SPOT · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2270 | NPC | the farms are best
+2271 | NPC | forgotten gear
+
+##### ASK_LOOT_SPOT · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2272 | NPC | all stocked, all untouched, all yours, if you need
+2273 | NPC | coins, pamphlets, once, a harmonica
+
+##### ASK_LOOT_SPOT · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2274 | NPC | first aid, flashlights, rope, tools
+2275 | NPC | nobody locks a garage
+
+##### ASK_LOOT_SPOT · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2276 | NPC | toolboxes, thermoses, spare boots
+2277 | NPC | folks kept all kinds of things
+2278 | NPC | nobody checks the back
+2279 | NPC | nails, rope, tarps
+
+##### ASK_LOUISVILLE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what about louisville" / "is louisville safe" / "what happened in louisville"
+2280 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Louisville? it's gone, I think, burned, flooded, I don't know, my cousin lives there, I can't reach him
+2281 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Don't go there, please, I'm begging you, I saw the smoke, a black column, you could see it from here!
+2282 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | They closed the bridges, both of them, so no one can cross, and the other side is... I don't want to say
+2283 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Everybody said the city was safest... more police, more EVERYTHING, and now it's the worst place there is
+2284 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | My aunt lives in the Highlands, I keep calling, a busy signal, always a busy signal
+2285 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I heard it's a graveyard, a million people, and I try not to picture it
+2286 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Louisville fell first, the big cities always do, too many people, too much panic
+2287 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | A trucker told me the interstate is a river of cars, all stopped, all empty, with the doors open
+2288 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | There were fires, you could see the glow from the ridge, then the glow stopped, which is worse
+2289 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Not worth the risk, there's nothing there but the dead, and the people who want to join them
+2290 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I heard there are survivors in the tall buildings, living on rooftops, waving flags, I'd love to believe it
+2291 | reg=civilian,family,worker,rescue|st=careful | Louisville's none of your business!
+2292 | reg=civilian,family,worker,rescue|st=careful | Go there, see for yourself, I won't stop you
+2293 | reg=civilian,family,worker,rescue|st=careful | You came from Louisville? Then stay right there, not one step closer
+2294 | reg=civilian,family,worker,rescue|st=careful | Nobody asks about Louisville unless they came out of it, did you? Let me see your arms
+2295 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | You can see a red glow on the horizon, on a clear night, to the north, that's Louisville, still burning
+2296 | role=militia | We lost contact with the city on the second day, every unit sent in, never came out
+2297 | role=rescue_medical | Louisville's hospitals were overwhelmed within hours, I know a doctor there, I haven't heard a thing
+2298 | role=rescue_clergy | Pray for Louisville, the whole city, a million souls, God help us all
+2299 | role=civilian_loner | Never liked the city... and I like it less now, stay out of it
+2300 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear | D-don't say it... don't say Louisville, please
+2301 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad | My sister lived there
+2302 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry | Louisville was a trap, and the politicians knew it
+2303 | reg=civilian,family,worker,rescue|st=friendly|mood=warm | I used to love the city
+2304 | reg=raider|st=neutral,careful | I worked there once, now I wouldn't go back for a million bucks
+2305 | reg=raider|st=neutral,careful | Whole city's dead, no power, no police, nothing but screaming at night
+2306 | reg=raider|st=neutral,careful | Smoke over the skyline for three days straight, I saw it from the ridge
+2307 | reg=raider|st=neutral,careful | Heard a lot of people fled south, towards us, which is why it's getting crowded around here
+2308 | reg=raider|st=neutral,careful | Louisville's where the money was, so I figure it'll be easy picking, but the dead are in the way
+2309 | reg=raider|st=hostile | Louisville? It's over, you want to see it so bad, go, I won't stop you
+2310 | reg=raider|st=friendly | My mom lives in Louisville, I haven't heard from her, I don't know what to do
+2311 | reg=raider|st=friendly | My ex-wife and kids are there... I think about them all the time
+2312 | reg=gang|st=neutral,careful | Louisville? My whole family's up there, I haven't heard from none of them
+2313 | reg=gang|st=neutral,careful | West End's on fire, that's what a guy told me
+2314 | reg=gang|st=neutral,careful | It's chaos, cops couldn't contain it
+2315 | reg=gang|st=neutral,careful | Heard the stadium turned into a camp, then I heard it turned into a graveyard
+2316 | reg=gang|st=hostile | Louisville? Why you asking, huh
+2317 | reg=gang|st=friendly | I've been trying to get through for days, they've got the roads blocked
+2318 | reg=club|st=neutral,careful | Rode up to Louisville on Saturday, got turned around at the bridge, soldiers everywhere
+2319 | reg=club|st=neutral,careful | I saw the river from Indiana side once, it looked clean, now I bet it's red
+2320 | reg=club|st=hostile | Louisville's a tomb, and you're headed there if you don't watch yourself
+2321 | reg=club|st=friendly | My daughter's up there, I've been trying to reach her for days
+2322 | reg=crime|st=neutral,careful | Louisville was a hub for many of my interests, now it's a casualty
+2323 | reg=crime|st=neutral,careful | The city is likely compromised beyond recovery
+2324 | reg=crime|st=neutral,careful | Local officials said they had it contained, then stopped talking
+2325 | reg=crime|st=friendly | I had connections there, I wonder who survived
+2326 | reg=prison|st=neutral,careful | Louisville? That's where I was arrested, I won't go back for anything
+2327 | reg=prison|st=neutral,careful | City's finished, everybody knows it
+2328 | reg=prison|st=hostile | Why do you want to know? You going back
+2329 | reg=prison|st=friendly | My sister lives in the Highlands, I need to find out if she's alive
+2330 | reg=outlaw|st=neutral,careful | Louisville is the last place you want to be, take it from me
+2331 | reg=outlaw|st=neutral,careful | Heard from a trucker the city's overrun, said he drove through with no lights on
+2332 | reg=outlaw|st=neutral,careful | They closed the interstate, nobody gets in or out
+2333 | reg=outlaw|st=friendly | I hope the people there are alright, I really do
+2334 | role=deserter|st=neutral,careful | They told us Louisville was lost, we were to hold the line south of it
+2335 | reg=law|st=neutral,careful | Louisville Metro is not responding, we've lost contact
+2336 | reg=law|st=neutral,careful | They got hit hard and fast, we heard the calls for help on the radio, then nothing
+2337 | reg=law|st=neutral,careful | Last report said the downtown was lost, the rest is unknown
+2338 | reg=law|st=hostile | Do not attempt to travel to Louisville, it is extremely dangerous
+2339 | reg=law|st=friendly | I have family up there, I'm trying not to think about it
+2340 | role=law_sheriff|st=neutral,careful | Louisville's a lost cause, I'm told, my deputies lost three trying to get through
+2341 | reg=military|st=neutral,careful | Louisville is quarantined, all roads closed
+2342 | reg=military|st=neutral,careful | The situation there is critical
+2343 | reg=military|st=neutral,careful | Large-scale response is ongoing, that's what I've been told
+2344 | reg=military|st=hostile | Do not approach Louisville
+2345 | reg=military|st=friendly | I have a buddy there, I'm worried sick
+2346 | role=soldier_nco|st=neutral,careful | They called it a containment zone, it was a slaughter
+2347 | role=soldier_green|st=neutral,careful | I heard it's really bad up there... I hope my cousin is okay
+2348 | reg=elite|st=neutral,careful | Louisville is not a place anyone wants to go
+2349 | role=mercenary|st=neutral,careful | Louisville's got money in it, if you can get past the dead
+2350 | role=militia|st=neutral,careful | Smoke over the city for days, we could see it from the ridge
+2351 | role=militia|st=neutral,careful | Folks from Louisville came down here begging for help, we turned them away, may God forgive us
+2352 | role=militia|st=friendly | We took in a family from Louisville, they told us stories I can't repeat
+2353 | reg=civilian,family|tmp=fresh|st=friendly,neutral | My sister lives in Louisville, off Preston Highway, I haven't heard a thing, you didn't come from there, did you?
+2354 | reg=civilian,family|tmp=fresh|st=friendly,neutral | We could see it glowing from the hill at night, whole sky orange, I thought it was pretty for a second, and then I felt sick
+2355 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,6 | They said the bridges into Louisville are shut, but they'll open them for families, we just have to wait
+2356 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=4,9999 | Don't go to Louisville, please, everybody who went north came back running or didn't come back at all
+2357 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Louisville's a little crowded right now, I'd put off the trip
+2358 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Louisville folks came down 31W the first week, half of 'em were bit, that's how we got it so bad down here
+2359 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Big city means big crowds, big crowds of them, now, don't
+2360 | reg=civilian,family,worker,rescue|st=hostile | Go on to Louisville, then, it'll eat you and save me the trouble
+2361 | reg=worker|st=friendly,neutral|world=vehicle,cars | Drove the Louisville bread route twelve years, last run, the Watterson was bumper to bumper and nobody in the cars
+2362 | reg=worker|st=friendly,neutral|world=vehicle | Truck plant up there had a whole second shift that never clocked out
+2363 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | Every hospital in Louisville was on diversion by Saturday night, diversion to where, nobody could say
+2364 | reg=rescue|role=rescue_clergy|st=friendly,neutral | We had a sister church in Louisville, their bell rang for a whole day, then it didn't
+2365 | reg=law,swat|st=friendly,neutral | Louisville PD was requesting mutual aid on day one, by day three they quit requesting anything
+2366 | reg=law|role=law_trooper,law_deputy,law_officer|st=friendly,neutral | Worked traffic at the county line on 31W the first night, everybody coming out of Louisville had the same look
+2367 | reg=law,swat|st=careful,hostile | You're not going north, and neither is anybody else, back up
+2368 | reg=military|st=friendly,neutral | Louisville's been written off, it's marked that way on the map in the command tent
+2369 | reg=military|tmp=seasoned,veteran|st=friendly,neutral|day=4,9999 | We pushed a company into the city on day four, came back with half, don't go
+2370 | reg=elite | Louisville is a no-go, do not attempt it
+2371 | reg=military|st=careful,hostile | Nothing you need to know about Louisville, keep your distance
+2372 | reg=outlaw,raider,prison|st=friendly,neutral | Lot of empty stores in Louisville, lot of hungry dead standing out front of 'em, too, Tempting, though
+2373 | reg=crime|st=friendly,neutral | Had a buyer in Louisville, had, now I've got his truck
+2374 | reg=club|st=friendly,neutral | Rode through Louisville day one to get out, wouldn't ride back for all the chrome in Kentucky
+2375 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Louisville's dead, same as you're gonna be if you keep hanging around
+2376 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Why, you got people there? Nobody's got people there anymore
+2377 | reg=civilian|tmp=fresh|st=friendly,neutral | You could see it burning off the ridge on the seventh, the whole north sky
+2378 | reg=family|st=neutral|mood=sad | My sister's up there, I've got a phone number in my pocket that don't do anything
+2379 | reg=worker|tmp=seasoned|st=neutral|world=vehicle | Nothing's come south out of there since the eighth, nothing, not one vehicle
+2380 | role=rescue_medical|st=neutral|mood=grim | The hospitals up there called for help on the fifth, then they quit calling
+2381 | role=rescue_clergy|st=neutral | A million people, I can't hold a number like that in my head, so I don't try
+2382 | reg=civilian|tmp=seasoned|st=neutral|mood=grim | I watched the lights go out from my roof, it went in order, that's what I can't shake
+2383 | role=law_deputy|st=neutral|mood=grim|world=road | Last traffic I heard from up there was somebody reading street names, just names
+2384 | role=soldier_nco|tmp=veteran|st=neutral | Louisville's a closed problem, that's the phrase they used, I've chewed on it since
+2385 | role=elite_delta|tmp=veteran|st=neutral | Louisville? Nobody I know went back, wouldn't for a thousand bucks
+2386 | reg=club|st=neutral | I rode to the bridge on the sixth, I turned around at the bridge, ain't going back
+2387 | reg=raider,crime|tmp=predator|st=hostile,neutral | City's full of goods and full of them, everybody wants the first, forgets the second
+2388 | reg=civilian,family|tmp=fresh|st=hostile|mood=sad | Don't, my whole family's up there, don't say that name to me
+2389 | reg=raider|st=neutral,careful | Louisville? It's gone, {g:pal|lady}, burned, overrun, finished
+2390 | reg=club|st=neutral,careful | City's lost, {g:brother|sister}, no question
+2391 | reg=law|tmp=seasoned,veteran|st=friendly,neutral | {sir}, Louisville is lost, I'm saying it plain because somebody ought to
+2392 | reg=gang|st=friendly,neutral | That's home, {g:man|lady}, was, our block burned the second night and I watched it from the interstate
+
+##### ASK_LOUISVILLE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2393 | NPC | I'll never know
+
+##### ASK_LOUISVILLE · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2394 | NPC | the lights, the river, the Derby
+
+##### ASK_MEDS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you have medicine" / "got any bandages" / "do you have antibiotics"
+2395 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'd help you if I could, I've got an aspirin and a sock for a sprain
+2396 | reg=civilian,family,worker,rescue|st=careful | I can't, please, step back
+2397 | reg=civilian,family,worker,rescue|st=careful | I'm not a pharmacy
+2398 | reg=civilian,family,worker,rescue|st=careful | Find a doctor
+2399 | reg=law|st=friendly,neutral|world=road | Medic's down the road at the school gym, they're out of antibiotics, though
+2400 | reg=law|st=careful | Not here, move along
+2401 | reg=military,swat,elite|st=friendly,neutral | Meds are for our own, try the aid station
+2402 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Medicine? Everybody wants it, nobody gives it away
+2403 | reg=outlaw,raider,gang,club,crime,prison|st=careful | You think I'd share my painkillers? Funny
+2404 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Bleed on somebody else's porch
+2405 | st=friendly,neutral | I don't have anything, if I find some, I'll remember you
+2406 | st=hostile | Sick? Good, stay away from me
+2407 | role=rescue_medical|st=friendly,neutral | I'd give you something if I could, but my stock is for the dying, and even that's thin
+2408 | role=rescue_medical|st=friendly,neutral | Tell me your symptoms, and I'll say what I'd do, but I can't hand over pills
+2409 | role=rescue_medical|st=careful | No medicine for strangers
+2410 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Medicine? I wish, I've got a half bottle of aspirin, and I need it
+2411 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | No, I'm so sorry, I don't have anything, not even a bandage!
+2412 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | W-we're out
+2413 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Ask a nurse, a pharmacist, a vet!
+2414 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't have anything, I'm sorry
+2415 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Meds are rarer than gold
+2416 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Try the pharmacy back rooms, the vet clinics, the nursing homes
+2417 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I can tell you what helps, but I can't give it
+2418 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | If it's serious, find someone who knows medicine
+2419 | reg=civilian,family,worker,rescue|st=friendly | I wish I could, truly
+2420 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Medicine? I take whiskey for everything
+2421 | reg=raider|st=hostile | Medicine? A bullet cures everything, ask anyone!
+2422 | reg=raider|st=hostile | You're hurt? Good, it'll teach you!
+2423 | reg=raider|st=hostile | Find a doctor, if you can find one!
+2424 | reg=gang|st=hostile | Meds? Ain't got none, and wouldn't give you any!
+2425 | reg=gang|st=hostile | So you bleed, so what!
+2426 | reg=club|st=hostile | Medicine? Go find a hospital
+2427 | reg=club|st=hostile | I don't share, not with hostile strangers
+2428 | reg=crime|st=hostile | Medical supplies are for friends only
+2429 | reg=prison|st=hostile | I've got nothing, nothing, go away!
+2430 | reg=law|st=hostile | No supplies for hostile individuals
+2431 | role=militia|st=hostile | We keep our medicine for neighbors, not threats
+2432 | reg=family|tmp=fresh|st=friendly | I have half a bottle of children's Tylenol, it's grape, it's all I have, but take some if it's bad
+2433 | reg=family,civilian|tmp=fresh|st=friendly | I've got Band-Aids with cartoon dogs on 'em, my son picked them out, here, take the box
+2434 | reg=family|tmp=fresh|st=neutral,careful | My husband needs his insulin and we're almost out, I can't give you anything, please understand
+2435 | reg=civilian,family|tmp=fresh|st=careful,hostile | Are you bit? Is that why you want medicine? Don't come any closer!
+2436 | reg=civilian|tmp=seasoned|st=neutral | The pharmacy in Muldraugh got cleaned out Saturday, check the medicine cabinets in the nice houses up the hill
+2437 | reg=civilian,worker|tmp=seasoned|st=neutral | Aspirin, a roll of tape, and some peroxide, I'll trade you the tape, not the aspirin
+2438 | reg=civilian,worker|tmp=seasoned|st=careful,hostile | Medicine's the last thing anybody gives up, you know that, don't ask me again
+2439 | reg=worker|st=friendly | Plant first aid box had gauze and burn gel, I got some of the gauze, here, take two pads
+2440 | reg=family|role=family_elder|st=friendly,neutral | Clean it with boiled water, wrap it tight, change it every day, that's all the medicine I got for you
+2441 | reg=rescue|role=rescue_medical|st=friendly,neutral | Show me where it hurts, if it's a scratch from one of them, I need to know before I waste gauze on it
+2442 | reg=rescue|role=rescue_medical|st=neutral | I've got antibiotics for maybe three people, you don't look septic, keep it clean and come find me if it goes red
+2443 | reg=rescue|role=rescue_clergy|st=friendly,neutral | I can offer iodine and a prayer, the iodine stings worse
+2444 | reg=rescue|st=careful | Stay over there and tell me your symptoms, fever? Sweats? Anybody bite you?
+2445 | reg=law|tmp=veteran|st=neutral | Hospital in Louisville's gone, I heard Rosewood clinic had a nurse still working, can't promise
+2446 | reg=law|st=careful,hostile | You asking for medicine or casing my car? Back up
+2447 | reg=military|tmp=fresh|st=friendly | I got a field dressing, I don't really know how to put it on you, but I can hand it over
+2448 | reg=military|tmp=seasoned|st=neutral | Aid station moved twice this week, last I heard it was at the Fallas Lake lodge, head there
+2449 | reg=military|tmp=veteran|st=neutral,careful | Roll up your sleeves first, no bite, you get a bandage, bite, you get a different conversation
+2450 | reg=elite|st=friendly,neutral | One field dressing, pressure, then wrap, go
+2451 | reg=elite|st=careful,hostile | Negative, our kit is mission stock
+2452 | reg=outlaw,crime|st=neutral | Got some pills off a vet's office, dog antibiotics work on people, mostly, price is steep
+2453 | reg=outlaw|st=friendly | Moonshine on the cut and a sock to bite, that's the outlaw clinic
+2454 | reg=raider,gang|tmp=predator|st=neutral | Painkillers? Oh, we got painkillers, you'd empty your whole life out for 'em by Friday
+2455 | reg=raider,prison|tmp=predator|st=hostile | I'll give you something to need medicine for, keep asking
+2456 | reg=club|st=neutral,careful | Doc rides with us, Doc don't treat strangers
+2457 | reg=crime|st=neutral | I have codeine, I have penicillin, I also have a very long list of people who owe me
+2458 | reg=prison|st=neutral,careful | Infirmary's where I left it, go break in, they got a lock on the pill cage you'll love
+2459 | reg=prison,raider|tmp=predator|st=hostile,careful | Bleeding, huh? Hahaha, they can smell that, you know
+2460 | reg=civilian|tmp=fresh|st=friendly,neutral | There's aspirin in my bag and it rattles less every single day
+2461 | reg=worker|tmp=seasoned|st=friendly,neutral | Vet supply, same antibiotics, bigger bottles, and nobody's touched them
+2462 | role=rescue_medical|st=neutral,friendly | Tell me what's wrong first, half of what folks ask me for, they don't need
+2463 | role=rescue_clergy|st=friendly | Folks bring me their leftover pills and I keep 'em in a shoebox, come look
+2464 | role=law_deputy|st=neutral | Pharmacies got hit first, then hit again by the ones after the good stuff
+2465 | role=soldier_nco|tmp=veteran|st=neutral | Medic carries it, medic decides, that ain't me being difficult, that's the rule
+2466 | role=family_elder|st=friendly,neutral | Heart pills, pressure pills, and pills I quit asking about, take what fits you
+2467 | role=crime_member|st=neutral|world=vehicle | Antibiotics are worth more than a car right now, I'd know, I've priced both
+2468 | reg=raider,gang|tmp=predator|st=hostile | Medicine, yeah, we took a bag of that off a fella Tuesday, wonder how he's doing
+2469 | reg=law|st=friendly,neutral|world=vehicle | There's a first aid kit in the cruiser, I'll get you a bandage, {sir}, stay right where you are
+2470 | reg=swat|st=neutral,careful | Team medic keeps the kit, not for civilians, sorry, {sir}
+2471 | reg=gang|st=careful,neutral | Pharmacy on {street} is ours, we cleaned it out the first night, you're about a week late
+
+##### ASK_MEDS · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2472 | NPC | I need everything I have
+
+##### ASK_MEDS · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2473 | NPC | I'd give you my own
+
+##### ASK_MEDS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2474 | NPC | it doesn't work, but it takes the edge off
+
+##### ASK_MEDS · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2475 | NPC | we used the last on my son's arm
+2476 | NPC | someone who knows
+2477 | NPC | I'm praying for you
+
+##### ASK_MEDS · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2478 | NPC | I've got none to spare
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2479 | NPC | I'd rather not discuss them
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2480 | NPC | wouldn't you?
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2481 | NPC | a line of trucks, headlights off, no one waved
+2482 | NPC | I stood in the road like a fool
+2483 | NPC | he couldn't look at me
+2484 | NPC | I think he was ashamed
+2485 | NPC | I decided that on Tuesday
+2486 | NPC | I feel lighter since
+2487 | NPC | I saw one cry at a barricade
+2488 | NPC | I wanted to hug him
+2489 | NPC | we waited
+2490 | NPC | the waiting is over
+2491 | NPC | like a fist
+2492 | NPC | and we're inside
+2493 | NPC | it circled once
+2494 | NPC | and it went away
+2495 | NPC | I said, "I'm trying"
+2496 | NPC | he looked away
+2497 | NPC | I wasn't there, but I heard it
+2498 | NPC | I'll never forget the sound
+2499 | NPC | and we're not in it
+2500 | NPC | I waved at them
+2501 | NPC | I feel foolish now
+2502 | NPC | or deserted
+2503 | NPC | I can't blame the second kind
+2504 | NPC | and I hope they're looking for us
+2505 | NPC | I don't know where
+2506 | NPC | I write him letters
+2507 | NPC | I don't mail them
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2508 | NPC | I'm choosing to believe that
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2509 | NPC | nobody says it, but we know
+2510 | NPC | if they were here, we'd see them
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2511 | NPC | I'm starting to worry
+2512 | NPC | I keep saying that to myself
+
+##### ASK_MILITARY · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2513 | NPC | it's been a long lunch
+2514 | NPC | mostly to make myself feel better
+
+##### ASK_MILITARY · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2515 | NPC | and out of the army's sight
+2516 | NPC | I don't care for either
+2517 | NPC | it didn't see me
+
+##### ASK_MILITARY · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2518 | NPC | I know what a retreat looks like
+2519 | NPC | I saw it here
+2520 | NPC | I don't blame them
+2521 | NPC | then they left in the night
+2522 | NPC | the sergeant wouldn't meet my eye
+
+##### ASK_MILITARY · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2523 | NPC | I'll never forget his face
+2524 | NPC | the buses never came
+2525 | NPC | we're still waiting
+
+##### ASK_MILITARY · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2526 | NPC | he cried when he told me
+2527 | NPC | where are the tanks??
+2528 | NPC | that's what I want to know
+2529 | NPC | like, as scared as us
+
+##### ASK_MILITARY · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2530 | NPC | I'm a neighbor with a rifle
+2531 | NPC | there's a difference
+2532 | NPC | neither works
+
+##### ASK_MILITARY · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2533 | NPC | they're terrified boys... mostly
+2534 | NPC | terrified and ashamed
+2535 | NPC | he'd left his men
+
+##### ASK_MILITARY · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2536 | NPC | good folks, scared folks
+2537 | NPC | then they were gone
+2538 | NPC | I wouldn't hold my breath
+
+##### ASK_MILITARY · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2539 | NPC | he was nineteen, tops
+2540 | NPC | he cried when I tried to go home
+2541 | NPC | they're organized, I'll say that
+2542 | NPC | until it counts
+2543 | NPC | said they'd pay later
+2544 | NPC | later never came
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2545 | NPC | I miss Wednesday
+2546 | NPC | that's the crazy part
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2547 | NPC | a proper lunch, at a proper table
+2548 | NPC | ice, rattling in a glass
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2549 | NPC | a whole family around the table, the clatter
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2550 | NPC | lit streets, lit windows
+2551 | NPC | the glow of the TV
+2552 | NPC | I'd trade my boots
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2553 | NPC | the smell of it
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2554 | NPC | it's a skill
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2555 | NPC | and my pillow
+2556 | NPC | and not being afraid
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2557 | NPC | and I miss the people who took it for granted, including me
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2558 | NPC | I'd even take the loss
+2559 | NPC | I never realized that was a luxury
+2560 | NPC | I'd watch an infomercial for a mop right now
+2561 | NPC | I'm serious, I'd weep
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2562 | NPC | she never knew she did it
+2563 | NPC | I never told her
+2564 | NPC | I'm forty-three, and I miss being tucked in by my mother
+2565 | NPC | I'd trade a lot for that snore
+2566 | NPC | I miss the clatter of forks
+2567 | NPC | and the fighting over the last roll
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2568 | NPC | I'd give them the ladder, now
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2569 | NPC | I didn't know it was a thing you could lose
+2570 | NPC | I thought you just had it
+
+##### ASK_MISS · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|mood=calm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2571 | NPC | those three, in that order
+2572 | NPC | not the news, the songs between the news
+
+##### ASK_MISS · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2573 | NPC | not that acorn mess
+2574 | NPC | I'd trade a squirrel for a pinch
+2575 | NPC | she never let me down
+
+##### ASK_MISS · role=elite_delta|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2576 | NPC | That's enough about that
+
+##### ASK_MISS · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2577 | NPC | he whistled off-key every morning
+2578 | NPC | I never told him to stop
+2579 | NPC | the clatter, the noise
+2580 | NPC | the little ones underfoot
+2581 | NPC | and a morning with nothing to do
+
+##### ASK_MISS · role=family_elder|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2582 | NPC | Well, I got my quiet house, didn't I
+
+##### ASK_MISS · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2583 | NPC | the paper hats, the sticky cake
+2584 | NPC | the squealing
+2585 | NPC | dishes in the sink, TV on, kids fighting over the remote
+2586 | NPC | and them being safe when I did
+
+##### ASK_MISS · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+2587 | NPC | and, like, normal
+2588 | NPC | and Friday night
+2589 | NPC | and my room
+2590 | NPC | and my stupid posters

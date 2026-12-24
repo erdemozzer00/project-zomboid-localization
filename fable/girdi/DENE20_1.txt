@@ -1,0 +1,47 @@
+# PAKET DENE20 · Project A-Life · Türkçe yerelleştirme denemesi · 20 satır
+# Çıktı dosyası DENE20_1.txt. Sadece 1–20 arasındaki numaralı satırları birer kez, sırayla N | Türkçe biçiminde ver. Not, başlık ve etiket ekleme.
+# 1993, Kentucky. Zombi salgını gündelik hayatı kesintiye uğratmış. NPC oyundaki diğer karakter, OYUNCU ise oyuncunun kendi ağzından seçtiği konuşma düğmesi. Birbirlerine tekil hitap ediyorlar.
+# İlk 18 satır konuşma penceresinde. Her başlık ayrı bir durum. Alternatiflerden yalnızca biri duyulur. Numarasız · satırları daha önce onaylanmış Türkçe bağlamdır. Bunları değiştirme veya çıktıya katma.
+# 19–20 arayüz metni. {mhz} her satırda aynı yazımla bir kez kalacak. Başka yer tutucu, %% veya \n yok.
+
+##### İlk hafta · bir sivilin başına gelenler #####
+# 1 oyuncunun sorusu. NPC 2, 3 veya 4 ile cevap verir. Üçü farklı olasılık.
+1 | OYUNCU | What happened to you?
+2 | NPC · alternatif A | I was at work. Normal day, coffee, emails. Then Debbie from accounting bit Steve
+3 | NPC · alternatif B | I came home and my husband was in the kitchen eating.. not food. Not food
+4 | NPC · alternatif C | One minute I'm in traffic, next minute people are running between the cars. I just left it there, the car
+# 5 ve 7 ayrı seçenekler. 5 seçilirse olası cevaplardan biri 6. Oyuncu 7'yi seçerse NPC'nin olası cevaplarından biri 8.
+5 | OYUNCU | Did anyone get bitten near you?
+6 | NPC · gözlerini kaçırıyor | My boss. He was bitten on the hand and he was fine, totally fine, and then the next morning he- yeah
+7 | OYUNCU | I'm sorry. Really
+8 | NPC · konuşma biter | I keep thinking I should call someone. Then I remember the phones are dead
+
+##### İlk hafta · erzak isteyen oyuncu #####
+# Hayatta kalan kişinin birbirinden bağımsız iki olası cevabı.
+· OYUNCU | Can you spare anything? | ONAYLI TR | Verebileceğin bir şey var mı?
+9 | NPC · alternatif A | Spare? I don't even know what I HAVE. I grabbed random stuff. A lamp. Why did I take a lamp
+10 | NPC · alternatif B | I have like two granola bars. Sure, take one. I'm not a MONSTER
+
+##### En az iki hafta geçmiş · köpek #####
+# Bu konuşma yolunda sırasıyla ilk soru, 11, oyuncunun onaylı seçeneği ve 12 duyulur. Buster köpeğin adı. “Them” zombileri anlatıyor.
+· OYUNCU | Is that your dog? | ONAYLI TR | Bu köpek senin mi?
+11 | NPC | This is Buster. He barks at them and then hides behind me. Brave boy. Bravest coward I know
+· OYUNCU | He's lucky you found him | ONAYLI TR | Şanslıymış, sen bulmuşsun
+12 | NPC · gülümseyerek | Other way round, maybe. He's why I get up. Somebody has to feed the idiot
+
+##### Sürü söylentisi #####
+# Oyuncu civarda zombi sürüsü olup olmadığını sorar. NPC'nin iki farklı olası cevabı. 13'te “'em” zombileri, 14'te “one” bir sürüyü anlatıyor.
+13 | NPC · alternatif A | You see a crowd of 'em you don't count, you RUN
+14 | NPC · alternatif B | Some guy saw one Tuesday, that don't mean it's there today
+
+##### Farklı karşılaşmalar #####
+# Her satır ayrı karşılaşma. 15'te oyuncu mutsuz olduğunu anlatmış. 16'da korktuğunu söylemiş. 17'de özür dilemiş. 18'de Görevler sekmesini açmış, NPC bir iş için yardım istiyor.
+15 | NPC · dostça davranan bir polis | I'm so sorry.. you want me to sit with you a bit?
+16 | NPC · deneyimsiz bir sivil | Hey, scared's normal.. walk with me a while? Two scared people beats one
+17 | NPC · oyuncunun itibarı iyi, daha önce bu kişiyi kurtarmış | Stop it, you've pulled my ass out of the fire more than once
+18 | NPC · kolluk görevlisi | Citizen- sorry, old habit. I need help, you willing?
+
+##### Telsiz çağrısı #####
+# İPUCU ekranda görünen açıklama. İki farklı durumda aynı uyarı gösteriliyor. Yalnız 19'da harita işareti de var. {mhz} konuşma kanalının frekansı, MHz birimi ayrıca yazılıyor. “Mic” mikrofon.
+19 | İPUCU | You hear the call but your mic is muted. Unmute it, keep the radio on {mhz} MHz, and you can reply. The place is marked on your map anyway
+20 | İPUCU | You hear the call but your mic is muted. Unmute it, keep the radio on {mhz} MHz, and you can reply

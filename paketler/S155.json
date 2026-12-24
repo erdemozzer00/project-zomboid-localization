@@ -1,0 +1,186 @@
+{
+  "_paket": "S155 — 1.5.5 Sandbox ayarları, 59 (çeviri: harici AI; kalite incelemesi yapılmadı)",
+  "_dosya": "Sandbox",
+  "satirlar": {
+    "Sandbox_ProjectALife.PresetServer": {
+      "tr": "Sunucu büyüklüğü"
+    },
+    "Sandbox_ProjectALife.PresetServer_tooltip": {
+      "tr": "A-Life'ın oyuncu sayısına göre nasıl plan yapacağını belirler. Otomatik, kademeyi çevrimiçi görülen en yüksek oyuncu sayısına göre seçer (4'e kadar Tek kişi/Co-op, 16'ya kadar Küçük, 50'ye kadar Büyük, fazlası Dev). Tek kişi/Co-op: klasik sınırlar, dünya için tek zar, tek oyunculudaki gibi. Küçük/Büyük/Dev: oyuncu kümesi başına NPC sınırları kümedeki oyuncularla artar, sunucu sınırı yük altında düşer (isteğe bağlı), küme başına bir karşılaşma zarı atılır (her turda 2/3/4), baskınlar kümeler arasında sırayla döner, uzak gruplar arka plana alınıp uzaktaki gezgin gruplara dönüşür ve bir oyuncu yaklaşınca geri gelir; dünya havuzu ve uzaktaki gezgin grup sınırı da büyür. Tek oyunculu her zaman Tek kişi/Co-op gibi oynanır.\nVarsayılan Otomatik (1)."
+    },
+    "Sandbox_ProjectALife.PresetServer_option1": {
+      "tr": "Otomatik"
+    },
+    "Sandbox_ProjectALife.PresetServer_option2": {
+      "tr": "Tek kişi / Co-op"
+    },
+    "Sandbox_ProjectALife.PresetServer_option3": {
+      "tr": "Küçük sunucu (en fazla 16)"
+    },
+    "Sandbox_ProjectALife.PresetServer_option4": {
+      "tr": "Büyük sunucu (en fazla 50)"
+    },
+    "Sandbox_ProjectALife.PresetServer_option5": {
+      "tr": "Dev sunucu (en fazla 100)"
+    },
+    "Sandbox_ProjectALife.ClusterLinkTiles": {
+      "tr": "[Uzman] Oyuncu kümesi birleşme mesafesi (kare)"
+    },
+    "Sandbox_ProjectALife.ClusterLinkTiles_tooltip": {
+      "tr": "A-Life çevrelerindeki NPC'leri planlarken birbirine bundan yakın oyuncular tek küme sayılır. 0 ise değer Sunucu büyüklüğü ayarından alınır: 180, Dev 160.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.LedgerFoldRoom": {
+      "tr": "[Uzman] Arka plana alınan gruplar için ek yer"
+    },
+    "Sandbox_ProjectALife.LedgerFoldRoom_tooltip": {
+      "tr": "Sunucunun arka plana aldığı uzak gruplar için uzaktaki gezgin grup listesine, normal sınırın üstüne eklenen satır sayısı. 0 ise değer Sunucu büyüklüğü ayarından alınır: Tek kişi/Co-op 0, Küçük 24, Büyük 60, Dev 100.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.ClusterPerExtraPlayer": {
+      "tr": "[Uzman] Kümedeki her ek oyuncu için eklenen NPC"
+    },
+    "Sandbox_ProjectALife.ClusterPerExtraPlayer_tooltip": {
+      "tr": "Sunucuda (Küçük ve üstü) her oyuncu kümesi, Gezgin hayatta kalan sınırı (NPC) değerine ek olarak ilkinden sonraki her oyuncu için bu kadar NPC daha barındırabilir; küme sınırını aşamaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Tek kişi/Co-op 0, Küçük 3, Büyük 2, Dev 2.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.ClusterMaxCap": {
+      "tr": "[Uzman] Oyuncu kümesi başına NPC sınırı"
+    },
+    "Sandbox_ProjectALife.ClusterMaxCap_tooltip": {
+      "tr": "Sunucuda (Küçük ve üstü) bir oyuncu kümesinin barındırabileceği en fazla etkin ve yakındaki NPC sayısı. 0 ise değer Sunucu büyüklüğü ayarından alınır: sabit sınır yoktur, kümedeki oyuncularla birlikte sunucu sınırına kadar artar (Tek kişi/Co-op = Gezgin hayatta kalan sınırı (NPC); cluster_dynamic_cap kapalıyken Küçük 40, Büyük 36, Dev 32).\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.ClusterFloorCap": {
+      "tr": "[Uzman] Oyuncu kümesi başına en küçük NPC payı"
+    },
+    "Sandbox_ProjectALife.ClusterFloorCap_tooltip": {
+      "tr": "Sunucu sınırı oyuncu kümeleri arasında paylaştırılırken hiçbir küme bundan azını almaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 8, Büyük 6, Dev 5.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.ClusterRaidFloor": {
+      "tr": "[Uzman] En küçük baskın ve baskın için küme yeri"
+    },
+    "Sandbox_ProjectALife.ClusterRaidFloor_tooltip": {
+      "tr": "Sunucuda (Küçük ve üstü) doğal baskın yalnızca en az bu kadar NPC yeri olan oyuncu kümesinde başlar ve baskın üst sınırını aşmamak kaydıyla asla bundan küçük olmaz. Düşman Keşifçiler bu değerle kendi alt sınırlarından küçük olanı kullanır. 0 ise değer Sunucu büyüklüğü ayarından alınır: her kademede 4.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.CensusPerCluster": {
+      "tr": "[Uzman] Her ek oyuncu kümesi için dünya havuzu artışı"
+    },
+    "Sandbox_ProjectALife.CensusPerCluster_tooltip": {
+      "tr": "Sunucuda (Küçük ve üstü) dünya havuzu, İlçe hayatta kalan havuzu (NPC) değerine ilkinden sonraki her oyuncu kümesi için bu kadar eklenerek bulunur; İlçe hayatta kalan havuzu (NPC) değerinin 4 katını asla aşmaz. Daha küçük bir boyut ancak 6 oyun saati boyunca geçerli kaldıktan sonra kullanılır. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 40, Büyük 30, Dev 25. Preset_ExplicitValues açıkken 0, artış yok demektir.\nVarsayılan 0.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Sıfır değerinin anlamı açıklanıyor."
+      }
+    },
+    "Sandbox_ProjectALife.OfflineSquadCapScalePercent": {
+      "tr": "[Uzman] Sunucuda uzaktaki gezgin grup sınırı yüzdesi"
+    },
+    "Sandbox_ProjectALife.OfflineSquadCapScalePercent_tooltip": {
+      "tr": "Sunucuda (Küçük ve üstü) Uzaktaki gezgin grup sınırı bu yüzdeyle çarpılır; böylece daha çok oyuncu kümesinin grupları uzaktaki gezgin grup listesinde kalır. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 150, Büyük 200, Dev 250. 100 hiçbir şeyi değiştirmez.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.PopulationServerHardCap": {
+      "tr": "[Uzman] Sunucu geneli NPC sınırı"
+    },
+    "Sandbox_ProjectALife.PopulationServerHardCap_tooltip": {
+      "tr": "Tüm sunucudaki en fazla etkin NPC sayısı; bütün oyuncu kümeleri paylaşır. Sınıra ulaşılınca yeni ortaya çıkışlar bekler; kimse kaldırılmaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Tek kişi/Co-op = Gezgin hayatta kalan sınırı (NPC), Küçük 120, Büyük 200, Dev 260.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.ClusterPerfBudgetMs": {
+      "tr": "[Uzman] A-Life sunucu süresi bütçesi (tick başına ms)"
+    },
+    "Sandbox_ProjectALife.ClusterPerfBudgetMs_tooltip": {
+      "tr": "Sunucuda (Küçük ve üstü) A-Life, tick başına kendi sunucu süresini ölçer (saniyede 10 tick, her 10 saniyede ortalaması alınır). Sunucu geneli NPC sınırı, yalnızca Yük altında en düşük sunucu NPC sınırı 1-99 arasına ayarlıysa bu bütçe aşıldığında adım adım düşürülür; yeni ortaya çıkışlar ve uyanmalar bekler, kimse kaldırılmaz. 0 ise değer Sunucu büyüklüğü ayarından alınır: Küçük 8, Büyük 10, Dev 12.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.ClusterPerfMinPercent": {
+      "tr": "[Uzman] Yük altında en düşük sunucu NPC sınırı (yüzde)"
+    },
+    "Sandbox_ProjectALife.ClusterPerfMinPercent_tooltip": {
+      "tr": "A-Life süre bütçesini aşarken sunucu geneli NPC sınırının en çok ne kadar düşebileceğini, sınırın yüzdesi olarak belirler. 0 ise değer Sunucu büyüklüğü ayarından alınır: her büyüklükte 100; yani A-Life NPC'leri hiç azaltmaz, yalnızca süresini ölçer. Yalnızca sunucu süresi kazanmak için NPC sayısından vazgeçeceksen düşür. Sınır hiçbir zaman bir normal kümenin (Gezgin hayatta kalan sınırı) altına inmez ve yük azalınca dakikada yüzde 5 geri yükselir; kimse kaldırılmaz, yeni ortaya çıkışlar bekler.\nVarsayılan 0."
+    },
+    "Sandbox_ProjectALife.RaidArea_Tiles": {
+      "tr": "[Uzman] Baskın alanı boyutu (kare)"
+    },
+    "Sandbox_ProjectALife.RaidArea_Tiles_tooltip": {
+      "tr": "Otomatik bir baskın veya düşman grup bir noktaya saldırdıktan sonra o noktanın bu kadar kare çevresindeki alan dinlenir; böylece kalabalık bir üs art arda saldırıya uğramaz. Tek dinlenme, alanın içindeki herkesi kapsar. 0 ise yalnızca tam o nokta dinlenir. Yönetici baskınları bunu yok sayar.\nVarsayılan 200."
+    },
+    "Sandbox_ProjectALife.RaidArea_BigDays": {
+      "tr": "[Uzman] Büyük saldırıdan sonra alan dinlenmesi (oyun günü)"
+    },
+    "Sandbox_ProjectALife.RaidArea_BigDays_tooltip": {
+      "tr": "Tam ölçekli baskından, üs baskınından veya bir oyuncuya ulaşan karakol savaş grubundan sonra bu süre boyunca o alanı başka büyük saldırı da daha küçük düşman grup da hedef almaz. 0 bu dinlenmeyi kapatır.\nVarsayılan 4."
+    },
+    "Sandbox_ProjectALife.RaidArea_SmallHours": {
+      "tr": "[Uzman] Küçük saldırıdan sonra alan dinlenmesi (oyun saati)"
+    },
+    "Sandbox_ProjectALife.RaidArea_SmallHours_tooltip": {
+      "tr": "Düşman Keşifçiler, intikam grubu veya suikastçılar bir noktaya saldırdıktan sonra bu süre boyunca o alanı başka küçük düşman grup hedef almaz. 0 bu dinlenmeyi kapatır.\nVarsayılan 12."
+    },
+    "Sandbox_ProjectALife.OutpostsBuildSpeed": {
+      "tr": "Karakol kurulma hızı"
+    },
+    "Sandbox_ProjectALife.OutpostsBuildSpeed_tooltip": {
+      "tr": "Anında: karakol, zemini yüklenir yüklenmez kurulur ve adamları yerleşir; kısa bir takılma olur. Kademeli: her seferinde birkaç nesne kurulur; yakındayken veya bakarken ara verilir.\nVarsayılan Anında (1)."
+    },
+    "Sandbox_ProjectALife.OutpostsBuildSpeed_option1": {
+      "tr": "Anında"
+    },
+    "Sandbox_ProjectALife.OutpostsBuildSpeed_option2": {
+      "tr": "Kademeli"
+    },
+    "Sandbox_ProjectALife.HeliMusicS7": {
+      "tr": "Helikopter geçişi: 7. müzik parçası ağırlığı"
+    },
+    "Sandbox_ProjectALife.HeliMusicS7_tooltip": {
+      "tr": "Helikopter geçişinde 7. müzik parçasının göreli olasılığı. Olasılıklar, ağırlıkların toplamlarına bölünmesiyle bulunur. 0 ise hiç çalmaz.\nVarsayılan 25."
+    },
+    "Sandbox_ProjectALife.CensusArrivalsLate_tooltip": {
+      "tr": "Erken dönemden sonraki yenileme geliş hızını belirler. Gelişler erken dönemdeki hızdan bu hıza kademeli olarak düşer; yalnızca kayıpların yerini doldurur.\nVarsayılan 3.0."
+    },
+    "Sandbox_ProjectALife.CarDriveByCleanupSeconds": {
+      "tr": "Geçen araç temizliği (saniye)"
+    },
+    "Sandbox_ProjectALife.CarDriveByCleanupSeconds_tooltip": {
+      "tr": "Yoluna devam eden geçen araç, yakınında bu süre boyunca hiçbir oyuncu bulunmadığında ekibiyle birlikte kaldırılır. Kullandığın araç kalır.\nVarsayılan 180."
+    },
+    "Sandbox_ProjectALife.MeleeHpOnlyBelow": {
+      "tr": "[Uzman] Hafif yakın dövüş darbeleri: azami HP'nin bu yüzdesinin altında yalnızca HP"
+    },
+    "Sandbox_ProjectALife.MeleeHpOnlyBelow_tooltip": {
+      "tr": "Bir NPC'ye isabet eden ve azami HP'sinin bu oranından azını götüren yakın dövüş darbesi yara açmayıp yalnızca HP kaybettirebilir. 0 = varsayılan (25)."
+    },
+    "Sandbox_ProjectALife.MeleeHpOnlyChance": {
+      "tr": "[Uzman] Hafif yakın dövüş darbeleri: yalnızca HP olasılığı"
+    },
+    "Sandbox_ProjectALife.MeleeHpOnlyChance_tooltip": {
+      "tr": "Hafif bir yakın dövüş darbesinin morluk, çizik veya kesik bırakmama olasılığı, yüzde olarak. 0 = varsayılan (60)."
+    },
+    "Sandbox_ProjectALife.Safehouse_KeepOut": {
+      "tr": "NPC'leri üssünden uzak tut"
+    },
+    "Sandbox_ProjectALife.Safehouse_KeepOut_tooltip": {
+      "tr": "Davetsiz ve düşman olmayan NPC'ler, tanınan üslere (tek oyunculu/co-op) ve sahiplenilmiş güvenli evlere girmez, içlerinden de geçmez. Baskıncılar, yoldaşlar, esirler, ziyaretçiler ve telsiz yardımı etkilenmez.\nVarsayılan açık."
+    },
+    "Sandbox_ProjectALife.Safehouse_KeepOutTiles": {
+      "tr": "Üs uzak durma payı (kare)"
+    },
+    "Sandbox_ProjectALife.Safehouse_KeepOutTiles_tooltip": {
+      "tr": "Davetsiz ve düşman olmayan NPC'lerin üs çevresinde ayrıca uzak durduğu ek mesafe.\nVarsayılan 6."
+    },
+    "Sandbox_ProjectALife.KidnapTakePlayer": {
+      "tr": "NPC'ler seni esir alabilir"
+    },
+    "Sandbox_ProjectALife.KidnapTakePlayer_tooltip": {
+      "tr": "Düşman ekipler ağır yaralı oyuncuyu alıp bir süre tutabilir. Taşıdığın eşyalar o odadaki bir çantaya konur ve her zaman dışarı çıkabilirsin. Yalnızca tek oyunculu, henüz test edilmedi.\nVarsayılan kapalı."
+    },
+    "Sandbox_ProjectALife.LoadoutsModdedGunShare": {
+      "tr": "Mod silahı payı (yüzde)"
+    },
+    "Sandbox_ProjectALife.LoadoutsModdedGunShare_tooltip": {
+      "tr": "Vanilla silah listesindeki uygun bir silahın, yüklü bir moddaki uyumlu bir silahla değiştirilme olasılığı. Kaç NPC'nin silah taşıdığını değiştirmez, özel NPC teçhizatlarını da geçersiz kılmaz.\nVarsayılan 20."
+    },
+    "Sandbox_ProjectALife.ShowAdminTools_tooltip": {
+      "tr": "Sağ tık menüsündeki yönetici konsolu, ortaya çıkarma paneli, karşılaşma listesi, karakol kurucu ve baskın kurulumu. Bunları görmek için Tanılama gerekmez. Temiz bir sağ tık menüsü için bunu kapat; Oluşturucu (Insert tuşu) ve dünya durumu (Home tuşu) kendi tuşlarında ve duraklatma menüsünde kalır. Sunucudaki yöneticiler etkilenmez.\nVarsayılan açık."
+    },
+    "Sandbox_ProjectALife.PhonesFrequency_tooltip": {
+      "tr": "Telefonların bir oyun haftasında ne sıklıkta çaldığını belirler. Taşınan Cep Telefonları: Düşük'te haftada en fazla 2, Orta'da 4, Yüksek'te 7. Ofis masa telefonları: bir o kadar daha, ayrı sayılır. Ev telefonları ilk haftada: yaklaşık 3, 5 veya 7. Performans modu Hafif veya Performans iken bu ayar Düşük'te kalır.\nVarsayılan Düşük (1)."
+    },
+    "Sandbox_ProjectALife.PhonesRarity_tooltip": {
+      "tr": "Sıradan bir zombi cesedinde çalabilen ve cevaplanabilen bir Cep Telefonu bulunma sıklığını belirler. A-Life hayatta kalanında asla bulunmaz. Düşük: yaklaşık 167 cesette 1. Orta: 67'de 1. Yüksek: 33'te 1.\nVarsayılan Düşük (1)."
+    }
+  }
+}

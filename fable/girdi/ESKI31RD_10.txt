@@ -1,0 +1,447 @@
+# ESKI31RD_10.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_10.txt. Yalnızca N | Türkçe yaz. 3331–3700 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_OUTPOST #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is there a camp around here" / "any settlements" / "any walled places"
+3331 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | A camp? there are camps? tell me where, tell me anything, a rumor, a map, a direction
+3332 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Heard of a place with a wall and guards... sign says NO ENTRY, so, yeah, no entry
+3333 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | There's a settlement a few miles north, I think, I heard from a man, he didn't look well
+3334 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know, I haven't seen any, but I haven't looked, I've been too scared
+3335 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Somebody said there's a safe place at the old mill, with a fence, and a flag, and cooking smells
+3336 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Few camps, few walls, few places that aren't one bad night from falling
+3337 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | You can find one if you follow the smoke... but be careful which smoke
+3338 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Camps want something, labor, loyalty, supplies, so know what you'll give
+3339 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Trade camp at the crossroads, they take bullets, medicine, and gossip
+3340 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | There's a settlement with real walls... but they're picky, and they ask hard questions
+3341 | reg=civilian,family,worker,rescue|st=friendly | I can take you to ours, if you want to see, but you'd have to leave your weapons at the door, ha
+3342 | reg=civilian,family,worker,rescue|st=friendly | There's talk of a safe place north of here, run by some deputies, I'd love to believe it
+3343 | reg=civilian,family,worker,rescue|st=friendly | People mention one in every town, but I've never seen one with my own eyes
+3344 | reg=civilian,family,worker,rescue|st=careful | Camps? none that I'd tell you about
+3345 | reg=civilian,family,worker,rescue|st=careful | Go find your own, or build one!
+3346 | reg=civilian,family,worker,rescue|st=careful | If I knew, I'd go there myself, wouldn't I
+3347 | role=militia | We're a post, not a camp, and we don't take refugees, but there's a camp a few miles east
+3348 | role=rescue_clergy | The parish hall takes in anyone, but we're nearly full
+3349 | reg=raider|st=neutral,careful | Settlements? Walls? Yeah, there's one, and it's got my name on it
+3350 | reg=raider|st=neutral,careful | A camp with guards and a fence? Sure, I've seen them, and I've robbed two
+3351 | reg=raider|st=neutral,careful | If it has a wall, it has a gate, and if it has a gate, it has someone who'll shoot you at it
+3352 | reg=raider|st=neutral,careful | There's rumors of a big camp up north, with food and showers, I laughed when I heard
+3353 | reg=raider|st=hostile | Settlements? There's one here, and you're not welcome!
+3354 | reg=raider|st=friendly | I heard of a place, a farm with real walls, they take in anyone who can work, I'm thinking about it
+3355 | reg=gang|st=neutral,careful | Camps? Like with tents? Nah, we stay in our own turf
+3356 | reg=gang|st=neutral,careful | Some folks built a barricade around the school, they let people in for food
+3357 | reg=gang|st=neutral,careful | Safe camps are traps, they take your stuff and make you work
+3358 | reg=gang|st=hostile | Camps are for cowards!
+3359 | reg=gang|st=friendly | Heard there's one near the stadium, with soup, I might check it out
+3360 | reg=club|st=neutral,careful | There's a compound out past the county line, bikers and families, I think they take strangers
+3361 | reg=club|st=neutral,careful | Clubhouse is home, not a camp, and it's built like a bunker
+3362 | reg=club|st=hostile | You're not welcome at ours!
+3363 | reg=club|st=friendly | I could vouch for you at the compound, if you're serious
+3364 | reg=crime|st=neutral,careful | Several settlements exist, with varying degrees of hospitality
+3365 | reg=crime|st=neutral,careful | I could recommend one, though the introduction would cost
+3366 | reg=crime|st=friendly | There's a decent place, well managed, I'll write you a note
+3367 | reg=prison|st=neutral,careful | Camp? No, no, they'd ask for papers, they'd find out who I am
+3368 | reg=prison|st=neutral,careful | I'd love a camp, with a roof, and soup, and a guard to watch the night
+3369 | reg=prison|st=hostile | Stay away from camps, they're traps!
+3370 | reg=prison|st=friendly | Please, if you find one, tell me, I'll follow you anywhere
+3371 | reg=outlaw|st=neutral,careful | Few and far between, and every one of them suspicious of strangers
+3372 | reg=outlaw|st=neutral,careful | I've seen smoke from one near the ridge, I never went close
+3373 | reg=outlaw|st=friendly | I know a family with a stockade, they're good people, they'd let you in
+3374 | reg=law|st=neutral,careful | The courthouse is the closest thing we have to an official shelter
+3375 | reg=law|st=neutral,careful | We're coordinating with other groups, but nothing formal
+3376 | reg=law|st=neutral,careful | Several communities have formed, I can give you a list of the ones we trust
+3377 | reg=law|st=neutral,careful | I won't call a place secure without knowing who's holding it
+3378 | reg=law|st=hostile | Unregistered settlements are not authorized
+3379 | reg=law|st=friendly | Come with me, I'll introduce you to the group at the courthouse
+3380 | reg=military|st=neutral,careful | Official evacuation points have not been established
+3381 | reg=military|st=neutral,careful | There's a staging area at the base, but it's restricted
+3382 | reg=military|st=hostile | Unauthorized camps will be dispersed
+3383 | reg=military|st=friendly | I'd love to point you somewhere safe, friend, I really would
+3384 | role=soldier_green|st=neutral,careful | I heard the base has a camp, but they won't let us go there, I don't understand
+3385 | role=militia|st=neutral,careful | Our township is the nearest, we take in those who can work and follow rules
+3386 | role=militia|st=neutral,careful | There's a stockade at the Fisher place, twenty families, strong walls
+3387 | role=militia|st=friendly | Come with us, friend, we've room for those who need it
+3388 | reg=civilian,family,worker,rescue|st=careful,neutral | Even if I knew where, I'd keep my mouth shut
+3389 | reg=law,swat|st=friendly | We're setting up a few, but they're temporary, and not open to just anyone
+3390 | reg=law,swat|st=friendly | There's one, I can't say where, but we're always looking for good people
+3391 | reg=military,elite|st=friendly | Unknown, but I'll note your interest
+3392 | reg=outlaw,raider,gang,club,crime,prison|st=friendly | There's a place, run by folks who don't ask questions, I like it there
+3393 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | You think I'd tell you? Ha
+3394 | reg=law,swat|st=careful | There's talk, nothing official
+3395 | reg=military,elite|st=careful | Can't confirm
+3396 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Look for the biggest fence, and a lot of guns
+3397 | reg=law,swat|st=hostile | You'll get no outpost from me
+3398 | reg=military,elite|st=hostile | Move on, that location is need-to-know and you don't need to
+3399 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Plenty of places, none for you
+3400 | st=friendly,neutral | I can't give you a confirmed outpost location
+3401 | st=careful | I don't hand out other people's hiding places
+3402 | st=hostile | You're not being invited anywhere
+3403 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I like the sound of somewhere organized, doesn't mean I know where one is
+3404 | reg=military,swat,elite|st=neutral,careful | No position disclosure to an unknown civilian
+3405 | reg=rescue|st=friendly,neutral | I'd want a confirmed welcome before sending someone toward armed guards
+3406 | reg=worker|st=neutral,friendly|world=door | Putting up boards is easier than deciding who gets through the door
+3407 | reg=club,prison,outlaw|st=neutral,careful | You wouldn't give me the address of everybody you care about, same goes here
+3408 | reg=raider,crime,gang|st=careful,hostile | Keep asking where people sleep, see how friendly that makes them
+3409 | reg=civilian|tmp=fresh|st=friendly|world=generator | There's people in a walled yard somewhere, I heard a generator and I walked the other way
+3410 | reg=family|tmp=seasoned|st=friendly|world=building | We're it, four grown, two kids, a block wall and a dog scared of everything
+3411 | reg=worker|tmp=seasoned|st=friendly,neutral|world=door,fence | Anybody with a fence and a plan keeps a list on the door, get your name on a list
+3412 | role=rescue_firefighter|st=friendly|world=door | Firehouse is holding, big doors, a well, and a hundred feet of hose that's no use now
+3413 | role=rescue_clergy|st=friendly|world=door | No wall to speak of, we're just sitting in a church with the doors shut
+3414 | reg=civilian|tmp=seasoned|st=friendly | Laundry hanging on a line means they've got water to spare
+3415 | role=family_elder|st=friendly|world=building | This porch is my outpost, been on it since the fourth and I ain't lost it yet
+3416 | role=rescue_medical|st=friendly,neutral|world=building | Find the one with a nurse in it, walls are easy, people who can stitch ain't
+3417 | role=law_deputy|st=neutral | There's a couple places holding, I won't say where, you'd do the same in my boots
+3418 | role=law_sheriff|st=neutral | Everything organized in this county got that way 'cause one hard person made it so
+3419 | role=soldier_nco|tmp=veteran|st=neutral | Any position worth the name has two exits and somebody awake, ask about both
+3420 | role=soldier_green|tmp=fresh|st=neutral|world=vehicle | We were a checkpoint, then we were four guys and a truck, now I don't know what we are
+3421 | reg=elite|tmp=veteran|st=neutral | Positions change hands, anything I gave you would be three days old and dangerous
+3422 | reg=club|st=neutral|world=door | Club's got a shop with a roll door, it's ours, you'd know it if you weren't welcome
+3423 | role=crime_member|st=neutral | There's a place takes anybody who brings goods, I wouldn't describe it as safe
+3424 | role=mercenary|st=neutral | Three places hiring, two pay in food, one pays in promises, guess which one's bigger
+3425 | reg=worker|tmp=seasoned|st=neutral | A gate that swings out beats one that swings in, look at the hinges before you walk in
+3426 | reg=family,civilian|tmp=seasoned|st=neutral | A settlement's just people who agreed on rules, so ask what the rules are first
+3427 | reg=civilian,family|tmp=fresh|st=careful | I'm not telling a stranger where people sleep, ask me anything else, please
+3428 | role=civilian_loner|st=careful | I stay away from them, a camp's a bell that rings for miles
+3429 | role=law_trooper|st=careful | I'd want to know who's holding a place before I told anybody it was there
+3430 | reg=swat|st=careful|world=road | Negative on locations, if they want you, they'll find you on the road
+3431 | role=deserter|st=careful | There's a cordon post that looks like a settlement from a distance, don't make that mistake
+3432 | role=militia|st=careful | You're standing at one, Wanda reads the list and you ain't on the list yet
+3433 | reg=family|tmp=fresh|st=careful|mood=sad | We got turned away from one, they were real nice about it, that's the part that sits on me
+3434 | reg=raider|tmp=predator|st=hostile,neutral | There's a nice one about four mile out, we're going Thursday, you in or out?
+3435 | reg=gang|tmp=predator|st=hostile | The block's the only settlement that counts and you're stood on the edge of it
+3436 | role=raider_boss|tmp=predator|st=hostile | I know every walled place in this county, that's my work, yours is walking away
+3437 | reg=prison|tmp=predator|st=hostile|world=building | A wall's a wall, I don't much care which side they tell me I'm on
+3438 | reg=civilian|tmp=fresh|st=hostile|world=door | I asked that same question at three doors, go find out what that's like
+3439 | reg=civilian,worker|tmp=seasoned|st=hostile | Every place that was organized in June is a story people tell now, think on that
+3440 | reg=raider|st=neutral,careful | Why, you want a safe place? No such thing, {g:pal|lady}
+3441 | reg=club|st=neutral,careful | Camps tend to fall apart, {g:brother|sister}, someone always gets bit
+
+##### ASK_PETS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you have a dog" / "seen any dogs" / "any pets"
+3442 | reg=civilian,family,worker,rescue|st=friendly,neutral | A dog, a mutt, named Biscuit, he's- he was, I don't know, I had to leave him, I had to leave him!
+3443 | reg=civilian,family,worker,rescue|st=friendly,neutral | A cat, an orange tabby, she hated everybody, but she liked me, and I miss her so, so much
+3444 | reg=civilian,family,worker,rescue|st=friendly,neutral | Had a beagle, he followed me for three days, then he went off after a squirrel, and I hope he's alive
+3445 | reg=civilian,family,worker,rescue|st=friendly,neutral | A parakeet, believe it or not, I let it go, it was the only thing I could do
+3446 | reg=civilian,family,worker,rescue|st=friendly,neutral | Two dogs, a Lab and a shepherd, they're my security system, they bark if anyone gets close
+3447 | reg=civilian,family,worker,rescue|st=friendly,neutral | A horse, an old gelding, he's in the pasture, the grass is still green, I check on him
+3448 | reg=civilian,family,worker,rescue|st=friendly,neutral | No pets, I couldn't keep a goldfish alive, thank God I never had a dog, I'd have killed him
+3449 | reg=civilian,family,worker,rescue|st=friendly,neutral | Dog, he's my family, he's lying right over there, he doesn't talk, but he's smart
+3450 | reg=civilian,family,worker,rescue|st=friendly,neutral | Saw a stray the other day... a skinny little thing, I left a can of tuna, I don't know why, it just felt right
+3451 | reg=civilian,family,worker,rescue|st=friendly,neutral | Chickens, six of 'em, they're alive, they're eating bugs, and laying eggs, it's the one good thing
+3452 | reg=civilian,family,worker,rescue|st=friendly,neutral | I had a dog named Boone
+3453 | reg=civilian,family,worker,rescue|st=friendly,neutral | There was a cat, an orange one, who ruled the porch
+3454 | reg=civilian,family,worker,rescue|st=friendly,neutral | My horse is the reason I'm alive
+3455 | reg=civilian,family,worker,rescue|st=friendly,neutral | A parrot, can you believe that
+3456 | reg=civilian,family,worker,rescue|st=friendly,neutral | I've got a pair of beagles
+3457 | reg=civilian,family,worker,rescue|st=friendly,neutral | The kids' hamster died on the second day
+3458 | reg=civilian,family,worker,rescue|st=friendly,neutral | A stray followed me home
+3459 | reg=civilian,family,worker,rescue|st=friendly,neutral | No pets, never had any
+3460 | reg=civilian,family,worker,rescue|st=friendly,neutral | My old hound sleeps at my feet
+3461 | reg=civilian,family,worker,rescue|st=friendly,neutral | We had chickens
+3462 | reg=civilian,family,worker,rescue|st=friendly,neutral | A goat
+3463 | reg=civilian,family,worker,rescue|st=friendly,neutral | Two cats, a dog, and a rabbit
+3464 | reg=civilian,family,worker,rescue|st=friendly,neutral | My dog wouldn't leave the porch
+3465 | reg=civilian,family,worker,rescue|st=friendly,neutral | Her name's Peaches
+3466 | reg=civilian,family,worker,rescue|st=careful | Why? you after my dog?
+3467 | reg=civilian,family,worker,rescue|st=careful | My pets are my own business
+3468 | reg=civilian,family,worker,rescue|st=careful | Why do you ask
+3469 | reg=civilian,family,worker,rescue|st=careful | Keep any animal away from me, dogs bark, barking brings them, I'm not dying over somebody's pet
+3470 | role=civilian_loner|st=friendly,neutral | Hound named Duke, best friend I ever had, best partner, never lied to me once
+3471 | role=family_elder|st=friendly,neutral | A cat named Mittens, thirteen years, she sits in my lap and doesn't care that the world ended
+3472 | role=family_youth|st=friendly,neutral | My dog is the best dog in the whole world, I won't leave without him, I don't care what anyone says
+3473 | role=family_man,family_woman,family_elder,family_youth|st=friendly,neutral | The kids are devastated about the cat, we left her at the neighbor's, and I tell them she's fine
+3474 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | A cat who thinks she's a dog, and a dog who thinks he's a cat
+3475 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | I named my goldfish Bruce
+3476 | reg=civilian,family,worker,rescue|st=friendly | Want to meet her?
+3477 | reg=raider|st=neutral,careful | Had a dog, a good one, the best, until the dead got him
+3478 | reg=raider|st=neutral,careful | No, they just get you killed, barking and everything
+3479 | reg=raider|st=neutral,careful | A cat, but she ran away on day two
+3480 | reg=raider|st=hostile | Quit asking stupid questions or I'll make you my pet
+3481 | reg=raider|st=friendly | A dog, Duke, he's around here somewhere, hell of a guy
+3482 | reg=gang|st=neutral,careful | Pit bull, name's Bruiser, he's the toughest on the block
+3483 | reg=gang|st=neutral,careful | No pets, can't afford them
+3484 | reg=gang|st=hostile | My dog bites strangers, just like me
+3485 | reg=gang|st=friendly | A mutt named Spud, I'd give anything to find him
+3486 | reg=club|st=neutral,careful | A dog, Hank, rides in the sidecar... did, anyway
+3487 | reg=club|st=neutral,careful | Cats, I like cats, they don't ask questions
+3488 | reg=club|st=hostile | Don't ask about my dog unless you want to meet him
+3489 | reg=club|st=friendly | A beagle named Dolly, she's my best friend
+3490 | reg=crime|st=neutral,careful | No pets, they leave hair and evidence
+3491 | reg=crime|st=neutral,careful | A cat, it's independent, I admire that
+3492 | reg=crime|st=friendly | A dog, she's the only honest one in the family
+3493 | reg=prison|st=neutral,careful | Had a bird in the cell once, for a week, then they took it
+3494 | reg=prison|st=neutral,careful | No pets, no friends, no nothing
+3495 | reg=prison|st=hostile | Nobody! Don't ask me about anything I love!
+3496 | reg=prison|st=friendly | Always wanted a dog, maybe now I'll get one
+3497 | reg=outlaw|st=neutral,careful | Hound, best tracker I ever had, lost him in the woods yesterday
+3498 | reg=outlaw|st=neutral,careful | A horse, back at the camp, she's like family
+3499 | reg=outlaw|st=friendly | Two coonhounds, they're out hunting somewhere, bless them
+3500 | reg=law|st=neutral,careful | K-9 partner, Sasha, she's the best dog I've ever known
+3501 | reg=law|st=neutral,careful | A cat at home, I hope she's alright
+3502 | reg=law|st=hostile | Questions about pets are not relevant right now
+3503 | reg=law|st=friendly | Yes, a Labrador, she's with my wife, I hope
+3504 | role=law_sheriff|st=neutral,careful | An old bloodhound, deaf as a post, but he's my best deputy
+3505 | reg=military|st=neutral,careful | No, the Army doesn't allow it
+3506 | reg=military|st=neutral,careful | A cat back home, I miss her
+3507 | reg=military|st=friendly | A golden retriever, my mom's got him, he's the best
+3508 | role=soldier_green|st=neutral,careful | I had a hamster, it's stupid, I miss it
+3509 | role=militia|st=neutral,careful | Barn cats and a good hound, he's out on the porch
+3510 | role=militia|st=neutral,careful | Cattle dog, she herds everything, even me
+3511 | role=militia|st=friendly | Dogs and horses, they're why we stay on the farm
+3512 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=vehicle,building | Our dog Buster won't leave the porch, keeps waiting on the mail truck, mail ain't come since Thursday
+3513 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=building | I let the cat out when we left, left a whole bag of food open on the kitchen floor, I hope she's fat and mean now
+3514 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Have you seen a beagle? Dolly, pink collar, tag's got our phone number on it, not that anybody's answering
+3515 | reg=civilian,family|role=family_man,family_woman,civilian_man,civilian_woman|tmp=fresh|st=friendly,neutral | My daughter's hamster is in a shoebox in my bag, I know how that sounds, it's the one thing she asked me to save
+3516 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Dogs are good, they hear them before you do, mine growls low when one's coming, and he ain't been wrong yet
+3517 | reg=civilian,family|tmp=seasoned|st=friendly,neutral|world=road | Saw a pack running loose on the road to Irvington, somebody's pets a week ago, now they're something else
+3518 | reg=civilian,family,worker,rescue|st=hostile | Pets? I'll set my dog on you if you take one more step, how's that for pets
+3519 | reg=rescue|st=friendly,neutral|world=fire | Pulled a German shepherd out of a house fire on Main, she follows me everywhere now, won't let me out of her sight
+3520 | reg=worker|st=friendly,neutral | Farm I worked had forty head of dairy cows, nobody's milked 'em in days, you can hear 'em bawling a mile off
+3521 | reg=law,swat|st=friendly,neutral | K-9 unit had a dog named Rocco, best partner in the department, he bought his handler a head start, that's how I tell it
+3522 | reg=law,swat|st=friendly,neutral | We had a dozen calls about loose dogs the first night, animal control was the first office we lost
+3523 | reg=military|tmp=fresh|st=friendly,neutral | There's a cat living in our supply tent, Sergeant says he hates it, he saves it the tuna out of his rations
+3524 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Dogs mean people nearby, or people that used to be, either way it's worth knowing
+3525 | reg=elite|st=friendly,neutral | No, animals make too much noise
+3526 | reg=military,elite|st=careful,hostile | Any animal comes through that wire gets shot, don't bring me your dog
+3527 | reg=outlaw,crime|st=friendly,neutral | Had a coonhound named Judge, best thing about me, folks said, they weren't wrong about that
+3528 | reg=outlaw,crime|st=friendly,neutral | Got a pen of chickens out back of a place I know, pets? Hell no, that's breakfast
+3529 | reg=raider,gang,club,prison|st=friendly,neutral | Only dog I keep bites harder than the dead, name's Tater, he don't like strangers
+3530 | reg=outlaw,raider,gang,club,crime,prison|st=careful | You looking for a dog, or looking at what I'm carrying? Keep your eyes to yourself
+3531 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Last pet that wandered into our camp ended up on a spit, you look a little bigger
+3532 | reg=civilian|tmp=fresh|st=friendly,neutral | There's a beagle been following me since Riverside, I call him Buck, he ain't mine
+3533 | reg=family|st=friendly,neutral | Sadie's under the porch and won't come out, she's been under there since the sixth
+3534 | reg=worker|tmp=seasoned|st=neutral | Dogs are doing fine, better than us, they worked out to travel in threes
+3535 | role=rescue_medical|st=friendly,neutral | I miss having a dog, I'd feel better with one around, though I know that wouldn't solve everything
+3536 | role=rescue_clergy|st=friendly|mood=sad|world=door | Somebody's pointer sits at the church door every morning, waiting on his man
+3537 | role=rescue_firefighter|st=friendly,neutral | Firehouse cat quit us on the fifth, just walked off, cats know things
+3538 | reg=civilian|tmp=seasoned|st=friendly|mood=warm | I feed a cat I don't own out of a can I can't spare, don't tell nobody
+3539 | role=family_elder|st=friendly|mood=sad | Roscoe still walks to the end of the drive at three, that's when the girl come home...
+3540 | role=law_deputy|st=neutral | Animal control's one lady named June and I ain't seen her since the seventh
+3541 | role=law_sheriff|st=neutral | We've had more calls about loose dogs than about people, chew on that a while
+3542 | role=soldier_nco|tmp=veteran|st=neutral | Working dogs went out with the first convoy, I miss them more than I miss most men
+3543 | role=soldier_green|tmp=fresh|st=neutral,friendly | There was a dog at the checkpoint, Sergeant said don't feed him, everybody fed him
+3544 | reg=elite|tmp=veteran|st=neutral | A dog gets you killed or keeps you alive, depends whether you can shut it up
+3545 | reg=club|st=neutral|mood=warm | Had a blue heeler rode in the saddlebag with his head out, best passenger I ever had
+3546 | role=crime_member|st=neutral | Dogs trade good now, folks'll give up food for something that barks at night
+3547 | role=civilian_loner|st=careful|mood=sad | I had one, I'm not going to talk about the dog, ask me something else...
+3548 | reg=family|tmp=fresh|st=careful|mood=sad | The kids keep asking about the cat... I keep saying she's at the neighbor's
+3549 | reg=raider,gang|tmp=predator|st=hostile | Dogs bark, barking tells me where a house is, so I got no problem with dogs
+3550 | reg=raider|st=neutral,careful | Pets? We eat anything that moves, {g:pal|lady}
+3551 | reg=law,swat|st=careful,hostile | Keep any dog you've got leashed and quiet, {sir}, barking brings them, and then I have to deal with it
+3552 | reg=raider,gang,club,prison|st=friendly,neutral | Saw a fella trade his dog for a box of shells yesterday, that's the market now, {g:pal|lady}
+
+##### ASK_PETS · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3553 | NPC | she's friendly, mostly
+
+##### ASK_PETS · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3554 | NPC | he was a good boy, a fool, and the best listener I ever had
+3555 | NPC | I looked for her for two days
+3556 | NPC | I still leave out a saucer
+3557 | NPC | she carried me out
+3558 | NPC | she's grazing now, thank God
+3559 | NPC | he mimics the smoke detector
+3560 | NPC | scared the dickens out of me at four in the morning
+3561 | NPC | they bark at nothing, and I've learned to listen
+3562 | NPC | nothing is never nothing...
+3563 | NPC | we had a funeral in a shoebox
+3564 | NPC | it was the first time they cried
+3565 | NPC | skinny thing, one ear
+3566 | NPC | I named him Lucky
+3567 | NPC | I don't know why
+3568 | NPC | but I find myself talking to a crow
+3569 | NPC | he's deaf now
+3570 | NPC | but he knows when something's wrong
+3571 | NPC | the foxes got the last one
+3572 | NPC | I cried over a chicken
+3573 | NPC | she eats everything, including my hat
+3574 | NPC | it's a zoo, and I wouldn't change it
+3575 | NPC | I called and called
+3576 | NPC | I had to go, I had to
+3577 | NPC | she's a mutt
+3578 | NPC | she's the bravest of us all
+
+##### ASK_PETS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3579 | NPC | I'm just the can opener
+3580 | NPC | he outlived my marriage
+
+##### ASK_PLANS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3581 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Take what we need, burn what we don't
+3582 | role=raider_boss|st=friendly,neutral | Hit the pharmacy in {town} before the church people strip it, then the gun shop
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3583 | NPC | they'll fix it...
+3584 | NPC | like they said on TV
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3585 | NPC | that's the plan, right now
+3586 | NPC | sit up with the bat, if I'm not
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3587 | NPC | a wall, maybe a garden, some kind of routine
+3588 | NPC | it's coming
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3589 | NPC | and how to get there
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3590 | NPC | get even, then get the hell out
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3591 | NPC | a wedding, a house, a vacation
+3592 | NPC | they're in a drawer
+
+##### ASK_PLANS · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3593 | NPC | a small one, with friends in it
+
+##### ASK_POLICE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3594 | reg=civilian,family|st=friendly,neutral|day=4,9999 | There's a police station in {town}, but I wouldn't go knocking, the last folks who went in never came out
+
+##### ASK_POLICE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3595 | NPC | I haven't seen it since the fourth
+3596 | NPC | I hope they went home
+3597 | NPC | kindest man
+3598 | NPC | I never got his name
+3599 | NPC | she said, "I can't help you"
+3600 | NPC | she sounded so tired
+3601 | NPC | I didn't look inside
+3602 | NPC | or changed
+3603 | NPC | I can't tell which is worse
+3604 | NPC | the friend had turned
+3605 | NPC | the officer wept
+3606 | NPC | for about a day
+3607 | NPC | and people break
+3608 | NPC | told me to keep my head down
+3609 | NPC | I would've anyway
+3610 | NPC | any badge
+3611 | NPC | even a bad one
+
+##### ASK_POLICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3612 | NPC | oh, wait, the line's busy
+
+##### ASK_POLICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3613 | NPC | there are men with badges who do what they like
+
+##### ASK_POLICE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3614 | NPC | I haven't seen a cruiser in days
+
+##### ASK_POLICE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3615 | NPC | a very long one
+3616 | NPC | a nice, boring ticket
+
+##### ASK_POLICE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3617 | NPC | he turned on his own porch
+
+##### ASK_PRESIDENT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "who is the president" / "what about clinton" / "whos the president"
+3618 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The president? last I heard he was safe, in a bunker, or on a plane, or in some office with a flag behind him
+3619 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know if he's alive, I don't know if anyone is, I keep waiting for the address
+3620 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | He's supposed to say something, a president always says something, why hasn't he
+3621 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | My mother voted for him, she's going to be furious, if she's alive
+3622 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | They'd tell us if he were dead, wouldn't they? they'd have to
+3623 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Nobody's seen him in weeks, and I don't blame him, I wouldn't show my face either
+3624 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The president or anyone else, the office doesn't matter, the man doesn't matter, not now
+3625 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The president can't fix this, nobody can, he'll be the last to say it
+3626 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Rumor is he's in a bunker in West Virginia, with the cabinet, and a stack of fresh cigars
+3627 | reg=civilian,family,worker,rescue|st=careful | Politics? I'm not going there!!
+3628 | reg=civilian,family,worker,rescue|st=careful | Why, you from the government? You don't look like it
+3629 | role=militia | Commander in chief is somewhere far away, giving orders that never get here
+3630 | reg=raider|st=neutral,careful | The president? Probably hiding in a bunker with a good cigar and a bad conscience
+3631 | reg=raider|st=neutral,careful | I didn't vote for him, I didn't vote for anyone, and look how it turned out
+3632 | reg=raider|st=neutral,careful | He's got a whole army to hide behind, that makes him smarter than most
+3633 | reg=raider|st=neutral,careful | Last I heard he was on TV saying stay calm, then the TV went blank, you can guess the rest
+3634 | reg=raider|st=hostile | Don't ask me about presidents, I only follow one rule, mine!
+3635 | reg=raider|st=friendly | I hope he's alive, honestly, someone has to be in charge somewhere
+3636 | reg=gang|st=neutral,careful | The president? He don't know we exist
+3637 | reg=gang|st=neutral,careful | President ain't never done nothing for my block, why would he start now
+3638 | reg=gang|st=neutral,careful | I saw him on TV playing a saxophone, and now we're getting eaten, you tell me what that means
+3639 | reg=gang|st=neutral,careful | Last I saw he was in a suit saying everything's under control, funny
+3640 | reg=gang|st=hostile | President can kiss my ass!
+3641 | reg=gang|st=friendly | I hope someone's in charge somewhere, I really do
+3642 | reg=club|st=neutral,careful | The president, huh? I voted for the other guy, makes no difference now
+3643 | reg=club|st=neutral,careful | President's gone silent, that tells me all I need to know
+3644 | reg=club|st=neutral,careful | He'd be the first to run if he could
+3645 | reg=club|st=hostile | Don't mention that name around me
+3646 | reg=crime|st=neutral,careful | The president has bigger problems than ours, I imagine
+3647 | reg=crime|st=neutral,careful | The government has a continuity plan, and it does not include Kentucky
+3648 | reg=crime|st=neutral,careful | I'd pay good money to know where he is right now
+3649 | reg=crime|st=friendly | I hope he and his family are safe, the country needs someone at the helm
+3650 | reg=prison|st=neutral,careful | President? Couldn't pick him out of a lineup
+3651 | reg=prison|st=neutral,careful | Probably got a nice bunker, nice food, nice bed
+3652 | reg=prison|st=hostile | Why are you asking me about politics?!
+3653 | reg=prison|st=friendly | I wonder if he's thinking of us, doubt it
+3654 | reg=outlaw|st=neutral,careful | The president's busy, and so are we
+3655 | reg=outlaw|st=neutral,careful | Probably as lost as the rest of us
+3656 | reg=outlaw|st=neutral,careful | He's a long way from Knox County, and good for him
+3657 | reg=outlaw|st=friendly | If he's alive, I hope he's doing something
+3658 | role=deserter|st=neutral,careful | Commander in chief, ha, the commander never told us a thing
+3659 | reg=law|st=neutral,careful | The president is alive, as far as we know
+3660 | reg=law|st=neutral,careful | We heard a message on the radio that the president would address the nation, then nothing
+3661 | reg=law|st=neutral,careful | Wherever he is, I hope he's got a plan
+3662 | reg=law|st=hostile | That's not your concern, and it isn't mine either
+3663 | reg=law|st=friendly | I have faith in the chain of command, even now
+3664 | role=law_sheriff|st=neutral,careful | I've sent him two letters about the county's situation, he hasn't replied
+3665 | reg=military|st=neutral,careful | The president is the commander in chief, that is all I can say
+3666 | reg=military|st=neutral,careful | Orders come from the top, that's all I know
+3667 | reg=military|st=hostile | That information is classified
+3668 | reg=military|st=friendly | I hope he's working on a solution, honestly
+3669 | role=soldier_nco|st=neutral,careful | The man in charge isn't my concern, the man next to me is
+3670 | role=soldier_green|st=neutral,careful | I saw him on TV, I wonder if he's scared like me
+3671 | reg=elite|st=neutral,careful | The president is above both our pay grades
+3672 | role=mercenary|st=neutral,careful | Whoever's in charge sure as hell hasn't come looking for us
+3673 | role=militia|st=neutral,careful | The president hasn't done a thing for rural folks, never will
+3674 | role=militia|st=neutral,careful | Prayed for him at church last Sunday, he needs it more than we do
+3675 | role=militia|st=friendly | I hope he's doing right by us, I really do
+3676 | reg=civilian,family|tmp=fresh|st=friendly,neutral | The president? He's only been in since January, I bet he's never even heard of Muldraugh
+3677 | reg=civilian,family|tmp=fresh|st=friendly,neutral | The president, is he coming? The TV said he would address the nation, then the TV said nothing
+3678 | reg=civilian,family|tmp=fresh|st=friendly,neutral | The president? I voted for the other one, guess it doesn't matter now, does it?
+3679 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I don't care who's president, I care who's at the bridge and whether they'll let us over
+3680 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | The president? Last time I saw him he was on TV promising things, I don't imagine he's promising anything this week
+3681 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | President's on the far side of the wire with the rest of the country, we're on this side
+3682 | reg=civilian,family,worker,rescue|st=hostile | President don't run nothing out here, I do, get
+3683 | reg=worker,rescue|st=friendly,neutral|world=vehicle | Whoever it is, they haven't sent one truck of bottled water, you can quote me
+3684 | reg=worker|st=friendly,neutral | The president, I think, I vote for the school board, that's about the level of government I can follow
+3685 | reg=law,swat|st=friendly,neutral | Commander in chief is the president, chain of command runs through the Governor's office, can't raise either one
+3686 | reg=law,swat|st=friendly,neutral | Last directive we got came from the state police, not Washington, Washington isn't calling a sheriff in Knox County
+3687 | reg=law,swat|st=careful,hostile | Political questions won't get you through here, step back
+3688 | reg=military|tmp=fresh|st=friendly,neutral | The President is the commander in chief, uh, we're not supposed to discuss orders, or anything, sorry
+3689 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Commander in chief's in Washington, my orders come from a lot closer than that
+3690 | reg=elite|st=friendly,neutral | Chain of command is not your concern
+3691 | reg=military,elite|st=careful,hostile | Negative on questions, move away from the barrier
+3692 | reg=outlaw,crime|st=friendly,neutral | The president? He'd do alright down here, long as he can run when it counts
+3693 | reg=outlaw,crime|st=friendly,neutral | Who cares? No president ever did a damn thing for Knox County, why start now?
+3694 | reg=raider,gang,club,prison|st=friendly,neutral|world=road | President? Hahaha, I'm president of this road, pay the toll
+3695 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Don't care about politics, and I don't care for questions
+3696 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | The President can't hear you out here, nobody can
+3697 | reg=civilian|tmp=fresh|st=friendly,neutral | The president, I guess, I don't know that anybody's told him about us
+3698 | reg=family|st=neutral | He was on the TV before it went to the emergency screen, he looked tired
+3699 | reg=worker|tmp=seasoned|st=neutral|mood=funny|world=vehicle | I voted for the other fella, right now I'd take either if he brought a truck of food
+3700 | role=rescue_medical|st=neutral | I don't care who's president, I care who signs off on a supply convoy

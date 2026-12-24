@@ -324,12 +324,17 @@ local function taskGiverText(raw, missions)
         who = string.match(raw, "^Talk to (.+)$")
         template = "Talk to {who}"
     end
+    if who == nil then
+        who = string.match(raw, "^Report back to (.+)$")
+        template = "Report back to {who}"
+    end
     if who == nil then return nil end
     for _, mission in pairs(missions or {}) do
         if mission.tree == true then
             local report = mission.stages and mission.stages[2]
             if (template == "For {who}" and mission.summary == raw)
-                    or (template == "Talk to {who}" and report ~= nil and report.detail == raw) then
+                    or (template == "Talk to {who}" and report ~= nil and report.detail == raw)
+                    or (template == "Report back to {who}" and mission.log and mission.log[1] == raw) then
                 return filled(template, { who = who }, missionContext)
             end
         end
@@ -956,7 +961,13 @@ local function statusDisplayRows(s)
     local function count(key) return { count = s[key] or 0 } end
     local census = "World census: {alive} in the world, {living} living of {total}, killed {killed}, arrivals {arrivals}"
     if s.censusSetting ~= nil and s.censusSetting ~= s.censusTotal then
-        census = "World census: {alive} in the world, {living} living of {total} (this world's pool was fixed at {total} when it began; the setting now says {setting} and applies to new worlds), killed {killed}, arrivals {arrivals}"
+        local lab = ProjectALife.Experiments
+        if type(ALifeStatusWindow.censusNote) == "function" and lab ~= nil and type(lab.enabled) == "function"
+                and lab.enabled("quietworld_diag") and lab.enabled("nexttier1_fixes") then
+            census = "World census: {alive} in the world, {living} living of {total} (the setting says {setting} and also resizes this world's pool when options are applied), killed {killed}, arrivals {arrivals}"
+        else
+            census = "World census: {alive} in the world, {living} living of {total} (this world's pool was fixed at {total} when it began; the setting now says {setting} and applies to new worlds), killed {killed}, arrivals {arrivals}"
+        end
     end
     local offline = "Offline founded / refused: {founded} / {refused}"
     if s.offlineRefusedWhy ~= nil then offline = offline .. " ({reason})" end
@@ -1010,6 +1021,32 @@ local function wrapStatusRows(original)
     end
 end
 
+local function wrapStatusRaidRows(original)
+    return function(status, rows, ...)
+        local first = #rows + 1
+        original(status, rows, ...)
+        if not turkish() or type(status) ~= "table" then return end
+
+        local raid = status.raid
+        for index = first, #rows do
+            local row = rows[index]
+            if type(row.text) == "string" then
+                if type(raid) == "table" and string.find(row.text, "Raids: day ", 1, true) == 1 then
+                    row.text = filled("Raids: day {day} / first day {first}, {chance} per check, last refusal {reason}", {
+                        day = raid.day or 0, first = raid.minDay or 0,
+                        chance = "%" .. tostring(raid.chancePerCheckPct or 0),
+                        reason = statusValue(raid.lastRefusal),
+                    }) or row.text
+                elseif string.find(row.text, "Outposts: most common refusal ", 1, true) == 1 then
+                    row.text = filled("Outposts: most common refusal {reason}", {
+                        reason = statusValue(status.outpostTopRefusal),
+                    }) or row.text
+                end
+            end
+        end
+    end
+end
+
 local function install()
     if ProjectALife == nil then return end
     local phone, board = ProjectALife.PhonesClient, ProjectALife.UI2Missions
@@ -1039,6 +1076,7 @@ local function install()
     wrap(ISWorldMap, "ShowWorldMap", wrapWorldMapShow)
     wrap(ALifeStatusWindow, "new", wrapStatusNew)
     wrap(ALifeStatusWindow, "statusRows", wrapStatusRows)
+    wrap(ALifeStatusWindow, "raidRows", wrapStatusRaidRows)
     local creator, health = ProjectALife.CreatorScreen, ProjectALife.ClothingHealth
     wrap(creator, "addCombo", function(original) return wrapDropChoices(original, "presets") end)
     wrap(creator, "addNumberChoices", function(original) return wrapDropChoices(original, "conditions") end)

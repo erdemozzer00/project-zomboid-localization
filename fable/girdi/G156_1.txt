@@ -1,0 +1,275 @@
+# PAKET G156 · Project A-Life 1.5.6 · Tek dosya · 1–158
+# Çıktı dosyası G156_1.txt. Yalnız numaralı satırları, aynı sırayla ve her numarayı bir kez yaz. Son satır 158.
+# Girdi biçimi N | etiket | İngilizce. Çıktı biçimi N | Türkçe. Etiketleri, başlıkları ve # ile başlayan notları çıktıya alma.
+# 1993 Kentucky’si, zombi salgını. Oyuncu tanımadığı insanlarla karşılaşıyor, bazılarını esir alabiliyor. NPC, oyunun yönettiği karakter.
+# MENÜ, BAŞLIK, SEKME, DÜĞME ve DURUM kısa ekran metinleri. BİLDİRİM ve YÖNERGE oyuncuya seslenir. GÜNLÜK görev kaydıdır.
+# BEDEN DİLİ, NPC’nin hareketini gösteren gri altyazıdır. OYUNCU bir konuşma seçeneği, ETKİ ve RİSK aynı seçeneğin bilgi kutusundaki açıklamalardır.
+# AYAR ve İPUCU, Sandbox seçenekleri ve açıklamalarıdır. RÖTUŞ mevcut bir açıklamanın düzeltilmesidir. NPC ile başlayan etiketlerde konuşan kişi ve durum belirtilir.
+# Oyuncuya tekil hitap et. NPC bir ekibe sesleniyorsa çoğulu koru. NPC sözlerinde doğal cümle sonu noktalaması kullan. Menü ve sekmeler kısa kalsın.
+# Her {n} ve {who} alanını aynı yazımla, aynı satırda bir kez koru. %% tek yüzde işaretinin oyun dosyasındaki yazımıdır. Türkçede %%{n} biçimini kullan.
+# Kaynakta \n varsa aynı satırda iki karakter olarak \n bırak. Yeni satır açma. Kaynakta bulunmayan biçim kodu ekleme.
+# Onaylı terimler arasında esir (prisoner), direnç (resolve), ruh hali (mood), sağlık (health), itibar (reputation), üs (base) ve özel sunucu (dedicated server) var.
+# 158 dahil tüm numaraları çevir. Yalnız 158 için başlığın altındaki güncel davranış notunu esas al.
+
+##### Yeniden canlanabilecek bir ceset · sağ tık menüsü #####
+# İki alternatif. Oyun cesedi kesin olarak eşleştirdiğinde ikinci etiketi gösterir. “Will turn” ölünün zombi olarak yeniden canlanacağını bildirir. Eski “Put down” komutu “İşini bitir” olarak çevrildi.
+1 | MENÜ | Finish off
+2 | MENÜ | Finish off (will turn)
+
+##### Esir penceresi · sağ tık ve üst araması #####
+# 3. satır esir penceresini açar. Seçilen eşya artık esirin üzerinde yoksa 4. satır, eşya alındığında 5. satır görünür. 5’te {n} oyuncuya aktarılan eşya sayısıdır.
+# Pencerenin diğer sekmeleri “Emirler” ve “Arama”. Oyuncu esirin üzerindeki eşyaları arıyor. 6. satır besleme sekmesidir. “Feed prisoner” için mevcut komut “Esiri doyur”.
+3 | MENÜ | Prisoner...
+4 | BİLDİRİM | That is not on them anymore
+5 | BİLDİRİM | Taken: {n}
+6 | SEKME | Feed
+
+##### Esir penceresi · durum satırı ve bakım #####
+# 7’de {n} esirin ruh hali puanı, 8’de {n} yuvarlanmış sağlık yüzdesi. Yüzde işareti yalnız 8’de yer alıyor. Aynı satırdaki üçüncü gösterge “Direnç: {n}”. 9 bakım işlemlerini gruplar.
+7 | DURUM | Mood {n}
+8 | DURUM | Health {n}%%
+9 | BAŞLIK | Care
+
+##### Esir penceresi · yiyecek ve içecek seçimi #####
+# 10 ve 11 iki sütun başlığı. 12 ve 13 ilgili sütun boşsa görünür. Oyuncu çantasından bir yiyecek ve bir içecek seçer. 15 ikisini tek esire verir.
+10 | BAŞLIK | Food
+11 | BAŞLIK | Drink
+12 | BİLDİRİM | No food in your pack
+13 | BİLDİRİM | No drink in your pack
+14 | YÖNERGE | Pick a meal and a drink
+15 | DÜĞME | Give it to them
+
+##### Esir penceresi · Arama sekmesi ve pencere başlığı #####
+# 16 arama sürerken, 17 alınabilecek eşya bulunmayınca görünür. 18 ve 19 eşya listesinin altında. 20 tüm pencerenin başlığı, büyük harfle yaz.
+16 | DURUM | Searching...
+17 | DURUM | Nothing on them
+18 | YÖNERGE | Click an item to take it, worn clothes stay on
+19 | DÜĞME | Take all
+20 | BAŞLIK | PRISONER
+
+##### Karşılaşma · beden dili #####
+# NPC’nin hareketini üçüncü kişiyle, oyuncuyu muhatap alarak kısa anlat. 21–24 bağımsız gözlemler. Tırnak, yıldız veya konuşmacı adı ekleme.
+# 21’de NPC’nin eli hareket ediyor. 22’de NPC geri çekiliyor, 23’te gerilim azalıyor, 24’te NPC gözünü oyuncudan ayırmıyor. 23 ayrıca 27’ye olumlu yanıtın yanında görünebilir.
+21 | BEDEN DİLİ | hand drifts to the weapon
+22 | BEDEN DİLİ | eases back, keeping some distance
+23 | BEDEN DİLİ | lowers the weapon a little
+24 | BEDEN DİLİ | eyes stay on you
+
+##### İlk karşılaşma · oyuncunun sözleri #####
+# NPC önce 50–52 arasından bir söz söyler. Oyuncu tek bir seçenek seçer. 27 yalnız silahlı bir NPC ile konuşurken çıkabilir. 28 oyuncunun yoluna devam etmek istediğini anlatır.
+# 25–28 kısa konuşma düğmeleri. NPC’nin bunlara verebildiği cevaplar 53–70 arasında. Mevcut diyaloglarda 25 için “Merhaba”, 28 için “Sadece geçiyorum” kullanılıyor.
+25 | OYUNCU | Hello
+26 | OYUNCU | Are you friendly?
+27 | OYUNCU | Lower your weapon
+28 | OYUNCU | Just passing
+
+##### Esirle konuşma · Kişisel sekmesi #####
+# 29 oyuncunun esire yönelttiği tehdit. 30 ve 31 oyuncuya gösterilen sonuçlar. “Your name takes a hit” burada itibar kaybı. NPC’nin cevapları 106–139 arasında.
+29 | OYUNCU | Start talking or this gets ugly
+30 | ETKİ | Scares them, their resolve and mood drop
+31 | RİSK | They like you less, your name takes a hit
+
+##### Konuşma penceresi · çok oyunculu #####
+# Oyuncu başka biriyle konuşmakta olan tek bir NPC ile görüşmeye çalışıyor. Ekranda sistem bildirimi çıkar.
+32 | BİLDİRİM | They're talking to someone else
+
+##### Görev günlüğü · süre ve geri dönüş #####
+# 33 görev süresi sıfıra ulaştığında, 34 son bir saatte görünür. Çoğul biçimin onaylı karşılığı “Süresi yaklaşık {n} saat sonra doluyor”. 34’te sabit 1 var, yer tutucu ekleme.
+# 35 görev bitince görünür. {who} görevi veren NPC’nin tam adıdır. İsmin sonuna sabit bir ek bağlamak yerine adı ayrı tut. Adsız karşılığı “İşi verene haber ver”.
+33 | GÜNLÜK | Expiring
+34 | GÜNLÜK | Expires in about 1 hour
+35 | GÜNLÜK | Report back to {who}
+
+##### Sandbox · NPC çoklu vuruş sınırı #####
+# Önce ayar adı, ardından açıklaması gelir. [Expert] karşılığı [Uzman]. Aynı menüdeki eski ayarın adı “[Uzman] NPC çoklu vuruş (deneysel)”.
+# 36 yeni üst sınırdır. 37’de ilk isabet de sayıya dahil. 1 ek isabeti kapatır. Buradaki “neighbours” yakındaki diğer zombiler. 158’de bu ayara atıf yapacaksın.
+36 | AYAR | [Expert] NPC multi-hit: most zombies per swing
+37 | İPUCU | The most zombies one NPC melee swing can hit, the struck one included. The weapon still decides: a knife hits one, a long two-handed weapon up to this number. 1 turns extra hits off. An NPC shove pushes up to two neighbours inside the same limit. Zombies only, never people. Default 3.
+
+##### Sandbox · NPC çatışma ayarları #####
+# 38–43 arasında her adın hemen altında kendi açıklaması var. Sayıları ve birimleri koru. 39, 41 ve 43’teki varsayılan değerlerin önündeki satır sonunu kaynakta bulunduğu yerde koru.
+# 38 ve 42’de “rounds” adet olarak mermi. 40 sağlık yüzdesi, 42 şarjör kapasitesi. 41 eşik değerini dahil eder, 43 yalnız eşiğin üzerini anlatır. M60 özel ad.
+38 | AYAR | NPC burst length (rounds)
+39 | İPUCU | Rounds an NPC fires in one burst from an automatic rifle or SMG, at people and at zombies. Snipers, shotguns, semi-automatic guns and handguns are not changed.\nDefault 6.
+40 | AYAR | NPC full auto below health (percent)
+41 | İPUCU | An NPC with an automatic gun at or under this health empties the whole magazine in one go. 0 turns it off.\nDefault 25.
+42 | AYAR | NPC continuous fire above magazine size (rounds)
+43 | İPUCU | An automatic gun whose magazine holds more rounds than this is fired without a pause, like the M60.\nDefault 35.
+
+##### Sandbox · esirin ihtiyaçları #####
+# Yüzde, normal açlık ve susuzluk hızına göre hesaplanır. 25 normal hızın dörtte biridir. captive_low_needs teknik özellik kodudur, küçük harfleri ve alt çizgileri aynen koru.
+44 | AYAR | [Expert] Prisoner hunger and thirst pace (percent)
+45 | İPUCU | How fast a held prisoner gets hungry and thirsty, in percent of the normal pace. 25 means a meal lasts four times as long. Needs the captive_low_needs row.
+
+##### Sandbox · büyük sunucularda yerleşim süreleri #####
+# 46–47 oyun tarafından üs olarak tanınmış bir yerle ilgili. Sahibi uzaktayken NPC’lerin o üsse girmesini engelleyen sürenin ne zaman biteceği ayarlanıyor.
+# 48–49 bir oyuncunun uyuduğu ancak henüz üs sayılmayan bina için. Süreler oyun saati. 0 girilirse süreyi “Sunucu büyüklüğü” belirler.
+# Mevcut seçim adları Small = Küçük sunucu, Large = Büyük sunucu, Huge = Dev sunucu. Bu bölümde “base” için “üs” kullan.
+46 | AYAR | Recognised base expiry on big servers (game hours)
+47 | İPUCU | Dedicated servers at size Small or larger only. A recognised base stops keeping NPCs out after this many game hours without its owner. 0 takes it from Server size: 72.
+48 | AYAR | Slept-in building expiry on big servers (game hours)
+49 | İPUCU | Dedicated servers at size Small or larger only. A building a player slept in, but that is not a recognised base, keeps NPCs out this many game hours. 0 takes it from Server size: Small 12, Large 8, Huge 6.
+
+##### İlk karşılaşma · konuşmayı açan yabancı #####
+# 50–52 arasından yalnız biri gelir. Oyuncu 25–28 arasından bir seçenek seçince aşağıdaki ilgili gruptan tek cevap duyulur.
+# Yanıtın tonunu NPC’nin tutumu ve mizacı etkiler. Rahatlayan, geçiştiren ve temkinli cevaplar birbirinin devamı değildir. Oyuncu tek kişi. NPC bazen kendi grubu adına konuşur.
+50 | NPC · açılış | Hey. Who's asking
+51 | NPC · açılış | Easy there. You need something?
+52 | NPC · açılış | Alright, I see you. What's this
+
+##### İlk karşılaşma · 25 · Hello #####
+# Oyuncu selam veriyor. NPC sıcak karşılayabilir, mesafesini koruyabilir veya kuşkusunu belli edebilir.
+53 | NPC · rahatlıyor | Hey yourself. Rough out there, huh
+54 | NPC · rahatlıyor | Hi. Good to see someone still breathing
+55 | NPC · geçiştiriyor | Yeah, hi. We'll see
+56 | NPC · geçiştiriyor | Hello. Keep your hands where I can see them
+57 | NPC · temkinli | Don't come any closer
+58 | NPC · temkinli | Hello's cheap. Say what you want
+
+##### İlk karşılaşma · 26 · Are you friendly? #####
+# Oyuncu yabancının dostça davranıp davranmayacağını soruyor. Yarım kalan “right before” cümlesinde NPC’nin söylemediği şeyi sen tamamlama.
+59 | NPC · rahatlıyor | Friendly enough. You?
+60 | NPC · rahatlıyor | If you are, we are
+61 | NPC · geçiştiriyor | Friendly's a big word these days
+62 | NPC · temkinli | Not to strangers, no
+63 | NPC · temkinli | That's what everyone says right before
+
+##### İlk karşılaşma · 27 · Lower your weapon #####
+# Oyuncu NPC’den silahını indirmesini istedi. “It” NPC’nin silahı. Son cevapta NPC aynı şeyi önce oyuncudan istiyor.
+64 | NPC · rahatlıyor | Fine. Slowly
+65 | NPC · rahatlıyor | Alright, alright. It's down
+66 | NPC · geçiştiriyor | It stays where it is. Not pointed at you
+67 | NPC · temkinli | Nope. You first
+
+##### İlk karşılaşma · 28 · Just passing #####
+# Oyuncu sadece geçip gittiğini söylüyor. NPC konuşmayı bitirirken bu üç karşılıktan birini verir.
+68 | NPC · veda | Then keep passing
+69 | NPC · veda | Safe roads
+70 | NPC · veda | Alright. Watch yourself
+
+##### Yabancı oyuncuyu fark ediyor · kendiliğinden seslenme #####
+# NPC oyuncuyu kendisi fark ettiğinde ya temkinli bir sesleniş ya yardım isteği duyulabilir. Her karşılaşmada tek alternatif seçilir.
+71 | NPC · temkinli sesleniş | That's far enough
+72 | NPC · temkinli sesleniş | Easy. Stay where I can see you
+73 | NPC · temkinli sesleniş | Who's that? Slow down
+74 | NPC · yardım istiyor | Hey, you got any food to spare?
+75 | NPC · yardım istiyor | Please, we could use a hand
+76 | NPC · yardım istiyor | Got a minute? We need help
+
+##### Yabancıya fazla yaklaşma · gerilim #####
+# İlk aşamada NPC mesafe ister. Gerilim tırmanırsa daha sert uyarır. Oyuncu geri çekilince son sözle yatışabilir. İlk aşamadaki iki söz birbirinin alternatifi.
+77 | NPC · mesafe istiyor | Back up a bit
+78 | NPC · mesafe istiyor | Give me some room, yeah?
+79 | NPC · daha sert uyarıyor | Don't make me do this
+80 | NPC · yatışıyor | Alright. Keep it that way
+
+##### Konuşmayı kesen tehlike · acil uyarılar #####
+# Yakındaki tehdit yüzünden NPC sohbeti bırakıyor. Oyuncuya kısa bir uyarı yapar. Oyun bunlardan birini seçer. “Dead ones” zombileri anlatıyor.
+81 | NPC · oyuncuyu uyarıyor | Shit, they're coming
+82 | NPC · oyuncuyu uyarıyor | Not now, look
+83 | NPC · oyuncuyu uyarıyor | We gotta move
+84 | NPC · oyuncuyu uyarıyor | Dead ones, move!
+
+##### Esir · ilk konuşma #####
+# Oyuncu esir aldıktan sonra onunla ilk kez konuşuyor. Esir daha oyuncu bir şey sormadan konuşuyor. Kimi korkuyor, kimi pazarlık ediyor, kimi meydan okuyor.
+# Her satırı tek bir esir, kendisini tutan tek oyuncuya söylüyor. Aynı roldeki satırlar alternatif. “Genel” belirli bir mesleğe bağlı olmayan cevaptır. 85–105 ilk konuşma, 106–139 tehdit yanıtları.
+85 | NPC · esir / sivil | Okay okay, I'm not fighting you
+86 | NPC · esir / sivil | Don't hurt me, I'll do what you say
+87 | NPC · esir / işçi | Easy.. I just fix things, that's all I do
+88 | NPC · esir / işçi | Alright, I'm done, just don't shoot
+89 | NPC · esir / işçi | I work for a living, man, I'm nobody
+90 | NPC · esir / sağlıkçı | I'm a medic, I can be useful to you
+91 | NPC · esir / sağlıkçı | If somebody's hurt, let me help, I mean it
+92 | NPC · esir / sağlıkçı | You need a doctor more than a prisoner
+93 | NPC · esir / kolluk | You're cuffing an officer, you know that
+94 | NPC · esir / kolluk | This won't end well for you
+95 | NPC · esir / kolluk | Fine, you got me, for now
+96 | NPC · esir / asker | Name and rank, that's all you get
+97 | NPC · esir / asker | I'm not telling you my unit
+98 | NPC · esir / asker | Do what you want, I'm not talking
+99 | NPC · esir / kanun kaçağı | Alright, you want something, let's deal
+100 | NPC · esir / kanun kaçağı | Tie me up all you want, my people will come
+101 | NPC · esir / kanun kaçağı | Smart move, now what
+102 | NPC · esir / yağmacı | Cut me loose and maybe they don't burn this place
+103 | NPC · esir / yağmacı | You just made a real big mistake
+104 | NPC · esir / yağmacı | My crew knows where I am
+105 | NPC · esir / genel | Alright, you got me
+
+##### Esir · tehdide cevap #####
+# Oyuncu 29’daki tehdidi seçti. Bu grupta esirin verebileceği farklı karşılıklar var. Esir boyun eğebilir veya oyuncuya kafa tutabilir.
+# Her satırı tek bir esir, kendisini tutan tek oyuncuya söylüyor. Aynı roldeki satırlar alternatif. “Genel” belirli bir mesleğe bağlı olmayan cevaptır.
+106 | NPC · esir / sivil | Please no, I'll tell you anything
+107 | NPC · esir / sivil | Don't, I swear I don't know much
+108 | NPC · esir / sivil | Okay! Okay, I'm listening
+109 | NPC · esir / işçi | Hey hey, easy, I'm listening
+110 | NPC · esir / işçi | Put that away, man, please
+111 | NPC · esir / işçi | Alright, alright, what do you want
+112 | NPC · esir / sağlıkçı | I patch people up, I don't hurt them
+113 | NPC · esir / sağlıkçı | You don't have to do this
+114 | NPC · esir / sağlıkçı | Please, I can help you
+115 | NPC · esir / kolluk | Threatening an officer, that's cute
+116 | NPC · esir / kolluk | You won't get far with that
+117 | NPC · esir / kolluk | Write that down, I'll remember it
+118 | NPC · esir / asker | I've been yelled at by worse
+119 | NPC · esir / asker | That all you got
+120 | NPC · esir / kanun kaçağı | Big words for a guy holding a rope
+121 | NPC · esir / kanun kaçağı | You think that scares me
+122 | NPC · esir / kanun kaçağı | Easy now, nobody needs to bleed
+123 | NPC · esir / yağmacı | Go on then, see what happens
+124 | NPC · esir / yağmacı | My crew will hear about this
+125 | NPC · esir / yağmacı | You're dead, you just don't know it yet
+126 | NPC · esir / genel | Alright, alright
+
+##### Esir · tekrar tehdit edilince #####
+# Oyuncu 29’daki tehdidi çok kısa süre içinde tekrar seçtiğinde bu havuz devreye girebilir. Esir zaman isteyebilir, itiraz edebilir veya alay edebilir.
+# Her satırı tek bir esir, kendisini tutan tek oyuncuya söylüyor. Aynı roldeki satırlar alternatif. “Genel” belirli bir mesleğe bağlı olmayan cevaptır.
+127 | NPC · esir / sivil | Please, give me a second
+128 | NPC · esir / sivil | I can't breathe, wait
+129 | NPC · esir / işçi | Give me a minute, man
+130 | NPC · esir / sağlıkçı | Let me breathe a second
+131 | NPC · esir / sağlıkçı | Wait, please
+132 | NPC · esir / kolluk | You already made your point
+133 | NPC · esir / asker | Same question, same answer
+134 | NPC · esir / kanun kaçağı | Again? Really
+135 | NPC · esir / kanun kaçağı | I heard you the first time
+136 | NPC · esir / yağmacı | Again? Get creative
+137 | NPC · esir / yağmacı | Heard you already
+138 | NPC · esir / genel | Wait
+139 | NPC · esir / genel | Give me a second
+
+##### Çatışma sırasında ekip arkadaşlarına sesleniş #####
+# Konuşan NPC kendi ekibine sesleniyor. Burada gerçek çoğul hitap uygundur. İlk üç satırdaki “he” karşı taraftaki kişi. Son satır genel çağrı. Her olayda tek söz duyulur.
+140 | NPC · karşı taraf silahını dolduruyor | He's reloading, push now
+141 | NPC · karşı tarafın mermisi bitti | He's dry, move up
+142 | NPC · karşı taraf düştü | He's down, go go
+143 | NPC · ekibe çağrı | On me, move up together
+
+##### Açık konuşmayı yarıda bırakma #####
+# Tehlikeyi fark eden NPC oyuncuya seslenir ve görüşmeyi bitirir. Bu dört söz her kesintide sırayla birer tane kullanılır. Tek seferde yalnız biri söylenir.
+144 | NPC · konuşmayı kesiyor | Hold that thought, we got company
+145 | NPC · konuşmayı kesiyor | Later, they're right on us
+146 | NPC · konuşmayı kesiyor | Not now, watch yourself
+147 | NPC · konuşmayı kesiyor | Gotta go, stay sharp
+
+##### Evden ayrılma · davetsiz kişi #####
+# Oyuncunun mevcut sözü “Burası benim evim, gitmen lazım.” Evdeki NPC çıkarken oyuncuya aşağıdakilerden birini söyler.
+148 | NPC · evden çıkıyor | Alright, alright, I'm going
+149 | NPC · evden çıkıyor | Sorry, I thought nobody lived here
+150 | NPC · evden çıkıyor | Okay, no trouble, I'm leaving
+151 | NPC · evden çıkıyor | My bad, I'll head out
+152 | NPC · evden çıkıyor | Fine, I'll go, I only needed a roof for a minute
+153 | NPC · evden çıkıyor | Easy, I'm going, I'm going
+
+##### Evden ayrılma · ağırlanan misafir #####
+# Oyuncunun mevcut sözü “Gitme vaktin geldi”. Daha önce eve kabul edilen misafir, ayrılırken aşağıdakilerden biriyle karşılık verir.
+154 | NPC · misafir | Oh, right, I'll get going, thanks for having me
+155 | NPC · misafir | Sure, I've stayed long enough
+156 | NPC · misafir | Okay, I'm on my way
+157 | NPC · misafir | Yeah, fair enough, thanks for the roof
+
+##### Ayrı rötuş · eski çoklu vuruş ayarının açıklaması #####
+# 158 eski “[Uzman] NPC çoklu vuruş (deneysel)” kutusunun ipucu. İngilizce kaynak eski davranışı anlatıyor. Bu satırda güncel kodun aşağıdaki anlamını kısa bir açıklamaya dönüştür.
+# Kutunun varsayılanı kapalı. 1.5.6’nın standart sisteminde bu kutu çoklu vuruşu yönetmiyor. Sınırı 36’daki ayar belirliyor. Orada kullandığın adı burada da koru. Ek isabetleri kapatmak için sınır 1 olur.
+# Yalnız zombiler etkilenir. Kutu ancak eski sistemde geçerli. İngilizcedeki dörtte üç oranı güncel değil, oran verme. Oyuncunun bu kutuyu kapatınca yeni sistemi kapattığını sanmasına yol açma.
+# Mevcut Türkçe yalnız bağlam için verildi. NPC'nin çift elle savurduğu darbe, yay içinde duran ikinci bir zombiye de dörtte üç güçle geçer. Yalnızca zombilere, insanlara asla. Varsayılan: kapalı.
+158 | RÖTUŞ | A two-handed swing by an NPC carries into a second zombie standing in the arc, at three quarters of the blow. Zombies only, never people. Off by default.

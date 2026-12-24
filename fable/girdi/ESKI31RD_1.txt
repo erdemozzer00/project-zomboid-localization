@@ -1,0 +1,432 @@
+# ESKI31RD_1.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_1.txt. Yalnızca N | Türkçe yaz. 1–370 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ALifeCaptiveTreesData.lua #####
+# 
+1 | NPC | What were you doing out here?
+2 | NPC | Who's waiting for you?
+3 | NPC | Where is your house?
+4 | NPC | What would it take for you to be loyal to me?
+5 | NPC | There's a house near {where}, we keep a few there
+6 | NPC | Go to {where}, that's where our people stay
+7 | NPC | Who gives the orders?
+8 | NPC | Where do you sleep?
+9 | NPC | What would you do for a pardon?
+10 | NPC | The yard's at {where}, loading bay in the back
+11 | NPC | Follow the tracks to {where}, you'll see the lights
+12 | NPC | Where do you treat the sick?
+13 | NPC | What would you ask in return for helping me?
+14 | NPC | Our clinic is at {where}, please don't bring trouble
+15 | NPC | Go to {where}, ask for the nurse, she'll vouch
+16 | NPC | What was your patrol doing?
+17 | NPC | Who is your commander?
+18 | NPC | Where is your post?
+19 | NPC | What would make you turn?
+20 | NPC | The substation at {where}, three of us hold it
+21 | NPC | We keep a post at {where}, don't go in loud
+22 | NPC | What was your unit doing here?
+23 | NPC | Where is your base?
+24 | NPC | What would make you stand down?
+25 | NPC | Forward post at {where}, a squad of six
+26 | NPC | You'll find our outpost at {where}, it's lightly held
+27 | NPC | Who do you answer to?
+28 | NPC | Where do you stash your supplies?
+29 | NPC | What's your price to switch sides?
+30 | NPC | Our spot is at {where}, back of the lot
+31 | NPC | Look near {where}, there's a light in the loft
+32 | NPC | Why were you out here?
+33 | NPC | Who sent you?
+34 | NPC | What would make you stop?
+35 | NPC | Fine! Stop! It's near {where}
+36 | NPC | We hole up at {where}, watch the roof
+37 | NPC | Go to {where}, you'll smell the fires
+
+##### fw_ld6_walk_civ_1_0091 · reg=civilian,family,worker,rescue|mood=sad #####
+# 
+38 | K1 | I'm tired
+
+##### fw_l23_cm_wife_in_louisville · r1=civilian,family,worker|r2=military,elite|x1=m|day=0,8|mood=sad|out=part #####
+# 
+39 | K1 | Please, anything
+
+##### fw_ld7_poa_0017 · reg=outlaw,raider,gang,club,crime,prison|day=0,4|mood=grim #####
+# 
+40 | K1 | Give it here
+
+##### SORU ZİNCİRİ standoff · oyuncu sorar: "Fine, keep it, just stay back" (bu soru ve altındaki not arayüz paketinde) #####
+# 
+41 | NPC (sivil/işçi/kurtarıcı) | Thank you, I mean it
+
+##### HAVUZ survivor · companion_follow_ack ·  #####
+# 
+42 | NPC | Lead the way
+
+##### AIMED_AT #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Biri (çoğunlukla oyuncu) ona silah doğrulttu; doğrudan doğrultana tepki, 'sen'.
+43 | reg=civilian,family|tmp=fresh | You don't gotta do this, {g:man|lady}, please, you don't gotta
+44 | reg=civilian,family|tmp=fresh | That's a {weapon}, my daddy had one, he'd be sick to see this
+45 | reg=civilian,family|tmp=fresh | Please, {mister}, please, I got nothing else to say to you
+46 | role=family_elder | I'm eighty-one, {g:son|young lady}, you'd be robbing a tombstone
+47 | role=rescue_clergy | {g:Son|Young lady}, I've anointed three men this week, don't make me a fourth
+
+##### ENC_LEAVE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Yolda karşılaşma: NPC grubu oyuncuyla karşı karşıya; sorgulama, pazarlık, tehdit ya da ayrılış. Çoğunlukla doğrudan oyuncuya, 'sen'.
+48 | reg=civilian,family,worker,rescue | Leave {him} be, come on, quiet now
+
+##### ENC_REVENGE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Yolda karşılaşma: NPC grubu oyuncuyla karşı karşıya; sorgulama, pazarlık, tehdit ya da ayrılış. Çoğunlukla doğrudan oyuncuya, 'sen'.
+49 | reg=civilian,family,worker,rescue | That's {him}! Right there, that's who did it!
+
+##### GREET_PLAYER #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncuyu selamlıyor/karşılıyor; doğrudan oyuncuya, 'sen'.
+50 | reg=civilian,family|tmp=fresh|day=1,12 | Sorry for staring, I haven't seen a living face since Tuesday
+51 | reg=civilian,family|tmp=fresh|world=door | It's so awful out here... Keep a door between you and them, okay? I really have to go
+52 | reg=family|tmp=fresh | Mamaw keeps asking when her programs come back on, I tell her soon, you take care of yourself
+53 | reg=family|tmp=fresh | My boy asked if you were sick like chicken pox, I said no, wave at him, would you?
+54 | role=family_elder|sex=f | I buried my husband in '79 and I've managed alone since, this won't be what gets me, mind the ditch, it's slick
+55 | role=family_youth | Are you from around here? I go to school in Rosewood, went, I guess I went
+56 | role=family_youth | Dad says don't talk to strangers anymore, you seem okay, though, don't tell him I said hi
+57 | reg=worker|hour=12,18 | Afternoon, I was on second shift at the plant when it started, never did clock out
+58 | reg=worker|st=friendly|world=vehicle | You need a lug wrench or a jack, I've got a truck bed full, just ask before you take
+59 | reg=worker,civilian|tmp=seasoned|world=door | Lot of traffic on the Dixie Highway before the Army blocked it, now it's just cars with the doors hanging open
+60 | role=rescue_medical | Anybody hurt with you? Show me cuts, not bites, bites I can't do a thing about
+61 | role=rescue_clergy|st=friendly | Peace be with you, the fellowship hall has cots, if you need to lie down a while
+62 | role=rescue_clergy|hour=16,5 | I won't preach at you, just tell me your first name, so somebody's praying for it tonight
+63 | role=rescue_firefighter,worker | Water was still running at the Muldraugh firehouse yesterday, thought you ought to know
+64 | role=civilian_loner|world=road | Didn't expect company, I'll keep to my side of the street, you keep to yours
+65 | role=civilian_loner | Last fella I talked to was real nice, four days ago, I'd have liked him to stay that way
+66 | reg=civilian,family,worker,law|tmp=seasoned,veteran|hour=5,11 | Morning, coffee's gone, so don't ask me how I am
+67 | reg=civilian,family,worker|world=water | Don't drink out of the creek past Tanner Road, something's in it upstream
+68 | reg=civilian,family,rescue|world=door | You headed for Cedar Grove? Don't, them doors are chained from the inside
+69 | reg=civilian|tmp=fresh,seasoned | I've been talking to a dog for nine days, you'll have to be patient with me
+70 | reg=civilian,worker,outlaw|world=door | Careful on Halbert Street, somebody chalked numbers on every door up there
+71 | reg=worker,civilian,family|tmp=seasoned|world=vehicle | You look walked out, sit on the tailgate a minute, I don't care
+72 | reg=civilian,worker,outlaw|tmp=seasoned|world=door | Sav Rite's stripped, but that stockroom door's still shut, somebody ought to try it
+73 | reg=civilian,worker|tmp=seasoned | Water's still good at the Kelso place, hand pump out back, don't tell the county
+74 | role=family_elder | Y'all eaten? Don't lie to me, I can see your belt
+75 | role=rescue_clergy | I got cots in the fellowship hall and no coffee for 'em, sit anyway
+76 | reg=rescue | You hurt anywhere? Let me look at you
+77 | reg=rescue | Hi, I'm a nurse, or I was, you need anything?
+78 | reg=rescue | Hey, sit down a second, you look pale
+79 | reg=civilian|st=friendly,neutral | Oh, hi, I wasn't expecting anybody, are you... okay?
+80 | reg=civilian|st=friendly,neutral | Hello? You're real, aren't you? Sorry, it's been a long few days
+81 | reg=civilian|st=friendly,neutral | Hi, you can stop a minute if you need to
+82 | reg=civilian|st=friendly,neutral | Hey, morning, well, whatever time it is
+83 | reg=civilian|st=friendly,neutral | How long have you been on your own? I'm at nine days
+84 | reg=civilian|st=friendly,neutral | I'd be careful drinking water if you don't know where it came from
+85 | reg=civilian|st=friendly,neutral | Church on the hill still has cots, if you're stuck
+86 | reg=civilian|st=friendly,neutral | Twenty years at the Ford plant in Louisville and never missed a day, look at me now
+87 | reg=civilian|st=friendly,neutral | I'd give a lot for ten minutes of the Weather Channel, even bad news
+88 | reg=civilian|st=friendly,neutral | You hear that? No? Me neither, I keep checking
+89 | reg=civilian|st=friendly,neutral | It's strange to have somebody just stand there and talk
+90 | reg=civilian|st=friendly,neutral | I used to mind the dark, now I don't like being where I can be seen
+91 | reg=civilian|st=friendly,neutral | You don't look sick, but they say you can't tell, so, forgive me
+92 | reg=civilian|st=friendly,neutral | Stay a minute if you want, I'll try not to cry
+93 | reg=civilian|st=friendly,neutral | I don't know the date, the time, or my own phone number, but hello
+94 | reg=civilian|st=friendly,neutral | I've been collecting names, in a notebook, you want to be in it?
+95 | reg=civilian|st=friendly,neutral | I wouldn't go toward anybody making a racket
+96 | reg=civilian|st=friendly,neutral | I found a harmonica yesterday, so I'm doing fine
+97 | reg=civilian|st=friendly,neutral | Would you believe I used to complain about traffic?
+98 | reg=civilian|st=friendly,neutral | Would you mind if I just stood next to you for a second? I'll go in a second
+99 | reg=civilian|st=friendly,neutral | You have any idea what's wrong with them? Don't say it's a virus, I can't
+100 | reg=civilian|st=friendly,neutral | I keep a list of rules, number one is don't whistle, you can have the rest
+101 | reg=family|st=friendly,neutral | Hello... we're just trying to get through this like you
+102 | reg=family|st=friendly,neutral | Oh, thank goodness, a real person, my boys were scared
+103 | reg=family|st=friendly,neutral | Good to see a friendly face, we haven't seen one in days
+104 | reg=family|st=friendly,neutral | We've got a spare cot, if you need it, it's only for a night
+105 | reg=family|st=friendly,neutral | Do you want to say a prayer with us? Only if you want
+106 | reg=family|st=friendly,neutral | We've been eating the same soup since Sunday, do you want some? It's mostly water
+107 | reg=family|st=friendly,neutral | Our oldest keeps asking about school, and I don't have an answer
+108 | reg=worker|st=friendly,neutral | Afternoon, don't mind the mess, still sorting out what's salvageable
+109 | reg=worker|st=friendly,neutral | Mornin', got a minute? We could use another hand
+110 | reg=worker|st=friendly,neutral | If you see a goose with a hard hat, he works here, don't argue with him
+111 | reg=worker|st=friendly,neutral | Hey, you got a light? Never mind, I don't smoke, I just like asking
+112 | reg=worker|st=friendly,neutral | Don't shake my hand, it's all grease, been under my truck all week
+113 | reg=worker|st=friendly,neutral | You in the union? No? Whatever, I'll talk to you anyway
+114 | reg=worker|st=friendly,neutral | Heard they're giving out gas at the fire hall, that true? Probably not
+115 | reg=worker|st=friendly,neutral | I'm the one who fixes things, if there's anything left to fix
+116 | reg=worker|st=friendly,neutral | My shift's over, but nobody told the dead
+117 | reg=worker|st=friendly,neutral | Hell of a time for a layoff, ha, hell of a time
+118 | reg=worker|st=friendly,neutral | I've got a socket set and a cold sandwich, I'm rich
+119 | reg=worker|st=friendly,neutral | Whole crew ran off except me, don't know why I stayed
+120 | reg=worker|st=friendly,neutral | You got a pack of gum? Anything? My mouth tastes like a battery
+121 | reg=worker|st=friendly,neutral | Don't suppose you're looking for work? The pay's lousy, the boss is dead
+122 | reg=worker|st=friendly,neutral | Any minute now the foreman's gonna show up and ask where my timesheet is
+123 | reg=worker|st=friendly,neutral | Boots, jacket, hard hat, still dressed for work, funny how that goes
+124 | reg=worker|st=friendly,neutral | If you see a guy with a green toolbox, he owes me forty bucks
+125 | reg=worker|st=friendly,neutral | Somebody smashed the vending machine at the plant, can't blame 'em
+126 | reg=worker|st=friendly,neutral | I just spent an hour on a jammed padlock, I think it won
+127 | reg=worker|st=friendly,neutral | You look like you know how to use a wrench, don't deny it
+128 | reg=worker|st=friendly,neutral | I'm worn out, you got enough left in you to lend a hand?
+129 | reg=worker|st=friendly,neutral | I've had enough of ladders, enough of stairs, enough of everything
+130 | reg=worker|st=friendly,neutral | I fixed a pump yesterday, and it felt like a miracle
+131 | reg=worker|st=friendly,neutral | Anybody tell you the cannery's wide open? It's full of cans, just cans
+132 | reg=worker|st=friendly,neutral | We're rebuilding a fence at the Ridge, always room for another pair of hands
+133 | reg=worker|st=friendly,neutral | I used to carry boxes for a living, so, I know a little about heavy
+134 | reg=worker|st=friendly,neutral | Union card's in my wallet, in case anyone asks, nobody asks
+135 | reg=rescue|st=friendly,neutral | Anybody hurt? Burned? Bitten? I have to ask
+136 | reg=rescue|st=friendly,neutral | We could use more hands, if you ever want to stop by
+137 | reg=rescue|st=friendly,neutral | There are wounded at the school gym, if you've got the stomach for it
+138 | reg=rescue|st=friendly,neutral | We've set up a clinic at the school gym, if anyone needs
+139 | reg=rescue|st=friendly,neutral | It's good to see a face that isn't scared out of its mind
+140 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly | Oh... hi, sorry, I wasn't sure you were going to stop
+141 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly | Hey, hey, hi, are you okay? You look okay, I hope you're okay
+142 | reg=civilian,family,worker,rescue|tmp=fresh|st=neutral | Um, hi, hello, is it safe to talk? I think it's safe, hi
+143 | reg=civilian,family,worker,rescue|tmp=fresh|st=neutral | Sorry, I didn't see you, I'm a little jumpy
+144 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly | Hey there, friend, didn't hear you coming, good, you're quiet
+145 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly | You look like you could use a smile, here, have one
+146 | reg=civilian,family,worker,rescue|tmp=seasoned|st=neutral | Hm, hello, you lost?
+147 | reg=civilian,family,worker,rescue|tmp=seasoned|st=careful | Whoa, that's close enough, we're good over here, yeah?
+148 | reg=family|st=neutral | Hello, dear, are you lost? We don't have much, but we have a seat
+149 | reg=civilian,family,worker,rescue|rep=worst | Oh God, it's THEM, the one from all the stories, don't look at 'em
+150 | reg=civilian,family,worker,rescue|rep=worst | Everybody get inside, get inside, it's that person, you know who I mean!
+151 | reg=civilian,family,worker,rescue|rep=worst | I heard you were around, I heard, but I prayed it wasn't true, please God no
+152 | reg=civilian,family,worker,rescue|rep=worst | You know what they say about you, don't you? You must, you must know, right?
+153 | reg=civilian,family,worker,rescue|rep=worst | We heard what you did, and I've been shaking ever since
+154 | reg=civilian,family,worker,rescue|rep=worst | I'll do anything, anything you say, only don't
+155 | reg=civilian,family,worker,rescue|rep=worst | I kept telling myself it was just a story, and now you're here
+156 | reg=civilian,family,worker,rescue|rep=bad | It's you, the one everybody's whispering about, hi, I guess
+157 | reg=civilian,family,worker,rescue|rep=bad | I know you, I know your face, and I know what they say about you, so, careful
+158 | reg=civilian,family,worker,rescue|rep=bad | Hey, stranger, folks say you're trouble, are you trouble?
+159 | reg=civilian,family,worker,rescue|rep=bad | Afternoon, I've heard what you've been up to, and I'm not impressed
+160 | reg=civilian,family,worker,rescue|rep=bad | Great, just great, the one person I was hoping not to see today
+161 | reg=civilian,family,worker,rescue|rep=bad | Yeah, yeah, I know, you're 'misunderstood', save it
+162 | reg=civilian,family,worker,rescue|rep=good | Hey, it's you, come over a second
+163 | reg=civilian,family,worker,rescue|rep=good | Hello there, friend, everyone's been saying wonderful things about you
+164 | reg=civilian,family,worker,rescue|rep=good | Hey, if it isn't my favorite survivor, how've you been?
+165 | reg=civilian,family,worker,rescue|rep=good | Good to see you. How've you been holding up?
+166 | reg=civilian,family,worker,rescue|rep=good | It's you, I was hoping we'd cross paths
+167 | reg=civilian,family,worker,rescue|rep=good | I've heard nothing but nice things about you, welcome
+168 | reg=civilian,family,worker,rescue|rep=good | Please, sit a minute, you've earned it, everyone says so
+169 | reg=civilian,family,worker,rescue|rep=good | People talk about you around the fire, good talk
+170 | reg=civilian,family,worker,rescue|rep=good | My neighbor says you're the real deal, I believe it
+171 | reg=civilian,family,worker,rescue|rep=good | You've got a good name around here, and I can see why
+172 | reg=civilian,family,worker,rescue|rep=good | Hi, come meet the family, they've heard of you
+173 | reg=civilian,family,worker,rescue|rep=good | It's nice to meet somebody decent, that's all
+174 | reg=civilian,family,worker,rescue|rep=good | Folks say you're honest, which is more than I can say for most
+175 | reg=civilian,family,worker,rescue|rep=good | You. Hi
+176 | reg=civilian,family,worker,rescue|rep=good | Hey, it's you
+177 | reg=civilian,family,worker,rescue|rep=good | Everybody keeps telling me you're one of the good ones, and now that I see you, I think they're right
+178 | reg=civilian,family,worker,rescue|rep=best | It's really you, I keep telling myself, it's really you
+179 | reg=civilian,family,worker,rescue|rep=best | There's a whole town that would follow you, you know that?
+180 | reg=civilian,family,worker,rescue|rep=best | I'm so honored, I can't even say it right
+181 | reg=civilian,family,worker|tmp=seasoned | You look about as wore out as I feel, {town} chews everybody up lately
+182 | reg=civilian,worker,rescue|tmp=seasoned | If you're going through {town}, stay off the main drag, we lost two there Sunday
+183 | reg=civilian,family,worker,rescue|rep=worst | It's {him}, it's really {him}
+184 | reg=civilian|tmp=fresh|st=friendly,neutral|day=0,4 | Oh my God, you're real, you're really here, I thought I was the last one
+185 | reg=civilian|tmp=fresh|st=friendly,neutral|day=0,4 | Is it in the water? Should we even be drinking the water?
+186 | reg=civilian|tmp=fresh|st=friendly,neutral|day=0,4 | I just want to go home, but home is where it happened
+187 | reg=civilian|tmp=fresh|st=friendly,neutral|day=0,4 | I can't stop shaking, look at my hands, look
+188 | reg=civilian|tmp=fresh|st=friendly,neutral|day=0,4 | I saw a man eat- no, forget it, I don't want to say it
+189 | reg=civilian|tmp=fresh|st=friendly,neutral|day=0,4 | I locked myself out of my own life, that's how it feels
+190 | reg=civilian|tmp=fresh|st=friendly,neutral | I'd rather not shake hands, nothing against you
+191 | reg=civilian|tmp=fresh|st=friendly,neutral | I came from the east side, it's bad there, I wouldn't go back
+192 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=sad | I used to be a teacher, I was somebody once...
+193 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=funny | I'd say nice to meet you, but under the circumstances, I'll just say, hello
+194 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=warm | You've got kind eyes, I can tell, I'm usually right
+195 | reg=civilian|tmp=fresh|st=careful | Please stop there, that's close enough
+196 | reg=civilian|tmp=fresh|st=careful | I don't want any trouble, I just want to walk away
+197 | reg=civilian|tmp=seasoned|st=friendly,neutral | Don't mind my looks, I stopped caring Monday
+198 | reg=civilian|tmp=seasoned|st=friendly,neutral | You come from the north? How is it up there?
+199 | reg=civilian|tmp=seasoned|st=friendly,neutral | I carry a bat and a bad attitude, I'll share neither
+200 | reg=civilian|tmp=seasoned|st=friendly,neutral | You ever think about how quiet it is? I do, constantly
+201 | reg=civilian|tmp=seasoned|st=friendly,neutral | Funny how I know where every house is and none of them are mine anymore
+202 | reg=civilian|tmp=seasoned|st=friendly,neutral | I'm Earl's cousin, the quiet one, don't ask who Earl is
+203 | reg=civilian|tmp=seasoned|st=friendly,neutral | Most folks I run into are either dead or rude, and you're neither
+204 | reg=civilian|tmp=seasoned|st=friendly,neutral | Careful on the north end, there's a dog pack that's learned to hunt
+205 | reg=civilian|tmp=seasoned|st=friendly,neutral | People keep telling me to rest, but rest is where it gets you
+206 | reg=civilian|tmp=seasoned|st=friendly,neutral | Everybody I used to know is on a list in my head, I'm running out of room
+207 | reg=civilian|tmp=seasoned|st=friendly,neutral | I was a bank teller, so, yeah, I'm well-prepared for this
+208 | reg=civilian|tmp=seasoned|st=friendly,neutral | Don't suppose you've got a deck of cards? I've forgotten how to be bored
+209 | reg=civilian|tmp=seasoned|st=friendly,neutral | Hello, kid, sorry if I don't look glad to see you
+210 | reg=civilian|tmp=seasoned|st=friendly,neutral|mood=grim | They keep coming, they just keep coming, you know that?
+211 | reg=civilian|tmp=seasoned|st=friendly,neutral|mood=angry | Another one wanting something, what is it this time
+212 | reg=civilian|tmp=seasoned|st=friendly,neutral|mood=funny | If this is the apocalypse, I want a refund
+213 | reg=civilian|tmp=seasoned|st=careful | Close enough, thanks
+214 | reg=civilian|tmp=seasoned|st=careful | I'm watching your hands, just habit now
+215 | reg=civilian|tmp=seasoned|st=hostile | Last warning, the next one's not a warning
+216 | role=civilian_loner|st=friendly,neutral | You'd be the first person I've spoken to in a while, so go easy
+217 | role=civilian_loner|st=friendly,neutral | Name's not important, what I'm carrying is, it's loaded
+218 | role=civilian_loner|st=friendly,neutral | Found a dog, he left, found another, same thing, I don't take it personal
+219 | role=civilian_loner|st=friendly,neutral | Pull up a log, I've got a bad attitude but a good seat
+220 | reg=family|tmp=fresh|st=friendly,neutral|day=0,4 | The deputies told us to stay, then they left, we're still here
+221 | reg=family|tmp=fresh|st=friendly,neutral|sex=f|day=0,4 | My husband went out to check and he hasn't come back, would you look for him? No, I'm sorry, forget it
+222 | reg=family|tmp=fresh|st=friendly,neutral | We've got a spare blanket, if you need it, I'm serious
+223 | reg=family|tmp=fresh|st=friendly,neutral | Hello... easy now don't come right up to us
+224 | reg=family|tmp=fresh|st=friendly,neutral | We're staying at my sister's, there's six of us in two bedrooms
+225 | reg=family|tmp=fresh|st=friendly,neutral | I've never been so tired in my life, and I've had two babies
+226 | reg=family|tmp=fresh|st=friendly,neutral | Have you seen any mothers with strollers? Anywhere? We're looking
+227 | reg=family|tmp=fresh|st=friendly,neutral | Nobody told me how this part works, you know, the part after
+228 | reg=family|tmp=fresh|st=friendly,neutral | Are you with the government? I'm sorry, I have to ask
+229 | reg=family|tmp=fresh|st=friendly,neutral|mood=fear | Please, we're just a family, we haven't got anything to take
+230 | role=family_elder|st=friendly,neutral | It's a hard time, hon, but you've got a good face, don't lose it
+231 | role=family_elder|st=friendly,neutral | Sit a spell, sit a spell, you look like you've been dragged behind a truck
+232 | role=family_youth|st=friendly,neutral | Whoa, hi, uh, are you, like, a good person?
+233 | role=family_youth|st=friendly,neutral | My parents told me not to talk to anybody, so, this is awkward
+234 | role=family_youth|st=friendly,neutral | You got any smokes? Like, just one? I'm not even gonna smoke it
+235 | role=family_youth|st=friendly,neutral | I don't know what to do, this is like a bad movie, but it's real...
+236 | role=family_youth|st=friendly,neutral | I'm not a baby, okay? I can handle myself, I'll show you
+237 | role=family_youth|st=friendly,neutral | I've got a bat, and I'm pretty good at baseball, so
+238 | role=family_youth|st=friendly,neutral | You think they'll cancel the football season? I'm joking, mostly
+239 | role=family_man|st=friendly,neutral | Two kids and a wife... I keep thinking of things I should've done differently
+240 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=5,10 | I was up before the sun, couldn't sleep, you either?
+241 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=21,4 | It's the middle of the night, and somebody's walking up on me, so, you'll forgive me if my heart's in my throat
+242 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=hot | If I faint, would you roll me into some shade? Just asking
+243 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=hot | Heat like this makes people mean, so I'm trying to be nice
+244 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=rain | Come under here, I don't bite, I really don't
+245 | role=rescue_firefighter|st=friendly,neutral | We pulled a family out of a house on Pine, and they didn't thank us, they just cried
+246 | role=rescue_firefighter|st=friendly,neutral | The rig's out of fuel and I'm out of patience, but I'll listen
+247 | role=rescue_medical|st=friendly,neutral | I ran out of antibiotics Tuesday, so if you're sick, tell me early
+248 | role=rescue_medical|st=friendly,neutral | I'm not a real doctor, I was a nurse's aide, but I'm what there is
+249 | role=rescue_medical|st=friendly,neutral | That's a nasty cut, come here, I've still got thread
+250 | role=rescue_clergy|st=friendly,neutral | God's not gone, I promise, He's just quiet
+251 | role=rescue_clergy|st=friendly,neutral | Take a rest, there's a pew in the back with your name on it, metaphorically
+252 | role=rescue_clergy|st=friendly,neutral | Have you eaten? There's a pot of beans going at the fellowship hall
+253 | role=rescue_clergy|st=friendly,neutral | I preached about this once, a sermon about the end, I wish I'd shut up
+254 | role=rescue_clergy|st=friendly,neutral | Forgive me, I don't know what to say, you'd think after thirty years I would
+255 | role=rescue_clergy|st=friendly,neutral | I don't ask anybody to believe anything, just to sit down and eat
+256 | role=rescue_clergy|st=friendly,neutral | Hello, I'd offer a blessing, but I don't have the words
+257 | role=rescue_clergy|st=friendly,neutral | I don't preach anymore, I listen, would you like to talk?
+258 | role=rescue_clergy|st=friendly,neutral | You don't have to believe, you just have to sit
+259 | role=rescue_clergy|st=careful,hostile | Please give us room, I've got people praying behind me
+260 | role=rescue_clergy|st=careful,hostile | I'll pray for you, but I'm not letting you in
+261 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | Hey, you made it a week, congratulations, I'm still counting too
+262 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | The Army's gone, you know that? Everybody knows now
+263 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | I stopped waiting for somebody to come, I just make my own plans
+264 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | Ten days in, I've got a system, it's mostly luck
+265 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | I'm out of everything, but I've got a lot of stories, if you want one
+266 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | You find any batteries? D cells? For the radio, the one that doesn't work
+267 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | Used to hate Mondays, now I don't even know which one it is
+268 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | Do you have somebody? Anybody? I've got nobody, so I'm asking
+269 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | Last week I would've screamed at you, now I'm just glad you're human
+270 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | Haven't talked to anyone in four days, so, if I ramble, sorry
+271 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | There's a rumor about a camp near the river, do you know anything?
+272 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=5,13 | My house is a ruin, my car's a ruin, I'm the only thing still working
+273 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | Two weeks, you believe that? And I'm still here
+274 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | We've got a garden going, if you ever want a tomato, ask
+275 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | You come from the school? They say people are gathering there
+276 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | I used to think the Army was coming, and then I stopped thinking
+277 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | There's a woman at the church, she's got a radio, she's the news now
+278 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | Everybody's learned to cook over a fire, myself included, badly
+279 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | Sorry, I smell, but nobody's washing anything
+280 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | We've started a little group, ten of us, if you need anyone
+281 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | A month, and I'm still counting, don't ask why
+282 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | You'd be surprised what you get used to, it's sad
+283 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | We've got chickens now, can you believe that? Chickens
+284 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | I found a calendar, it's still on July, I keep it that way
+285 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | My daughter's grown a foot, and I haven't noticed until today
+286 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | You look healthy, which is more than I can say for me
+287 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | We stopped thinking about before, it's easier that way
+288 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Don't come any closer, I'm sorry, I'm just scared
+289 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | You're really a person, you promise? You're not one of them?
+290 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | I can't stop shaking, I'm sorry, it's not you
+291 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Stay there, okay? Just stay there and talk, that's good!
+292 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Do you hear that? Do you? That wasn't just me, was it?
+293 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | I keep thinking something's behind me, and I can't turn around
+294 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Say something ordinary. Anything, please
+295 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | I've not slept or eaten, I'm not making much sense, am I?
+296 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | I keep thinking I see someone, then I look again
+297 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | I'm okay, I'm okay, I'm okay, are you okay?
+298 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Just tell me nobody's bit, please, nobody!
+299 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | I'm so scared I can't think, so, you decide, whatever you say
+300 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Please don't be a bad person, I can't handle another bad person!
+301 | reg=civilian,family|tmp=fresh|st=friendly,neutral|mood=fear | Every morning I think it'll be over, I still do it
+302 | reg=civilian,family,worker,rescue|st=friendly,neutral | Got a name? Mine's not important
+303 | reg=civilian,family,worker,rescue|st=friendly,neutral | Is it true what they say about the dead? That they remember?
+304 | reg=civilian,family,worker,rescue|st=friendly,neutral | Which way did you come? Was it quiet?
+305 | reg=civilian,family,worker,rescue|st=friendly,neutral | Have you seen one up close? I did, and I wish I hadn't
+306 | reg=civilian,family,worker,rescue|st=friendly,neutral | You hear them before you see them, it's the shuffle, that dragging sound
+307 | reg=civilian,family,worker,rescue|st=friendly,neutral | We've got a rule, nobody says their names after, it's too hard
+308 | reg=civilian,family,worker,rescue|st=friendly,neutral | There was a wedding on Saturday, I wonder where they all went
+309 | reg=civilian,family,worker,rescue|st=friendly,neutral|psex=f | Miss, you're welcome to sit with us a while, honestly
+310 | reg=civilian,family,worker,rescue|st=friendly,neutral|psex=m | You eaten? You look about ready to drop
+311 | reg=civilian,family,worker,rescue|st=friendly,neutral|sex=f|world=road | I don't usually stop strangers, didn't want you walking past without a word
+312 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Keep it short, I'm listening for something
+313 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,4 | Is it a disease? A real disease? The news said rabies, but, rabies?
+314 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,4|world=vehicle | I saw one get hit by a car and it just got right up
+315 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|day=5,9999 | You get a feel for them, fresh ones from old ones
+316 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|day=5,9999 | I haven't been bitten, and I'm proud of it, like it's a test score
+317 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|day=5,9999 | There's an old one by the church, and I've sort of gotten used to him
+318 | reg=civilian,family,worker,rescue|st=careful | Please, we don't know you, so, go around
+319 | reg=civilian,family,worker,rescue|st=friendly,neutral | Excuse me, {sir}, I'm sorry to bother you, do you have a moment?
+320 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Sir}, are you alone? I don't want to be rude, but are you alone?
+321 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hi, {mister}, I'm trying to get to Radcliff, do you know the way?
+322 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hello, {sir}, please, we haven't seen a stranger in days
+323 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Sir}, don't mind me if I keep my hands to myself
+324 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey, {g:buddy|miss}, got any advice? I'm all out
+325 | reg=civilian,family,worker,rescue|st=friendly,neutral | You look like you've seen it all, {sir}, so tell me, is it getting better?
+326 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Mister}, wait, please, can I ask you something?
+327 | reg=civilian,family,worker,rescue|st=friendly,neutral | Are you hurt, {sir}? Anything broken?
+328 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sorry, {sir}, you looked familiar, I thought you were my cousin...
+329 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hello, {sir}, you look like you could use a rest
+330 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Sir}, may I ask you something? It's quick
+331 | reg=civilian,family,worker,rescue|st=friendly,neutral | Good to meet you, {mister}, I think
+332 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey, {g:buddy|miss}, you wouldn't have a map?
+333 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Sir}, you're a long way from anywhere
+334 | reg=civilian,family,worker,rescue|st=friendly,neutral | Are you alright, {sir}? You look a bit pale
+335 | reg=civilian,family,worker,rescue|st=friendly,neutral | What's your story, {g:pal|ma'am}? I've got time
+336 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Mister}, do me a favor, don't tell anyone you saw me
+337 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey, {g:man|lady}, nice to see you, really
+338 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=17,21 | Evening, {sir}, are you from around here?
+
+##### HEARD_DOOR #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Bir ses duydu (alarm, kapı, ayak sesi, cam, silah, insan sesi); kendine ya da yanındakine.
+339 | reg=civilian,family,worker|mood=funny | Next time knock, {g:buddy|lady}, damn
+
+##### HIT_BY_PLAYER #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu ona vurdu/ateş etti (ilk kez); oyuncuya tepki, 'sen'.
+340 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'm hit! {He} shot me! Somebody help me!
+341 | reg=civilian,family,worker,rescue|st=friendly,neutral | Ow! {He} caught me in the jaw! What's wrong with you?
+342 | role=rescue_clergy | {g:Son|Young lady}, {g:son|young lady}, look what you just did with your own hands
+343 | reg=civilian,family,worker,rescue|st=neutral,careful,hostile | You just made the worst mistake of your life, gun on {him}!
+344 | reg=civilian,family,worker,rescue|st=neutral,careful,hostile | {he}'s shooting at us! Get down!
+
+##### HIT_BY_PLAYER_AGAIN #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu ona yine vurdu; daha sert tepki, 'sen'.
+345 | reg=civilian,family,worker,rescue|st=neutral,careful,hostile | Another shot! {He} means it! Shoot back!
+346 | reg=civilian,family,worker,rescue|st=neutral,careful,hostile | {he} stabbed me twice! Help me!
+347 | reg=civilian,family,worker,rescue|st=neutral,careful,hostile | {he} bashed me twice! {He}'s out of {his} mind!
+348 | reg=civilian,family,worker,rescue|st=neutral,careful,hostile | Your car again! {He}'s trying to run me over!
+
+##### HOME_MEMORY #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Evini, eski hayatını anıyor.
+349 | reg=worker,family|mood=funny|world=water | House had a leak I never fixed, bet it's a lake now
+350 | reg=civilian,family,worker|tmp=fresh|mood=sad | I keep walking toward home out of habit, and it's not there anymore
+351 | reg=civilian,family,worker|tmp=fresh|mood=sad | I wonder if somebody's sleeping in my bed, I hope so, I hope somebody is
+352 | reg=civilian,family,worker|tmp=fresh|mood=sad | The last thing I did at home was forget to turn off the sprinkler, can you imagine
+353 | reg=civilian,family,worker|tmp=fresh|mood=warm | Grandma's quilt, every patch was somebody's old shirt, you could name them all
+354 | reg=civilian,family,worker|tmp=seasoned|mood=calm | Home was nice, but this is where we are, so this is what we do
+355 | reg=civilian,family,worker|tmp=seasoned|mood=grim | There's nothing to go back to, I know that, I do
+356 | reg=civilian,family,worker|tmp=seasoned|mood=grim | Burned, I think, the house burned, I saw the smoke from the road
+357 | reg=civilian,family,worker|tmp=seasoned|mood=grim | Home's a word for people who still have one
+358 | reg=rescue | The coffeemaker, God, the coffeemaker, it was a real good one
+359 | role=rescue_firefighter | Station chili night, the guys, the stupid jokes, the sink full of dishes
+360 | reg=civilian,family,worker|tmp=seasoned|mood=sad | My daughter's drawings were all over the fridge, a hundred of them, magnets and all
+361 | reg=civilian,family,worker|tmp=seasoned|mood=sad | I think about the house, and I think about who's in it, and I stop
+
+##### MATE_HIT_BY_PLAYER #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu arkadaşına vurdu; oyuncuya öfke, 'sen'.
+362 | reg=civilian,family,worker,rescue|st=friendly,neutral,careful,hostile | He's shooting at us! Run! Get behind something!
+363 | reg=civilian,family,worker,rescue|rep=worst | Oh God, he hit him, he HIT him, I told you he was dangerous!
+364 | reg=civilian,family,worker,rescue|tmp=seasoned | {name}! Hold on, I got you!
+
+##### COME_WITH_ME_REFUSE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı.
+365 | reg=civilian,family|tmp=fresh | No, I'm done going anywhere... but the guys who took my car sleep at {den}, somebody oughta do something
+366 | reg=civilian,family|tmp=fresh | Thank you, but no, the men who shot my brother are at {den}, if you go, don't go alone
+367 | reg=civilian,family|tmp=fresh | I'm staying put, hon, you look like you can handle yourself, though, there's a gang at {den} bleeding this town dry
+368 | reg=civilian,family|tmp=fresh | Please don't ask me again, they took my sister at {den}, and I can't go anywhere near that side of town
+369 | reg=civilian,family|tmp=fresh | I don't want to, everybody I go with dies, the people who killed Dale are at {den}, if you're the kind who fixes things
+370 | reg=civilian,family|tmp=fresh | Sorry, I'm not brave, somebody braver than me should pay a visit to {den}, that's where the robbers stay

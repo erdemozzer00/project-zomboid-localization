@@ -1,0 +1,48 @@
+# PAKET LUA155 · parça 1/1 · satır 1-21 (21 satır)
+# Çıktı dosyası LUA155_1.txt.
+# Project A-Life 1.5.5 · 1993 Kentucky’si. Yalnız numaralı satırları aynı sırayla N | Türkçe biçiminde ver.
+# ETİKET düğme veya başlık, DURUM sayısal durum özeti, BİLDİRİM kısa olay/hata/konum metnidir. Yer tutucuları aynen koru.
+# Onaylı terimler arasında Tanılama, Dünya durumu, karakol, baskın ve karşılaşma var.
+# Girdi biçimi: N | etiket | İngilizce
+
+##### Esir ve fidye notları #####
+# Not başlıkları eşya üzerinde görünür. Anlaşmayı kabul/ret düğmeleri esirle ilgili teklif arayüzünde görünür. Esirin bıraktığı not kısa bir bildirimle duyurulur.
+1 | BİLDİRİM | A note was left by your prisoner
+2 | ETİKET | Accept deal
+3 | ETİKET | Refuse deal
+4 | ETİKET | Note
+5 | ETİKET | Ransom note
+
+##### Yönetici menüleri #####
+# Duraklatma menüsündeki konsol ve ayar başlıkları ile sağ tık menüsündeki yönetici eylemi. NPC veya karakolu elle ortaya çıkarmada spawn = oluştur.
+6 | ETİKET | Spawn outpost near me
+7 | ETİKET | Admin console
+8 | ETİKET | Admin tools
+9 | ETİKET | Diagnostic tools
+
+##### Dünya durumu #####
+# World Status ekranında sunucu verisinin özeti. {day} kaydın şu anki oyun günü, {first} ilk izin verilen baskın günü, {chance} her denemedeki yüzde olasılık.
+# Raids satırında {reason} son reddetme kodu. Outposts satırında {reason}, sunucudan gelen en yaygın ret nedeni ve adedi (ör. too_close:3). Kod ve adet birlikte yer tutucuya girer, Türkçede bölme.
+# {chance}, yüzde işaretiyle birlikte hazır gelir (ör. %3). Çıktıda {chance} alanını tek başına kullan.
+10 | ETİKET | Raids and outposts
+11 | DURUM | Raids: day {day} / first day {first}, {chance} per check, last refusal {reason}
+12 | DURUM | Outposts: most common refusal {reason}
+
+##### Konuşma ve görev takibi #####
+# Meşguliyet bildirimi, konuşmaya çalışılan NPC veya kısa süre beklemesi gereken oyuncu içindir. Kat bilgisi görev göstergesinde anlaşılır ve kısa kalır. {n}, hedefin oyuncuya göre kaç kat yukarıda/aşağıda olduğu. 1 kat için ayrı satır var.
+13 | BİLDİRİM | Busy in a fight
+14 | BİLDİRİM | Busy running away
+15 | BİLDİRİM | Catching breath
+16 | BİLDİRİM | 1 floor up
+17 | BİLDİRİM | {n} floors up
+18 | BİLDİRİM | 1 floor down
+19 | BİLDİRİM | {n} floors down
+
+##### Başlatma bildirimi #####
+# Başlatma denemeleri tükendiğinde çıkan hata bildirimi. {reason}, modun raporladığı kısa teknik hata bilgisi.
+20 | BİLDİRİM | A-Life failed to start: {reason}
+
+##### DÜNYA DURUMU · NÜFUS HAVUZU #####
+# Ayarlanan NPC havuzu kayıtlı havuz boyutundan farklı olduğunda görünür. {alive} dünyada bulunan NPC sayısı, {living} havuzdaki yaşayan NPC’ler, {total} geçerli havuzun toplam boyutu.
+# {setting} ayarda seçilmiş yeni kapasite, {killed} öldürülen NPC sayısı, {arrivals} gelen takviyelerin sayısı. Bu sürümde seçenekler uygulanırsa aynı dünyanın havuzu yeniden boyutlandırılır.
+21 | DURUM | World census: {alive} in the world, {living} living of {total} (the setting says {setting} and also resizes this world's pool when options are applied), killed {killed}, arrivals {arrivals}

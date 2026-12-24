@@ -1,0 +1,630 @@
+# ESKI31RD_48.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_48.txt. Yalnızca N | Türkçe yaz. 17391–17760 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### scared #####
+# 
+17391 | NPC | *{v:His} eyes search the dark behind you*
+17392 | tr=hates,wary | *{v:He} takes half a step back, ready to bolt*
+
+##### suspicious #####
+# 
+17393 | NPC | *{v:He} studies your hands before {v:he} studies your face*
+17394 | NPC | *{v:His} eyes keep flicking to the gap in the door*
+17395 | NPC | *{v:He} stands a careful arm's length back, watching you move*
+17396 | NPC | *{v:He} folds {v:his} arms and does not look away*
+17397 | NPC | *{v:His} jaw works as {v:he} weighs every word*
+17398 | out=searched | *{v:He} lifts {v:his} arms slowly and stares past your shoulder*
+17399 | out=searched | *{v:He} holds very still and watches where your hands go*
+
+##### weary #####
+# 
+17400 | NPC | *{v:He} rubs {v:his} eyes with the heel of {v:his} hand*
+17401 | NPC | *{v:He} sways a little, as if the porch is tilting*
+17402 | NPC | *{v:His} pack straps bite into {v:his} shoulders*
+17403 | NPC | *{v:He} shifts from foot to foot, arms wrapped against the chill*
+17404 | NPC | *{v:He} stifles a yawn, then looks embarrassed about it*
+17405 | NPC | *{v:His} boots are caked with mud and coming apart at the toes*
+
+##### angry #####
+# 
+17406 | NPC | *{v:His} jaw sets, and {v:he} keeps {v:his} hands in plain view*
+17407 | NPC | *{v:He} draws a slow breath through {v:his} nose*
+17408 | NPC | *{v:He} glares for a long moment, then looks away*
+17409 | NPC | *{v:His} knuckles go white on the strap of {v:his} pack*
+17410 | NPC | *{v:He} mutters under {v:his} breath and shakes {v:his} head*
+
+##### cold #####
+# 
+17411 | NPC | *{v:He} hugs {v:himself} and stamps {v:his} feet*
+17412 | NPC | *{v:His} breath fogs in the air, and {v:his} teeth chatter*
+17413 | NPC | *{v:He} tucks {v:his} hands under {v:his} arms*
+17414 | NPC | *{v:He} shivers and tries to make it look like nothing*
+
+##### desperate #####
+# 
+17415 | NPC | *{v:He} looks like {v:he}'s about to cry*
+17416 | NPC | *{v:His} voice cracks on the last word, and {v:he} swallows it*
+17417 | NPC | *{v:He} stares at the ground, blinking hard*
+17418 | NPC | *{v:His} hands twist together, white at the knuckles*
+17419 | NPC | *{v:He} opens {v:his} mouth to argue, then closes it again*
+
+##### easy #####
+# 
+17420 | NPC | *{v:He} rocks back on {v:his} heels, relaxed*
+17421 | NPC | *{v:He} smiles with real warmth*
+17422 | NPC | *{v:He} leans an elbow on the railing like {v:he} has all day*
+17423 | NPC | *{v:He} gives a friendly nod, in no hurry*
+17424 | NPC | *{v:His} eyes crinkle at the corners*
+
+##### formal #####
+# 
+17425 | NPC | *{v:He} stands straight and keeps {v:his} voice level*
+17426 | NPC | *{v:He} checks a small notebook, then looks up again*
+17427 | NPC | *{v:He} waits with the patience of someone who does this often*
+17428 | NPC | *{v:His} eyes move over the house, taking it in*
+17429 | NPC | *{v:He} straightens {v:his} collar, polite but unsmiling*
+
+##### grateful #####
+# 
+17430 | NPC | *{v:He} takes it in both hands, like it might disappear*
+17431 | NPC | *{v:He} presses {v:his} lips together and nods, unable to speak*
+17432 | NPC | *{v:His} eyes shine, and {v:he} looks away quickly*
+17433 | NPC | *{v:He} murmurs a thank you and means every word*
+17434 | NPC | *{v:He} tucks it inside {v:his} coat, close to {v:his} chest*
+
+##### relieved #####
+# 
+17435 | NPC | *{v:His} shoulders drop, like something finally gives way*
+17436 | NPC | *{v:He} lets out a long breath {v:he} has been holding*
+17437 | NPC | *{v:He} laughs once, short and shaky, and wipes {v:his} face*
+17438 | NPC | *{v:He} keeps nodding, as if the answer might change*
+17439 | NPC | *{v:His} hands finally stop shaking*
+
+##### resigned #####
+# 
+17440 | NPC | *{v:He} nods slowly and starts to turn away*
+17441 | NPC | *{v:His} shoulders sag as {v:he} shifts {v:his} pack*
+17442 | NPC | *{v:He} shrugs, like {v:he} expects as much*
+17443 | NPC | *{v:He} glances back once and says nothing more*
+
+##### DOOR_asks_help_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17444 | oyuncunun sorusu: What happened to your friend? | Fell through a floor, can't climb out, been there since morning
+17445 | oyuncunun sorusu: What happened to your friend? | Fell through a floor, I told you, can't climb out
+17446 | oyuncunun sorusu: What happened to your friend? | Please, no more questions, they could be hurt worse
+
+##### DOOR_asks_help_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17447 | oyuncunun sorusu: Is it dangerous there? | A few of them wandering the yard, but I can lead you around
+17448 | oyuncunun sorusu: Is it dangerous there? | A few of them, but there's a way around, I know it
+17449 | oyuncunun sorusu: Is it dangerous there? | It's safe if we move fast, please hurry
+
+##### DOOR_beggar_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17450 | oyuncunun sorusu: How long since you ate? | Two days, maybe three.. I lost count
+17451 | oyuncunun sorusu: How long since you ate? | Still two days, nothing's changed since you asked
+17452 | oyuncunun sorusu: How long since you ate? | Same answer, please, I'm too tired for more questions
+
+##### DOOR_beggar_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17453 | oyuncunun sorusu: Where are you coming from? | Down past the highway, everything there is picked clean
+17454 | oyuncunun sorusu: Where are you coming from? | Like I said, the highway, nothing left there
+17455 | oyuncunun sorusu: Where are you coming from? | I walked a long way, can we stop going over it?
+
+##### DOOR_chased_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17456 | oyuncunun sorusu: What is chasing you? | Dead ones, a pack of them, off the road!
+17457 | oyuncunun sorusu: What is chasing you? | I said, dead ones, they're coming, open the door!
+17458 | oyuncunun sorusu: What is chasing you? | THEY'RE COMING, please, PLEASE!
+
+##### DOOR_chased_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17459 | oyuncunun sorusu: How many are there? | A handful.. five, maybe six, I didn't stop to count!
+17460 | oyuncunun sorusu: How many are there? | Five or six, they're close, hurry!
+17461 | oyuncunun sorusu: How many are there? | Too many, are we really doing this right now?!
+
+##### DOOR_drunk_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17462 | oyuncunun sorusu: What do you want? | Company! A drink! A song! In whatever order!
+17463 | oyuncunun sorusu: What do you want? | I want.. company, I said, didn't I?
+17464 | oyuncunun sorusu: What do you want? | I want you to stop asking and open up!
+
+##### DOOR_drunk_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17465 | oyuncunun sorusu: How much have you had? | Enough to forget my own name, hah, hic
+17466 | oyuncunun sorusu: How much have you had? | Enough, that's all you need to know
+17467 | oyuncunun sorusu: How much have you had? | A few, a few more, who's counting?
+
+##### DOOR_drunk_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17468 | oyuncunun sorusu: Where is your home? | Home, home, somewhere.. down the road, lost the key
+17469 | oyuncunun sorusu: Where is your home? | Down the road, that's all I remember
+17470 | oyuncunun sorusu: Where is your home? | I don't remember, just leave me alone, friend!
+
+##### DOOR_family_in_need_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17471 | oyuncunun sorusu: Where are you coming from? | The east side, our street burned, I said
+17472 | oyuncunun sorusu: Where are you coming from? | Please, we have nowhere else, don't make me retell it
+17473 | oyuncunun sorusu: Where are you coming from? | The east side, our street burned two nights ago
+
+##### DOOR_family_in_need_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17474 | oyuncunun sorusu: Do you have kids with you? | Yes, one small one, she's tired and hungry
+17475 | oyuncunun sorusu: Do you have kids with you? | Yes, one small one, I told you
+17476 | oyuncunun sorusu: Do you have kids with you? | Yes, please, let her warm up
+
+##### DOOR_law_census_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17477 | oyuncunun sorusu: What is the count for? | Food and medicine, they send it where people live
+17478 | oyuncunun sorusu: What is the count for? | Supplies, it goes where the list says people live
+17479 | oyuncunun sorusu: What is the count for? | It's only a head count, nothing more
+
+##### DOOR_law_census_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17480 | oyuncunun sorusu: What happens to the list? | It goes to the station, then the county, nobody else
+17481 | oyuncunun sorusu: What happens to the list? | Station, then county, that's the whole route
+17482 | oyuncunun sorusu: What happens to the list? | It's not going anywhere bad, trust me
+
+##### DOOR_law_census_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17483 | oyuncunun sorusu: Is any help coming? | I hope so, I really do.. I just write the numbers down
+17484 | oyuncunun sorusu: Is any help coming? | I can't promise anything, I'm sorry
+17485 | oyuncunun sorusu: Is any help coming? | Please, I don't have more than what I said
+
+##### DOOR_law_fake_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17486 | oyuncunun sorusu: Which station are you from? | Uh.. main station, the one on the, uh, the main road
+17487 | oyuncunun sorusu: Which station are you from? | The main station, I said, why does it matter?!
+17488 | oyuncunun sorusu: Which station are you from? | Stop asking me questions and open the door
+
+##### DOOR_law_fake_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17489 | oyuncunun sorusu: Who is your sergeant? | Sergeant.. Miller, yeah, Miller, he sent us
+17490 | oyuncunun sorusu: Who is your sergeant? | I said Miller, what are you, a lawyer?
+17491 | oyuncunun sorusu: Who is your sergeant? | You're wasting my time, open up
+
+##### DOOR_law_fake_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17492 | oyuncunun sorusu: What is the warrant for? | No warrant, we're just.. checking, it's a welfare check
+17493 | oyuncunun sorusu: What is the warrant for? | A welfare check, I told you, don't make this hard
+17494 | oyuncunun sorusu: What is the warrant for? | Last time, open up before we do it the hard way
+
+##### DOOR_law_fake_ID #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17495 | oyuncunun sorusu: Can I see some ID? | Uh.. yeah, my badge is in the car, I'll show you inside
+17496 | oyuncunun sorusu: Can I see some ID? | I said it's in the car, are you deaf?!
+17497 | oyuncunun sorusu: Can I see some ID? | I'm done asking nicely, open the door
+
+##### DOOR_law_guns_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17498 | oyuncunun sorusu: Why do you want the guns? | Too many fights over them, the county's collecting the loose ones
+17499 | oyuncunun sorusu: Why do you want the guns? | Too many fights, I said
+17500 | oyuncunun sorusu: Why do you want the guns? | It's an order, I didn't write it
+
+##### DOOR_law_guns_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17501 | oyuncunun sorusu: Do I get them back? | When it's over, yes, you'd get a receipt
+17502 | oyuncunun sorusu: Do I get them back? | A receipt and a promise, that's what I have
+17503 | oyuncunun sorusu: Do I get them back? | I won't lie to you, I can't say
+
+##### DOOR_law_guns_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17504 | oyuncunun sorusu: Which station are you from? | County sheriff's office, the one up the main road
+17505 | oyuncunun sorusu: Which station are you from? | The sheriff's office up the main road, like I said
+17506 | oyuncunun sorusu: Which station are you from? | Ask the dispatcher, if she's still answering
+
+##### DOOR_law_stay_inside_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17507 | oyuncunun sorusu: Why stay inside? What's out there? | Infected movement in the area, we're asking everyone to stay put
+17508 | oyuncunun sorusu: Why stay inside? What's out there? | I said, movement in the area, stay put
+17509 | oyuncunun sorusu: Why stay inside? What's out there? | Ma'am, sir, please, just keep the door shut
+
+##### DOOR_law_stay_inside_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17510 | oyuncunun sorusu: How long will this last? | I can't give you a day, sorry.. maybe a week
+17511 | oyuncunun sorusu: How long will this last? | Still no date, I'd tell you if I had one
+17512 | oyuncunun sorusu: How long will this last? | I don't know, and I'm not going to lie to you
+
+##### DOOR_law_stay_inside_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17513 | oyuncunun sorusu: Who gave the order? | County emergency office, it's on every sheet at the station
+17514 | oyuncunun sorusu: Who gave the order? | The county, like I told you
+17515 | oyuncunun sorusu: Who gave the order? | It's on the posted notice, I'm just the one delivering it
+
+##### DOOR_lodger_request_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17516 | oyuncunun sorusu: What can you do to help? | Repairs, cooking, laundry, I'm handy with a hammer
+17517 | oyuncunun sorusu: What can you do to help? | Repairs, cooking, laundry, I said
+17518 | oyuncunun sorusu: What can you do to help? | Tell me what you need and I'll do it
+
+##### DOOR_lodger_request_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17519 | oyuncunun sorusu: Why did you leave your last place? | The owner turned on us when the food ran thin
+17520 | oyuncunun sorusu: Why did you leave your last place? | He turned on us, over food, I told you
+17521 | oyuncunun sorusu: Why did you leave your last place? | I'd rather not get into the rest
+
+##### DOOR_medic_rounds_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17522 | oyuncunun sorusu: What do you treat? | Cuts, fevers, infections, anything short of surgery
+17523 | oyuncunun sorusu: What do you treat? | Cuts, fevers, infections, I said
+17524 | oyuncunun sorusu: What do you treat? | Ask me about a specific problem, I'll tell you honestly
+
+##### DOOR_medic_rounds_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17525 | oyuncunun sorusu: What does it cost? | Two supplies for the treatment, looking is free
+17526 | oyuncunun sorusu: What does it cost? | Two supplies, looking is free, I said
+17527 | oyuncunun sorusu: What does it cost? | Same price, I'm not going to bargain over bandages
+
+##### DOOR_medic_rounds_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17528 | oyuncunun sorusu: Where were you trained? | County hospital, third year of residency, before it all went wrong
+17529 | oyuncunun sorusu: Where were you trained? | County hospital, I told you, no tricks
+17530 | oyuncunun sorusu: Where were you trained? | I'm a nurse, not a magician, are we doing this?
+
+##### DOOR_medical_visit_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17531 | oyuncunun sorusu: How long has it been like this? | Since yesterday, it got worse overnight
+17532 | oyuncunun sorusu: How long has it been like this? | Since yesterday, I said, it's getting worse
+17533 | oyuncunun sorusu: How long has it been like this? | It's getting bad, please look at it
+
+##### DOOR_medical_visit_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17534 | oyuncunun sorusu: Where does it hurt? | Right here, deep, and it throbs when I walk
+17535 | oyuncunun sorusu: Where does it hurt? | Right here, I showed you
+17536 | oyuncunun sorusu: Where does it hurt? | Everywhere near it, honestly
+
+##### DOOR_medical_visit_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17537 | oyuncunun sorusu: Have you taken anything for it? | Just water, I ran out of everything else
+17538 | oyuncunun sorusu: Have you taken anything for it? | Only water, I told you
+17539 | oyuncunun sorusu: Have you taken anything for it? | Nothing, please, anything would help
+
+##### DOOR_messenger_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17540 | oyuncunun sorusu: Who is the note from? | A man at the camp, he asked me to carry it, wouldn't say his name
+17541 | oyuncunun sorusu: Who is the note from? | The man at the camp, I told you, no name
+17542 | oyuncunun sorusu: Who is the note from? | I don't know the name, I'm only the courier
+
+##### DOOR_messenger_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17543 | oyuncunun sorusu: What is in it? | I haven't read it, it's sealed, I swear
+17544 | oyuncunun sorusu: What is in it? | Sealed, I haven't read a word
+17545 | oyuncunun sorusu: What is in it? | If it's sealed, it's not my business, is it?
+
+##### DOOR_messenger_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17546 | oyuncunun sorusu: Why not deliver it yourself? | My leg's bad, I can't make that walk twice
+17547 | oyuncunun sorusu: Why not deliver it yourself? | My leg, I said, I'd only slow it down
+17548 | oyuncunun sorusu: Why not deliver it yourself? | Please, the note matters more than my excuses
+
+##### DOOR_neighbour_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17549 | oyuncunun sorusu: What kind of people? | Armed, a few of them, they didn't stop to talk to anyone
+17550 | oyuncunun sorusu: What kind of people? | Armed, like I said, walking like they owned the road
+17551 | oyuncunun sorusu: What kind of people? | I told you what I saw, I can't make it prettier
+
+##### DOOR_neighbour_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17552 | oyuncunun sorusu: Which way were they heading? | Down toward the crossroads, maybe an hour ago
+17553 | oyuncunun sorusu: Which way were they heading? | The crossroads, the way I said
+17554 | oyuncunun sorusu: Which way were they heading? | Toward the crossroads, I'm sure of it
+
+##### DOOR_neighbour_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17555 | oyuncunun sorusu: How many were there? | Three, four.. I only saw them from a window
+17556 | oyuncunun sorusu: How many were there? | Three or four, I didn't count twice
+17557 | oyuncunun sorusu: How many were there? | Look, I came to warn you, not to testify
+
+##### DOOR_neighbour_borrow_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17558 | oyuncunun sorusu: How long did you say? | A day or two, three at most, I'll bring it back clean
+17559 | oyuncunun sorusu: How long did you say? | A day or two, I said, three at the very most
+17560 | oyuncunun sorusu: How long did you say? | I keep my word, I'll bring it back
+
+##### DOOR_neighbour_borrow_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17561 | oyuncunun sorusu: What happened to yours? | Rusted through, I left it out in the rain, my own fault
+17562 | oyuncunun sorusu: What happened to yours? | Rusted through, like I said, my own fault
+17563 | oyuncunun sorusu: What happened to yours? | It's gone, can we leave it at that?
+
+##### DOOR_neighbour_borrow_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17564 | oyuncunun sorusu: Who are you, exactly? | Just somebody trying to get a little work done without ruining another tool
+17565 | oyuncunun sorusu: Who are you, exactly? | Nobody special, like I said. I'm only asking to borrow it
+17566 | oyuncunun sorusu: Who are you, exactly? | Just a neighbour trying to fix a fence, I promise
+
+##### DOOR_panic_knock_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17567 | oyuncunun sorusu: What is chasing you? | The dead ones, a bunch, just behind me!
+17568 | oyuncunun sorusu: What is chasing you? | The dead ones, just behind me, I said!
+17569 | oyuncunun sorusu: What is chasing you? | They're coming, PLEASE open the door!
+
+##### DOOR_panic_knock_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17570 | oyuncunun sorusu: How many are there? | Three, four, I didn't wait to count!
+17571 | oyuncunun sorusu: How many are there? | Three or four, hurry!
+17572 | oyuncunun sorusu: How many are there? | Enough! Let me in already!
+
+##### DOOR_preacher_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17573 | oyuncunun sorusu: What kind of service is it? | Plain and quiet, hymns and bread, nothing fancy
+17574 | oyuncunun sorusu: What kind of service is it? | Plain and quiet, like I said
+17575 | oyuncunun sorusu: What kind of service is it? | All are welcome, that's all there is to it
+
+##### DOOR_preacher_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17576 | oyuncunun sorusu: Where do you hold it? | I don't have a place I can promise you. We gather when we can
+17577 | oyuncunun sorusu: Where do you hold it? | Like I said, wherever we can manage it. I'd rather be honest about that
+17578 | oyuncunun sorusu: Where do you hold it? | A few people together is enough. Doesn't have to be a chapel
+
+##### DOOR_preacher_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17579 | oyuncunun sorusu: Do you take donations? | No, no, just company and an open hand
+17580 | oyuncunun sorusu: Do you take donations? | Just company, truly, no collection plate
+17581 | oyuncunun sorusu: Do you take donations? | We ask for nothing, friend, only your time
+
+##### DOOR_preacher_THANK #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17582 | oyuncunun sorusu: Thank you, but no | That's alright, the invitation stays open
+17583 | oyuncunun sorusu: Thank you, but no | No pressure at all, I'll move along
+17584 | oyuncunun sorusu: Thank you, but no | Bless you, I'll leave you in peace
+
+##### DOOR_racket_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17585 | oyuncunun sorusu: Who are you with? | Friends of the neighbourhood, we keep things quiet
+17586 | oyuncunun sorusu: Who are you with? | I told you, friends of the neighbourhood
+17587 | oyuncunun sorusu: Who are you with? | Don't push it, you know who we are
+
+##### DOOR_racket_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17588 | oyuncunun sorusu: What happens if I say no? | Then things get unpleasant for your property, nothing personal
+17589 | oyuncunun sorusu: What happens if I say no? | Accidents happen to houses, I said
+17590 | oyuncunun sorusu: What happens if I say no? | You really want to find out, huh?
+
+##### DOOR_racket_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17591 | oyuncunun sorusu: Who else do you collect from? | Everyone on this road who wants to keep sleeping at night
+17592 | oyuncunun sorusu: Who else do you collect from? | The whole road, friend
+17593 | oyuncunun sorusu: Who else do you collect from? | Enough, pay or don't
+
+##### DOOR_radio_rumour_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17594 | oyuncunun sorusu: What did they say about me? | Only that someone out here holds a house and keeps the door shut
+17595 | oyuncunun sorusu: What did they say about me? | Same thing, a house with a door that stays shut
+17596 | oyuncunun sorusu: What did they say about me? | I told you everything I heard, I promise
+
+##### DOOR_radio_rumour_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17597 | oyuncunun sorusu: Which station was it? | The one on the low band, a woman reads the news at noon
+17598 | oyuncunun sorusu: Which station was it? | The low band, a woman, at noon
+17599 | oyuncunun sorusu: Which station was it? | The low band, I don't know the name
+
+##### DOOR_radio_rumour_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17600 | oyuncunun sorusu: Who else heard it? | Everyone with a radio on this road, I'd guess
+17601 | oyuncunun sorusu: Who else heard it? | Everyone with a radio, I'd guess
+17602 | oyuncunun sorusu: Who else heard it? | More people than you'd like, friend
+
+##### DOOR_returning_guest_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17603 | oyuncunun sorusu: How have you been? | Better than the last time, thanks to your roof
+17604 | oyuncunun sorusu: How have you been? | Better, still alive, still thankful
+17605 | oyuncunun sorusu: How have you been? | I'm okay, honestly, I just wanted to see you
+
+##### DOOR_returning_guest_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17606 | oyuncunun sorusu: Where have you been staying? | A cabin up the ridge, quiet, nobody's bothered me
+17607 | oyuncunun sorusu: Where have you been staying? | The cabin up the ridge, like I said
+17608 | oyuncunun sorusu: Where have you been staying? | Up the ridge, same cabin, same quiet
+
+##### DOOR_returning_guest_C #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17609 | oyuncunun sorusu: Has anyone given you trouble? | Not really, just a wild dog, I scared it off
+17610 | oyuncunun sorusu: Has anyone given you trouble? | Not really, a dog, like I said
+17611 | oyuncunun sorusu: Has anyone given you trouble? | No trouble, I promise, don't worry
+
+##### DOOR_returning_things_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17612 | oyuncunun sorusu: Where did you find it? | By the fence, past the bend, a little way out
+17613 | oyuncunun sorusu: Where did you find it? | By the fence, like I said, you must have dropped it
+17614 | oyuncunun sorusu: Where did you find it? | By the fence, honest, I didn't touch anything else
+
+##### DOOR_returning_things_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17615 | oyuncunun sorusu: Did you see anyone near it? | No one, just crows, it was quiet
+17616 | oyuncunun sorusu: Did you see anyone near it? | No one, I would've said something
+17617 | oyuncunun sorusu: Did you see anyone near it? | Nobody, honestly, I'd tell you if I had
+
+##### DOOR_returning_things_THANK #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17618 | oyuncunun sorusu: Thank you, really | No trouble at all, I'd want someone to do the same
+17619 | oyuncunun sorusu: Thank you, really | You already thanked me, it's fine, honestly
+17620 | oyuncunun sorusu: Thank you, really | Okay, okay, you're too kind, I'm blushing
+
+##### DOOR_sleep_one_night_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17621 | oyuncunun sorusu: Where did you sleep last night? | In a car, back seat, it was freezing
+17622 | oyuncunun sorusu: Where did you sleep last night? | A car, like I said, I won't make it a second night
+17623 | oyuncunun sorusu: Where did you sleep last night? | Please, a roof, I keep telling you
+
+##### DOOR_sleep_one_night_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17624 | oyuncunun sorusu: Are you running from anything? | Only from the cold and the dark, nothing else
+17625 | oyuncunun sorusu: Are you running from anything? | Nothing, just tired, just cold
+17626 | oyuncunun sorusu: Are you running from anything? | I'm not hiding anything, I swear
+
+##### DOOR_trader_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17627 | oyuncunun sorusu: What do you usually trade? | Tools, tins, whatever the road gives me
+17628 | oyuncunun sorusu: What do you usually trade? | Tools and tins, same as I said
+17629 | oyuncunun sorusu: What do you usually trade? | You know what I carry, so are we swapping or not?
+
+##### DOOR_trader_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17630 | oyuncunun sorusu: Where do you get the goods? | Houses nobody's coming back to, and a few friends who owe me
+17631 | oyuncunun sorusu: Where do you get the goods? | A trader never gives up his houses, friend
+17632 | oyuncunun sorusu: Where do you get the goods? | That's my business, not the swap's business
+
+##### DOOR_weather_shelter_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17633 | oyuncunun sorusu: Where are you headed? | To my sister's place, two towns over, if the road holds
+17634 | oyuncunun sorusu: Where are you headed? | My sister's place, two towns over, I said
+17635 | oyuncunun sorusu: Where are you headed? | Just somewhere dry, nowhere special
+
+##### DOOR_weather_shelter_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17636 | oyuncunun sorusu: Do you need anything dry? | A dry shirt would be a gift, but I'll manage
+17637 | oyuncunun sorusu: Do you need anything dry? | A dry shirt, if there's one spare
+17638 | oyuncunun sorusu: Do you need anything dry? | I'll take anything, I'm soaked to the bone
+
+##### DOOR_wounded_A #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17639 | oyuncunun sorusu: How did it happen? | Fell through a window, climbing out of a house.. glass everywhere
+17640 | oyuncunun sorusu: How did it happen? | A window, the glass cut me deep, I told you
+17641 | oyuncunun sorusu: How did it happen? | It hurts too much to repeat it, please
+
+##### DOOR_wounded_B #####
+# Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+17642 | oyuncunun sorusu: Is it infected? | I don't think so, but it's not clean either
+17643 | oyuncunun sorusu: Is it infected? | Not yet, I don't think, but it stings
+17644 | oyuncunun sorusu: Is it infected? | Don't make me guess, just look at it
+
+##### local FT  > local answers  #####
+# 
+17645 | NPC | here is my badge
+17646 | NPC | i did time
+17647 | NPC | i am police
+
+##### local FT  > local help  #####
+# 
+17648 | NPC | i will help
+17649 | NPC | take some of mine
+
+##### local Data  #####
+# 
+17650 | NPC | fire officer
+17651 | NPC | crew chief
+
+##### local Lines  #####
+# 
+17652 | NPC | warm and wary, small-town, mild swearing, knows neighbours, farms, church and the back roads
+17653 | NPC | dry and practical, tool talk, tired humour, knows yards, trucks, fuel and shifts
+17654 | NPC | calm and direct, caring without fuss, knows injuries, wrecks and shelters
+17655 | NPC | flat and procedural, short, knows patrol routes, dens and checkpoints
+17656 | NPC | clipped and formal, no names, knows sectors, convoys and orders
+17657 | NPC | swagger and bargaining, medium swearing, knows who pays and who owes
+17658 | NPC | short and hostile, heavy swearing, brags and threatens, knows little
+17659 | NPC | Don't quote me, but I heard {faction} is coming your way
+17660 | NPC | People are talking, {faction} is getting ready for you, watch your back
+17661 | NPC | Drivers say {faction} is on the move, and it's toward you
+17662 | NPC | Heard it at the yard, {faction} wants your place, be ready
+17663 | NPC | I got word {faction} is planning something against you, brace for it
+17664 | NPC | I shouldn't say, but {faction} is coming, you've got a little time
+17665 | NPC | Off the record, {faction} is mobilizing against you, tighten up
+17666 | NPC | We tracked {faction} moving your direction, I'd get ready
+17667 | NPC | Heard it on the net, {faction}'s gearing up to hit you, get ready
+17668 | NPC | {faction}'s pulling people together, they're coming for you, no doubt
+17669 | NPC | Word on the street, {faction} wants you gone, you didn't hear it from me
+17670 | NPC | Friend to friend, {faction} is coming for you, sleep with one eye open
+17671 | NPC | Heard {faction} is coming for you, don't make me regret telling you
+17672 | NPC | {faction} is coming, you're welcome, now get lost
+17673 | NPC | Quiet as far as I know, thank God
+17674 | NPC | Nothing I've heard, and I hear most things
+17675 | NPC | Nothing at the yard, all quiet
+17676 | NPC | No word of it, but keep a bat by the door anyway
+17677 | NPC | Nothing on the radio, knock on wood
+17678 | NPC | Calm so far, stay sharp anyway
+17679 | NPC | Nothing credible, I'll tell you if that changes
+17680 | NPC | Nothing on our end
+17681 | NPC | Nope, it's quiet out there, for now
+17682 | NPC | Haven't seen a thing, and we'd see it
+17683 | NPC | Nothing I know of, and I'd know
+17684 | NPC | Not yet, give it time
+17685 | NPC | Nothing, why, you scared
+17686 | NPC | Don't know, don't care
+17687 | NPC | I barely know you, why would I tell you that
+17688 | NPC | That's not something I say to a stranger
+17689 | NPC | I'd like to trust you, we're just not there yet
+17690 | NPC | Come back when we know each other better
+17691 | NPC | I don't discuss that with people I can't vouch for
+17692 | NPC | Not with you, not yet
+17693 | NPC | Need to know, and you don't
+17694 | NPC | Can't tell you that, not my call
+17695 | NPC | You and me aren't that close, pal
+17696 | NPC | That kind of talk costs, and you're not paying
+17697 | NPC | {where}, that's where the bad ones sleep, I marked it, be careful
+17698 | NPC | We keep an eye on {where}, I marked it on your map
+17699 | NPC | Hostiles are holed up at {where}, marked on your map
+17700 | NPC | {where}, confirmed activity, don't go in light
+17701 | NPC | {where}, we saw them going in and out, I marked it for you
+17702 | NPC | Stay clear of {where}, I put it on your map
+17703 | NPC | {where}, I marked it on your map, stay away from there
+17704 | NPC | Try not to go near {where}, I marked it for you
+17705 | NPC | Nothing I can point to right now
+17706 | NPC | No fresh sign of them, I'll let you know
+17707 | NPC | No confirmed positions
+17708 | NPC | Nothing confirmed
+17709 | NPC | I wouldn't know, sorry
+17710 | NPC | Nobody's told me anything solid
+17711 | NPC | Pressure first, hard, and don't peek, then wrap it and keep it high
+17712 | NPC | Clean cloth, press until your arm shakes, then press some more
+17713 | NPC | Press on it hard and don't let go, whatever you do
+17714 | NPC | Wrap it tight, keep it above your heart, and keep moving slow
+17715 | NPC | We keep them apart and stay with them, I won't lie to you about how it ends
+17716 | NPC | A quiet room, water, and someone to hold their hand, that's all we've got
+17717 | NPC | Anybody bitten gets a room alone, that's the order, no exceptions
+17718 | NPC | We lock 'em up and watch 'em, and I don't talk about the rest
+17719 | NPC | I keep them comfortable and I don't make promises
+17720 | NPC | Depends who it is, and I hate that it does
+17721 | NPC | No papers, but expect to be asked who you are and what you're carrying
+17722 | NPC | Nobody carries papers now, a badge or a clean record buys more than ID
+17723 | NPC | Not anymore, just keep your hands where people can see them
+17724 | NPC | Papers don't mean much now, your face and your hands do
+17725 | NPC | Reserve company, what's left of it, and you
+17726 | NPC | Fort Knox detail, and that's all you get
+17727 | NPC | National Guard, weekend warrior, never thought I'd use any of it
+17728 | NPC | Used to be Guard, now I'm whatever's left of it
+17729 | NPC | You served, I can tell, sit easy, what was your branch
+17730 | NPC | A vet, good, that makes two of us out here
+17731 | NPC | Another vet, hell, we should talk more
+17732 | NPC | You served, I can see it, welcome
+17733 | NPC | Bad year, rot in the beans and crows in the corn, we'll scrape by
+17734 | NPC | Better than I feared, the garden's the only good news we've got
+17735 | NPC | Dry spell and nobody to pick, same as everyone
+17736 | NPC | We'll eat, but not much more than that
+17737 | NPC | Every car out there is dead or full of something worse, if one starts, grab the fuel and go
+17738 | NPC | Gas goes bad in a few months, anything older than that is a gift
+17739 | NPC | Check the battery first, then the fuel, and never idle near a crowd
+17740 | NPC | If it turns over, don't push your luck, drive it till it quits
+17741 | NPC | Spare tools? Ha, everything I own has a job, show me what you carry and we'll see
+17742 | NPC | Maybe, if you've got something I'm missing
+17743 | NPC | I'd keep mine if I were you, good tools are worth more than bullets
+17744 | NPC | Not many to spare, sorry
+17745 | NPC | Boards on the windows, cut the stairs, one door in and one out, and keep the noise down
+17746 | NPC | Hold the ground floor last, they always come from where you aren't looking
+17747 | NPC | Block the windows, keep one way out, and sleep upstairs
+17748 | NPC | Hard to say, nothing holds forever, you just make it cost more
+17749 | NPC | The highway south is wrecks and glass, go around by the back roads
+17750 | NPC | Anywhere there was smoke last week, there's nothing left worth the walk
+17751 | NPC | Stay off the highway, it's all wrecks and bad ideas
+17752 | NPC | Burned places draw crowds, I'd skip them
+17753 | NPC | I do, every night, and I'll add you to the list
+17754 | NPC | Lord, keep them close, and keep this one moving, amen
+17755 | NPC | Yes, we should, give me a moment
+17756 | NPC | I think about them every day, thank you for asking
+17757 | NPC | Yeah? Where, and what for
+17758 | NPC | A fellow graduate, huh, relax then
+17759 | NPC | Yeah? Which yard, who ran it
+17760 | NPC | Heh, fine, you're one of us, sort of

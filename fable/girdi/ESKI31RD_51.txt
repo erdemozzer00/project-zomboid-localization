@@ -1,0 +1,411 @@
+# ESKI31RD_51.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_51.txt. Yalnızca N | Türkçe yaz. 18501–18870 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### SAFEHOUSE_VISIT #####
+# 
+18501 | NPC | We got a little service Sundays, you'd be welcome - come on out
+18502 | NPC | Please, we've nowhere to go - could we come in out of the road for a while?
+18503 | NPC | It's me again, I hoped you'd still be here
+18504 | NPC | I'm after somewhere to stay for a few nights, I can pull my weight
+18505 | NPC | Open up, please! They're right behind me!
+18506 | NPC | Terrible out here - could I wait inside until it passes?
+18507 | NPC | I'm hurt, I've been walking all day - do you have anything for it?
+18508 | NPC | That ain't enough to check you right, next time maybe
+18509 | NPC | Keep checking how you feel. If it gets worse, don't ignore it
+18510 | NPC | Thanks - just get it there, they'll know what it means
+18511 | NPC | Thank you... hurry, please, HURRY!
+18512 | NPC | Fence came down last night
+18513 | NPC | Something big took the back fence down in the night, I have to nail it up before it comes back
+18514 | NPC | The fence, like I said.. the back one's down and I've got nothing to nail it with
+18515 | NPC | Got a window to board up
+18516 | NPC | The kitchen window's been broken since the weekend and it's getting cold, I need to board it
+18517 | NPC | Boards for the window, I've got the planks just no hammer
+18518 | NPC | Tree came down on my shed
+18519 | NPC | The tree, on the shed.. I just need to cut it up
+18520 | NPC | Need to cut some kindling
+18521 | NPC | Out of firewood, got a pile of old pallets and nothing to cut them with
+18522 | NPC | Pallets for the stove, I told you, I just need a saw
+18523 | NPC | Back door latch fell off
+18524 | NPC | The latch on my back door worked itself loose and I can't lock up at night
+18525 | NPC | The latch.. the back door, I've got the screws just nothing to turn them
+18526 | NPC | Radio's got a loose panel
+18527 | NPC | My radio's rattling and I think a wire came off inside, I want to open it up
+18528 | NPC | The radio, it's dead and I want to look inside
+18529 | NPC | Rain barrel tap seized up
+18530 | NPC | The tap on my rain barrel seized and I can't get any water out of it
+18531 | NPC | The tap on the barrel, it won't turn without something to grip it
+18532 | NPC | Bike wheel's loose
+18533 | NPC | My bike's all I've got for getting around and the wheel nut is working loose
+18534 | NPC | The bike wheel, I just need to tighten one nut
+18535 | NPC | Wire snapped on the chicken run
+18536 | NPC | The wire on my chicken run snapped and the birds keep getting out
+18537 | NPC | The chickens.. the wire's snapped, I just need to twist it back
+18538 | NPC | Got a bent nail stuck
+18539 | NPC | There's a bent nail in my door frame and my fingers can't pull it out
+18540 | NPC | Shed door is nailed shut
+18541 | NPC | The shed, I need it open
+18542 | NPC | There's a loose floorboard I want to lift, I think something's under it
+18543 | NPC | The floorboard, I told you, I just need to lift it
+18544 | NPC | Need to dig a grave
+18545 | NPC | My neighbour passed in the night and I won't leave them lying out there
+18546 | NPC | The grave, I just need to dig it.. please
+18547 | NPC | The ditch by my gate is clogged and the yard floods every time it rains
+18548 | NPC | The ditch, I only need to dig it out
+18549 | NPC | Gutter's full of leaves
+18550 | NPC | The gutter's packed with leaves and the porch roof is flooding
+18551 | NPC | The gutter, it's all leaves.. I need something with a reach
+18552 | NPC | Clearing the yard
+18553 | NPC | I'm trying to clear the yard so I can see anything coming
+18554 | NPC | The yard, I want a clear line of sight
+18555 | NPC | Haven't eaten since Tuesday
+18556 | NPC | Anything that keeps.. a can, a bit of bread, I'm not picky
+18557 | NPC | Food.. anything, I told you
+18558 | NPC | Walked all day on nothing
+18559 | NPC | Just something to eat, please
+18560 | NPC | It won't stop bleeding
+18561 | NPC | Cut it on a fence and it won't close, a bandage or a clean rag would do
+18562 | NPC | Got it dirty
+18563 | NPC | It's gone red around the edges, I need to clean it before it gets worse
+18564 | NPC | To clean it.. it's going red, I told you
+18565 | NPC | Hurt my leg on the road
+18566 | NPC | Came down hard on it two days ago and it's swelling, a bandage would help
+18567 | NPC | The pain's wearing me down
+18568 | NPC | Been walking on it all week and I can't sleep, anything for the pain
+18569 | NPC | For the pain.. anything you can spare
+18570 | NPC | Two kids and nowhere to go
+18571 | NPC | We lost our place last week and the kids haven't slept properly since
+18572 | NPC | We lost our house
+18573 | NPC | The road's no place for the little ones, anywhere warm will do
+18574 | NPC | Somewhere warm, that's all we're asking
+18575 | NPC | Can't keep sleeping rough
+18576 | NPC | I've been sleeping in cars for a week and I'm falling apart
+18577 | NPC | Somewhere to sleep, a few nights
+18578 | NPC | Caught out in it
+18579 | NPC | Left the camp this morning before it turned and it hasn't let up since
+18580 | NPC | Somewhere dry until it passes
+18581 | NPC | I'm not asking for a bed, just a corner out of the wind
+18582 | NPC | My friend can't be moved alone
+18583 | NPC | He's too heavy for me to lift on my own and I can't leave him there
+18584 | NPC | Just a pair of hands.. he's heavy
+18585 | NPC | Can't do it by myself
+18586 | NPC | There's a door jammed and my friend's behind it, it takes two
+18587 | NPC | Someone to come with me, it takes two
+18588 | NPC | Somebody has to get this across
+18589 | NPC | Someone to carry it, that's all
+18590 | NPC | It can't wait
+18591 | NPC | They're waiting on word from here and I've got a bad leg
+18592 | NPC | Just a runner.. it can't wait
+18593 | NPC | That's the one!.. thank you, two days at most, honest to God
+18594 | NPC | Perfect, that's exactly what I needed.. you'll have it back before you know it
+18595 | NPC | Not what I had in mind but it'll do.. thanks, two days at most
+18596 | NPC | Huh.. close enough, I'll manage with this, thank you
+18597 | NPC | Fine.. fine, I'll take it, better than going home with nothing
+18598 | NPC | Ugh, alright.. it'll have to do
+18599 | NPC | Thanks, two days at most, honest to God
+18600 | NPC | Thanks, these go back to the station
+18601 | NPC | Nothing in your hands - good, that's all we wanted
+18602 | NPC | That ain't what we agreed on - we'll be back
+18603 | NPC | That settles what you owe us for now
+18604 | NPC | Easy, easy - no need for that, we're going
+18605 | NPC | Nope, wrong answer, see ya
+18606 | NPC | You pay first, and nobody's searching me
+18607 | NPC | Done. You gave one 
+18608 | NPC | Nah, I keep it on me, old habit
+18609 | NPC | Not safe out here, keep that door shut... anything you need to ask before we go?
+18610 | NPC | Checking the houses - how many of you home? Anybody bit?
+18611 | NPC | Need a roof for the night, which room's yours so I stay out of it?
+18612 | NPC | Just need a roof tonight, I'll be gone by seven
+18613 | NPC | Got stuff to swap, we can do it right here at the door
+18614 | NPC | Just after some food, I can wait out here
+18615 | NPC | Uh... unit seven - just open the door, will ya?
+18616 | NPC | Unit 4-Adam, county sheriff - won't take long
+18617 | NPC | No swap, fine, I'll wait here
+18618 | NPC | Fine, I'm going
+18619 | NPC | Right, I'm out of here
+18620 | NPC | Fine, check and let me get out of here
+18621 | NPC | Nothing in my hands, look
+
+##### CATISMA_KESKIN #####
+# 
+18622 | NPC | Distant rifle! Get off that line!
+
+##### ALifeSpeech.lua #####
+# 
+18623 | NPC | Please-- stop!
+18624 | NPC | Stop! I give up!
+
+##### local Speech  #####
+# 
+18625 | NPC | Dixie Highway
+18626 | NPC | Main Street
+18627 | NPC | Railroad Avenue
+18628 | NPC | Church Street
+18629 | NPC | Rosewood Road
+18630 | NPC | Elm Street
+18631 | NPC | Old Mill Road
+18632 | NPC | Ridge Road
+18633 | NPC | Water Street
+18634 | NPC | Hill Street
+18635 | NPC | Knox Lane
+18636 | NPC | Pike Road
+18637 | NPC | a house
+18638 | NPC | a side street
+18639 | NPC | You're hit!
+18640 | NPC | I'm out!
+18641 | NPC | Don't shoot!
+18642 | NPC | Weapon down!
+18643 | NPC | stay close
+18644 | NPC | stick with
+18645 | NPC | come with
+18646 | NPC | watch out
+18647 | NPC | no thank
+18648 | NPC | not sure
+18649 | NPC | couldn't say
+18650 | NPC | can't say
+18651 | NPC | let me think
+18652 | NPC | i suppose
+18653 | NPC | don't like
+18654 | NPC | all right
+
+##### local Speech  > his  #####
+# 
+18655 | NPC | this county
+18656 | NPC | somewhere quieter
+18657 | NPC | a place I won't go back to
+18658 | NPC | that gun
+18659 | NPC | some crew
+18660 | NPC | down the road
+18661 | NPC | a few
+18662 | NPC | not far from here
+
+##### local Speech  > local live  #####
+# 
+18663 | NPC | can't help
+18664 | NPC | not for sale
+18665 | NPC | hard to say
+18666 | NPC | wouldn't know
+18667 | NPC | good to see
+
+##### SOZ_KONUSMA #####
+# Konuşma penceresinde. Oyuncu NPC'ye listeden bir soru sordu; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'.
+18668 | NPC | Don't like strangers, but we're in deep shit here, eh? Stay back and watch my rear
+18669 | NPC | Don't like you being here, but they don't care who you are - keep off me and watch my back
+18670 | NPC | Strangers make me jumpy, the dead make me worse - stay off me, cover my rear
+18671 | NPC | Not the time to argue, eh? You look like you can handle yourself, just watch behind us
+18672 | NPC | Fine, stick around, just give me room and keep 'em off my back
+18673 | NPC | Yeah, ok, see ya out there
+18674 | NPC | Sure, go ahead, I'm right behind you
+18675 | NPC | Show me what you're offering first
+18676 | NPC | Hold up, asking isn't permission to walk past us, if somebody's blocking the way talk to them first
+18677 | NPC | I can't give you permission for someone else's checkpoint, if they stop you talk to them before trying to get past
+18678 | NPC | People remember who shares food or medicine, who helps them fight the dead, fair trades too, but don't expect the whole group to like you just because one person does
+18679 | NPC | Got no place of my own, not anymore
+18680 | NPC | Can't say I've heard a thing about you
+
+##### local R  #####
+# 
+18681 | NPC | You look like hell, sit down a minute
+18682 | NPC | You're hurt, don't tell me you're fine
+18683 | NPC | That's a lot of red on you, get it looked at
+18684 | NPC | You're bleeding, sit, I'm not dealing with a man who can't stand
+18685 | NPC | Wounded, get that dressed before you report anything
+18686 | NPC | Somebody got a piece of you, tough day
+18687 | NPC | Ha, look at you, bleeding, what happened
+18688 | NPC | Heard you dropped {n} of them, good
+18689 | NPC | You've been busy, fewer of them out there because of you
+18690 | NPC | Word is you put down a pile of them, thanks for that
+18691 | NPC | Heard the noise, you thinned them out, good
+18692 | NPC | Contact reports say you thinned them out, noted
+18693 | NPC | You've been working, I like that, they stay off my street
+18694 | NPC | Heard you've been killing them, keep it up, leave some for us
+18695 | NPC | Gun's out, easy, we're friends here
+18696 | NPC | You always walk in with that in your hand
+18697 | NPC | Mind where that's pointing
+18698 | NPC | Weapon down while we talk, thanks
+18699 | NPC | Lower the weapon, then speak
+18700 | NPC | Nice piece, you using it or showing it
+18701 | NPC | Put that away before somebody gets nervous
+18702 | NPC | That thing's seen use, I can tell by the stains
+18703 | NPC | Nice to see someone who doesn't waste bullets
+18704 | NPC | Swinging that all day, your arms must be shot
+18705 | NPC | Heavy swing, keep it low in here
+18706 | NPC | Blunt only, quiet, I'll allow it
+18707 | NPC | Old school, I respect it
+18708 | NPC | Ha, a stick, good luck with that
+18709 | NPC | Out this late, you're brave or stupid
+18710 | NPC | Dark out there, glad you made it in
+18711 | NPC | Nobody walks at this hour on purpose
+18712 | NPC | Late to be walking, state your business
+18713 | NPC | After dark movement, noted, go ahead
+18714 | NPC | Night crawler, I like it
+18715 | NPC | Night's ours, what are you doing out
+18716 | NPC | Good to talk under a roof for once
+18717 | NPC | Walls and a ceiling, almost forgot what that's like
+18718 | NPC | Make yourself at home, stay off the windows
+18719 | NPC | Inside is better, keep away from the glass
+18720 | NPC | Cover overhead, good, keep it brief
+18721 | NPC | Nice place, don't get comfortable
+18722 | NPC | Your place or mine, doesn't matter, say what you want
+18723 | NPC | You're one of ours by now, you know that
+18724 | NPC | Glad it's you at the door, always
+18725 | NPC | Pull up a seat, you don't need to ask
+18726 | NPC | You're alright, I'll vouch for you
+18727 | NPC | Cleared, as far as I'm concerned
+18728 | NPC | You're good people, don't let it get around
+18729 | NPC | You're not so bad, don't tell anyone
+18730 | NPC | Good, every one you drop is one less at my door
+18731 | NPC | I heard it from here, thank you
+18732 | NPC | Keep that up and you'll be famous, or dead
+18733 | NPC | Good, that makes my patrol easier
+18734 | NPC | Noted, the sector is quieter for it
+18735 | NPC | Nice, the street is cleaner when you're around
+18736 | NPC | Good, more for us to loot later
+18737 | NPC | Sit down, I'll find you a rag
+18738 | NPC | You're not fooling anyone, take a minute
+18739 | NPC | Rest while you can, it won't last
+18740 | NPC | Sit, drink something, then move on
+18741 | NPC | Get it treated, a wounded man is a liability
+18742 | NPC | Toughen up, then, but sit while you do it
+18743 | NPC | Don't bleed on my floor
+18744 | NPC | Hands like that are worth more than bullets
+18745 | NPC | Good, we've got more cuts than cloth, stay close
+18746 | NPC | Keep it quiet or they'll never let you leave
+18747 | NPC | Useful, I'll remember that when someone gets hurt
+18748 | NPC | Medical training, noted, that's worth something here
+18749 | NPC | A medic, huh, that makes you valuable, careful who knows
+18750 | NPC | Patch up my guys and we'll talk
+18751 | NPC | Not by choice, I'd bet, same here
+18752 | NPC | The dark's got teeth now, keep your back to a wall
+18753 | NPC | Day's for scavengers, night's for nerves
+18754 | NPC | Nobody's safe after dark, stay in lit areas
+18755 | NPC | Night movement is a risk, keep it short
+18756 | NPC | Best time to move if you know the streets
+18757 | NPC | Dark is when they come, remember that
+18758 | NPC | You're welcome here, and I mean it
+18759 | NPC | We talk about you, mostly good
+18760 | NPC | You're the one who comes back, that counts
+18761 | NPC | You're one of the few I'd vouch for
+18762 | NPC | Your record is clean, as far as I know
+18763 | NPC | You pay and you come back, that's all anyone asks
+18764 | NPC | You're tolerable, take it as praise
+18765 | NPC | If it won't stop, pack it with cloth and press harder
+18766 | NPC | Pack it if it keeps coming, and don't let go to check
+18767 | NPC | I won't lie to them, it's kinder in the end
+18768 | NPC | I tell them the truth and I stay till the end
+18769 | NPC | Isolation first, questions after
+18770 | NPC | Just don't give anyone a reason to ask
+18771 | NPC | Keep moving and keep it polite, that's the whole rule
+18772 | NPC | Not much left to pick, but the soil still gives
+18773 | NPC | The rows still need weeding, crows or not
+18774 | NPC | A car's a coffin if you stall in a crowd, plan the way out first
+18775 | NPC | Carry a can, a siphon and a spare battery, nothing else matters
+18776 | NPC | A wrench and a hammer, that's all anybody really needs
+18777 | NPC | Bring me a good socket set and I'll talk
+18778 | NPC | Nails or quiet, you can't spend both
+18779 | NPC | Two layers on the windows, and never your last nail
+18780 | NPC | Smoke means company, go the other way
+18781 | NPC | If you smell gas, turn around, it's never worth it
+18782 | NPC | They deserve a word, and so do you, keep going
+18783 | NPC | Hold on to your faith, it's a lighter load than the rest
+18784 | NPC | Hey, glad you're still around
+18785 | NPC | Back again, still in one piece
+18786 | NPC | Hi, anything hurting
+18787 | NPC | Back, anything new
+18788 | NPC | Report, then
+18789 | NPC | You again, I'm listening
+18790 | NPC | Good, a friendly face for once
+18791 | NPC | Hey you, I saved you a seat
+18792 | NPC | There you are, I was worried
+18793 | NPC | Good to see you, quiet day so far
+18794 | NPC | My favorite customer
+18795 | NPC | Oh, it's you, fine, come in
+
+##### local A  #####
+# 
+18796 | NPC | Get that wound seen to, you're dripping
+18797 | NPC | Take a minute, you look rough
+18798 | NPC | Seriously, you're hurt, don't skip that
+18799 | NPC | Let me look at that before you leave
+18800 | NPC | Stop by a medic before you go anywhere
+18801 | NPC | You're wounded, get it treated before the next move
+18802 | NPC | That cut looks nasty, I know someone who can sew
+18803 | NPC | You're leaking, try not to die on my doorstep
+18804 | NPC | Word is you've been thinning them out, I'm grateful
+18805 | NPC | Heard how many you dropped, that helps everyone
+18806 | NPC | You've been busy out there, I can tell
+18807 | NPC | Your count makes my job easier
+18808 | NPC | Kill count noted, keep it quiet
+18809 | NPC | Business is better when somebody clears the road
+18810 | NPC | Leave a few for us, we like the sport
+18811 | NPC | Bandages in your pack, that's worth more than gold now
+18812 | NPC | Keep that kit close, somebody will ask for it
+18813 | NPC | Nice to see someone who packs a medical kit
+18814 | NPC | Good, you carry dressings, that's what I'd tell anyone
+18815 | NPC | A medical kit is smart, keep it out of sight
+18816 | NPC | Carry the dressings low, they get stolen
+18817 | NPC | Those bandages, I might buy them off you
+18818 | NPC | Bandages, huh, we could use some of those
+18819 | NPC | Water in your pack, you're smarter than most
+18820 | NPC | Don't flash that bottle around, people get ideas
+18821 | NPC | A full bottle, nice, guard it
+18822 | NPC | Clean water is rarer than guns these days
+18823 | NPC | Water discipline, noted
+18824 | NPC | Clean water, I'd pay for that
+18825 | NPC | You've got water, don't make me notice it
+18826 | NPC | Keep that pointed at the floor while we talk
+18827 | NPC | You hold that like you've needed it before
+18828 | NPC | Guns make me jumpy, nothing personal
+18829 | NPC | Keep it low, I'm watching your hands
+18830 | NPC | Weapon discipline, finger off the trigger
+18831 | NPC | That's a serious gun, what did it cost you
+18832 | NPC | Nice piece, keep your hand off it
+18833 | NPC | A quiet weapon, I like that
+18834 | NPC | Hope that handle holds up
+18835 | NPC | Good call, noise brings them all
+18836 | NPC | Something blunt, fine by me
+18837 | NPC | Silent option, approved
+18838 | NPC | Old fashioned, but it works
+18839 | NPC | You'd lose that fight against us, just saying
+18840 | NPC | It's dark out, stay inside after this
+18841 | NPC | Late for a chat, but I don't sleep much
+18842 | NPC | Careful on the way back, they're thicker at night
+18843 | NPC | Curfew's a joke now, but be careful anyway
+18844 | NPC | Night movement carries risk, keep your light low
+18845 | NPC | Dark is good for business
+18846 | NPC | Night is when we work, stay out of the way
+18847 | NPC | Four walls and a roof, I forgot what that feels like
+18848 | NPC | Stay away from the windows, that's all
+18849 | NPC | Funny how a door makes you feel safe
+18850 | NPC | Inside is fine, just keep the noise down
+18851 | NPC | Good cover here, don't prop the door
+18852 | NPC | Don't touch anything, we're only talking
+18853 | NPC | Make yourself at home, then leave
+18854 | NPC | You know I'd back you, right
+18855 | NPC | Ask me anything, I mean it
+18856 | NPC | Not many people I'd say this to, you're one
+18857 | NPC | I'd vouch for you in front of anyone
+18858 | NPC | Your name is good here
+18859 | NPC | You're family as far as I'm concerned
+18860 | NPC | You're okay, I'd hate to have to hurt you
+18861 | NPC | Don't take it personally, I just don't know you yet
+18862 | NPC | Trust takes time, I'm still counting
+18863 | NPC | I'm answering, but I'm watching
+18864 | NPC | Answers are free, trust isn't
+18865 | NPC | Your file is thin, don't push it
+18866 | NPC | We're not friends yet, so stay polite
+18867 | NPC | Don't mistake a chat for a favor
+18868 | NPC | You can barely stand, so I'm not going to argue
+18869 | NPC | Easy, you look half dead
+18870 | NPC | You're in no shape to give orders, but fine

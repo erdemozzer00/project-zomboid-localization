@@ -1,0 +1,749 @@
+# ESKI31RD_73.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_73.txt. Yalnızca N | Türkçe yaz. 26641–27010 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+
+##### vp_1435.return.arrive #####
+# Oyuncunun bir evi (sığınağı) var. Yabancılar kapısını çalar; oyuncu kapıdan konuşur, isterse içeri alır, misafir bir gece kalır, yiyecek/su/yatak alabilir, sohbet eder, sonra gider ya da tekrar gelir. Satırların hepsi ZİYARETÇİNİN oyuncuya söylediği sözler; oyuncuya 'sen' de. Her başlıkta konuşanın kim olduğu yazıyor: sesini yaşına, geçmişine ve karakterine göre kur (yaşlı köylü, genç anne, eski asker…); aynı kişinin bütün satırları aynı ağızdan çıksın. 'güven=lo/mid/hi' ziyaretçinin oyuncuya güveni (düşük: çekingen, kısa; yüksek: açık, sıcak); 'any' her durumda. '..' kısa duraklama ya da yarım kalan düşünce: Türkçede '...' ya da cümleyi bölerek ver. Kasaba ve kişi adları İngilizce kalır. Birimleri çevir (mil → km, Fahrenheit → Celsius). 'oyuncunun sorusu' satırı oyuncunun kapıda sorduğu soru, numaralı satırlar ziyaretçinin cevabı. KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: daha sonra yine kapına geldiğinde söylüyor
+26641 | güven=any | visits>=1 | Dewayne.. hope there's room for one familiar nuisance
+
+##### vp_1435.return.gave_food #####
+# Oyuncunun bir evi (sığınağı) var. Yabancılar kapısını çalar; oyuncu kapıdan konuşur, isterse içeri alır, misafir bir gece kalır, yiyecek/su/yatak alabilir, sohbet eder, sonra gider ya da tekrar gelir. Satırların hepsi ZİYARETÇİNİN oyuncuya söylediği sözler; oyuncuya 'sen' de. Her başlıkta konuşanın kim olduğu yazıyor: sesini yaşına, geçmişine ve karakterine göre kur (yaşlı köylü, genç anne, eski asker…); aynı kişinin bütün satırları aynı ağızdan çıksın. 'güven=lo/mid/hi' ziyaretçinin oyuncuya güveni (düşük: çekingen, kısa; yüksek: açık, sıcak); 'any' her durumda. '..' kısa duraklama ya da yarım kalan düşünce: Türkçede '...' ya da cümleyi bölerek ver. Kasaba ve kişi adları İngilizce kalır. Birimleri çevir (mil → km, Fahrenheit → Celsius). 'oyuncunun sorusu' satırı oyuncunun kapıda sorduğu soru, numaralı satırlar ziyaretçinin cevabı. KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: tekrar geldi; geçen sefer ona yiyecek vermiştin
+26642 | güven=any | visits>=1 & gaveever:food | Remember being given food here.. glad you did it
+26643 | güven=any | visits>=1 & gaveever:food | Your food wasn't forgotten.. even with my head making room for every worry
+
+##### vp_1006.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 76 yaşında; (World War II veteran); görünüş: an elderly man with clipped white hair and a crisp collar above patched overalls; geldiği yer: a rented farm west of Taylorsville; eski işi: Army vehicle recovery in Europe then farm machinery repair beside his rented tobacco ground
+26644 | kişi tarifi | an elderly man with clipped white hair and a crisp collar above patched overalls
+
+##### vp_1006.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 76 yaşında; (World War II veteran); görünüş: an elderly man with clipped white hair and a crisp collar above patched overalls; geldiği yer: a rented farm west of Taylorsville; eski işi: Army vehicle recovery in Europe then farm machinery repair beside his rented tobacco ground
+26645 | oyuncunun öğrendiği bilgi | Promised Elmer help and has not gone back
+26646 | oyuncunun öğrendiği bilgi | Cannot place familiar names despite his boasting
+26647 | oyuncunun öğrendiği bilgi | Sent Raymond away instead of sharing his home
+26648 | oyuncunun öğrendiği bilgi | Heard Elmer call before turning away
+26649 | oyuncunun öğrendiği bilgi | Wants to face Elmer himself rather than send someone
+
+##### vp_1013.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 65 yaşında; (Korean War veteran); görünüş: a broad older man with neat silver hair and a faded field jacket; geldiği yer: a small farm outside Bardstown; eski işi: Korean War Army service followed by farming and union work at a farm implement plant; remained an Army reservist until 1
+26650 | kişi tarifi | a broad older man with neat silver hair and a faded field jacket
+
+##### vp_1013.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 65 yaşında; (Korean War veteran); görünüş: a broad older man with neat silver hair and a faded field jacket; geldiği yer: a small farm outside Bardstown; eski işi: Korean War Army service followed by farming and union work at a farm implement plant; remained an Army reservist until 1
+26651 | oyuncunun öğrendiği bilgi | Conceals prescribed diabetes pills
+26652 | oyuncunun öğrendiği bilgi | Played Sunday baseball, never college ball
+26653 | oyuncunun öğrendiği bilgi | Rejected Nina's marriage and ignored her invitations
+26654 | oyuncunun öğrendiği bilgi | Has concealed pension cash in his jacket
+26655 | oyuncunun öğrendiği bilgi | North means a late attempt to visit Nina
+
+##### vp_1027.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 48 yaşında; (Tobacco farmer); görünüş: a broad quiet man with close brown hair and a weathered straw hat; geldiği yer: a two-room house beyond Somerset; eski işi: seasonal tobacco hand after the warehouse let him go in 1979
+26656 | kişi tarifi | a broad quiet man with close brown hair and a weathered straw hat
+
+##### vp_1027.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 48 yaşında; (Tobacco farmer); görünüş: a broad quiet man with close brown hair and a weathered straw hat; geldiği yer: a two-room house beyond Somerset; eski işi: seasonal tobacco hand after the warehouse let him go in 1979
+26657 | oyuncunun öğrendiği bilgi | Kept Nettie's queen of clubs against his promise
+26658 | oyuncunun öğrendiği bilgi | Sews work cuffs using Nettie's tin
+26659 | oyuncunun öğrendiği bilgi | Lyle made the last payment on the house
+26660 | oyuncunun öğrendiği bilgi | Left June with a traveler beside the creek
+26661 | oyuncunun öğrendiği bilgi | Never fetched the help he promised June
+
+##### vp_1028.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 45 yaşında; (Mechanic); görünüş: a poised woman with an auburn bob and paint freckles on her work coat; geldiği yer: civilian housing outside the Fort Knox gates; eski işi: straightened damaged car panels and matched paint at a civilian body shop
+26662 | kişi tarifi | a poised woman with an auburn bob and paint freckles on her work coat
+
+##### vp_1028.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 45 yaşında; (Mechanic); görünüş: a poised woman with an auburn bob and paint freckles on her work coat; geldiği yer: civilian housing outside the Fort Knox gates; eski işi: straightened damaged car panels and matched paint at a civilian body shop
+26663 | oyuncunun öğrendiği bilgi | Took the socket tin Earl left to Lorna
+26664 | oyuncunun öğrendiği bilgi | Did not finish the 1970 evening course
+26665 | oyuncunun öğrendiği bilgi | Quietly replaced money in Lorna's household
+26666 | oyuncunun öğrendiği bilgi | Family waiting is a cover for estrangement
+26667 | oyuncunun öğrendiği bilgi | Took panel money from her employer for drink
+
+##### vp_1050.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 19 yaşında; (College student); görünüş: a young woman with a dark ponytail and a worn denim jacket; geldiği yer: Rosewood, home from a Louisville college dorm for summer; eski işi: first-year college student who stocked library carts between classes
+26668 | kişi tarifi | a young woman with a dark ponytail and a worn denim jacket
+
+##### vp_1050.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 19 yaşında; (College student); görünüş: a young woman with a dark ponytail and a worn denim jacket; geldiği yer: Rosewood, home from a Louisville college dorm for summer; eski işi: first-year college student who stocked library carts between classes
+26669 | oyuncunun öğrendiği bilgi | Took Eli's inherited brass whistle without asking
+26670 | oyuncunun öğrendiği bilgi | Writes hidden poems rather than singing
+26671 | oyuncunun öğrendiği bilgi | Valedictorian of a class of nine
+26672 | oyuncunun öğrendiği bilgi | Avoided the scholarship renewal interview
+26673 | oyuncunun öğrendiği bilgi | Did not make the promised call before phone failure
+
+##### vp_1059.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 50 yaşında; (Laid-off plant worker); görünüş: a strong shouldered woman with a chestnut bob and a faded work shirt; geldiği yer: a rented house off the Vine Grove factory road; eski işi: laid-off packing line worker who kept a CB set beside her kitchen door
+26674 | kişi tarifi | a strong shouldered woman with a chestnut bob and a faded work shirt
+
+##### vp_1059.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 50 yaşında; (Laid-off plant worker); görünüş: a strong shouldered woman with a chestnut bob and a faded work shirt; geldiği yer: a rented house off the Vine Grove factory road; eski işi: laid-off packing line worker who kept a CB set beside her kitchen door
+26675 | oyuncunun öğrendiği bilgi | Left Lewis in 1992, before any outbreak excuse
+26676 | oyuncunun öğrendiği bilgi | Concealed a chronic lung diagnosis from Lewis
+26677 | oyuncunun öğrendiği bilgi | Invented a CB road warning under false authority
+26678 | oyuncunun öğrendiği bilgi | Returned to prayer after losing certainty with Nolan
+26679 | oyuncunun öğrendiği bilgi | Needs a cap after quietly giving hers to Mona
+
+##### vp_1066.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 74 yaşında; (Country doctor); görünüş: a silver-haired man with a neat haircut and an immaculate collar; geldiği yer: Elizabethtown since 1986, previously Hamilton, Ohio; eski işi: hospital nurse in Ohio, briefly a Kentucky clinic nurse before a 1987 layoff
+26680 | kişi tarifi | a silver-haired man with a neat haircut and an immaculate collar
+
+##### vp_1066.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 74 yaşında; (Country doctor); görünüş: a silver-haired man with a neat haircut and an immaculate collar; geldiği yer: Elizabethtown since 1986, previously Hamilton, Ohio; eski işi: hospital nurse in Ohio, briefly a Kentucky clinic nurse before a 1987 layoff
+26681 | oyuncunun öğrendiği bilgi | Returned clinic keys rather than losing them
+26682 | oyuncunun öğrendiği bilgi | Read and retained Gertrude's private journal
+26683 | oyuncunun öğrendiği bilgi | Falsified employment dates, not nursing qualifications
+26684 | oyuncunun öğrendiği bilgi | False wiring inspectors robbed his household in 1988
+26685 | oyuncunun öğrendiği bilgi | Application never submitted; wants no new post
+
+##### vp_1070.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 64 yaşında; (Veterinarian); görünüş: a broad-shouldered older man with clipped gray hair and a worn camera strap; geldiği yer: Muldraugh by way of a farm call near Fort Knox; eski işi: large-animal veterinarian with a small Muldraugh practice
+26686 | kişi tarifi | a broad-shouldered older man with clipped gray hair and a worn camera strap
+
+##### vp_1070.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 64 yaşında; (Veterinarian); görünüş: a broad-shouldered older man with clipped gray hair and a worn camera strap; geldiği yer: Muldraugh by way of a farm call near Fort Knox; eski işi: large-animal veterinarian with a small Muldraugh practice
+26687 | oyuncunun öğrendiği bilgi | Broke Marion Kemp's promise about a teaching photograph
+26688 | oyuncunun öğrendiği bilgi | Never fought a boxing bout
+26689 | oyuncunun öğrendiği bilgi | False mileage claims paid for engine repairs
+26690 | oyuncunun öğrendiği bilgi | Estranged from Inez since 1985
+26691 | oyuncunun öğrendiği bilgi | The bitten stranger unsettled Earl's prayer and certainty
+
+##### vp_1078.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 29 yaşında; (Nurse aide); görünüş: a warm-eyed woman with dark hair pinned neatly above her cardigan and scrubs; geldiği yer: Campbellsville, after leaving a care ward; eski işi: night-shift nurse aide
+26692 | kişi tarifi | a warm-eyed woman with dark hair pinned neatly above her cardigan and scrubs
+
+##### vp_1078.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 29 yaşında; (Nurse aide); görünüş: a warm-eyed woman with dark hair pinned neatly above her cardigan and scrubs; geldiği yer: Campbellsville, after leaving a care ward; eski işi: night-shift nurse aide
+26693 | oyuncunun öğrendiği bilgi | Gus's death and Rose's flight from the ward
+26694 | oyuncunun öğrendiği bilgi | Changed a jury vote out of exhaustion
+26695 | oyuncunun öğrendiği bilgi | False attendance covered a fishing absence
+26696 | oyuncunun öğrendiği bilgi | Marriage was partly an escape from family demands
+26697 | oyuncunun öğrendiği bilgi | Brent's deck was taken from June against her wishes
+
+##### vp_1084.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 76 yaşında; (Retired teacher); görünüş: a slender elderly man with tidy white hair and a soft cardigan; geldiği yer: Middlesboro, traveling away from a blocked crossing; eski işi: retired private piano teacher and occasional dance-class accompanist
+26698 | kişi tarifi | a slender elderly man with tidy white hair and a soft cardigan
+
+##### vp_1084.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 76 yaşında; (Retired teacher); görünüş: a slender elderly man with tidy white hair and a soft cardigan; geldiği yer: Middlesboro, traveling away from a blocked crossing; eski işi: retired private piano teacher and occasional dance-class accompanist
+26699 | oyuncunun öğrendiği bilgi | Left Beatrice and Lewis at the footbridge
+26700 | oyuncunun öğrendiği bilgi | Francis died before Everett answered his letter
+26701 | oyuncunun öğrendiği bilgi | Madeline never got the promised lake trip
+26702 | oyuncunun öğrendiği bilgi | Pacemaker concealed to avoid being supervised
+26703 | oyuncunun öğrendiği bilgi | Doris Wiles secretly taught Everett tap
+
+##### vp_1090.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 59 yaşında; (Deacon); görünüş: a composed man with clipped ash-brown hair and a carefully knotted tie; geldiği yer: a narrow Louisville house behind a church garden; eski işi: kept the church accounts and arranged repairs after years packing hardware
+26704 | kişi tarifi | a composed man with clipped ash-brown hair and a carefully knotted tie
+
+##### vp_1090.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 59 yaşında; (Deacon); görünüş: a composed man with clipped ash-brown hair and a carefully knotted tie; geldiği yer: a narrow Louisville house behind a church garden; eski işi: kept the church accounts and arranged repairs after years packing hardware
+26705 | oyuncunun öğrendiği bilgi | Hid the 1991 cataract diagnosis from the committee
+26706 | oyuncunun öğrendiği bilgi | Raymond read the lessons for his completion course
+26707 | oyuncunun öğrendiği bilgi | Entered Ruth's tomatoes under his own name
+26708 | oyuncunun öğrendiği bilgi | Excluded nonmembers from the cellar supplies
+26709 | oyuncunun öğrendiği bilgi | Destroyed the neighbors' petition instead of presenting it
+
+##### vp_1097.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 63 yaşında; (Baptist preacher); görünüş: a weathered preacher with a tidy gray beard and a frayed jacket; geldiği yer: a parsonage outside Elizabethtown; eski işi: Baptist preacher who also took factory shifts and foster placements with his wife
+26710 | kişi tarifi | a weathered preacher with a tidy gray beard and a frayed jacket
+
+##### vp_1097.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 63 yaşında; (Baptist preacher); görünüş: a weathered preacher with a tidy gray beard and a frayed jacket; geldiği yer: a parsonage outside Elizabethtown; eski işi: Baptist preacher who also took factory shifts and foster placements with his wife
+26711 | oyuncunun öğrendiği bilgi | Dismissed the head count before Philip disappeared
+26712 | oyuncunun öğrendiği bilgi | Passing through conceals a lifetime near Elizabethtown
+26713 | oyuncunun öğrendiği bilgi | Paid three striking families' groceries after condemning them
+26714 | oyuncunun öğrendiği bilgi | Could not believe the reunion promise at Nola's funeral
+26715 | oyuncunun öğrendiği bilgi | Hid eighty dollars from selling Nola's ring
+
+##### vp_1140.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 40 yaşında; (Ex-con, reformed); görünüş: a quiet man with cropped dark hair and neatly fastened shirt cuffs; geldiği yer: a rented back room in Rosewood; eski işi: hauled building supplies after a prison sentence and cooked for himself after his wife died
+26716 | kişi tarifi | a quiet man with cropped dark hair and neatly fastened shirt cuffs
+
+##### vp_1140.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 40 yaşında; (Ex-con, reformed); görünüş: a quiet man with cropped dark hair and neatly fastened shirt cuffs; geldiği yer: a rented back room in Rosewood; eski işi: hauled building supplies after a prison sentence and cooked for himself after his wife died
+26717 | oyuncunun öğrendiği bilgi | Conceals unexplained fainting spells from hiring crews
+26718 | oyuncunun öğrendiği bilgi | Wrote other prisoners' tender letters
+26719 | oyuncunun öğrendiği bilgi | Paid impossible medical bills to avoid naming Beth's death
+26720 | oyuncunun öğrendiği bilgi | Took Beth's corsage back against his burial promise
+26721 | oyuncunun öğrendiği bilgi | Never cleared Calvin for the police call Zachary requested
+
+##### vp_1157.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 48 yaşında; (Traveling salesman); görünüş: a woman with long copper-brown hair and a dime necklace above her windbreaker; geldiği yer: a duplex in Maysville; eski işi: filled candy and cigarette machines on a Maysville vending route
+26722 | kişi tarifi | a woman with long copper-brown hair and a dime necklace above her windbreaker
+
+##### vp_1157.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 48 yaşında; (Traveling salesman); görünüş: a woman with long copper-brown hair and a dime necklace above her windbreaker; geldiği yer: a duplex in Maysville; eski işi: filled candy and cigarette machines on a Maysville vending route
+26723 | oyuncunun öğrendiği bilgi | Forged Earl's permission to use the vending van
+26724 | oyuncunun öğrendiği bilgi | Took Nettie's dime necklace rather than receiving it
+26725 | oyuncunun öğrendiği bilgi | Invented a survived infected bite and showed an old lamp burn
+26726 | oyuncunun öğrendiği bilgi | Quit the 1980 arithmetic course after two failed tests
+26727 | oyuncunun öğrendiği bilgi | Covered Jude's driving in their father's fatal 1966 wreck
+
+##### vp_1178.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 22 yaşında; (Short-order cook); görünüş: a young woman with a brown ponytail and a cardigan beneath her apron; geldiği yer: a rented room in Cave City; eski işi: washed dishes at Alma Pruitt's diner and wanted to learn the griddle
+26728 | kişi tarifi | a young woman with a brown ponytail and a cardigan beneath her apron
+
+##### vp_1178.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 22 yaşında; (Short-order cook); görünüş: a young woman with a brown ponytail and a cardigan beneath her apron; geldiği yer: a rented room in Cave City; eski işi: washed dishes at Alma Pruitt's diner and wanted to learn the griddle
+26729 | oyuncunun öğrendiği bilgi | Owes Alma the entire 126-dollar room advance
+26730 | oyuncunun öğrendiği bilgi | Funeral alto learned by ear and concealed from diner crew
+26731 | oyuncunun öğrendiği bilgi | Claimed Lenora's blue sweater as her own 4-H work
+26732 | oyuncunun öğrendiği bilgi | Kept Lenora's watch after its return was requested
+26733 | oyuncunun öğrendiği bilgi | Reported Irene to gain her Saturday hours
+
+##### vp_1186.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 31 yaşında; (Guardsman, off duty); görünüş: a sharp-eyed woman with a copper bob and a worn surplus jacket; geldiği yer: an upstairs apartment in Rosewood; eski işi: served part time in the National Guard after living at Fort Knox with her former husband
+26734 | kişi tarifi | a sharp-eyed woman with a copper bob and a worn surplus jacket
+
+##### vp_1186.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 31 yaşında; (Guardsman, off duty); görünüş: a sharp-eyed woman with a copper bob and a worn surplus jacket; geldiği yer: an upstairs apartment in Rosewood; eski işi: served part time in the National Guard after living at Fort Knox with her former husband
+26735 | oyuncunun öğrendiği bilgi | Left injured Paul after promising help
+26736 | oyuncunun öğrendiği bilgi | Claimed Sela's checkers trophy as her own win
+26737 | oyuncunun öğrendiği bilgi | Reported false attendance but omitted Rosa's reason
+26738 | oyuncunun öğrendiği bilgi | Concealed intermittent wrist weakness from 1980
+26739 | oyuncunun öğrendiği bilgi | Betrayed Ila's address to force reconciliation
+
+##### vp_1207.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 58 yaşında; (Homemaker); görünüş: a gentle-faced woman with a honey-gray bob and a well-kept cardigan; geldiği yer: a rented duplex on the edge of Bardstown; eski işi: cleaned private houses and occasional rented rooms around Bardstown
+26740 | kişi tarifi | a gentle-faced woman with a honey-gray bob and a well-kept cardigan
+
+##### vp_1207.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 58 yaşında; (Homemaker); görünüş: a gentle-faced woman with a honey-gray bob and a well-kept cardigan; geldiği yer: a rented duplex on the edge of Bardstown; eski işi: cleaned private houses and occasional rented rooms around Bardstown
+26741 | oyuncunun öğrendiği bilgi | Has mouthed the ends of prayers since Vera died
+26742 | oyuncunun öğrendiği bilgi | Took the lottery ticket from Mrs. Venn's dresser
+26743 | oyuncunun öğrendiği bilgi | Only cleaned the room of the singer she claims to have met
+26744 | oyuncunun öğrendiği bilgi | Her river safety claim is reassurance without evidence
+26745 | oyuncunun öğrendiği bilgi | Burned Vera's letter so Bess would not know she wanted to leave
+
+##### vp_1208.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 51 yaşında; (Mechanic); görünüş: a broad man with neatly cropped brown hair and a paint-speckled work shirt; geldiği yer: the Bardstown duplex he shares with Gloria; eski işi: repaired collision damage and painted cars at Merritt's small vehicle shop
+26746 | kişi tarifi | a broad man with neatly cropped brown hair and a paint-speckled work shirt
+
+##### vp_1208.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 51 yaşında; (Mechanic); görünüş: a broad man with neatly cropped brown hair and a paint-speckled work shirt; geldiği yer: the Bardstown duplex he shares with Gloria; eski işi: repaired collision damage and painted cars at Merritt's small vehicle shop
+26747 | oyuncunun öğrendiği bilgi | Took Merritt's paint and called it spoiled stock
+26748 | oyuncunun öğrendiği bilgi | His father's cold pipe protects Celia's bird drawing
+26749 | oyuncunun öğrendiği bilgi | Della carried Clive with him despite his solitary hero account
+26750 | oyuncunun öğrendiği bilgi | Diary calls Della a stranger to support the carrying lie
+26751 | oyuncunun öğrendiği bilgi | Let Della lose her job for his theft and took her workbench
+
+##### vp_1227.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department
+26752 | kişi tarifi | a woman with dark hair pinned back above rumpled scrubs and a wool cardigan
+
+##### vp_1227.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department
+26753 | oyuncunun öğrendiği bilgi | Took Marla's car without permission during her search
+26754 | oyuncunun öğrendiği bilgi | Speaks only two French courtesies despite her claim
+26755 | oyuncunun öğrendiği bilgi | Never returned the church blanket after the 1963 flood
+26756 | oyuncunun öğrendiği bilgi | Heard Connie's message but pretended the call never came
+26757 | oyuncunun öğrendiği bilgi | Drove away while Marla called from the car park
+
+##### vp_1228.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 18 yaşında; (Runaway); görünüş: a young woman with long dark-brown hair and a worn denim jacket; geldiği yer: Vine Grove then a briefly rented room in Louisville; eski işi: left home at eighteen to seek work and a room in Louisville
+26758 | kişi tarifi | a young woman with long dark-brown hair and a worn denim jacket
+
+##### vp_1228.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 18 yaşında; (Runaway); görünüş: a young woman with long dark-brown hair and a worn denim jacket; geldiği yer: Vine Grove then a briefly rented room in Louisville; eski işi: left home at eighteen to seek work and a room in Louisville
+26759 | oyuncunun öğrendiği bilgi | Invented a college acceptance letter to obtain a room
+26760 | oyuncunun öğrendiği bilgi | Sold Rex's record and called it part of her collection
+26761 | oyuncunun öğrendiği bilgi | Slept beside a graveyard after losing her rented room
+26762 | oyuncunun öğrendiği bilgi | Concealed a fall on bus steps behind her walking complaint
+26763 | oyuncunun öğrendiği bilgi | Wants Louisville independence despite agreeing to go north
+
+##### vp_1250.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper
+26764 | kişi tarifi | a grinning young man with close dark hair and rolled shirt sleeves
+
+##### vp_1250.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper
+26765 | oyuncunun öğrendiği bilgi | Stole Mavis's canner for a motorcycle part
+26766 | oyuncunun öğrendiği bilgi | Refused a ride and failed his first helper day
+26767 | oyuncunun öğrendiği bilgi | Conceals intermittent ringing since a 1987 bell
+26768 | oyuncunun öğrendiği bilgi | Forged Mavis's consent on the sale receipt
+26769 | oyuncunun öğrendiği bilgi | Shoved Leonard and allowed the false fall account
+
+##### vp_1256.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts
+26770 | kişi tarifi | a woman with chestnut hair tied back and a scrubbed work shirt
+
+##### vp_1256.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts
+26771 | oyuncunun öğrendiği bilgi | Drove away after striking adult cyclist Morris Dean
+26772 | oyuncunun öğrendiği bilgi | Concealed infant photographs and fears replacement
+26773 | oyuncunun öğrendiği bilgi | Stopped praying after a conversion she still mentions
+26774 | oyuncunun öğrendiği bilgi | Offered Laurel's work for fuel without her consent
+26775 | oyuncunun öğrendiği bilgi | Authored the car booklet credited to her brother
+
+##### vp_1257.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 37 yaşında; (Librarian); görünüş: a composed woman with long dark hair and a neatly buttoned work shirt; geldiği yer: a rented duplex in Elizabethtown; eski işi: county clerk and volunteer library helper who explained forms and repaired donated books
+26776 | kişi tarifi | a composed woman with long dark hair and a neatly buttoned work shirt
+
+##### vp_1257.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 37 yaşında; (Librarian); görünüş: a composed woman with long dark hair and a neatly buttoned work shirt; geldiği yer: a rented duplex in Elizabethtown; eski işi: county clerk and volunteer library helper who explained forms and repaired donated books
+26777 | oyuncunun öğrendiği bilgi | Left the duplex before the outbreak warnings
+26778 | oyuncunun öğrendiği bilgi | Borrowed from Pearl after paying Russell's bills
+26779 | oyuncunun öğrendiği bilgi | Failed to board the bus and called April
+26780 | oyuncunun öğrendiği bilgi | Anonymous cloth book cover went to adult reader Evan
+26781 | oyuncunun öğrendiği bilgi | Offers her own detailed fishing stream drawings
+
+##### vp_1258.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989
+26782 | kişi tarifi | a broad-faced man with short dark hair and a carefully pressed shirt
+
+##### vp_1258.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989
+26783 | oyuncunun öğrendiği bilgi | Mother Adele, sister Nell and Nell's son Evan
+26784 | oyuncunun öğrendiği bilgi | Owes all six hundred borrowed from Grady
+26785 | oyuncunun öğrendiği bilgi | Nell asked him to stop calling and no longer replies
+26786 | oyuncunun öğrendiği bilgi | Allowed Evan to be blamed for Clint's open gate
+26787 | oyuncunun öğrendiği bilgi | Keeps fifty dollars in the polish tin instead of repaying Grady
+26788 | oyuncunun öğrendiği bilgi | Lost the Christmas trip money on a horse and left Adele alone
+
+##### vp_1289.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 28 yaşında; (Mennonite neighbour); görünüş: a broad young man with neatly clipped brown hair and clean plain cuffs; geldiği yer: his parents' house near Lebanon, after a Riverside childhood; eski işi: made doors and cupboards, and joined a carpenters' union in 1986
+26789 | kişi tarifi | a broad young man with neatly clipped brown hair and clean plain cuffs
+
+##### vp_1289.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 28 yaşında; (Mennonite neighbour); görünüş: a broad young man with neatly clipped brown hair and clean plain cuffs; geldiği yer: his parents' house near Lebanon, after a Riverside childhood; eski işi: made doors and cupboards, and joined a carpenters' union in 1986
+26790 | oyuncunun öğrendiği bilgi | Hides eighty-six dollars for a barbell behind the photograph
+26791 | oyuncunun öğrendiği bilgi | Pretended to know a dead stranger to stop the mockery
+26792 | oyuncunun öğrendiği bilgi | Secretly draws comic pictures of Willie's lifting club
+26793 | oyuncunun öğrendiği bilgi | Falsified Len's timber receipt and kept the difference
+26794 | oyuncunun öğrendiği bilgi | Felt momentary relief when brother Reuben died
+
+##### vp_1296.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner
+26795 | kişi tarifi | a young farmhand with close black hair and a clean work shirt collar
+
+##### vp_1296.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner
+26796 | oyuncunun öğrendiği bilgi | Farmhand on an employer's ground, not a landowner
+26797 | oyuncunun öğrendiği bilgi | Left Nube tied despite promising Alonso to bring the dog
+26798 | oyuncunun öğrendiği bilgi | Old machinery injury reduced hearing on one side
+26799 | oyuncunun öğrendiği bilgi | Julia's Graceland loan remains unpaid
+26800 | oyuncunun öğrendiği bilgi | Quietly learned sewing to mend Leticia's keepsake
+
+##### vp_1297.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 28 yaşında; (Tobacco farmworker); görünüş: a woman with neat dark braids and a well-worn work shirt; geldiği yer: a rented room near the tobacco ground outside Radcliff; eski işi: cotton mill hand in 1983-86 then tobacco worker near Radcliff from 1988
+26801 | kişi tarifi | a woman with neat dark braids and a well-worn work shirt
+
+##### vp_1297.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 28 yaşında; (Tobacco farmworker); görünüş: a woman with neat dark braids and a well-worn work shirt; geldiği yer: a rented room near the tobacco ground outside Radcliff; eski işi: cotton mill hand in 1983-86 then tobacco worker near Radcliff from 1988
+26802 | oyuncunun öğrendiği bilgi | Left without taking Simon's message to Jorge
+26803 | oyuncunun öğrendiği bilgi | Old unexplained cough predates the new fever
+26804 | oyuncunun öğrendiği bilgi | Took Lucia's cloth from reserved family linen
+26805 | oyuncunun öğrendiği bilgi | Her report caused Berta's dismissal
+26806 | oyuncunun öğrendiği bilgi | Keeps Berta's good memories for her adult daughter
+
+##### vp_1317.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences
+26807 | kişi tarifi | a woman with an ash-brown bob and wire glasses above a soft cardigan
+
+##### vp_1317.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences
+26808 | oyuncunun öğrendiği bilgi | Two short attempts to stop drinking; told Ruth the second lasted
+26809 | oyuncunun öğrendiği bilgi | Removed conflicting dates to invent one evacuation plan
+26810 | oyuncunun öğrendiği bilgi | Used the invented name Elaine Marsh at the clinic
+26811 | oyuncunun öğrendiği bilgi | Secret romance manuscript by her pen name Gail Stone
+26812 | oyuncunun öğrendiği bilgi | Drunken spying accusation led Ruth to cut off contact
+
+##### vp_1321.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews
+26813 | kişi tarifi | a lean carpenter with cropped brown hair and a pencil tucked behind his ear
+
+##### vp_1321.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews
+26814 | oyuncunun öğrendiği bilgi | Stopped completing prayers after the farm sale
+26815 | oyuncunun öğrendiği bilgi | Made Rae a pantry step without claiming credit
+26816 | oyuncunun öğrendiği bilgi | Never served despite letting crew members assume it
+26817 | oyuncunun öğrendiği bilgi | Has not told Harlan about nausea and a hot spell
+26818 | oyuncunun öğrendiği bilgi | Has considered departing without Harlan
+
+##### vp_1322.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 50 yaşında; (House painter); görünüş: a wiry man with ash-gray hair and a tidy beard above worn denim; geldiği yer: Riverside, where his family rented above a former grocery; eski işi: painted houses and porch trim on small renovation crews
+26819 | kişi tarifi | a wiry man with ash-gray hair and a tidy beard above worn denim
+
+##### vp_1322.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 50 yaşında; (House painter); görünüş: a wiry man with ash-gray hair and a tidy beard above worn denim; geldiği yer: Riverside, where his family rented above a former grocery; eski işi: painted houses and porch trim on small renovation crews
+26820 | oyuncunun öğrendiği bilgi | Used Howard Grant with the 1968 relief committee
+26821 | oyuncunun öğrendiği bilgi | Pain began with a 1991 ladder fall
+26822 | oyuncunun öğrendiği bilgi | Owes thirty-two dollars taken from worker relief
+26823 | oyuncunun öğrendiği bilgi | Riverside local hiding behind a traveler story
+26824 | oyuncunun öğrendiği bilgi | Taught Sunday school for belonging despite doubt
+
+##### vp_1332.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm
+26825 | kişi tarifi | a broad-shouldered carpenter with sandy hair and a faded denim jacket
+
+##### vp_1332.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm
+26826 | oyuncunun öğrendiği bilgi | Two hidden failures to stop smoking
+26827 | oyuncunun öğrendiği bilgi | Took Leon's thimble without telling Vera
+26828 | oyuncunun öğrendiği bilgi | Parade band mistaken for military service
+26829 | oyuncunun öğrendiği bilgi | Forged the timber insurance receipt for forty dollars
+26830 | oyuncunun öğrendiği bilgi | Refuses communion over his private belief about Leon's death
+
+##### vp_1338.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 31 yaşında; (House painter); görünüş: a wiry roofer with dark hair tied back and a fitted denim work jacket; geldiği yer: a room over a closed repair shop in Cave City; eski işi: painted houses before joining a roofing crew in 1986
+26831 | kişi tarifi | a wiry roofer with dark hair tied back and a fitted denim work jacket
+
+##### vp_1338.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 31 yaşında; (House painter); görünüş: a wiry roofer with dark hair tied back and a fitted denim work jacket; geldiği yer: a room over a closed repair shop in Cave City; eski işi: painted houses before joining a roofing crew in 1986
+26832 | oyuncunun öğrendiği bilgi | Left the trainees before Dale's ladder fall
+26833 | oyuncunun öğrendiği bilgi | Lost her rented room and hides her need for a bed
+26834 | oyuncunun öğrendiği bilgi | Changed the expiry date on her safety card
+26835 | oyuncunun öğrendiği bilgi | Gwen lost her job after Elise reported the wage complaint
+26836 | oyuncunun öğrendiği bilgi | Sold the memorial quilt to repair her truck
+
+##### vp_1345.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 45 yaşında; (Librarian); görünüş: a neatly dressed librarian with a chestnut bob and a soft knitted cardigan; geldiği yer: a small upstairs flat in Elizabethtown; eski işi: worked the library circulation desk and prepared the withdrawn-book lists
+26837 | kişi tarifi | a neatly dressed librarian with a chestnut bob and a soft knitted cardigan
+
+##### vp_1345.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 45 yaşında; (Librarian); görünüş: a neatly dressed librarian with a chestnut bob and a soft knitted cardigan; geldiği yer: a small upstairs flat in Elizabethtown; eski işi: worked the library circulation desk and prepared the withdrawn-book lists
+26838 | oyuncunun öğrendiği bilgi | Used Mrs Vale for visits to Colin's prison
+26839 | oyuncunun öğrendiği bilgi | Colin refuses the visits she keeps requesting
+26840 | oyuncunun öğrendiği bilgi | Forged Ellis's acknowledgment of the will
+26841 | oyuncunun öğrendiği bilgi | Falsely withdrew and sold thirty donated books
+26842 | oyuncunun öğrendiği bilgi | Burned Colin's admission and left a neighbor under suspicion
+
+##### vp_1349.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 38 yaşında; (Bar musician); görünüş: a poised pianist with long chestnut hair and a dark denim jacket; geldiği yer: a rented back room in Pikeville; eski işi: played piano for bar singers and took occasional solo sets
+26843 | kişi tarifi | a poised pianist with long chestnut hair and a dark denim jacket
+
+##### vp_1349.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 38 yaşında; (Bar musician); görünüş: a poised pianist with long chestnut hair and a dark denim jacket; geldiği yer: a rented back room in Pikeville; eski işi: played piano for bar singers and took occasional solo sets
+26844 | oyuncunun öğrendiği bilgi | Left the stranger calling from the road beside the cellar stair
+26845 | oyuncunun öğrendiği bilgi | Wrote Otis's piano arrangements anonymously
+26846 | oyuncunun öğrendiği bilgi | Ran from the 1981 solo set despite her boast
+26847 | oyuncunun öğrendiği bilgi | Took the furnace benefit pot with marked cards
+26848 | oyuncunun öğrendiği bilgi | Washed Arlen's car after his admitted hit and run
+
+##### vp_1353.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 34 yaşında; (Schoolteacher); görünüş: a reserved school cook with a careful dark braid and a neatly fastened cardigan; geldiği yer: a small Frankfort house she shared with Ada; eski işi: trained as a teacher, taught briefly, then worked in a school kitchen from 1985
+26849 | kişi tarifi | a reserved school cook with a careful dark braid and a neatly fastened cardigan
+
+##### vp_1353.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 34 yaşında; (Schoolteacher); görünüş: a reserved school cook with a careful dark braid and a neatly fastened cardigan; geldiği yer: a small Frankfort house she shared with Ada; eski işi: trained as a teacher, taught briefly, then worked in a school kitchen from 1985
+26850 | oyuncunun öğrendiği bilgi | Covered the canning-jar cut to her left calf
+26851 | oyuncunun öğrendiği bilgi | Owes Lottie sixty dollars from the hidden Nashville bet
+26852 | oyuncunun öğrendiği bilgi | Prayed for Ada's waiting to end and feels guilty
+26853 | oyuncunun öğrendiği bilgi | Let Lottie bury the ashes despite Ada's wish
+26854 | oyuncunun öğrendiği bilgi | Set the cabin fire and called it an accident
+
+##### vp_1381.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book
+26855 | kişi tarifi | a composed woman with a chestnut bun and a carefully fastened cardigan
+
+##### vp_1381.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book
+26856 | oyuncunun öğrendiği bilgi | Washed Renee's blouse after promising not to, shrinking its cuffs
+26857 | oyuncunun öğrendiği bilgi | Passed bought peaches off as her own crop and preserving
+26858 | oyuncunun öğrendiği bilgi | Still owes Clarice two hundred and twenty for the car
+26859 | oyuncunun öğrendiği bilgi | Charged Mrs Wentz for four hours after doing two
+26860 | oyuncunun öğrendiği bilgi | Separated from Elmer since 1984 and does not want to reunite
+
+##### vp_1387.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 77 yaşında; (Farm widow); görünüş: an elderly woman with softly pinned silver hair and a knitted scarf; geldiği yer: the farmhouse near Springfield where she remained after retiring; eski işi: kept a small farm with her husbands and retired from the heavy work in 1988
+26861 | kişi tarifi | an elderly woman with softly pinned silver hair and a knitted scarf
+
+##### vp_1387.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: kadın 77 yaşında; (Farm widow); görünüş: an elderly woman with softly pinned silver hair and a knitted scarf; geldiği yer: the farmhouse near Springfield where she remained after retiring; eski işi: kept a small farm with her husbands and retired from the heavy work in 1988
+26862 | oyuncunun öğrendiği bilgi | Conceals arthritis diagnosed in 1987 from son Merle
+26863 | oyuncunun öğrendiği bilgi | Cried privately for both husbands despite denying it
+26864 | oyuncunun öğrendiği bilgi | Left for Lexington without telling Oren in 1972
+26865 | oyuncunun öğrendiği bilgi | Covered Lester's 1981 night in jail with a farm-work account
+26866 | oyuncunun öğrendiği bilgi | Secretly saw Basil for three months in 1962 while married
+
+##### vp_1399.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984
+26867 | kişi tarifi | a lean man with cropped dark hair and a tidy beard above worn denim
+
+##### vp_1399.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984
+26868 | oyuncunun öğrendiği bilgi | Stole Ada's Bible to sell, kept it and denied seeing it
+26869 | oyuncunun öğrendiği bilgi | Claimed high-school completion after leaving ninth grade
+26870 | oyuncunun öğrendiği bilgi | Conceals the 1986 roofing fall and broken left leg from employers
+26871 | oyuncunun öğrendiği bilgi | Wrote a false reference under Roy Kellum's name in 1990
+26872 | oyuncunun öğrendiği bilgi | Still remembers the private guitar tune he wrote for baby Corey
+
+##### vp_1410.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 30 yaşında; (Insurance agent); görünüş: a neat young man with short chestnut hair and a loosened tie; geldiği yer: Louisville, recently walked from Radcliff; eski işi: bank teller since 1987, formerly sold insurance door to door
+26873 | kişi tarifi | a neat young man with short chestnut hair and a loosened tie
+
+##### vp_1410.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 30 yaşında; (Insurance agent); görünüş: a neat young man with short chestnut hair and a loosened tie; geldiği yer: Louisville, recently walked from Radcliff; eski işi: bank teller since 1987, formerly sold insurance door to door
+26874 | oyuncunun öğrendiği bilgi | Left Orval at the Radcliff shop after promising to wait
+26875 | oyuncunun öğrendiği bilgi | Collected eighty dollars for invented insurance journeys in 1986
+26876 | oyuncunun öğrendiği bilgi | Accepted a sales territory before the wedding after promising Celia to stop
+26877 | oyuncunun öğrendiği bilgi | Still carries the tie and savings hidden from Celia during divorce
+26878 | oyuncunun öğrendiği bilgi | Reported Elsie despite knowing she had replaced the till money
+
+##### vp_1435.desc #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt
+26879 | kişi tarifi | a tidy man with cropped dark hair and a carefully buttoned work shirt
+
+##### vp_1435.facts #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz. KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt
+26880 | oyuncunun öğrendiği bilgi | Three failed store restarts hidden behind the claim of one bad year
+26881 | oyuncunun öğrendiği bilgi | The brother in the Guard is invented; Dewayne has only sister Janice
+26882 | oyuncunun öğrendiği bilgi | Paid for May's deliberate window break and blamed a branch
+26883 | oyuncunun öğrendiği bilgi | Stole Ruth's cash with her spare key and let her blame an intruder
+26884 | oyuncunun öğrendiği bilgi | Conceals Dr Nessel's 1990 panic-attack diagnosis from Janice
+
+##### VQ_BOOK_ABOUT #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26885 | soru düğmesi, sekme=house | What's it about?
+26886 | soru düğmesi, sekme=house | What happens in it?
+26887 | soru düğmesi, sekme=house | Tell me the story
+
+##### VQ_BOOK_AGAIN #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26888 | soru düğmesi, sekme=house | Would you read it again?
+26889 | soru düğmesi, sekme=house | Is it a keeper?
+26890 | soru düğmesi, sekme=house | Read it twice?
+
+##### VQ_BOOK_CHARACTER #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26891 | soru düğmesi, sekme=house | Who's your favorite character?
+26892 | soru düğmesi, sekme=house | Who do you like in it?
+26893 | soru düğmesi, sekme=house | Anybody in it like you?
+
+##### VQ_BOOK_ENDING #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26894 | soru düğmesi, sekme=house | How does it end?
+26895 | soru düğmesi, sekme=house | Did you finish it?
+26896 | soru düğmesi, sekme=house | What happens at the end?
+
+##### VQ_BOOK_HARD #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26897 | soru düğmesi, sekme=house | Is it a hard read?
+26898 | soru düğmesi, sekme=house | Is it slow going?
+26899 | soru düğmesi, sekme=house | Do you have to concentrate?
+
+##### VQ_BOOK_LEND #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26900 | soru düğmesi, sekme=house | Would you ever let someone else read it?
+26901 | soru düğmesi, sekme=house | Is it a book you'd want to share?
+26902 | soru düğmesi, sekme=house | Would you rather keep that one for yourself?
+
+##### VQ_BOOK_LIKE #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26903 | soru düğmesi, sekme=house | Is it any good?
+26904 | soru düğmesi, sekme=house | Do you like it?
+26905 | soru düğmesi, sekme=house | Worth the time?
+
+##### VQ_BOOK_WHY #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26906 | soru düğmesi, sekme=house | Why that one?
+26907 | soru düğmesi, sekme=house | Why that book?
+26908 | soru düğmesi, sekme=house | How did you come by it?
+
+##### VQ_CLOSER_COMPLIMENT #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26909 | soru düğmesi, sekme=closer | Pay them a compliment
+26910 | soru düğmesi, sekme=closer | Tell them they look well
+26911 | soru düğmesi, sekme=closer | Say something kind about them
+
+##### VQ_CLOSER_EASYTALK #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26912 | soru düğmesi, sekme=closer | You're easy to talk to
+26913 | soru düğmesi, sekme=closer | I like talking with you
+26914 | soru düğmesi, sekme=closer | Talking with you helps
+
+##### VQ_CLOSER_ENOUGH #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26915 | soru düğmesi, sekme=closer | That's enough for tonight
+26916 | soru düğmesi, sekme=closer | No hard feelings, let's talk about something else
+
+##### VQ_CLOSER_GOODNIGHT #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26917 | soru düğmesi, sekme=closer | Say goodnight, and mean it
+26918 | soru düğmesi, sekme=closer | Wish them a quiet night
+26919 | soru düğmesi, sekme=closer | Say goodnight
+
+##### VQ_CLOSER_HANDS #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26920 | soru düğmesi, sekme=closer | Would you be comfortable holding hands?
+26921 | soru düğmesi, sekme=closer | May I offer you my hand?
+26922 | soru düğmesi, sekme=closer | Would you rather I kept my hands to myself?
+
+##### VQ_CLOSER_LAMP #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26923 | soru düğmesi, sekme=closer | Would you like me to stay a little longer?
+26924 | soru düğmesi, sekme=closer | Want to keep talking, or leave it there?
+26925 | soru düğmesi, sekme=closer | Would a little more company be welcome?
+
+##### VQ_CLOSER_SITCLOSE #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26926 | soru düğmesi, sekme=closer | Would you like to be a little closer?
+26927 | soru düğmesi, sekme=closer | Would closer be all right with you?
+26928 | soru düğmesi, sekme=closer | Want some company, or more space?
+
+##### VQ_CLOSER_STAYUP #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26929 | soru düğmesi, sekme=closer | Would you like to keep me company a little longer?
+26930 | soru düğmesi, sekme=closer | Want to talk a little longer?
+26931 | soru düğmesi, sekme=closer | Would you rather stay up or call it a night?
+
+##### VQ_HOUSE_BATH #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26932 | soru düğmesi, sekme=house | Would you like a chance to wash?
+26933 | soru düğmesi, sekme=house | Want to see if there's somewhere to clean up?
+26934 | soru düğmesi, sekme=house | Could a little washing water help, if there's some spare?
+
+##### VQ_HOUSE_BED #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26935 | soru düğmesi, sekme=house | Would you like to rest if we can find a free spot?
+26936 | soru düğmesi, sekme=house | Could you use somewhere to lie down?
+26937 | soru düğmesi, sekme=house | Want to look for a place to rest?
+
+##### VQ_HOUSE_BOOK #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26938 | soru düğmesi, sekme=house | Is that a good one?
+26939 | soru düğmesi, sekme=house | What's the book?
+
+##### VQ_HOUSE_CHAIR #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26940 | soru düğmesi, sekme=house | Would sitting for a while help?
+26941 | soru düğmesi, sekme=house | Want to find somewhere you can sit?
+26942 | soru düğmesi, sekme=house | Could you use a seat?
+
+##### VQ_HOUSE_CHORES #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26943 | soru düğmesi, sekme=house | Anything you want to do around here?
+26944 | soru düğmesi, sekme=house | Feel like helping with something?
+26945 | soru düğmesi, sekme=house | Need something to keep your hands busy?
+
+##### VQ_HOUSE_FOOD #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26946 | soru düğmesi, sekme=house | Could you use a meal, if we find something spare?
+26947 | soru düğmesi, sekme=house | Anything you'd rather not eat?
+26948 | soru düğmesi, sekme=house | Want to see whether there's anything to share?
+
+##### VQ_HOUSE_KITCHEN #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26949 | soru düğmesi, sekme=house | Could you use something to eat, if there's any spare?
+26950 | soru düğmesi, sekme=house | Want to see what we might manage for a meal?
+26951 | soru düğmesi, sekme=house | Would you rather talk about food later?
+
+##### VQ_HOUSE_LIGHTS #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26952 | soru düğmesi, sekme=house | Would light help, if we can arrange it?
+26953 | soru düğmesi, sekme=house | Do you prefer light or darkness when you rest?
+26954 | soru düğmesi, sekme=house | Would a light make resting easier?
+
+##### VQ_HOUSE_LOCKS #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26955 | soru düğmesi, sekme=house | Are the doors worrying you?
+26956 | soru düğmesi, sekme=house | What would you want checked before resting?
+26957 | soru düğmesi, sekme=house | Would knowing the way out help?
+
+##### VQ_HOUSE_MIRROR #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26958 | soru düğmesi, sekme=house | Would you like to use a mirror?
+26959 | soru düğmesi, sekme=house | Want a moment to straighten yourself up?
+26960 | soru düğmesi, sekme=house | Would a chance to freshen up help?
+
+##### VQ_HOUSE_NOISE #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26961 | soru düğmesi, sekme=house | Any noises worrying you?
+26962 | soru düğmesi, sekme=house | Noise bothering you?
+26963 | soru düğmesi, sekme=house | Do noises keep you awake?
+
+##### VQ_HOUSE_PHONE #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26964 | soru düğmesi, sekme=house | Anybody you'd try calling?
+26965 | soru düğmesi, sekme=house | Would you try a call if we found a working line?
+26966 | soru düğmesi, sekme=house | Anyone you wish you could reach by phone?
+
+##### VQ_HOUSE_PORCH #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26967 | soru düğmesi, sekme=house | Would you like some air, if it's safe to step out?
+26968 | soru düğmesi, sekme=house | Would you rather stay inside?
+26969 | soru düğmesi, sekme=house | Want to see if there's a quiet spot outside?
+
+##### VQ_HOUSE_PRAYER #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26970 | soru düğmesi, sekme=house | Would you like a minute to pray?
+26971 | soru düğmesi, sekme=house | Do you want some quiet to pray?
+26972 | soru düğmesi, sekme=house | Need a minute alone with God?
+
+##### VQ_HOUSE_QUIET #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26973 | soru düğmesi, sekme=house | Quiet in here, isn't it
+26974 | soru düğmesi, sekme=house | Does the quiet bother you?
+26975 | soru düğmesi, sekme=house | Want some noise?
+
+##### VQ_HOUSE_RADIO #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26976 | soru düğmesi, sekme=house | Would you like to try listening to the radio?
+26977 | soru düğmesi, sekme=house | Want to see if we can hear anything useful?
+26978 | soru düğmesi, sekme=house | Would the radio help, if we can get it working?
+
+##### VQ_HOUSE_SAFE #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26979 | soru düğmesi, sekme=house | What would make you feel a little safer?
+26980 | soru düğmesi, sekme=house | Anything here making you uneasy?
+26981 | soru düğmesi, sekme=house | Do you feel comfortable enough to stay?
+
+##### VQ_HOUSE_SHELF #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26982 | soru düğmesi, sekme=house | Want to see if there's anything worth reading?
+26983 | soru düğmesi, sekme=house | Would looking through some books help, if we find any?
+26984 | soru düğmesi, sekme=house | Anything you'd like to find on a shelf?
+
+##### VQ_HOUSE_SMELL #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26985 | soru düğmesi, sekme=house | Any smells bothering you?
+26986 | soru düğmesi, sekme=house | How does the place seem to you?
+26987 | soru düğmesi, sekme=house | Anything about this place putting you off?
+
+##### VQ_HOUSE_STAIRS #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26988 | soru düğmesi, sekme=house | Want to see if there's a quieter spot?
+26989 | soru düğmesi, sekme=house | Would you rather have a little privacy?
+26990 | soru düğmesi, sekme=house | Anything you need before we look around?
+
+##### VQ_HOUSE_STOVE #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26991 | soru düğmesi, sekme=house | Would you like to see if we can find some warmth?
+26992 | soru düğmesi, sekme=house | Could a warmer spot help, if there is one?
+26993 | soru düğmesi, sekme=house | Still having trouble keeping warm?
+
+##### VQ_HOUSE_TV #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26994 | soru düğmesi, sekme=house | Want to see if the TV works?
+26995 | soru düğmesi, sekme=house | Care to try the television?
+26996 | soru düğmesi, sekme=house | Would the TV help?
+
+##### VQ_HOUSE_WARM #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+26997 | soru düğmesi, sekme=house | Warm enough in here?
+26998 | soru düğmesi, sekme=house | Want another layer?
+26999 | soru düğmesi, sekme=house | Cold in here?
+
+##### VQ_HOUSE_WELCOME #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+27000 | soru düğmesi, sekme=house | Anything I should know to make this easier?
+27001 | soru düğmesi, sekme=house | Tell me if you need a little space
+27002 | soru düğmesi, sekme=house | You don't have to keep making conversation
+
+##### VQ_HOUSE_WINDOW #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+27003 | soru düğmesi, sekme=house | What do you make of the view from here?
+27004 | soru düğmesi, sekme=house | Anything out there catching your attention?
+27005 | soru düğmesi, sekme=house | Would looking outside help, or make things worse?
+
+##### VQ_NOW_CARRYING #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+27006 | soru düğmesi, sekme=now | What are you carrying?
+27007 | soru düğmesi, sekme=now | What did you bring with you?
+27008 | soru düğmesi, sekme=now | Can I see what you've got?
+
+##### VQ_NOW_CLOTHES #####
+# Konuşma penceresinde görünen kısa metinler. 'soru düğmesi': OYUNCUNUN ziyaretçiye sorduğu soru, düğmenin üstünde yazar; oyuncunun ağzından, ziyaretçiye 'sen' diye, kısa ve doğal (en fazla ~60 karakter). 'olay seçeneği': oyuncunun seçtiği tepki, kısa emir/eylem (Ayır onları, Yalan söyle). 'kişi tarifi': ziyaretçinin dış görünüşü, pencerenin başlığında; isim öbeği olarak kur ('beyaz saçları kısa kesilmiş yaşlı bir adam'), en fazla ~150 karakter. 'oyuncunun öğrendiği bilgi': 'Bildiklerin' listesinde, ziyaretçi hakkında üçüncü tekil kısa not ('Elmer'a yardım sözü verdi, geri dönmedi'). 'kapı eylem satırı': yıldızlar arasında kısa betimleme, yıldızları koru. Bayt sınırı aşılırsa oyunda İngilizce görünür: kısa yaz.
+27009 | soru düğmesi, sekme=now | Are those clothes all you have?
+27010 | soru düğmesi, sekme=now | Need something clean?

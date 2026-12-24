@@ -1,0 +1,636 @@
+# ESKI31RD_23.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_23.txt. Yalnızca N | Türkçe yaz. 8141–8510 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### DOOR_WEAPONS_FIREARM #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8141 | st=careful|fact=visit_weapons_down | I'll put {weapon} away, don't try anything
+8142 | st=careful|fact=visit_weapons_down | Alright, putting {weapon} away, stay there
+8143 | st=careful|fact=visit_weapons_down | I'll keep {weapon} out of my hands, that's all you're getting
+8144 | st=careful|fact=visit_weapons_down | Fine, putting {weapon} away, I'm not coming closer
+8145 | st=careful|fact=visit_weapons_down | {weapon} goes away, you keep yours down too
+
+##### DOOR_WEAPONS_MELEE #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8146 | st=friendly|fact=visit_weapons_down | It's just {weapon}, I'll lower it
+8147 | st=friendly|fact=visit_weapons_down | Yeah, keeping {weapon} down, no trouble
+8148 | st=friendly|fact=visit_weapons_down | Only {weapon}, I'm lowering it
+8149 | st=friendly|fact=visit_weapons_down | Easy, I'll keep {weapon} down while we talk
+8150 | st=friendly|fact=visit_weapons_down | Sure, {weapon} stays down, I'm not here to hurt you
+8151 | st=friendly|fact=visit_weapons_down | Alright, lowering {weapon}, I get it
+8152 | st=neutral|fact=visit_weapons_down | Just {weapon}, I'll lower it
+8153 | st=neutral|fact=visit_weapons_down | Alright, keeping {weapon} down
+8154 | st=neutral|fact=visit_weapons_down | Fine, {weapon} stays down while we talk
+8155 | st=neutral|fact=visit_weapons_down | Only {weapon}, I'm not swinging it at you
+8156 | st=neutral|fact=visit_weapons_down | Okay, I'll lower {weapon}, stay where you are
+8157 | st=neutral|fact=visit_weapons_down | {weapon} stays down, we're just talking
+8158 | st=careful|fact=visit_weapons_down | It's {weapon}, I'll lower it, keep back
+8159 | st=careful|fact=visit_weapons_down | Fine, keeping {weapon} down, don't push it
+8160 | st=careful|fact=visit_weapons_down | I'll lower {weapon}, that doesn't mean I trust you
+8161 | st=careful|fact=visit_weapons_down | Only {weapon}, I'll keep it down, you stay there
+8162 | st=careful|fact=visit_weapons_down | Alright, {weapon} stays down, don't come closer
+8163 | st=careful|fact=visit_weapons_down | Lowering {weapon}, now keep yours away from me
+
+##### DOOR_WEAPONS_NO #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8164 | reg=civilian,family,worker,rescue | No, I'm keeping it, out there it's the only thing between me and them, sorry
+8165 | reg=civilian,family,worker,rescue | I can't, not out here, I'm sorry, please understand
+8166 | reg=civilian,family,worker,rescue | No way, you put yours down first, then we'll see
+8167 | reg=civilian,family,worker,rescue | Not on your life, I'm not defenseless for anybody
+8168 | reg=civilian,family,worker,rescue | No, I keep it, it's what keeps me alive
+8169 | reg=civilian,family,worker,rescue | Sorry, not out here, I'd feel naked
+8170 | reg=civilian,family,worker,rescue | I'm not putting it down, you could be anyone
+8171 | reg=law,swat | No, I'm an officer, I keep my weapon
+8172 | reg=law,swat | I keep my weapon, it's my duty
+8173 | reg=military,elite | Negative, I retain my weapon
+8174 | reg=military,elite | I retain my arms
+8175 | reg=outlaw,raider,gang,club,crime,prison | Ha, no, not a chance, you must be joking
+8176 | reg=outlaw,raider,gang,club,crime,prison | Haha, no, that's cute
+8177 | NPC | No, I don't know you well enough for that
+8178 | NPC | I'd rather keep my distance, then
+8179 | NPC | Ask me something else, I'm not agreeing to that
+8180 | NPC | You can refuse to talk, but my answer's still no
+8181 | NPC | I'm not comfortable doing that for a stranger
+
+##### DOOR_WEAPONS_YES #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Kapıyla ilgili kısa söz (kilitli, açılıyor, kapıyı çalma).
+8182 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | There, there, put it away, see, my hands are empty, can we talk now?
+8183 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | Done, done, it's down, I'm not here to fight
+8184 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | Look at that, nothing in my hands, can I come closer?
+8185 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | It's holstered, see? Easy, easy
+8186 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | All right, everything's put away, you can breathe now
+8187 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | There, there, it's put away, see? We can talk like friends now
+8188 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | Done, done, it's tucked away, I just wanted to feel safe
+8189 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | Look, my hands, empty
+8190 | reg=civilian,family,worker,rescue|fact=visit_weapons_down | Done, it's down, you can breathe
+8191 | reg=law,swat|fact=visit_weapons_down | Weapon's secured, you have my word
+8192 | reg=law,swat|fact=visit_weapons_down | Holstered, there, satisfied
+8193 | reg=law,swat|fact=visit_weapons_down | Holstered, you have my word
+8194 | reg=military,elite|fact=visit_weapons_down | Weapon slung, hands clear
+8195 | reg=military,elite|fact=visit_weapons_down | Weapon secured, hands clear
+8196 | reg=outlaw,raider,gang,club,crime,prison|fact=visit_weapons_down | Fine, fine, put it away, look, I'm a lamb
+8197 | reg=outlaw,raider,gang,club,crime,prison|fact=visit_weapons_down | Fine, put away, relax
+8198 | fact=visit_weapons_down | All right, I'd rather talk than frighten you
+8199 | fact=visit_weapons_down | Easy, I'm not asking for a fight
+8200 | fact=visit_weapons_down | Can we give each other a little room?
+8201 | fact=visit_weapons_down | I hear you, let's keep this calm
+8202 | fact=visit_weapons_down | No argument from me, can we talk?
+
+##### DOOR_WHO_REPLY #####
+# Oyuncunun sığınağının kapısında. Kapıyı çalan yabancı, kapının arkasındaki oyuncuya konuşuyor; bu, oyuncunun kapıdan söylediğine ya da yaptığına yabancının cevabı. Tek kişiye 'sen'; içeridekilerin hepsine seslenen satırlarda ('folks', 'everyone', 'all of you') çoğul. Oyuncu kapının arkasından 'Kim o?' diye sordu; kapıdaki yabancı kendini tanıtıyor, neden geldiğini söylüyor.
+8203 | reg=civilian,family,worker,rescue|fact=beggar | It's just me, I'm sorry to bother you, I haven't eaten in two days, anything at all, a cracker
+8204 | reg=civilian,family,worker,rescue|fact=beggar | Please, I'm not here to cause trouble, I'm just hungry, so hungry, can you spare anything?
+8205 | reg=civilian,family,worker,rescue|fact=beggar | I'm sorry, I know it's a terrible time, I just... I'm starving, I'm so sorry to ask
+8206 | reg=civilian,family,worker,rescue|fact=beggar | Just a hungry person, that's all, please, even a spoonful of something
+8207 | reg=civilian,family,worker,rescue|fact=beggar | My name doesn't matter, I only want food, a little food, God bless you if you can
+8208 | reg=civilian,family,worker,rescue|fact=beggar | Hi, hi, I'm sorry, I know everyone's scared of knocks now, I'm not dangerous, I'm just hungry
+8209 | reg=civilian,family,worker,rescue|fact=beggar | Please open up, or just talk through the door, I don't mind, I only need something to eat
+8210 | reg=civilian,family,worker,rescue|fact=beggar | Please... please, I'm so hungry, I'd take anything, a crust, a spoon of anything
+8211 | reg=civilian,family,worker,rescue|fact=beggar | I'm not here to hurt you, I just can't remember my last meal, it was days ago
+8212 | reg=civilian,family,worker,rescue|fact=beggar | My kids are with me, they're by the road, they haven't eaten in two days, please
+8213 | reg=civilian,family,worker,rescue|fact=beggar | You don't have to open up, just slide something under, anything
+8214 | reg=civilian,family,worker,rescue|fact=beggar | I know how this looks, I know, I'm sorry, I'm so ashamed
+8215 | reg=civilian,family,worker,rescue|fact=beggar | I'd work for it, anything, chop wood, carry water, just something to eat
+8216 | reg=civilian,family,worker,rescue|fact=beggar | God bless you if you can spare a can, God bless you if you can't, too
+8217 | reg=civilian,family,worker,rescue|fact=beggar | I won't come in, I mean it, I'll stay right here on the step
+8218 | reg=civilian,family,worker,rescue|fact=beggar | Anything, a biscuit, a cracker, I'm not picky, I'm just empty
+8219 | reg=civilian,family,worker,rescue|fact=trader | Hey there, I'm a trader, I've got goods, tools, batteries, want to see what I've got?
+8220 | reg=civilian,family,worker,rescue|fact=trader | Just a fellow with a bag full of stuff and a lot of miles on my boots, interested in a swap?
+8221 | reg=civilian,family,worker,rescue|fact=trader | Name's not important, but my prices are fair, mostly, you looking to trade?
+8222 | reg=civilian,family,worker,rescue|fact=trader | I've got what you need, or I can find it, for a price, you in the market?
+8223 | reg=civilian,family,worker,rescue|fact=trader | Evening, folks, trader here, got some things you might want, no rush
+8224 | reg=civilian,family,worker,rescue|fact=trader | Don't worry, I'm harmless, just trying to make a living, such as it is
+8225 | reg=civilian,family,worker,rescue|fact=trader | Anyone home? I swap goods, fair deals, open the door a crack if you like
+8226 | reg=civilian,family,worker,rescue|fact=trader | Fair prices, no cheating, no stealing, ask anyone along the road
+8227 | reg=civilian,family,worker,rescue|fact=trader | I travel light, I trade smart, you tell me what you need
+8228 | reg=civilian,family,worker,rescue|fact=trader | Got a lighter, got a razor, got a sewing kit, you in the market?
+8229 | reg=civilian,family,worker,rescue|fact=trader | I've been walking since Tuesday with this pack, so I'll give you a good deal
+8230 | reg=civilian,family,worker,rescue|fact=trader | Come on, let me show you what I've got, it can't hurt to look
+8231 | reg=civilian,family,worker,rescue|fact=trader | Thief? I'm a merchant... there's a difference, mostly
+8232 | reg=civilian,family,worker,rescue|hour=21,4|fact=trader | It's late, I know, but I saw your light, got a few things to swap, if you're interested
+8233 | reg=law,swat|fact=law_census | Deputy here, I need to know how many people are staying in this house, that's all
+8234 | reg=law,swat|fact=law_census | County, we're going door to door, just checking on everybody, you alright in there?
+8235 | reg=law,swat|fact=law_census | Evening, I'm with the county, I just need to ask a couple of questions, won't take long
+8236 | reg=law,swat|fact=law_census | County is trying to account for everyone, I need names and numbers
+8237 | reg=law,swat|fact=law_census | Evening, folks, hold the door a crack, I only need a minute
+8238 | reg=law,swat|fact=law_stay_inside | Deputy, stay inside, don't go out, there's trouble nearby, that's all I came to say
+8239 | reg=law,swat|fact=law_stay_inside | Police, folks, we're advising everyone to stay indoors until further notice
+8240 | reg=law,swat|fact=law_stay_inside | Stay where you are, lock your door, we'll let you know when it's safe
+8241 | reg=law,swat|fact=law_stay_inside | Stay inside, folks, there's a danger in the area, I'm warning everyone
+8242 | reg=law,swat|fact=law_stay_inside | Lock your doors, keep your lights low, we'll tell you when it's clear
+8243 | reg=law,swat|fact=law_stay_inside | This is an advisory, please remain indoors until further notice
+8244 | reg=law,swat|fact=law_stay_inside | Police! Word of warning, get inside and stay there
+8245 | reg=military,elite|fact=law_census | Army, counting residents, state how many persons are present
+8246 | reg=military,elite|fact=law_census | Military patrol, answer a few questions, please, headcount and any wounded
+8247 | reg=military,elite|fact=law_census | Military patrol, report any wounded, any ill, any missing
+8248 | reg=military,elite|fact=law_stay_inside | Soldiers, stay indoors, this area is under advisory, do not go out
+8249 | reg=military,elite|fact=law_stay_inside | Stay in your homes, that's an order, for your own safety
+8250 | reg=military,elite|fact=law_stay_inside | Stay indoors, this area's under advisory, nobody goes out
+8251 | reg=military,elite|fact=law_stay_inside | Soldiers, remain inside, secure your doors, wait for further orders
+8252 | reg=civilian,family,worker,rescue | It's just me, a neighbor, kind of, I live a few blocks over, can we talk?
+8253 | reg=civilian,family,worker,rescue | Hello? Hello, is anyone alive in there? I'm not dangerous, I'm just... alone
+8254 | reg=civilian,family,worker,rescue | I'm lost and I don't know where else to go, can you spare a minute?
+8255 | reg=civilian,family,worker,rescue | Hi, hi, sorry, I'm only passing through, I saw your place, thought I'd ask
+8256 | reg=civilian,family,worker,rescue | Hello? Anyone home? I'm not armed, honest
+8257 | reg=civilian,family,worker,rescue | It's just me, only me, I just wanted to talk to somebody
+8258 | reg=civilian,family,worker,rescue | Hello? Is anybody home? I can hear you in there, I'm not dangerous
+8259 | reg=civilian,family,worker,rescue | Please, can I just say a few words through the door? I won't try anything
+8260 | reg=civilian,family,worker,rescue | I saw your place from the road and I got curious, nothing more
+8261 | reg=civilian,family,worker,rescue | I'm a neighbor, kind of, I live a ways down, I just wanted to say hi
+8262 | reg=civilian,family,worker,rescue | Is it safe to be out here? Is it safe in there? Can you tell me?
+8263 | reg=civilian,family,worker,rescue | Don't open, don't open, just tell me you're alive, that's all I need
+8264 | reg=civilian,family,worker,rescue | Hi, hi, I'm sorry, I know it's rude, I'm just so lonely
+8265 | reg=civilian,family,worker,rescue | I'm Tom, I'm just looking for somebody to talk to, five minutes, that's it
+8266 | reg=civilian,family,worker,rescue|hour=21,4 | It's late, I know, I'm sorry, I saw your light, I'm so tired, can you help?
+8267 | reg=civilian,family,worker,rescue|hour=21,4 | I know it's late, I'm sorry, I couldn't sleep, I saw movement
+8268 | reg=outlaw,raider,gang,club,crime,prison | Open up, we need to talk, nice and easy
+8269 | reg=outlaw,raider,gang,club,crime,prison | Evening, friend, we've got a business proposition, open the door
+8270 | reg=outlaw,raider,gang,club,crime,prison | Don't be scared, we're only asking for a little help, a little contribution
+8271 | reg=outlaw,raider,gang,club,crime,prison | Hey, in there, we're collecting, you know how it is, come on out
+8272 | reg=outlaw,raider,gang,club,crime,prison | Neighborhood fee, folks, don't make it difficult
+8273 | reg=outlaw,raider,gang,club,crime,prison | Open up, we're nice folks, we just want to talk
+8274 | reg=outlaw,raider,gang,club,crime,prison | Evening, friend, we'd like to discuss a little arrangement
+8275 | reg=outlaw,raider,gang,club,crime,prison | In there, we've got a business proposition for you
+8276 | reg=outlaw,raider,gang,club,crime,prison | Come to the door, and we'll tell you how this goes
+8277 | reg=outlaw,raider,gang,club,crime,prison | Don't make us huff and puff, little pig
+8278 | reg=law,swat | Police, open up, just want to talk, nothing to worry about
+8279 | reg=law,swat | Deputy here, no trouble, I'd just like a word
+8280 | reg=law,swat | Police, nothing urgent, just checking in
+8281 | reg=military,elite | Soldier here, routine welfare check
+8282 | reg=civilian,family,worker,rescue|hour=6,11|fact=trader | Early bird, huh? Got the best selection of the day, come see
+8283 | reg=family | Hello, neighbor, we have a favor to ask
+8284 | reg=civilian,family,worker,rescue|fact=beggar | Hello? Hello, {sir}, I won't come in, I only need something to eat, anything
+8285 | reg=law,swat|fact=law_census | Sheriff's office, {sir}, we're taking a head count, nothing to worry about, just talk to me
+8286 | reg=military,elite | Soldier, {sir}, I'm with the patrol, need a word
+8287 | reg=family | Excuse me, {sir}, may I trouble you for a moment?
+
+##### FAREWELL · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8288 | NPC | and drink water
+
+##### FAREWELL · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8289 | NPC | it's getting late
+8290 | NPC | find a roof before dark
+
+##### FAREWELL · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8291 | NPC | and good night, if there is such a thing
+8292 | NPC | the dark is your friend, tonight
+
+##### FAREWELL · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8293 | NPC | a quiet one
+8294 | NPC | the morning is yours
+
+##### FAREWELL · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8295 | NPC | the woods are slippery
+8296 | NPC | don't make a racket
+8297 | NPC | safe road
+
+##### FAREWELL · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8298 | NPC | and don't forget your hat
+8299 | NPC | mind the road, and say a prayer
+
+##### FAREWELL · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8300 | NPC | the world needs people like you
+8301 | NPC | and God keep you
+
+##### FAREWELL · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8302 | NPC | be careful, okay?
+8303 | NPC | like, super careful
+8304 | NPC | don't die, okay?
+
+##### FAREWELL · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8305 | NPC | and watch your six
+
+##### FAREWELL · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8306 | NPC | safely, and soon
+8307 | NPC | and don't forget to eat
+
+##### FAREWELL · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8308 | NPC | and stay low
+8309 | NPC | the world's flammable
+
+##### FAREWELL · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8310 | NPC | watch your hands
+8311 | NPC | don't work too hard
+
+##### GO_AWAY #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8312 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Alright, I'm going, if you see a gray-haired lady named Doris, tell her Walt's headed for the church in {town}, okay?
+8313 | reg=rescue|st=friendly,neutral | I'll go, if you get hurt, the fire station in {town} still has a cot and somebody who won't shoot you on sight
+
+##### GREETING #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8314 | reg=civilian,family,worker,rescue|st=friendly,neutral|rep=good | Mornin'! Your name came up at supper, good things, I promise
+8315 | reg=civilian,family,worker,rescue|st=friendly,neutral|rep=good | Hello! I'd shake your hand if I wasn't scared of germs now, hello anyway
+8316 | reg=civilian,family,worker,rescue|st=friendly,neutral|rep=good | There you are, word is you stood up when it counted, sit a minute if you like
+8317 | reg=civilian,family,worker,rescue|st=careful,neutral|hour=21,4 | Stay where you are, it's dark and I'm jumpy, who are you
+8318 | reg=civilian,family|tmp=fresh|st=neutral | Hi... not looking for trouble, just saying hi
+8319 | reg=civilian,family,worker,rescue|tmp=seasoned,veteran|st=careful | That's far enough, hello, now tell me why you're walking up on me
+
+##### GREETING · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8320 | NPC | I see you, I see you, stay where you are
+8321 | NPC | I don't like being caught by surprise
+8322 | NPC | don't walk up on me like that
+8323 | NPC | right there
+8324 | NPC | okay, now, hello
+8325 | NPC | hello, by the way
+8326 | NPC | slow and easy, and I won't panic!
+
+##### GREETING · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8327 | NPC | hot, isn't it?
+
+##### GREETING · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8328 | NPC | it's late, and the night has ears
+
+##### GREETING · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8329 | NPC | you're up with the birds
+
+##### GREETING · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8330 | NPC | you move quiet
+8331 | NPC | don't tell anybody
+
+##### GREETING · role=civilian_loner|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8332 | NPC | I see you
+8333 | NPC | you see me
+8334 | NPC | let's leave it at that
+
+##### GREETING · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8335 | NPC | ...morning, I guess
+8336 | NPC | quiet now, sound carries
+8337 | NPC | you walk loud, you know that?
+8338 | NPC | you're alive
+8339 | NPC | I'm not much for talking, but I'll make an exception
+8340 | NPC | sit down, if you're staying
+
+##### GREETING · role=family_elder|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8341 | NPC | I may be old, but I'm not simple
+
+##### GREETING · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8342 | NPC | my eyes aren't what they were
+8343 | NPC | sit down, you look worn to a thread
+8344 | NPC | mind the step, it wobbles
+8345 | NPC | I thought I'd talked to the last person on earth, and it was the cat
+8346 | NPC | you remind me of my grandson
+
+##### GREETING · role=family_elder|st=friendly,neutral|world=fence #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8347 | NPC | skinny as a fence rail, come sit
+
+##### GREETING · role=family_man,family_woman|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8348 | NPC | I have children behind me
+
+##### GREETING · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8349 | NPC | the baby just went to sleep, please, keep it down
+8350 | NPC | sorry if I look frazzled, I haven't slept in a week
+
+##### GREETING · role=family_youth|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8351 | NPC | I'm not messing around
+
+##### GREETING · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8352 | NPC | wow- haven't seen anyone my age in days
+8353 | NPC | you're real, right? you're a real person?
+8354 | NPC | hi, hi, hi
+8355 | NPC | okay, I'm calm
+8356 | NPC | don't freak out, I'm cool
+
+##### GREETING · role=militia|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8357 | NPC | I don't want to shoot a neighbor
+
+##### GREETING · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8358 | NPC | you headed my way, or away?
+8359 | NPC | identify yourself, and we'll get along fine
+
+##### GREETING · role=rescue_clergy|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8360 | NPC | I'm sorry, I have to be careful
+
+##### GREETING · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8361 | NPC | come in out of the heat
+8362 | NPC | there's always a pew, and there's always water
+8363 | NPC | I was just thinking I'd said every prayer I knew
+8364 | NPC | you look like you've been walking all night
+8365 | NPC | I count that as a small miracle these days
+
+##### GREETING · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8366 | NPC | you need a hand with anything?
+8367 | NPC | a civilian, walking, upright, no bites
+8368 | NPC | that's a good day
+
+##### GREETING · role=worker|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8369 | NPC | this is a work site
+
+##### GREETING · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8370 | NPC | you're not from the plant, are you?
+8371 | NPC | if you can call it that
+8372 | NPC | don't touch anything, I just finished that
+8373 | NPC | you need a hand with something, or you just lost?
+8374 | NPC | this isn't the break room, but you're welcome anyway
+
+##### HANDS_UP #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8375 | role=rescue_medical|st=careful,neutral | I'm a nurse from the clinic in {town}, hands up, fine, if you're sick, I can help you
+8376 | reg=military|st=neutral,friendly|hour=16,5 | Easy, civilian, we're pulling out of {town} tonight, nobody here wants a firefight
+
+##### HOW_ARE_YOU #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8377 | role=family_man|st=friendly,neutral,careful | I keep reaching for my shopping list, stupid, huh?
+8378 | role=family_woman|st=friendly,neutral,careful | Tired, I deal with one thing and remember three more, can't seem to-- can't get ahead of it
+8379 | role=family_elder|st=friendly,neutral,careful | Knees hurt, don't ask about the rest, we'll be here all day
+8380 | role=family_youth|st=friendly,neutral,careful | Everyone keeps telling me to be sensible, I don't even know what they WANT me to do
+8381 | role=civilian_man|st=friendly,neutral,careful | Fine, sorry, that's just what comes out, I'm not fine
+8382 | role=rescue_firefighter|st=friendly,neutral,careful | Trying to work out who needs help first, usually isn't whoever's shouting loudest
+8383 | role=rescue_clergy|st=friendly,neutral,careful | Been doing a lot of listening, don't always have anything useful to say back
+8384 | reg=civilian,family,worker,rescue|st=friendly,neutral | Honestly? Not great, but I'm still here
+8385 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'm alive, some days that's all I've got
+8386 | reg=civilian|st=friendly,neutral | Okay, I'm okay, I keep saying it so it'll be true
+8387 | reg=worker|st=friendly,neutral | Can't complain, well, I can, union rep's dead, though, so who'd I complain to?
+8388 | reg=rescue|st=friendly,neutral | Running on fumes, I'll rest when everyone else is okay
+8389 | st=friendly,neutral | Better having somebody ask without wanting something afterward
+8390 | st=friendly,neutral | Trying not to take a bad mood out on people, tell me if I do
+8391 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I'm- I'm holding on, I guess, by a thread, but I'm holding
+8392 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Alive, which feels like a big word these days
+8393 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I've been better, I've been worse, mostly I've been numb
+8394 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Not good, but not dead, so, there's that
+8395 | reg=civilian,family,worker,rescue|st=friendly | I'm doing all right, we can talk without you worrying about me
+8396 | reg=civilian,family,worker,rescue|st=friendly,neutral|rep=good,best | Honestly? Scared, but happy you asked, you always ask
+8397 | reg=civilian,family,worker,rescue|st=friendly,neutral|rep=good,best | Fine, and glad of it, you?
+8398 | reg=civilian,family,worker,rescue|st=careful,neutral|rep=bad,worst | How am I? Wary, mostly
+8399 | reg=civilian,family,worker,rescue|st=careful,neutral|rep=bad,worst | Don't ask me that, don't pretend to care!
+8400 | reg=civilian,family,worker,rescue|st=careful,neutral|rep=bad,worst | I'm well enough to say go away
+8401 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=player_armed | Doing alright, you look like you can handle yourself
+8402 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=player_armed | Fine, jumpy, with all this hardware around
+8403 | role=worker|st=friendly,neutral | Tired, sore, and out of overtime
+8404 | reg=civilian,family,worker|tmp=seasoned,veteran|st=neutral | Hungry, I'd kill somebody for a biscuit, not really, well
+8405 | reg=raider|st=neutral,careful | How am I? Oh, wonderful, I love being hunted, you should try it
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8406 | NPC | that's ALL you need to know!
+8407 | NPC | you don't get to ask me that
+8408 | NPC | that's the end of that conversation
+8409 | NPC | do I look hurt? do I look weak?
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8410 | NPC | and a little cross
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8411 | NPC | good morning, I guess
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8412 | NPC | I've stopped counting the good days
+8413 | NPC | which is its own kind of sadness
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8414 | NPC | it's a long haul
+8415 | NPC | bone tired
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8416 | NPC | if there is one
+
+##### HOW_ARE_YOU · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8417 | NPC | otherwise fine
+8418 | NPC | been better, been worse
+
+##### HOW_ARE_YOU · role=biker|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8419 | NPC | Get a drink, look round, no big plan
+
+##### HOW_ARE_YOU · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8420 | NPC | and that's about it
+8421 | NPC | ain't gonna complain, who's listening
+8422 | NPC | that's how I know I'm still alive
+
+##### HOW_ARE_YOU · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8423 | NPC | my hip is a weatherman, and it says storm
+
+##### HOW_ARE_YOU · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8424 | NPC | for them, mostly
+
+##### HOW_ARE_YOU · role=family_man|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8425 | NPC | Like I'm gonna get home and somebody'll say I bought the wrong damn milk
+
+##### HOW_ARE_YOU · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8426 | NPC | like, okay-ish
+8427 | NPC | I don't really know what to do with myself
+
+##### HOW_ARE_YOU · role=law_corrections|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8428 | NPC | Don't need it now, still listen for it, though
+
+##### HOW_ARE_YOU · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8429 | NPC | which is a fancy way of saying "tired"
+
+##### HOW_ARE_YOU · role=raider_boss|st=neutral,careful,hostile #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8430 | NPC | Including you, I'm guessing, go on, then
+
+##### HOW_ARE_YOU · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8431 | NPC | all three, at once
+8432 | NPC | that counts for a lot
+
+##### HOW_ARE_YOU · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8433 | NPC | how about you?
+
+##### HOW_ARE_YOU · role=rescue_medical|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8434 | NPC | Didn't mean that as an excuse, just... let me start again
+
+##### HOW_ARE_YOU · role=soldier_green|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8435 | NPC | I'm alright, that's what I meant to say
+
+##### HOW_ARE_YOU · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8436 | NPC | like an old engine
+
+##### INSULT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8437 | reg=raider|tmp=predator|st=hostile | Keep it up, I like 'em with spirit, makes the begging later sound so much better
+8438 | reg=civilian,family|tmp=fresh|st=neutral | I know I look stupid, I haven't slept since {weekday}, you don't have to say it out loud
+8439 | role=law_sheriff,law_sergeant|st=careful,neutral | {g:Son|Young lady}, three generations of one family on {street} have called me that, hands out of your pockets
+
+##### JOIN_REQUEST #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Gruba katılma meselesi açılmıştı (NPC sordu ya da istedi); satırın kendisinden kimin kime katıldığını çıkar.
+8440 | reg=prison|st=friendly | Honestly? I'd love the company, so long as you're not planning anything
+
+##### JOIN_REQUEST · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8441 | NPC | That's funny
+8442 | NPC | that's how it is
+8443 | NPC | my people wouldn't allow it
+
+##### JOIN_REQUEST · reg=civilian|tmp=seasoned|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8444 | NPC | Alright, yeah, alright, come on
+
+##### JOIN_REQUEST · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8445 | NPC | but I can tolerate a day or two
+8446 | NPC | that's a deal breaker
+8447 | NPC | if you keep your mouth shut
+8448 | NPC | I might've forgotten how
+
+##### JOIN_REQUEST · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8449 | NPC | I can still shell peas and knit
+8450 | NPC | and I snore
+8451 | NPC | and I tell long stories
+8452 | NPC | if you can stand that, you're welcome
+
+##### JOIN_REQUEST · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8453 | NPC | I have to ask, for the children
+8454 | NPC | and a pot of soup
+8455 | NPC | that's all I can offer
+8456 | NPC | but my wife has the final word
+8457 | NPC | and she's careful
+
+##### JOIN_REQUEST · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8458 | NPC | like... me, me?
+8459 | NPC | okay, cool, yes, definitely
+8460 | NPC | but I can carry stuff and run really fast
+
+##### JOIN_REQUEST · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8461 | NPC | that's fair, right?
+
+##### JOIN_REQUEST · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8462 | NPC | the only requirement is a kind heart
+8463 | NPC | you can decide later
+
+##### JOIN_REQUEST · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8464 | NPC | can you haul hose? can you stay calm?
+8465 | NPC | he's gruff, but he's fair
+
+##### JOIN_REQUEST · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8466 | NPC | I mean really work, haul, dig, patch
+8467 | NPC | you interested?
+8468 | NPC | talk to the foreman, and don't be offended if he grunts
+
+##### CALM_DOWN · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8469 | NPC | I'm just loud
+8470 | NPC | I'm fine, I just need a second
+
+##### ENCOURAGE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8471 | NPC | I needed a kind word today
+8472 | NPC | I have to keep going
+8473 | NPC | ask me again tomorrow
+8474 | NPC | more than you know
+
+##### ENCOURAGE · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8475 | NPC | okay, I'll keep going
+
+##### FLIRT · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8476 | NPC | let's get through this first
+
+##### FLIRT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8477 | NPC | thank you, that's, that's nice
+8478 | NPC | I like bold
+8479 | NPC | you're brave, I'll give you that
+8480 | NPC | another year, another world
+
+##### FLIRT · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8481 | NPC | because I'd like a restaurant, not a ruin
+
+##### GIVE_BACK #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Alınan eşyanın geri verilmesi konusu.
+8482 | st=neutral | Wrong person, I was on the other side of {town} all morning
+8483 | reg=civilian,family|tmp=fresh|st=careful,neutral | I didn't take it! I swear on my kids! It was the men in the brown Chevy, they went toward {den}!
+8484 | reg=civilian,family|tmp=fresh|st=friendly|hour=4,11 | I found a wallet on {street} this morning, is it yours? The picture's of a little boy in a ball cap
+
+##### GIVE_BACK · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8485 | NPC | I- I really don't
+8486 | NPC | I'll help you look
+8487 | NPC | go on, look in your pockets and your bag
+
+##### GUEST_LEAVE_REPLY #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8488 | reg=civilian,family,worker,rescue | Oh... sure, no, you're right, thanks for letting me stay
+8489 | reg=civilian,family,worker,rescue | Time to go, then... I won't forget what you did, ever
+8490 | reg=civilian,family,worker,rescue | Sure, I overstayed, I'm sorry, thank you for everything
+8491 | reg=civilian,family,worker,rescue | Yeah, I knew this was temporary, no hard feelings, thanks
+8492 | reg=civilian,family,worker,rescue | Already? Oh... yeah, ok, thank you
+8493 | reg=civilian,family,worker,rescue | I'm leaving, I'm leaving, don't worry, I'll find somewhere else
+8494 | reg=civilian,family,worker,rescue | I overstayed, I'm sorry, I'll get my things, thank you again
+8495 | reg=civilian,family,worker,rescue | It was nice to feel safe for a night, thank you
+8496 | reg=civilian,family,worker,rescue | I'm packing, I'm packing... I won't forget what you did
+8497 | reg=civilian,family,worker,rescue | Right, time to go... and thank you, really
+8498 | reg=civilian,family,worker,rescue | Thanks for everything, I mean it, I'll be out in a minute
+8499 | reg=civilian,family,worker,rescue | You've been kinder than I deserve, thank you
+8500 | reg=civilian,family,worker,rescue|world=building | I'll gather my things, thank you for the roof, it meant the world
+8501 | reg=civilian,family,worker,rescue|world=building | Yeah... yeah, I get it, thanks for the roof
+8502 | reg=civilian,family,worker,rescue|hour=16,5 | I'll get going, God bless you... you saved my life tonight
+8503 | reg=civilian,family,worker,rescue|hour=6,11 | Morning already? Alright, I'll be on my way, thank you for the bed
+8504 | reg=civilian,family,worker,rescue|hour=6,11 | Morning already? Right, I'll leave, and thank you
+8505 | reg=family | Bless you for having us, we'll go now, we won't be a bother
+8506 | reg=law,swat | Understood, I'll move out, thanks for the hospitality
+8507 | reg=law,swat | Understood, appreciate the shelter
+8508 | reg=military,elite | Copy, departing, thank you for the shelter
+8509 | reg=military,elite | Copy, departing, thank you
+8510 | reg=outlaw,raider,gang,club,crime,prison | Heh, kicking me out? Fine, fine, I was getting bored anyway

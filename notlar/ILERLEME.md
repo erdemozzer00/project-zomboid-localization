@@ -63,3 +63,73 @@ Erdem'in onayıyla 56–62. parçaların mevcut 2.395 Fable repliği ve 51. par�
 Son kontrol temiz. Yerel Workshop 2.00 paketindeki 15 dosyadan yalnız RadioData.json değişti. Aktarılan değerler teslim ve Workshop kopyasında birebir eşleşti. 56–62. parçalar, ek 195 replikle birlikte tam doğrulandı ve yedi girdi/çıktı çifti silindi. [Son kontrol](../rapor/son_kontrol.md)
 
 51. parçanın girdi ve çıktı çifti duruyor. 18607 dinamik takas bildirimi. 18643–18649, 18651–18654 ve 18663–18667 hareket ve jest eşleştirme ifadeleri. Bunlar için aynı RadioData anahtarını kullanan bir altyazı yolu doğrulanamadı. 18643 yoldaş menüsünde Text.ui etiketi olarak da geçiyor. 18654 telsiz kayıtlarında da bulunuyor. Bu 17 kaydın mevcut onaylı değerleri korundu.
+
+## 6 Aralık 2026 · Uzak karşılaşma altyazıları
+
+Ana mod 1.5.4 için yerel Workshop 2.00 paketinde `Standoff.relay`, oyuncuya iletilen repliğin onaylı Türkçesini kullanıyor. Kurulu ana modun Lua dosyalarıyla ilk karşılaşma ve kimlik sorgusu havuzlarındaki 134 replik denendi. 12 karede uzak altyazısı oluşmadı, 13 karede 134 repliğin tamamı Türkçe çıktı. Yerel paketin 15 dosyası karşılaştırıldı ve yalnız konuşma eki değişti. Canlı oyun denemesi ve Steam yayını bekliyor. [Konuşma eki](../araclar/lua/ALifeTR_Konusma.lua) · [Regresyon testi](../araclar/test_konusma_font.py)
+
+## 7 Aralık 2026 · Oluşturucu aktarımı
+
+Erdem’in onayıyla GPT-6.2 Sol’un 61 yeni Oluşturucu çevirisi ve taşma denetimindeki 9 metin rötuşu işlendi. Oluşturucu eki değişkenli gösterimleri bağladı. Yerel Workshop 2.00 paketinin 15 dosyasından Oluşturucu Lua eki ve `IG_UI.json` değişti. 70 değer onaylı sözlük, teslim ve Workshop kopyasında eşleşti. Son kontrol temiz. Türkçe ve İngilizce için Lua gösterim denemeleri yapıldı. Canlı sığma kontrolü ve Steam yayını bekliyor. [Çeviri paketi](../paketler/OLUSTKACAK.md) · [Taşma denetimi](../rapor/olusturucu_tasma_2026-12-06.md)
+
+## 12 Aralık 2026 · A-Life 1.5.5 için Fable girdileri
+
+Resmî İngilizce tabanı Steam manifesti `5828370435519641215` ile eşlendi. 58 yeni arayüz anahtarından `Wait here` onaylı Türkçede zaten var. 55 yeni Sandbox anahtarı ve 4 değişen ipucu girdiye girdi. `IG_UI` içindeki iki eski telsiz anahtarı resmî tabandan çıktı. Bunlar `UI155` onaylı aktarımında teslimden de çıkacak. Wi-Fi konuşmasının üç eski diyalog anahtarı artık etkin ağaçta bulunmuyor. Yeni kablolu TV dalı `AGAC155` içinde.
+
+| Paket | Satır | Çıktı dosyası |
+|---|---:|---|
+| Resmî arayüz farkı | 57 | [UI155_1.txt](../fable/girdi/UI155_1.txt) |
+| Sandbox farkı | 59 | [S155_1.txt](../fable/girdi/S155_1.txt) |
+| Lua arayüzü ve Dünya Durumu | 21 | [LUA155_1.txt](../fable/girdi/LUA155_1.txt) |
+| Görevler sekmesi açılışları | 133 | [TASK155_1.txt](../fable/girdi/TASK155_1.txt) |
+| NPC sözleri ve sahneler | 224 | [RD155_1.txt](../fable/girdi/RD155_1.txt) · [RD155_2.txt](../fable/girdi/RD155_2.txt) |
+| Konuşma ağaçları | 47 | [AGAC155_1.txt](../fable/girdi/AGAC155_1.txt) |
+
+541 satırın TXT numarası, İngilizcesi ve hedef anahtarı altı haritayla karşılaştırıldı. `S155` içindeki dört değişen ipucu daha eski `M2b`, `SB1` ve `SB559R` haritalarında da bulunuyor. 1.5.5 aktarımında `S155` metni geçerli.
+
+Dünya Durumu eki baskın özeti, karakolun en yaygın ret nedeni ve mevcut dünya için değişen nüfus havuzu açıklamasını bağladı. Dinamik değerler kaynakla eşlendi. Çoklu vuruşun resmî İngilizce ipucu eski davranışı anlatıyor. Anahtar karşılaştırması bu ipucunu değişiklik olarak saymıyor. Yalın gün adı ve mermi sayısı kullanan iki sahne repliği, genel ses çevirisine bağlandığında başka bağlamlarda da eşleşebileceği için ayrı gösterim incelemesi bekliyor.
+
+1.5.5 kaynaklarıyla 119 test geçti. Son yüzde biçimi değişikliğinin hedefli Dünya Durumu testi de geçti. Build 42.22.2’de ayrı test profiliyle ana mod ve Türkçe yama birlikte yüklendi. Ana menüde Oluşturucu açıldı, bir konuşma satırı Türkçe döndü, Görevler bağlantısı kuruldu ve Dünya Durumu ekinin yeni baskın yolu çalıştı. Oluşturucu açılışında sekiz mevcut yüzde etiketinde Java biçim uyarısı görüldü. Yeni baskın şablonuna yüzde işareti Lua’da ekleniyor. Canlı bir oyun kaydında ve çok oyunculuda deneme bekliyor.
+
+[Dünya Durumu eki](../araclar/lua/ALifeTR_L152.lua) · [Resmî EN sürümü](../kaynak/en/SURUM.txt)
+
+## 13 Aralık 2026 · 1.5.5 ve ESKI31RD aktarımı
+
+Erdem'in teknik kontrol koşullu onayıyla 1.5.5 için 541 kayıt işlendi. İki eski telsiz anahtarı teslimden çıktı. Beş ortak arayüz anahtarının karşılığı Lua sözlüğünden geliyor. Resmî anahtarlarda eksik yok. Dünya Durumu testi gerçek baskın ve karakol metinlerini ve çeviri bulunmadığında İngilizce gösterimi ayrı ayrı deniyor.
+
+ESKI31RD 46 ve 63–73 parçalarından 4.091 kayıt işlendi, 3.944 değer değişti. 51. parçanın önceki aktarımı ve kapsam kararları korundu. Özgün TXT dosyaları notlarıyla duruyor. Birleşik aktarımda 788, 1466 ve 3961'in açılış tırnakları özgün çıktıyla eşlendi. Çoğul hitaplar, doğum anlatımları ve konuşma dilindeki ekler için gerekçeler [paket raporunda](../paketler/ESKI31RDARALIK.md).
+
+63–72 parçalarının sırasıyla 61, 50, 62, 28, 51, 18, 4, 26, 22 ve 27 eksik satırı [ESKI31RDEK2_1.txt](../fable/girdi/ESKI31RDEK2_1.txt) içinde. 349 kaydın eski Türkçesi yayımdaki değerlerle aynı. İki yeni haritadaki `_eski_numaralar` özgün sırayı saklıyor. Ek çeviri aynı adla fable/cikti içine geldiğinde ESKI31RDEK2 koduyla alınacak.
+
+[Son kontrol](../rapor/son_kontrol.md) temiz. Yerel Workshop klasörü bulunmadığı için SteamCMD'deki 3833513956 paketinin posteri ve projenin yayın ayarlarıyla yeniden oluşturuldu. Sürüm 2.00, görünürlük public. 15 dosya ve 4.632 aktarım doğrulandı. Yayımlanmış kopyaya göre IG_UI, Sandbox, RadioData, Creator ve L152 değişti. Steam güncellemesini Erdem yapacak.
+
+## 13 Aralık 2026 · ESKI31RDEK2 tamamlandı
+
+Erdem'in bu pakete özel isteğiyle GPT-6.3 Astra'nın çevirdiği 349 replik onayla işlendi. 347 değer değişti, ikisi aynı kaldı. Aktarımda düşen 52, 179 ve 290 numaralı açılış tırnakları çıktıdaki gibi korundu. 106'daki gündelik kıyas için gerekçe [paket raporunda](../paketler/ESKI31RDEK2.md). [Son kontrol](../rapor/son_kontrol.md) temiz. Tüm 349 metin çıktı, onaylı sözlük, teslim ve yerel Workshop kopyasında eşleşti. 15 dosyadan yalnız RadioData.json değişti. Workshop 3833513956 için Steam yayını bekleniyor.
+
+
+## 16 Aralık 2026 · 1.5.6 için tek Fable girdisi
+
+Kurulu 1.5.6 (Steam manifesti `1432380111393854620`) ile 1.5.5 resmî EN tabanı karşılaştırıldı. IG_UI 32, Sandbox 14 yeni anahtar içeriyor. Silinen veya değeri değişen resmî anahtar yok. Accept deal, Refuse deal, Orders ve Search onaylı Lua sözlüklerinde mevcut. Search için ortak “Arama” karşılığını Oluşturucu ve esir panelinde birlikte değerlendir. Eski Lua kopyası bulunmadığından tüm eksiklerin 1.5.6'da eklendiği varsayılmıyor.
+
+Fable'a yalnız [G156_1.txt](../fable/girdi/G156_1.txt) verilecek. Çıktı `fable/cikti/G156_1.txt`. 157 eksik metin ve ayrı tutulan bir rötuş var. 22 ek eksik 32–35 ve 140–157 arasında. Beş standart harita özgün numaraları koruyor.
+
+| Satırlar | Kod | Hedef |
+|---|---|---|
+| 1–28 | G156UI | IG_UI |
+| 29–35 | G156LUA | IG_UI_lua |
+| 36–49 | G156S | Sandbox |
+| 50–157 | G156RD | RadioData_lua |
+| 158 | G156R | Sandbox · MultiHit_tooltip için ayrı rötuş önerisi |
+
+Çıktı gelince [ayırıcıyı](../araclar/g156_ayir.py) önce parametresiz çalıştır. `--dizin` ile yeni bir geçici dizine böl. Her kod için `harici_paket.py al KOD <dizin>/KOD_1.txt` ve `paket_kontrol.py KOD` kullan. Önce kurulu EN sürümünü yeniden doğrula ve resmî tabanı eşle. G156R mevcut onaylı değeri değiştirir, öneriyi ayrıca göster. 140–143 gerçek ekip hitabıdır. Satır 35 için `ALifeTR_L152.lua` içindeki görev günlüğüne `alifetr.mission.log` bağlamıyla `Report back to {who}` eşlemesi eklenmeli. İsimsiz geri dönüşü koru. Varsayılan çoklu vuruş yolu eski kutuyu kullanmıyor (ALifeCombatStrike.lua, 1269–1277).
+
+158 satırın geçici dizinde örnek çıktıyla dağıtımı ve harita eşleşmesi doğrulandı. Gerçek aktarım yapılmadı. EN tabanı, onaylı metinler, teslim ve Workshop değişmedi. Oyun açılmadı.
+
+## 17 Aralık 2026 · 1.5.6 yerel Workshop paketi hazır
+
+Erdem’in teknik kontrol temizse aktarım onayıyla [G156 çıktısı](../fable/cikti/G156_1.txt) beş pakete ayrıldı ve 158 satırın tamamı işlendi. Kurulu manifest değişmedi. Resmî EN tabanı 1.5.6 ile eşlendi. Teslime 35 arayüz metni, 14 Sandbox metni ve 108 replik eklendi. Değişen tek eski değer 158. satırdaki çoklu vuruş ipucu. Hiçbir eski anahtar silinmedi.
+
+[G156RD raporundaki](../paketler/G156RD.md) “tamam” ve “bir” başlangıçları farklı sahnelerdeki alternatifler. 140–143 ekibe söyleniyor. Çoğullar ve teslimdeki yazım korundu. Görev günlüğünde ad içeren geri dönüş satırı yalnız ilgili görevin günlük kaydı eşleştiğinde çevriliyor. İsimsiz karşılık korunuyor.
+
+[Son kontrol](../rapor/son_kontrol.md) temiz. Oyun açılmadan 120 test geçti. 143 arayüz ve diyalog kaydı Lua üzerinden sınandı. Sağlık yüzdesi için Java biçimlendirmesinin çift yüzdeyi teke indirmesi testte taklit edildi. 158 değer TXT, paketler, onaylı dosyalar, teslim ve yerel Workshop arasında eşleşti. Beş Lua eki ve ana menü bilgi kutusu korundu. Yerel paketin 15 dosyasından IG_UI.json, RadioData.json, Sandbox.json ve ALifeTR_L152.lua değişti. Yama sürümü 2.00. Steam 3833513956 güncellemesini Erdem yapacak.

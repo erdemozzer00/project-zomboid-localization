@@ -1,0 +1,456 @@
+# ESKI31RD_11.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_11.txt. Yalnızca N | Türkçe yaz. 3701–4070 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_PRESIDENT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "who is the president" / "what about clinton" / "whos the president"
+3701 | role=rescue_clergy|st=friendly,neutral | I pray for whoever's in that chair, it's a lonely enough job without this on it
+3702 | role=rescue_firefighter|st=neutral | Governor's the one that matters to us, nobody's heard out of Frankfort in a week
+3703 | reg=civilian|tmp=seasoned|st=neutral | Somebody's president, somewhere, probably on a plane... right?
+3704 | role=family_elder|st=neutral,friendly | I've outlived nine of 'em, this ain't the first time I couldn't get a straight word
+3705 | role=law_deputy|st=neutral | There was a federal declaration read on the radio on the eighth, then nothing
+3706 | role=law_sheriff|st=neutral|hour=20,5 | Frankfort quit answering on the ninth, Washington may as well be the moon
+3707 | role=soldier_nco|tmp=veteran|st=neutral | I don't discuss the commander in chief, I follow the orders that reach me
+3708 | role=soldier_green|tmp=fresh|st=neutral | Is he coming? Somebody said he'd come, that's dumb, right? Why would he come
+3709 | role=elite_delta|tmp=veteran|st=neutral | Somebody's giving orders, they reach us late and wrong, that's all I know
+3710 | reg=club|st=neutral | Never met a president who knew this county existed, don't expect one to start
+3711 | role=crime_member|st=neutral | President's a man who can't reach us, makes him about as useful as the phone
+3712 | role=raider_boss,gang_boss|tmp=predator|st=hostile | Ain't no president out here, there's me, and whoever I let stand up
+3713 | reg=civilian|tmp=fresh|st=hostile|world=road | Who cares?! There's no government! There's a wire across a road and that's it!
+3714 | reg=raider|st=neutral,careful | Who cares, {g:pal|lady}, not like he's coming to save us
+3715 | reg=club|st=friendly | Hope he's alright, {g:brother|sister}, even if we didn't see eye to eye
+3716 | reg=raider,gang,club,prison|st=friendly,neutral | Washington's done with us, {g:pal|lady}, wrote this county off the day they strung the wire
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3717 | NPC | I fall asleep to him
+3718 | NPC | I hold my breath
+3719 | NPC | I'm afraid of every pause
+3720 | NPC | mostly static
+3721 | NPC | sometimes it sounds like breathing
+3722 | NPC | beep, beep, beep
+3723 | NPC | I wish I knew what it meant
+3724 | NPC | my father taught me, years ago
+3725 | NPC | I keep his old set oiled
+3726 | NPC | just a lullaby, no words
+3727 | NPC | I turned the radio off and cried
+3728 | NPC | tells jokes at two in the morning
+3729 | NPC | he's the only reason I'm sane
+3730 | NPC | "Remain calm"
+3731 | NPC | I stopped listening
+3732 | NPC | then I tried them again
+3733 | NPC | that's how I knew the sheriff's office was gone
+3734 | NPC | I don't know where it comes from
+3735 | NPC | I sing along
+3736 | NPC | a message I'd left
+3737 | NPC | I couldn't stand it
+3738 | NPC | and nobody answers
+3739 | NPC | I always want to
+3740 | NPC | but dead air means someone forgot to turn it off
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3741 | NPC | so I stay tuned
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3742 | NPC | reading names, praying, selling
+3743 | NPC | the new ones are strangers
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3744 | NPC | I miss it
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3745 | NPC | partly cloudy, chance of the dead
+3746 | NPC | the end of the world has terrible taste
+3747 | NPC | a man reading the phone book
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3748 | NPC | the voices help
+3749 | NPC | even the static
+
+##### ASK_RADIO · reg=civilian,family,worker,rescue|st=friendly|hour=16,5 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3750 | NPC | it's better with company
+
+##### ASK_RADIO · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3751 | NPC | a radio's a way for the world to find you
+3752 | NPC | a man praying
+3753 | NPC | I left the room
+
+##### ASK_RADIO · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3754 | NPC | I listen to the gospel hour
+3755 | NPC | even when it's static
+3756 | NPC | it still works
+3757 | NPC | but it only plays hymns
+
+##### ASK_RADIO · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3758 | NPC | the kids hum along to the static
+3759 | NPC | my wife hides it from the children
+
+##### ASK_RADIO · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3760 | NPC | my brother took them
+3761 | NPC | at night, really low
+
+##### ASK_RADIO · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3762 | NPC | both silent
+3763 | NPC | and the occasional prayer
+
+##### ASK_RADIO · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3764 | NPC | we listen for prayer requests
+3765 | NPC | I join in
+
+##### ASK_RADIO · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3766 | NPC | sometimes a voice
+3767 | NPC | but I leave it on, just in case
+
+##### ASK_RADIO · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3768 | NPC | truckers, mostly
+3769 | NPC | they keep me company
+3770 | NPC | I use it to call the shift
+
+##### ASK_RAIDERS · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3771 | NPC | and you look like one
+
+##### ASK_RAIDERS · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3772 | NPC | they smile first
+3773 | NPC | they were polite
+3774 | NPC | they took my boots anyway
+3775 | NPC | they leave just enough that you can't hate them properly
+3776 | NPC | loose, easy, like they own the road
+3777 | NPC | the dogs were still tied up
+3778 | NPC | I untied them
+3779 | NPC | the worst part is that some of them were neighbors
+3780 | NPC | that's the creepy thing
+3781 | NPC | very polite rules
+3782 | NPC | they'll pass, sometimes
+3783 | NPC | we haven't heard
+
+##### ASK_RAIDERS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3784 | NPC | and then they took him
+3785 | NPC | somebody's sons
+
+##### ASK_REAL #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "are you real" / "am i dreaming" / "is this really happening"
+3786 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Real? is this real? I keep pinching myself, I keep thinking I'll wake up in my own bed
+3787 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It feels like a dream, a long, awful dream, with no waking up
+3788 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I wish it weren't... but it is, it's real, it's too real, I can smell it
+3789 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Yes, it's real, and no, there's no one to tell you otherwise, I've tried!
+3790 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I thought I was dreaming for the first two days... then I got hungry, and dreams don't make you hungry!!
+3791 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | It's real, kid, it's as real as the dirt under your nails...
+3792 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Pinch yourself, if you like, it'll hurt, and you'll know
+3793 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I dreamed it was a dream for a week, then I stopped dreaming
+3794 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Real as rain, real as taxes, real as the cold in your bones
+3795 | reg=civilian,family,worker,rescue|st=friendly | It's real, but so are we, and that has to count for something
+3796 | reg=civilian,family,worker,rescue|st=careful | Does it look like a dream to you
+3797 | reg=civilian,family,worker,rescue|st=careful | Wake up and smell the smoke
+3798 | role=rescue_clergy | Reality is what we make of it... but this, this is real, and God is real in it
+3799 | role=rescue_medical | It's real, I've got the bruises, the blood, and the paperwork to prove it
+3800 | reg=raider|st=neutral,careful | Real? You think this is a dream? Pinch yourself, I'll wait
+3801 | reg=raider|st=neutral,careful | Hah! If it's a dream, it's a damn good one, I've got everything I ever wanted
+3802 | reg=raider|st=neutral,careful | Sometimes I wonder, honestly, I keep expecting to wake up in my own bed
+3803 | reg=raider|st=hostile | Is it real? I'll show you how real it is!
+3804 | reg=raider|st=friendly | I ask myself that every morning, honestly, and every morning it's real, and it hurts
+3805 | reg=raider|st=friendly | God, I wish it wasn't, I wish I could wake up and go to work and have a boring day
+3806 | reg=gang|st=neutral,careful | Man, I pinch myself every day, hoping to wake up in my bed
+3807 | reg=gang|st=neutral,careful | It's real, real as the scar on my arm
+3808 | reg=gang|st=neutral,careful | I keep thinking it's a movie, but the blood's too real
+3809 | reg=gang|st=friendly | I wish it was a dream, I really do, I'd give anything
+3810 | reg=club|st=neutral,careful | Some nights I wish it wasn't, other nights I wish it was a dream I could wake from
+3811 | reg=club|st=friendly | I keep waiting for my alarm clock, but it doesn't ring
+3812 | reg=crime|st=neutral,careful | I'm afraid it is entirely real
+3813 | reg=crime|st=neutral,careful | Quite real, I regret to say
+3814 | reg=crime|st=friendly | I wish I could say otherwise
+3815 | reg=prison|st=neutral,careful | I thought I was dreaming when the walls came down, I'm still not sure
+3816 | reg=prison|st=neutral,careful | It's real, it's real, I touch things to be sure, I touch the ground, the trees
+3817 | reg=prison|st=hostile | Don't ask me that! Don't make me think about it!
+3818 | reg=prison|st=friendly | Sometimes I think I'm still in my cell, dreaming of freedom
+3819 | reg=outlaw|st=neutral,careful | Real as dirt, friend
+3820 | reg=outlaw|st=neutral,careful | It's real, and it doesn't get easier
+3821 | reg=outlaw|st=friendly | I'd love for it to be a dream, believe me
+3822 | reg=law|st=neutral,careful | I wish I could say no, but it's very real
+3823 | reg=law|st=neutral,careful | It's real, and we have to deal with it
+3824 | reg=law|st=friendly | I asked myself the same thing, over and over, the answer is always the same
+3825 | reg=military|st=neutral,careful | It's real, civilian, and we have a job to do
+3826 | reg=military|st=friendly | I wish it wasn't, honestly
+3827 | role=soldier_green|st=neutral,careful | I keep hoping I'll wake up, but I never do, it's so real
+3828 | role=militia|st=neutral,careful | Real as the sunrise, friend, and twice as stubborn
+3829 | role=militia|st=friendly | If it's a dream, the Lord's testing us, and we'll pass
+3830 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I keep asking myself that, I pinch my arm every morning, it's all bruises now, so, yes, I think it's real
+3831 | reg=civilian,family|tmp=fresh|st=friendly,neutral | It's real, I wish to God it wasn't, my sister's out there somewhere, walking around, it's real
+3832 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Some mornings I wake up and for one second it's just a regular Tuesday, that second's the worst part of my day
+3833 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Are YOU real? Oh God, okay, you're real, I've been talking to my own shadow for three days
+3834 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Real enough to bleed and real enough to bury, how's that for real
+3835 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Dreams don't smell like this, believe me
+3836 | reg=civilian,family,worker,rescue|st=hostile | Want me to prove it? Take one more step
+3837 | reg=rescue|role=rescue_medical|st=friendly,neutral | You're awake, pupils look fine, you're in shock, which is about the most normal thing in this county
+3838 | reg=rescue|st=friendly,neutral | It's real, I've carried enough of it out of houses to know
+3839 | reg=worker|st=friendly,neutral | It's real, got blisters from digging all week to prove it, dreams don't give you blisters
+3840 | reg=law,swat|st=friendly,neutral | This is really happening, I need you to stay with me and stay calm, what's your name?
+3841 | reg=law|st=friendly,neutral | It's real, I've filled out incident reports on it, that's how you know something's real, it has paperwork
+3842 | reg=law,swat|st=careful,hostile | Real as this badge, keep your hands still
+3843 | reg=military|tmp=fresh|st=friendly,neutral | I asked the sergeant the same thing, he rapped me on the helmet, it's real
+3844 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Real as it gets, so eyes open
+3845 | reg=elite|st=friendly,neutral | Affirmative, it's real
+3846 | reg=military,elite|st=careful,hostile | It's real, and so is this perimeter, back away
+3847 | reg=outlaw,crime|st=friendly,neutral | If this is a dream, I want my money back, it's real
+3848 | reg=outlaw,crime|st=friendly,neutral | I've been drunk, high and in shock, and none of 'em looked like this, it's real
+3849 | reg=raider,gang,club,prison|st=friendly,neutral | Real? Want me to pinch you? Hahaha, with a knife
+3850 | reg=raider,gang,club,prison|st=friendly,neutral | Real as it gets, this was always my world, everybody else just finally showed up
+3851 | reg=outlaw,raider,gang,club,crime,prison|st=careful | You acting crazy to get close to me? Stop right there
+3852 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Real enough to kill you, want a demonstration?
+3853 | reg=civilian|tmp=fresh|st=friendly,neutral | I've asked myself that twice today, I think so, I hope so
+3854 | reg=family|st=neutral,friendly | I'm real, pinch your own arm, don't pinch mine, I've had a week
+3855 | reg=worker|tmp=seasoned|st=neutral | Real as this blister, wanna see it? No? Thought so
+3856 | role=rescue_medical|st=neutral,friendly | You're dried out and you haven't slept, that's what that feeling is
+3857 | role=rescue_clergy|st=friendly | I'm here, you're here, whatever the rest of it is, that part's solid
+3858 | role=rescue_firefighter|st=neutral,friendly | It's real, I keep waiting to wake up too, eleven days of not waking up
+3859 | reg=civilian|tmp=seasoned|st=neutral | It's real, I checked, Repeatedly, it kept on being real
+3860 | role=family_elder|st=friendly|mood=funny | Honey, if I was making this up I'd have made myself thirty years younger
+3861 | role=law_deputy|st=neutral | I'm real, the badge is real, the rest I've quit having opinions about
+3862 | role=soldier_nco|tmp=veteran|st=neutral | Affirmative, hold something with weight, a rifle, a canteen, that helps
+3863 | role=soldier_green|tmp=fresh|st=neutral | I asked my sergeant that, he hit me on the helmet, it helped, oddly enough
+3864 | role=elite_delta|tmp=veteran|st=neutral | You're awake, act like it
+3865 | reg=club|st=neutral|mood=funny|world=hot | I'm real, touch the pipe if you need proof, it's hot, so, maybe don't
+3866 | role=crime_member|st=neutral | Real enough to take your last can, does that settle it for you?
+3867 | reg=raider,prison|tmp=predator|st=hostile | Oh, I'm real, you'll be real sure about that here in a minute
+3868 | reg=civilian,family|tmp=fresh|st=careful,hostile | Don't, don't start that, you start and I'll start and neither of us comes back
+3869 | reg=raider|st=neutral,careful | It's real, {g:pal|lady}, as real as the gun in my hand, believe it
+3870 | reg=club|st=neutral,careful | It's real, {g:brother|sister}, as real as the road under my wheels
+
+##### ASK_REMEDY #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "something for a cough" / "anything that helps with a cough" / "what helps with a cough"
+3871 | NPC | Not really, rest, I guess
+3872 | NPC | Wish I had something, nothing left in the medicine cabinet
+3873 | NPC | Hot tea if you can get it, that's about all
+3874 | NPC | I'm no doctor
+3875 | reg=civilian,family,worker,rescue|st=friendly,neutral | Honey in hot water, lemon if you've got it
+3876 | reg=civilian,family,worker,rescue|st=friendly,neutral | Garlic, tea, and a lot of sleep
+3877 | reg=civilian,family,worker,rescue|st=friendly,neutral | Steam helps, salt water gargle, then just wait it out
+3878 | reg=civilian,family,worker,rescue|st=careful | Ask a doctor
+3879 | reg=raider|st=neutral,careful | For a cough? Whiskey and honey, if you can find them
+3880 | reg=gang|st=neutral,careful | My grandma swore by onions in your socks
+3881 | reg=club|st=neutral,careful | Whiskey and honey in hot water, tastes awful, works great
+3882 | reg=crime|st=neutral,careful | Rest, fluids, and a glass of brandy
+3883 | reg=prison|st=neutral,careful | Honey, if you find it, or hot salt water
+3884 | reg=outlaw|st=neutral,careful|world=trees | Pine needle tea, steeped hot, tastes like a Christmas tree
+3885 | reg=law|st=neutral,careful | Fluids, rest, and cough syrup, if you can find it
+3886 | reg=military|st=neutral,careful | The medic recommends lozenges and rest
+3887 | role=militia|st=neutral,careful | Honey, vinegar, and hot tea, my wife's recipe
+
+##### ASK_REMEDY · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3888 | NPC | and rest
+
+##### ASK_RIVER #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what about the river" / "can we get out by boat" / "is there a boat"
+3889 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The river? oh no... don't, there's something wrong with it, bodies, debris, I can't look
+3890 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | By boat? Where would you even find one... and the bridge, and whatever's on the other side
+3891 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | T-the Ohio's the edge of the world... I always thought, the end of the county, and now it's the end of everything
+3892 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Water's water... I guess, but I wouldn't drink it, I wouldn't go near it
+3893 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | People tried, they took rowboats, canoes, anything that floated, I never saw them again!
+3894 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The river's guarded, by the Army, by the sheriff, by whoever's got the bigger gun
+3895 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Boats were taken in the first week, and the ones left have no gas, or no oars
+3896 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | River crossing's a gamble, with the current, the cold, and the bullets
+3897 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Fishing's good, though, catfish, bass, if you can stomach what they've been eating
+3898 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|world=road | Water's the highway now, if you've got a boat, a plan, and a prayer
+3899 | reg=civilian,family,worker,rescue|st=careful | Go swim, see how that goes!!
+3900 | reg=civilian,family,worker,rescue|st=careful | River's none of your concern
+3901 | role=civilian_loner | I know the river, every bend, every shoal, I could take you across at night, for a price
+3902 | role=worker | Barge traffic stopped on the fourth, and I saw one drifting empty, no lights, no crew
+3903 | role=militia | River's patrolled, don't try, they shoot first
+3904 | reg=raider|st=neutral,careful | The river? Ohio's the edge, Army's got it sealed, boats shot on sight
+3905 | reg=raider|st=neutral,careful | Boats? Ha! You'd be a sitting duck, they've got machine guns on the bluffs
+3906 | reg=raider|st=neutral,careful | Swim it if you want, but the current's strong, and the other side is Indiana, not heaven
+3907 | reg=raider|st=neutral,careful | Nobody's crossing, kid, I saw a man try, he got halfway before they lit him up
+3908 | reg=raider|st=neutral,careful | River's full of bodies, I wouldn't drink that for a hundred bucks
+3909 | reg=raider|st=hostile | The river? You can float on it, face down!
+3910 | reg=raider|st=friendly | I'd give anything to cross it, my family's in Indiana, I think about them every night
+3911 | reg=gang|st=neutral,careful | River's blocked, patrol boats day and night
+3912 | reg=gang|st=neutral,careful | My cousin tried a canoe, they sank it with one shot
+3913 | reg=gang|st=neutral,careful | The river used to be where we fished, now it's a graveyard
+3914 | reg=gang|st=hostile | The river? Go jump in it!
+3915 | reg=gang|st=friendly | Man, I wish it was an escape route, but it's a trap
+3916 | reg=club|st=neutral,careful | Every crossing on the river is closed, and the ferry stopped running on day one
+3917 | reg=club|st=neutral,careful | Heard the Army blew a couple of bridges, so no crossing, forget it
+3918 | reg=club|st=neutral,careful|world=road | Used to ride along the river road, beautiful, now it's all roadblocks
+3919 | reg=club|st=hostile | River's for fish and dead men!
+3920 | reg=crime|st=neutral,careful | The river is closely patrolled, and not recommended
+3921 | reg=crime|st=neutral,careful | There are rumors of smugglers on the water, but they ask a fortune
+3922 | reg=crime|st=friendly | I may know someone with a boat, but it would cost a great deal
+3923 | reg=prison|st=neutral,careful | The river? No, no, they'll see me, they'll shoot, I can't swim anyway
+3924 | reg=prison|st=neutral,careful | I stood on the bank for hours, thinking about crossing, then I ran
+3925 | reg=prison|st=hostile | Don't talk to me about the river!
+3926 | reg=prison|st=friendly | I'd love to see it again, it's the most peaceful place I know
+3927 | reg=outlaw|st=neutral,careful | River's no escape, friend, the Army's on both sides now
+3928 | reg=outlaw|st=neutral,careful | Fished it all my life, now I can't even look at it without getting shot at
+3929 | reg=outlaw|st=friendly | There's a creek that feeds it, if you follow it carefully, you might see the water without being seen
+3930 | reg=law|st=neutral,careful | The river is under military control, no civilian access
+3931 | reg=law|st=neutral,careful | We were told the river is quarantined, the Coast Guard is patrolling
+3932 | reg=law|st=neutral,careful | Don't approach the riverbank, they have orders to fire
+3933 | reg=law|st=neutral,careful | I can't verify a crossing or a rescue boat
+3934 | reg=law|st=hostile | Stay away from the river, that is an order
+3935 | reg=law|st=friendly | I wish I could say there's a way across, but there isn't
+3936 | reg=military|st=neutral,careful | The river is a restricted zone, civilians are not allowed
+3937 | reg=military|st=neutral,careful | Don't assume somebody on the water will be glad to see you, I'd be careful approaching
+3938 | reg=military|st=hostile | Stay off the water!
+3939 | reg=military|st=friendly | I'm sorry, I wish I could tell you otherwise
+3940 | role=soldier_green|st=neutral,careful | I was on the riverbank once, a man waved at us, they shot him, I'll never forget that
+3941 | role=militia|st=neutral,careful | We watch the river from the ridge, patrol boats every hour, don't try it
+3942 | role=militia|st=neutral,careful | Nobody swims it, nobody fishes it, nobody trusts it anymore
+3943 | role=militia|st=friendly | Pray for those on the other side, friend, as I do
+3944 | st=friendly,neutral | I don't have a route to the river checked out for you
+3945 | st=careful | Don't count on finding a boat just because you find water
+3946 | st=hostile | Go find water on your own time
+3947 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I keep picturing the far bank like everything has to be better over there
+3948 | reg=military,swat,elite|st=neutral,careful | No confirmed river extraction, don't infer one
+3949 | reg=rescue|st=friendly,neutral | The far bank isn't a plan by itself
+3950 | reg=worker|st=neutral,friendly | People forget how heavy everything gets when it's wet, especially their bright ideas
+3951 | reg=club,outlaw,prison|st=neutral,careful | I'd want to know how I was getting back before I went looking for a crossing
+3952 | reg=raider,crime,gang|st=careful,hostile|world=building | A river can trap you as neatly as a wall
+3953 | reg=civilian|tmp=fresh|st=friendly | I saw the river off the ridge, it's just sitting there like nothing ever happened
+3954 | reg=family|tmp=seasoned|st=friendly | We had a johnboat at the ramp, somebody took the motor and left the boat, figures
+3955 | reg=worker|tmp=seasoned|st=friendly,neutral | Barges quit moving on the seventh, you can hear how quiet that is from two mile off
+3956 | role=rescue_firefighter|st=friendly,neutral | Current's worse than it looks, we pulled two people out of that river last summer
+3957 | role=rescue_clergy|st=friendly|world=road | Folks think water's a wall, it ain't, it's a road, and it runs both directions
+3958 | reg=civilian|tmp=seasoned|st=friendly | Get yourself a boat and you've got a house nobody can just walk up to, that's the appeal, right there
+3959 | role=family_elder|st=friendly|mood=warm | Fished the Ohio with my daddy in a wood skiff, water don't care what's happened
+3960 | role=rescue_medical|st=friendly,neutral|world=summer | Don't drink it, not boiled, not this summer, there's a plant upriver that never stopped
+3961 | role=law_deputy|st=neutral | Bridges are the problem, not the water, everybody in three counties had the same idea
+3962 | role=law_sheriff|st=neutral | There's people living on houseboats now, they don't want company, I don't blame 'em
+3963 | role=soldier_nco|tmp=veteran|st=neutral | Crossings are controlled, both banks, that's not a rumor, I heard the order read out
+3964 | role=soldier_green|tmp=fresh|st=neutral | We were told to hold the bridge approach, hold it from who, nobody ever said
+3965 | reg=elite|tmp=veteran|st=neutral | Water's a route, it's also no cover and one speed, weigh both before you love it
+3966 | reg=club|st=neutral | I swam that river drunk on a dare, I wouldn't do it sober
+3967 | role=crime_member|st=neutral | Boats move goods, whoever's got a boat with fuel is the richest man on this water
+3968 | role=mercenary|st=neutral | I'll take you across for a case of anything and half your ammunition, up front
+3969 | reg=worker|tmp=seasoned|st=neutral | Locks and dams don't run themselves, nobody's talking about what happens when they don't
+3970 | reg=family|tmp=seasoned|st=neutral | Kids won't quit asking to swim, it's ninety-five out and I keep having to say no
+3971 | reg=civilian|tmp=fresh|st=careful|mood=sad | The far bank looks better, I know that don't make sense, it just looks better...
+3972 | role=civilian_loner|st=careful | Riverbanks are where people go, I'd sooner be up in the hills with nobody
+3973 | role=law_trooper|st=careful|hour=16,5 | Stay off the boat ramps after dark, that's where the worst of it's been happening
+3974 | reg=swat|st=careful | A crossing means you commit, no turning back halfway, I don't care for committing
+3975 | role=deserter|st=careful | Every crossing I know has a machine gun looking at it, I'll leave it there
+3976 | role=militia|st=careful | We don't go to the river, too many people with one idea and no rules between them
+3977 | reg=family|tmp=fresh|st=careful|mood=sad | My husband said we'd get a boat and go... then he went to get the boat
+3978 | reg=raider|tmp=predator|st=hostile | River's ours below the bend, toll's whatever you're carrying, Ha, no, it's all of it
+3979 | reg=gang|tmp=predator|st=hostile | You'll get to that river, you just won't get across it with what's on you now
+3980 | role=raider_boss|tmp=predator|st=hostile | Everybody runs for the water, makes it easy, I just wait at the ramp
+3981 | reg=prison|tmp=predator|st=hostile | Water's how a man gets gone, that's the only thing I like about it
+3982 | reg=civilian|tmp=fresh|st=hostile | Everybody says the river, nobody says how, say how or quit saying river
+3983 | reg=civilian,worker|tmp=seasoned|st=hostile | Go on down there, tell the four hundred people ahead of you I said hello
+3984 | reg=club|st=friendly | If you find a boat, {g:brother|sister}, let me know, I'll come with you
+
+##### ASK_ROAD_SAFE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is the road safe" / "is the highway clear" / "can i drive through"
+3985 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Safe? Nothing's safe, and the road's the worst, wide open, they see you for miles
+3986 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I wouldn't, I really wouldn't, I tried and almost died, twice!
+3987 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | The highway's a graveyard, bodies, wrecks, it's a nightmare
+3988 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Y-you can try... but you'll regret it, you'll regret it as soon as you hear the first moan
+3989 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Stay off the roads, cut through the fields, anywhere but the road
+3990 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Safe?! Nothing's safe, nothing, I'd stay off the road if I were you
+3991 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | No, no, God, no, I saw things on the road, things I can't describe
+3992 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Roads are traps, they funnel everything, the dead, the raiders, the cold, avoid them
+3993 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | If you must, go at dawn, walk on the shoulder, and keep your ears open
+3994 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Back roads are better, but still risky, you have to scout every mile
+3995 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Highways are blocked... wrecks everywhere, no way through without making noise
+3996 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | The main roads are watched, by someone, always someone, don't trust them
+3997 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Define safe, there's nothing on the road but trouble and more trouble
+3998 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Go at dawn, go slow, stay off the shoulder, that's my advice
+3999 | reg=civilian,family,worker,rescue|st=careful | Try it and see, I won't miss you
+4000 | reg=civilian,family,worker,rescue|st=careful | Safe for whom
+4001 | reg=civilian,family,worker,rescue|st=careful | If it was safe I'd be on it instead of standing here talking to you
+4002 | role=civilian_loner | Never walk the road, walk beside it, in the ditch, in the brush, out of sight
+4003 | role=worker | I drove that road for years, it's not the same road, believe me, it's a different beast now
+4004 | role=militia | Roadblock at the junction, we turn people back, it's for your own good
+4005 | reg=raider|st=neutral,careful | Safe? On the road? Ha! The only thing safe out there is the toll booth, and that's me
+4006 | reg=raider|st=neutral,careful | Roads are open, if you don't mind being robbed, shot, or eaten
+4007 | reg=raider|st=neutral,careful | Highway's a graveyard, wrecks, bodies, nothing worth taking left
+4008 | reg=raider|st=neutral,careful | You can drive it, sure, if you've got a death wish and a full tank
+4009 | reg=raider|st=hostile | Road's safe as long as you pay the toll, and you haven't, so no!
+4010 | reg=raider|st=friendly | Honestly? Stay off the main roads, they're crawling with trouble, I almost died on one yesterday
+4011 | role=raider_boss,gang_boss,biker_boss|st=neutral,careful | The road is as safe as I make it, and today it isn't
+4012 | reg=gang|st=neutral,careful | Road's a death trap, don't go
+4013 | reg=gang|st=neutral,careful | Highway's blocked by wrecks, you can't get through, and the dead hang around them
+4014 | reg=gang|st=neutral,careful | Don't drive, don't walk, don't breathe, that's my advice
+4015 | reg=gang|st=neutral,careful | Road's full of crews, every mile a different set, don't cross them
+4016 | reg=gang|st=hostile | Road's closed to you, turn around
+4017 | reg=club|st=neutral,careful | Highway is jammed with dead cars, impossible to pass
+4018 | reg=club|st=neutral,careful | I rode the highway last week, not again
+4019 | reg=club|st=hostile | Road's safe for me, not you
+4020 | reg=crime|st=neutral,careful | The roads are controlled, in a manner of speaking, I suggest alternatives
+4021 | reg=crime|st=neutral,careful | There are costs associated with passage, I'd advise you to prepare
+4022 | reg=crime|st=friendly | I can recommend a route, if you wish, it's a bit longer but safer
+4023 | reg=prison|st=neutral,careful | Roads? Ha! They shot at me on the highway, I won't go back
+4024 | reg=prison|st=neutral,careful | Stay off the roads, they're full of cops and soldiers
+4025 | reg=prison|st=hostile | Don't ask me about roads, I stay in the trees!
+4026 | reg=prison|st=friendly | I walk at night, only in the ditches, never the road
+4027 | reg=outlaw|st=neutral,careful | Stay off the blacktop, take the logging trails instead
+4028 | reg=outlaw|st=neutral,careful | Roads are watched, every one of them, from the ridge or the crossing
+4029 | reg=outlaw|st=neutral,careful | Someone's collecting tolls up at the bend, don't go that way
+4030 | reg=outlaw|st=friendly | I know a back way, it's rough but it's safe
+4031 | role=deserter|st=neutral,careful | Roads are patrolled, avoid them
+4032 | reg=law|st=neutral,careful | Roads are closed by order of the sheriff's office
+4033 | reg=law|st=neutral,careful | Travel on county roads is prohibited, except for emergency vehicles
+4034 | reg=law|st=neutral,careful | We cannot guarantee anyone's safety on the road
+4035 | reg=law|st=neutral,careful | There's a roadblock two miles out, you won't get through
+4036 | reg=law|st=hostile | Road is closed, return to your residence
+4037 | reg=law|st=friendly | I'd advise against it, but if you must, I can show you a safer way
+4038 | role=law_sheriff|st=neutral,careful | Roads aren't safe, and I've lost two deputies proving it
+4039 | reg=military|st=neutral,careful | All roads are closed to civilian traffic
+4040 | reg=military|st=neutral,careful | Checkpoints are in effect, turn back
+4041 | reg=military|st=neutral,careful | Routes are restricted for your safety
+4042 | reg=military|st=hostile | Road closed, return to your shelter immediately
+4043 | reg=military|st=friendly | Stay off the road, friend, it's not worth the risk
+4044 | role=soldier_nco|st=neutral,careful | Roads are our responsibility, and they're a mess
+4045 | role=soldier_green|st=neutral,careful | I heard shooting on the highway, I don't think it's safe
+4046 | role=mercenary|st=neutral,careful | Roads are my specialty, and they're deadly
+4047 | role=militia|st=neutral,careful | We block the road at the bend, nobody gets by without answering questions
+4048 | role=militia|st=neutral,careful | Roads are risky, we use the fields instead
+4049 | role=militia|st=friendly | Stay on the farm roads, friend, they're safer
+4050 | reg=family|st=friendly,neutral | Don't go, honey, don't, stay off the road
+4051 | reg=law,swat|st=friendly,neutral | We don't recommend travel, there are hazards
+4052 | reg=military,elite|st=friendly,neutral | Roads are compromised, avoid them
+4053 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Roads are fine if you've got a gun and no conscience
+4054 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=door | No! There's cars everywhere with the doors hanging open, some still have... please don't drive it
+4055 | reg=family|tmp=fresh|st=friendly,neutral|sex=f|world=road | My husband said the highway's jammed all the way to the bridge, people just left their cars and walked
+4056 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,5 | Police had it blocked Saturday, maybe they opened it back up? You could try
+4057 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I haven't been on it, there was shooting from over that way last night, so, I don't think so
+4058 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=road | Highway's a graveyard with a yellow line down the middle, take the county roads
+4059 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|hour=16,5|world=cars | Wrecks every half mile on 31W, you can walk it, you can't drive it, and you shouldn't walk it after dark
+4060 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Clear till the overpass, past that, somebody's pulled cars across both lanes, could be living, could be old
+4061 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|day=8,9999|world=road | No road's safe, some are just less stupid, take the one with fields on both sides so you see what's coming
+4062 | reg=civilian,family,worker,rescue|st=careful|world=road | Road's safe as long as nobody's following me down it, you planning on following me?
+4063 | reg=civilian,family,worker,rescue|st=hostile|world=road | Road's plenty safe for you, go take it
+4064 | reg=worker|st=friendly,neutral|world=road | Had to leave my rig at the scales, Tanker's jackknifed past the railroad crossing, go around by the gravel road
+4065 | reg=worker|st=friendly,neutral|world=vehicle,road | County road by the co-op's clear, drove the tractor down it yesterday, slow, but nothing stopped me
+4066 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral|world=vehicle,cars,road | I tried taking the ambulance down 31W, made it two miles before the wrecks stopped me, back roads are better
+4067 | reg=law|st=friendly,neutral|hour=7,18|world=road | Back roads are passable in daylight, keep your windows up and don't stop for anybody waving you down
+4068 | reg=law|role=law_trooper,law_deputy,law_officer|st=friendly,neutral|day=4,9999 | I cleared a lane on 31W on day two, it's filled back in since, take the county route
+4069 | reg=law,swat|st=careful,hostile|world=road | Road's closed, turn around
+4070 | reg=military|st=friendly,neutral | Main route's under military control near the checkpoint, approach and you'll be fired on

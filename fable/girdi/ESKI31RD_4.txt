@@ -1,0 +1,522 @@
+# ESKI31RD_4.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_4.txt. Yalnızca N | Türkçe yaz. 1111–1480 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_GROUP · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1111 | NPC | you'd think it was the start of a joke
+1112 | NPC | I was with a group
+1113 | NPC | we spent years complaining about each other
+1114 | NPC | now we'd die for each other
+1115 | NPC | we've got a system
+1116 | NPC | nobody likes it, but it works
+1117 | NPC | we all know how to shoot...
+1118 | NPC | we all know how to stay quiet
+
+##### ASK_GROUP · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1119 | NPC | which is why we're still alive
+
+##### ASK_GROUP · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1120 | NPC | and the dog, and a goat sometimes
+1121 | NPC | we don't talk much, we just nod
+1122 | NPC | and that's how it'll stay
+
+##### ASK_GROUP · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1123 | NPC | and the cat
+1124 | NPC | we bicker like sisters, which we're not
+
+##### ASK_GROUP · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1125 | NPC | nineteen, all told
+1126 | NPC | four generations
+1127 | NPC | that's plenty to worry about
+
+##### ASK_GROUP · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1128 | NPC | and a guy named Dale who knows stuff
+1129 | NPC | we're like, a band, but we don't have instruments
+
+##### ASK_GROUP · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1130 | NPC | six men, rotating
+1131 | NPC | guys from the range, guys from the lodge
+
+##### ASK_GROUP · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1132 | NPC | forty on a good Sunday, twelve on a bad
+
+##### ASK_GROUP · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1133 | NPC | and a handful of volunteers
+
+##### ASK_GROUP · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1134 | NPC | same shift, same break room, same bad jokes
+1135 | NPC | we don't talk much, we work
+
+##### ASK_GUN_STORE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "where is the gun store" / "where can i find guns" / "wheres the gun shop"
+1136 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Guns? I don't know, I never bought one, my husband did, I don't know where
+1137 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | There was a shop out by the highway, but it's been cleaned out, I heard, THERE's nothing left!
+1138 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Pawn shops, maybe, but everyone's been through, I'd think twice
+1139 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't want to know about guns, I just want it to STOP
+1140 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Hunting store... I think, on the main road, the one with the bear in the window
+1141 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Gun shops were the first to go, hit in the first two days, picked clean
+1142 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Try the pawn shops, the hardware stores, the sporting goods, one of them might have a stash
+1143 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Most people kept their guns at home, so houses are your best bet
+1144 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Old men's closets, old men's sheds, old men's gun safes, that's where they are
+1145 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Ask around, someone always knows someone with a few hunting rifles
+1146 | reg=civilian,family,worker,rescue|st=friendly | I know a man who might help, if you're careful, and if you're honest!
+1147 | reg=civilian,family,worker,rescue|st=careful | Why do you want a gun
+1148 | role=civilian_loner | Gun shops are full of ghosts, but a good hunting lodge still has a rack or two
+1149 | role=militia | Armory's sealed, don't try, the sheriff's keeping the rest
+1150 | reg=raider|st=neutral,careful | Every gun store in the county got hit in the first hour, even the pawn shops
+1151 | reg=raider|st=neutral,careful | You think I'd tell you? I'd rather you stay unarmed, thanks
+1152 | reg=raider|st=neutral,careful | The shops are empty, but there's a hunting lodge, back road, owner kept a stash, last I heard
+1153 | reg=raider|st=neutral,careful | Guns? Take 'em off the dead, it's free and they won't be needing 'em
+1154 | reg=raider|st=hostile | You want guns? I've got one right here, want to meet it?
+1155 | reg=raider|st=friendly | Honestly? There was a pawn shop on Main, cleaned out, but the back room had boxes of shells, maybe still
+1156 | reg=gang|st=neutral,careful | Guns? Man, those shelves got stripped faster than a Black Friday sale
+1157 | reg=gang|st=neutral,careful | Cops took the rest, from every shop they could find
+1158 | reg=gang|st=neutral,careful | You need a gun, you earn it, you don't buy it
+1159 | reg=gang|st=hostile | Nobody's selling, nobody's giving, so move on
+1160 | reg=gang|st=friendly | I know a guy with a basement full of pistols, but he's picky about who he talks to
+1161 | reg=club|st=neutral,careful | There's a sporting goods place off the highway, probably empty, but you can check
+1162 | reg=club|st=neutral,careful | Pawn shops sometimes have a few left, under the counter
+1163 | reg=club|st=friendly | I know a guy who sells, not cheap, but fair, I'll make an introduction
+1164 | reg=crime|st=neutral,careful | Guns, yeah, I know a guy who knows a guy, it'll cost you
+1165 | reg=crime|st=neutral,careful | I know of a source, but access is not for sale to strangers
+1166 | reg=crime|st=neutral,careful | Every shop's been cleaned out, the stockroom stuff is another story
+1167 | reg=crime|st=friendly | If you're serious, we can arrange a meeting
+1168 | reg=prison|st=neutral,careful | Guns? No, no, I stay away from guns, they'll know I have one, they'll come
+1169 | reg=prison|st=neutral,careful | I don't know, I don't want to know, please don't ask me
+1170 | reg=prison|st=hostile | Stop asking about guns! Stop it!
+1171 | reg=prison|st=friendly | There was a shop, burned down, maybe there's something in the ashes
+1172 | reg=outlaw|st=neutral,careful | Stores are all picked clean, check the farmhouses, folks keep rifles in the closet
+1173 | reg=outlaw|st=neutral,careful | Old hunters kept shotguns above the mantle, find the right house and you're set
+1174 | reg=outlaw|st=neutral,careful | Pawn shop on the county road, the back safe, if it's still locked
+1175 | reg=outlaw|st=friendly | I have a spare rifle in my camp, I might trade it for something good
+1176 | reg=law|st=neutral,careful | Civilians are not authorized to acquire firearms at this time
+1177 | reg=law|st=neutral,careful | The gun shops were secured by the department, but many were looted
+1178 | reg=law|st=neutral,careful | Sporting goods stores were hit hard, I wouldn't waste time on them
+1179 | reg=law|st=hostile | Looting a gun store is a felony, even now
+1180 | reg=law|st=friendly | If you need protection, come with us to the courthouse
+1181 | reg=military|st=neutral,careful | Weapons are controlled, civilians may not be armed
+1182 | reg=military|st=neutral,careful | Retail outlets have been secured, or raided, depending on the location
+1183 | reg=military|st=hostile | Stay away from weapons stores, they are off limits
+1184 | reg=military|st=friendly | I'd advise you to stay with a group, they're safer
+1185 | role=soldier_green|st=neutral,careful | I only know about the armory, but it's guarded, and I'm not supposed to say
+1186 | role=militia|st=neutral,careful | Everybody in these parts has a gun, so you won't find a shop, you'll find a neighbor
+1187 | role=militia|st=neutral,careful | Hardware store in town has some, maybe, but the owner's touchy
+1188 | role=militia|st=friendly | Come by the farm, we'll talk about what you need
+1189 | st=friendly,neutral | I don't have a gun shop location I can verify for you
+1190 | st=careful | Why are you asking me where to arm yourself?
+1191 | st=hostile | I'm not helping you find something to point at me
+1192 | reg=civilian,family|tmp=fresh|st=neutral,friendly | I used to drive past those places without even looking, wish I'd paid attention now
+1193 | reg=law,swat|st=neutral,careful | I'm not directing an unknown person toward weapons
+1194 | reg=military,elite|st=neutral,careful | No verified stock, no verified security, that's all I've got
+1195 | reg=rescue|st=neutral,friendly | Owning a gun and knowing what to do with it aren't the same problem
+1196 | reg=worker|st=neutral | A sign over a shop doesn't mean there's anything left behind the counter
+1197 | reg=club,outlaw,prison|st=neutral,careful | People will fight over an empty box if the label says ammunition
+1198 | reg=crime,gang,raider|st=careful,hostile | You're asking that question louder than I'd recommend
+1199 | reg=civilian|tmp=seasoned|st=friendly | Try a pawn shop, nobody thinks pawn, and half of 'em had a rack behind the counter
+1200 | reg=family|tmp=seasoned|st=friendly|world=door,building | Every farmhouse round here's got a .22 behind the kitchen door, ask first, though
+1201 | reg=worker|tmp=seasoned|st=friendly,neutral | Feed store carried shells, birdshot mostly, better than nothing, worse than you want
+1202 | role=rescue_firefighter|st=friendly,neutral | Deer camps, a hunter leaves a box of .30-30 in a cabin and forgets it till November
+1203 | role=rescue_clergy|st=friendly|world=door | I won't help you find a gun, I'll help you find a door that locks, that's my trade
+1204 | reg=civilian,worker|tmp=seasoned|st=friendly,neutral | Sporting goods got emptied first, the reloading shelf got left, powder, primers, brass
+1205 | role=family_elder|st=friendly | Papaw's 12 gauge is behind the water heater, you take it, you take care of it
+1206 | role=civilian_woman,family_woman|st=friendly,neutral | Look under beds, Daddy kept his under the bed his whole life and never told Mama
+1207 | role=law_deputy|st=neutral | Our armory got emptied on the seventh, we signed for every one of 'em, too
+1208 | role=law_sheriff|st=neutral | I'm not sending a civilian to a gun shop, I'll say the lock shops got hit worse
+1209 | role=soldier_nco|tmp=veteran|st=neutral | Anything military is accounted for, your best bet is a man's closet, not a store
+1210 | role=soldier_green|tmp=fresh|st=neutral|world=vehicle | They took our ammo cans off the truck and left us the empties, real helpful
+1211 | reg=elite|tmp=veteran|st=neutral | A gun without the right ammunition is a club, ask about the ammunition first
+1212 | reg=club|st=neutral | Shops are picked, try the flea market building, they had a table every Saturday
+1213 | role=crime_member|st=neutral | I know a fella who knows a fella, that's two favors deep and you ain't got one
+1214 | role=mercenary|st=neutral|world=vehicle | I'd sell you a pistol, price is a running vehicle, and I'm not joking
+1215 | reg=worker|tmp=seasoned|st=neutral | Hardware stores kept shells in the back by the bug spray, look behind the counter
+1216 | role=rescue_medical|st=neutral | I don't do guns, I do what guns make, ask somebody who enjoys the first half
+1217 | reg=civilian,family|tmp=fresh|st=careful | I don't want to talk guns with a stranger, no offense, well, some offense
+1218 | role=civilian_loner|st=careful | If I knew a stocked shop, why would I be out here with a single-shot .410?
+1219 | role=law_trooper|st=careful | Not a chance, I've taken three guns off folks this week, all three pointed at me
+1220 | reg=swat|st=careful | Negative, I don't arm strangers and I don't map armories for them
+1221 | role=deserter|st=careful | I've got what I walked off with, don't ask me for a round of it, either
+1222 | role=militia|st=careful | We've got guns, that's exactly why we don't tell people where the guns are
+1223 | reg=family|tmp=fresh|st=careful|world=building | There's a rifle in this house and I don't know how to load it, that's my answer
+1224 | reg=raider|tmp=predator|st=hostile | Want a gun? Here's a gun, I'm holding it, real close to you, ain't it
+1225 | reg=gang|tmp=predator|st=hostile | Everybody wants a piece, nobody says what they plan on doing with it
+1226 | role=raider_boss|tmp=predator|st=hostile | I'll tell you where the guns are, they're on my people, thirty feet that way
+1227 | reg=prison|tmp=predator|st=hostile | A man asks another man where to get a gun, he's already decided something
+1228 | reg=civilian|tmp=fresh|st=hostile | No! I'm not telling you that! Have you lost your mind?
+1229 | reg=civilian,worker,family|tmp=seasoned|st=hostile | Ask me about water, ask me about shade, not that
+1230 | reg=raider|st=neutral,careful | Gun store? Gone, {g:pal|lady}, cleaned out on day one, I got there too late, and I'm still angry about it
+1231 | reg=club|st=neutral,careful | Gun shops were the first thing looted, {g:brother|sister}, even before the groceries
+1232 | reg=club|st=hostile | Don't ask me about guns, {g:brother|sister}, I'm particular about who I tell
+
+##### ASK_HARVEST #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is anyone growing food" / "anyone growing anything this year" / "how is the harvest"
+1233 | NPC | Not much, whatever grows, we eat
+1234 | NPC | A garden here and there, not enough
+1235 | NPC | It's a hope, hope grows slow
+1236 | reg=civilian,family,worker,rescue|st=friendly,neutral | We've got tomatoes, beans, a few squash
+1237 | reg=civilian,family,worker,rescue|st=friendly,neutral | The corn's coming along
+1238 | reg=civilian,family,worker,rescue|st=careful | Why, you planning on stealing it?
+
+##### ASK_HARVEST · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1239 | NPC | it's not much, but it's ours
+1240 | NPC | the deer are eyeing it
+
+##### ASK_HEAT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is it hot enough" / "hot enough for you" / "what about this heat"
+1241 | NPC | Hot, and humid, and hot
+1242 | NPC | It's a sauna with the lid off
+1243 | NPC | I haven't been dry in two days
+1244 | reg=civilian,family,worker,rescue|st=friendly,neutral | It's brutal
+1245 | reg=civilian,family,worker,rescue|st=friendly,neutral | Drink water, find shade...
+1246 | reg=civilian,family,worker,rescue|st=careful | It's hot, so what!
+
+##### ASK_HEAT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1247 | NPC | I'm sweating through my socks
+
+##### ASK_HELICOPTER #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "did you see the helicopter" / "what is with the helicopters" / "whats with the helicopter"
+1248 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | YES! I saw one! it flew right over, low, I waved, I screamed, I jumped, it just kept going
+1249 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | T-there was one, two days ago, high up, a news chopper or the Army, I couldn't tell, I was crying too hard
+1250 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I heard it, but I couldn't see it, a roar, a flash, and then nothing, it didn't land, and it didn't come back
+1251 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It didn't even slow down, they must've seen us, they MUST have seen us
+1252 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | We built a signal out of sheets, but nobody saw it, or nobody cared
+1253 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I keep waiting for the sound, every minute, I hear rotors in my head!
+1254 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | T-there was one last night, a spotlight sweeping the field, I hid, because I didn't know whose it was
+1255 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Ha, helicopters... they flew the first week, then nothing, maybe they ran out of fuel
+1256 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Saw one go down, smoke, fire, the whole thing, nobody got out, or if they did, they didn't live long
+1257 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | It was a medevac, I think, headed for Louisville, never came back
+1258 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Every once in a while I hear one far away, and it's like hearing a ghost
+1259 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Haven't seen one in days, I stopped looking up
+1260 | reg=civilian,family,worker,rescue|st=careful | Why? you got a signal flare? no? then why do you care
+1261 | reg=civilian,family,worker,rescue|st=careful | I don't talk about aircraft
+1262 | reg=civilian,family,worker,rescue|st=careful | If you're following that helicopter you're leading them straight to me, go on, keep going
+1263 | reg=civilian,family,worker,rescue|st=careful | That thing's been circling all morning and it drags a crowd behind it, so quiet
+1264 | role=militia | Choppers are Guard birds, they ran sorties the first two days, and then fuel got tight, now it's just a rumor
+1265 | role=militia | Last bird I saw was a Black Hawk, flying a grid, low, never landed once
+1266 | role=rescue_medical | A medevac chopper landed at the clinic on day one, took the critical patients, and never returned
+1267 | role=civilian_loner | Saw one from the ridge, flying toward the base, nothing since
+1268 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 | They flew over yesterday, so they know, they KNOW, they'll be back
+1269 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 | I saw three on Friday
+1270 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 | Haven't seen one in days
+1271 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 | One went over at dawn... high, going north
+1272 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 | I stopped looking up a long time ago
+1273 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 | Haven't heard one in weeks
+1274 | reg=raider|st=neutral,careful | Yeah, I saw it, flew over like it owned the sky, didn't even slow down
+1275 | reg=raider|st=neutral,careful | They fly over, they look, they leave, nobody up there gives a shit about us
+1276 | reg=raider|st=neutral,careful | Scared the hell out of me, I thought they were coming for me, then I remembered I don't care
+1277 | reg=raider|st=neutral,careful | Saw two heading north, nobody waved at them, nobody's that stupid
+1278 | reg=raider|st=neutral,careful | I took a couple of shots at one, never hit it, it didn't even slow down, that's how little they care
+1279 | reg=raider|st=neutral,careful | Helicopters mean somebody's still watching, which means I'm still being careful
+1280 | reg=raider|st=neutral,careful | Black one, no markings, low over the treeline, I stayed real still until it was gone
+1281 | reg=raider|st=hostile | Why, you gonna wave at it? It won't help, I promise!
+1282 | reg=raider|st=hostile | Not a word about the helicopters, I don't want anybody looking up
+1283 | reg=raider|st=friendly | I screamed my lungs out when it flew over, it looked right at me and kept going... I cried, okay? I cried
+1284 | reg=raider|st=friendly | I keep hoping it'll come back, you know? Just once, just one that lands
+1285 | role=raider_boss,gang_boss,biker_boss|st=neutral,careful | Those birds are looking for something, and it isn't us, so I stay out of their way
+1286 | reg=gang|st=neutral,careful | They keep circling, but they don't land, they don't do nothing
+1287 | reg=gang|st=neutral,careful | Whole block ran out to wave, helicopter didn't even slow down, I wanted to throw a brick at it
+1288 | reg=gang|st=neutral,careful | Helicopter flew over the projects on day two, shined a light, then left, and we never heard from anybody again
+1289 | reg=gang|st=neutral,careful | Spotlight swept right over me, I hid in the stairwell like a punk, I'm not proud
+1290 | reg=gang|st=hostile | Helicopters don't care about us, so why should I care about them
+1291 | reg=gang|st=friendly | I keep hoping they'll drop supplies, you know? Food, water, anything
+1292 | reg=club|st=neutral,careful | Black ones, no markings, flew low over the highway, scouting for something
+1293 | reg=club|st=neutral,careful | Heard rotors all night, couldn't sleep, couldn't tell what they were doing
+1294 | reg=club|st=neutral,careful | Medevac chopper went down north of here, smoke for hours, nobody went to help
+1295 | reg=club|st=neutral,careful | Two Hueys sat on the ridge for an hour, then peeled off, whatever they were looking for, they found it or gave up
+1296 | reg=club|st=hostile | Ain't nobody coming for you, forget it
+1297 | reg=club|st=friendly | I want one to land so bad, I'd kiss the pilot
+1298 | reg=crime|st=neutral,careful | Surveillance, most likely, they are gathering information
+1299 | reg=crime|st=neutral,careful | I wouldn't signal to them if I were you, you don't know who's inside
+1300 | reg=crime|st=neutral,careful | Expensive way to look at a problem and not solve it
+1301 | reg=crime|st=neutral,careful | Whoever's flying those has orders, and I doubt rescuing us is in them
+1302 | reg=crime|st=friendly | It gives me hope, to be honest
+1303 | reg=prison|st=neutral,careful | They flew over the prison the first night, lights on, then gone, never came back
+1304 | reg=prison|st=neutral,careful | I hide when I hear them, I don't want anyone seeing me and calling it in
+1305 | reg=prison|st=neutral,careful | Every time one passes I think, this is it, they found me, and every time it keeps going
+1306 | reg=prison|st=hostile | Stop talking about them, they might hear!
+1307 | reg=prison|st=friendly | I just want one to land and take me away from all this, I don't even care where
+1308 | reg=outlaw|st=neutral,careful | Seen 'em, flying a grid, like they're looking for something specific
+1309 | reg=outlaw|st=neutral,careful | I wouldn't count on a helicopter coming to get you, if somebody's promised you a ride, make damn sure you know who
+1310 | reg=outlaw|st=neutral,careful | If you hear one, don't stand out waving at it, I wouldn't trust it to be there for us
+1311 | reg=outlaw|st=neutral,careful | They're scanning for heat, I figure, so I hide in the cold dirt
+1312 | reg=outlaw|st=friendly | It's something, at least, proof that someone's out there
+1313 | role=deserter|st=neutral,careful | Those aren't looking for survivors, believe me, they're looking for people like me
+1314 | reg=law|st=neutral,careful | National Guard helicopters on reconnaissance, no landing orders that I know of
+1315 | reg=law|st=neutral,careful | We tried signaling with a mirror, nothing
+1316 | reg=law|st=neutral,careful | We called them on the radio, they never answered, whoever's up there isn't talking
+1317 | reg=law|st=hostile | Shut it about that, you'll bring the dead down on us
+1318 | reg=law|st=friendly | I keep hoping one will land with supplies, honestly
+1319 | role=law_sheriff|st=neutral,careful | They've been over every day, I've radioed them, nobody answers
+1320 | reg=military|st=neutral,careful | Aircraft are conducting aerial survey
+1321 | reg=military|st=neutral,careful | That's not something I'm cleared to discuss
+1322 | reg=military|st=neutral,careful | They're not here for civilians, I wish they were
+1323 | reg=military|st=hostile | Do not signal the aircraft, that is an order
+1324 | reg=military|st=friendly | I'd love to wave at them too, honestly
+1325 | role=soldier_nco|st=neutral,careful | Reconnaissance, nothing to do with you
+1326 | role=soldier_green|st=neutral,careful | They don't tell us where they're going, I wish they did
+1327 | reg=elite|st=neutral,careful | You didn't see anything up there
+1328 | role=mercenary|st=neutral,careful | Choppers are expensive, they don't waste fuel on civilians
+1329 | role=militia|st=neutral,careful | Saw one come down low over the fields, looked us over, kept going
+1330 | role=militia|st=neutral,careful | Birds go over every morning and nobody ever lands
+1331 | role=militia|st=neutral,careful | Kids run out to wave and I have to pull them back inside, it's breaking my heart
+1332 | role=militia|st=friendly | We pray every time we hear them that this will be the one that lands
+1333 | reg=civilian,family|tmp=fresh|st=friendly,neutral | It flew so low over the house the dishes rattled, I ran out waving a dish towel, it didn't even slow down
+1334 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=trees | You saw it too? I thought it was coming for us, then they all came out of the tree line after it
+1335 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,9 | It has to be rescue, why else fly over? They're looking for people, right? Right?
+1336 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=5,9999 | Every time I hear one now I hide, isn't that backwards? I used to run out in the yard to wave
+1337 | reg=civilian,family,worker|st=friendly,neutral|day=8,9999|hour=4,11|world=water | Heard one again this morning, way off toward the river, nobody runs toward that sound anymore
+1338 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | That chopper circles and every dead thing for two miles follows it like a parade, don't be under it
+1339 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Helicopter's the worst noise in the county, worse than gunfire, gunfire stops
+1340 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | They're counting us from up there, or looking for something, either way, they ain't landing
+1341 | reg=civilian,family,worker,rescue|st=hostile | Go chase it, then, take the crowd with you when you go
+1342 | reg=worker,civilian|st=friendly,neutral | Big green one set down in the school lot in March Ridge on Saturday, loaded up some folks in suits, left the rest of us standing there
+1343 | reg=worker|st=friendly,neutral | Sounded like a Huey, my daddy flew in those in Vietnam, he'd have known what they were up to
+1344 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | They weren't medevac, I know medevac, no markings, no crosses, and nobody answering on our frequency
+1345 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=door | I rang the church bell when it passed so it would see us, God forgive me, it brought the wrong crowd to the door
+1346 | reg=law,swat|st=friendly,neutral | Our air unit's been grounded since day two, that's not ours, and it's not answering on any band I've got
+1347 | reg=law|st=friendly,neutral | It keeps making passes over Muldraugh, low and slow, my guess is recon, recon for what, I couldn't tell you
+1348 | reg=law,swat|st=careful,hostile | Don't wave at it, don't follow it, and step back from me
+1349 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | That's surveillance, it isn't looking for you, and it isn't landing for you
+1350 | reg=military|st=friendly,neutral|day=7,9999 | We had birds on station the first week, now it's one that comes and goes, nobody tells me which
+1351 | reg=military|role=soldier_green|st=friendly,neutral | I asked the Sergeant about it and he said eyes front, so I honestly don't know
+1352 | reg=elite | It's not ours, don't signal it
+1353 | reg=military|st=careful,hostile | Stop tracking air traffic and start tracking your feet, headed away from here
+1354 | reg=outlaw,raider,crime|st=friendly,neutral | Every time that bird goes over, the dead line up behind it, best time there is to hit a pharmacy
+1355 | reg=prison|st=friendly,neutral | First thing I thought was that helicopter's out looking for us, old habit from inside, turns out it's looking for nobody
+1356 | reg=gang,club|st=friendly,neutral | Took a shot at it with a deer rifle, didn't hit nothing, felt good, though
+1357 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Helicopter's gone, we're still here, think about that
+1358 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Nobody up there is gonna see what happens to you down here
+1359 | reg=raider,club,gang|st=careful,hostile | Ask the helicopter for help, then, go on, wave your arms, we'll wait
+1360 | reg=civilian|tmp=fresh|st=friendly,neutral | One came over low on the seventh, everybody waved, it just kept on going
+1361 | reg=family|st=neutral|mood=sad|world=building,rooftop | We put a bedsheet on the roof with HELP on it, bird's been over twice since
+1362 | reg=worker|tmp=seasoned|st=neutral|world=water | They fly the river line, same pattern, morning and evening, somebody's counting
+1363 | role=rescue_medical|st=neutral | That's a medevac bird, or it was, I've not seen one land in over a week
+1364 | role=rescue_clergy|st=neutral|mood=sad | The sound gets everybody's hopes up, then it goes and they're worse than before
+1365 | role=law_deputy|st=neutral | State police had one, they grounded it on the eighth, fuel, they said
+1366 | role=soldier_nco|tmp=veteran|st=neutral | Aviation's committed elsewhere, don't stand in the open waving, it won't land
+1367 | role=soldier_green|tmp=fresh|st=neutral | They fly over us and don't answer, our radios are the same brand as theirs, too
+1368 | role=elite_delta|tmp=veteran|st=neutral | A bird comes low over you, somebody's looking at you, decide how you feel on that
+1369 | role=deserter|st=careful | Don't signal one, they ain't looking for folks to save, they're looking for movement
+1370 | role=civilian_loner|st=careful|mood=grim | Same bird, same time, four days running, I quit going outside at five o'clock
+1371 | reg=raider,gang|tmp=predator|st=hostile|mood=funny | They fly, we wave, nothing happens, closest thing to church we've got now
+
+##### ASK_HELICOPTER · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1372 | NPC | I keep scanning the sky
+
+##### ASK_HELICOPTER · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1373 | NPC | I'd cry if I did
+
+##### ASK_HELICOPTER · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1374 | NPC | I miss the noise
+1375 | NPC | I'm still looking up
+
+##### ASK_HELP · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1376 | NPC | but a willing one
+
+##### ASK_HELP · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1377 | NPC | I couldn't save mine
+
+##### ASK_HELP · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1378 | NPC | you only have to ask
+
+##### ASK_HOMETOWN #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1379 | reg=raider|st=neutral,careful | Born and raised in {town}, why, you know someone?
+1380 | reg=raider|st=friendly | {town}, and I miss it more than I'd ever say out loud
+1381 | reg=gang|st=friendly | {town}, born and raised, what about you
+1382 | reg=club|st=neutral,careful | Grew up near {town}, worked a farm, left when I was seventeen
+1383 | reg=club|st=friendly | {town}, we used to throw barbecues in the park, I miss that
+1384 | reg=crime|st=friendly | {town}, nice town, you've been?
+1385 | reg=prison|st=neutral,careful | {town}, but it won't be there anymore, will it
+1386 | reg=outlaw|st=neutral,careful | {town}, the part you wouldn't want to visit
+1387 | reg=outlaw|st=friendly | {town}, why, you from around here too?
+1388 | reg=law|st=neutral,careful | Born and raised in {town}
+1389 | reg=law|st=friendly | {town}, I know most folks here, and I hate that I haven't seen you
+1390 | role=militia|st=neutral,careful | {town}, grew up here, will die here probably
+
+##### ASK_HOMETOWN · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1391 | NPC | that's ALL you need
+
+##### ASK_HOMETOWN · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1392 | NPC | everybody waves
+
+##### ASK_HOMETOWN · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1393 | NPC | I know every crack in every sidewalk
+1394 | NPC | I miss it already
+1395 | NPC | moved here for love
+1396 | NPC | stayed for stubbornness
+1397 | NPC | big city, lots of noise
+1398 | NPC | I came down here for quiet
+1399 | NPC | we have a church, a diner, and a gas station
+1400 | NPC | and, once, a very exciting county fair
+1401 | NPC | you could stand on the porch and see forever
+1402 | NPC | I was passing through
+1403 | NPC | and then everything stopped
+1404 | NPC | my dad was a trucker
+1405 | NPC | home was wherever the truck parked
+1406 | NPC | my mother says I came out hollering
+1407 | NPC | and now I'd give anything to go back
+
+##### ASK_HOMETOWN · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1408 | NPC | I knew yours before you did
+
+##### ASK_HOPE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1409 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I saw a woman planting tomatoes in her yard in {town}, in the middle of all this, tomatoes, so yes, some
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1410 | NPC | Ha, hope
+1411 | NPC | I'll keep my gun
+1412 | NPC | and not for you
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1413 | NPC | you do
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1414 | NPC | and for about ten seconds I forget
+1415 | NPC | that's my hope, those ten seconds
+1416 | NPC | I can't say why
+1417 | NPC | somebody has to believe in spring
+1418 | NPC | with a stranger
+1419 | NPC | that's about all the hope I need
+1420 | NPC | I hope for a quiet night
+1421 | NPC | it's a smaller hope, but it comes true more often
+1422 | NPC | big yellow one, with a face
+1423 | NPC | I hang them all up
+1424 | NPC | it won't come when you call it
+1425 | NPC | and I thought, well, there's that
+1426 | NPC | maybe tomorrow
+1427 | NPC | the ones I lost track of
+1428 | NPC | it's a stupid hope, but it's mine
+1429 | NPC | a crumb, a joke, a handshake
+1430 | NPC | a stranger who stops to talk
+1431 | NPC | but I'm a stubborn one
+1432 | NPC | it looks the same from the outside
+1433 | NPC | so, yeah, I guess I have some
+1434 | NPC | tomatoes, mostly
+1435 | NPC | you can't plant a tomato and not believe in July
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1436 | NPC | I really do
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1437 | NPC | it stops being about rescue
+1438 | NPC | it's about the next meal
+1439 | NPC | I hope to be good at living in it
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1440 | NPC | but I still have a thread
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1441 | NPC | because mine's wearing thin
+1442 | NPC | is that too much to ask?
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1443 | NPC | I don't now
+1444 | NPC | that's alright, it's less to lose
+1445 | NPC | enough for both of us
+1446 | NPC | it ran out around Tuesday
+1447 | NPC | and I'm not sorry
+1448 | NPC | some things you don't dig up
+
+##### ASK_HOPE · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1449 | NPC | there is, honest
+
+##### ASK_HOPE · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1450 | NPC | every year, no matter what
+1451 | NPC | that's the hope I trust
+1452 | NPC | there's comfort in that
+
+##### ASK_HOPE · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1453 | NPC | not much worse
+1454 | NPC | but I'm still here
+1455 | NPC | the tomatoes don't know it's the end of the world
+
+##### ASK_HOPE · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1456 | NPC | "Will it be okay?"
+1457 | NPC | and every night I say yes
+
+##### ASK_HOPE · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1458 | NPC | and my mom
+1459 | NPC | and my dumb dog
+1460 | NPC | I want to say yes, I really do
+
+##### ASK_HOPE · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1461 | NPC | I've got both
+1462 | NPC | that's enough for today
+
+##### ASK_HOPE · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1463 | NPC | and it's old, older than fire
+1464 | NPC | it needs very little
+
+##### ASK_HOPE · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1465 | NPC | that's hope, to me
+1466 | NPC | and the crew comes home
+
+##### ASK_HOPE · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1467 | NPC | you keep it in a drawer for when you need it
+1468 | NPC | that's my whole philosophy
+
+##### ASK_HORDE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+1469 | NPC | from a hill
+1470 | NPC | it looked like the road was moving
+1471 | NPC | I held my breath for an hour
+1472 | NPC | I counted heartbeats
+1473 | NPC | that doesn't stop
+1474 | NPC | that's how I knew
+1475 | NPC | like cattle, if cattle were wrong
+1476 | NPC | a dropped pan, a barking dog
+1477 | NPC | one mistake, and they're a tide
+1478 | NPC | they love a road
+1479 | NPC | that's how I try to think of it
+1480 | NPC | I've heard one, and that's enough for a lifetime

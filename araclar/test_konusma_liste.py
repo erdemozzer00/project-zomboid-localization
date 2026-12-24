@@ -93,6 +93,9 @@ class Bitis(unittest.TestCase):
             ProjectALife.DeathGuard = { wrap = function(f) return f end }
             getSoundManager = function() return { playUISound = function() end } end
         """)
+        file_io = MOD / "shared/ProjectALife/Core/ALifeFileIO.lua"
+        if file_io.is_file():
+            o.lua.execute(file_io.read_text(encoding="utf-8-sig"))
         for ad in ISTEMCI:
             o.lua.execute((MOD / ad).read_text(encoding="utf-8-sig"))
         o.oyun_basla()

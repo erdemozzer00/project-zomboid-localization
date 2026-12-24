@@ -4,11 +4,11 @@ Sonuç: temiz
 
 ## IG_UI.json
 
-- Anahtar: EN 5360 · TR 5356 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 4110
+- Anahtar: EN 5448 · TR 5439 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 4199
 - Biçim (sıra, BOM yok, LF): tamam
 - Sorun: 0
 - Çıkarılan anahtarlar: yok
-- EN ile aynı kalanlar (48, özel ad/kısaltma olmalı):
+- EN ile aynı kalanlar (49, özel ad/kısaltma olmalı):
   - IGUI_ALifeUI_33e717824e1e5277: [A-LIFE] Project A-Life
   - IGUI_ALifeUI_030adc053ed64d3e: Project A-Life
   - IGUI_ALifeUI_70f25d21644d3acc: Tackett Hollow
@@ -53,6 +53,7 @@ Sonuç: temiz
   - IGUI_ALifeUI_50dcf4f928199eb8: Seneca
   - IGUI_ALifeUI_01ae59080414d0df: Marcus Aurelius
   - IGUI_ALifeUI_54276d050724664b: Nietzsche
+  - IGUI_ALifeUI_28da47e7725495cc: {slot}: {name}
   - IGUI_ALifeUI_2d7f7dad1f4ca4b4: Shinto Project
   - IGUI_ALifeUI_46641caa6fab614c: A-Life HUD
   - IGUI_ALifeUI_3ee2e2dd0720437b: {name}: {where}
@@ -60,7 +61,7 @@ Sonuç: temiz
 
 ## Sandbox.json
 
-- Anahtar: EN 1693 · TR 1693 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 0
+- Anahtar: EN 1762 · TR 1762 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 0
 - Biçim (sıra, BOM yok, LF): tamam
 - Sorun: 0
 - Çıkarılan anahtarlar: yok
@@ -99,9 +100,9 @@ Sonuç: temiz
 
 ## RadioData.json (NPC diyalogları)
 
-- Satır: 115294 (kaynakta 115294)
+- Satır: 115806 (kaynakta 115806)
 - Yer tutucu değeri (K46): 253
 - Sorun: 0
-- Şablon varyantı: 1202 cinsiyetli şablon → 2403 ek satır (m/f); rastgele yer tutuculu (konuşma eki şablonla eşler, K46): 1503
+- Şablon varyantı: 1204 cinsiyetli şablon → 2407 ek satır (m/f); rastgele yer tutuculu (konuşma eki şablonla eşler, K46): 1503
 - Varyant çakışması: 0
 

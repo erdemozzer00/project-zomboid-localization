@@ -1,0 +1,726 @@
+# ESKI31RD_47.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_47.txt. Yalnızca N | Türkçe yaz. 17021–17390 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### fw_ld6_shelter_lawmil_1_0132 · reg=military,elite|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17021 | K1 | I've got a letter in my pocket, I wrote it to my mother, and I'm not gonna send it
+17022 | K1 | Because then she'd know where I am, and I don't want her coming
+
+##### fw_ld6_shelter_lawmil_1_0133 · reg=military|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17023 | K1 | Sergeant's the only one keeping us sane
+17024 | K1 | If he goes, we're done, I mean that
+17025 | K3 | Not going anywhere, stubborn as a mule
+
+##### fw_ld6_shelter_lawmil_1_0134 · reg=military,elite|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17026 | K1 | What's the worst thing you ate in the service?
+17027 | K2 | Powdered eggs
+17028 | K1 | Gray, gray eggs, with the texture of a sponge
+17029 | K3 | I had a goat once, in Kuwait, don't ask
+
+##### fw_ld6_shelter_lawmil_1_0135 · reg=military,elite|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17030 | K1 | I keep checking my watch, and then I remember there's nowhere to be
+17031 | K2 | That's the worst part
+17032 | K1 | It's the worst part of every day
+
+##### fw_ld6_shelter_lawmil_1_0136 · reg=military|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17033 | K1 | If I hear one more person say 'the Army will handle it' I'm gonna lose my shit
+17034 | K2 | We are the Army
+17035 | K1 | I know we are, that's what I'm saying, we are, and we're not handling it
+17036 | K3 | Then we need a plan
+
+##### fw_ld6_shelter_lawmil_1_0137 · reg=military,elite|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17037 | K1 | The first thing I'm doing when this is over is sleeping for three days
+17038 | K1 | And then I'm complaining about how I slept too much
+17039 | K3 | I'll complain with you
+
+##### fw_ld6_shelter_lawmil_1_0138 · reg=elite|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17040 | K1 | I keep wanting to check outside again
+17041 | K2 | You just checked
+17042 | K1 | I know.. I can't settle
+17043 | K2 | Neither can I
+17044 | K1 | All right.. give me a minute
+
+##### fw_ld6_shelter_lawmil_1_0139 · reg=elite|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17045 | K1 | You know what the difference is between us and them
+17046 | K2 | Training
+17047 | K1 | Sleep, they don't need any
+
+##### fw_ld6_shelter_lawmil_1_0140 · reg=elite #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17048 | K1 | We should move before the next heat of the day
+17049 | K2 | Agree
+17050 | K1 | Pack light
+
+##### fw_ld6_shelter_lawmil_1_0141 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17051 | K1 | I'll break your fuckin' hand if you touch my bottle again
+17052 | K2 | It was empty
+17053 | K1 | It's not empty if I say it's got a swallow in it
+17054 | K3 | There's a swallow in it, I can hear it slosh
+
+##### fw_ld6_shelter_lawmil_1_0142 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17055 | K1 | Don't you fucking look at me like that
+17056 | K1 | Like I'm something you stepped in
+17057 | K2 | You're something I'd step over, that's different
+
+##### fw_ld6_shelter_lawmil_1_0143 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17058 | K1 | You owe me a lot, you owe me for the truck
+17059 | K2 | The truck was mine
+17060 | K1 | The truck was OURS, and you wrecked it!
+17061 | K3 | You both wrecked it, I was in the back
+
+##### fw_ld6_shelter_lawmil_1_0144 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17062 | K1 | I'd like to meet the son of a bitch who started this
+17063 | K2 | And do what
+17064 | K1 | Shake his hand, and then break it
+
+##### fw_ld6_shelter_lawmil_1_0145 · reg=outlaw,raider,gang,club,crime,prison|mood=funny|world=building #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17065 | K1 | I've never been so goddamn bored in my life
+17066 | K1 | I counted everything, I counted the floorboards, I counted my teeth
+17067 | K3 | How many teeth
+
+##### fw_ld6_shelter_lawmil_1_0146 · reg=outlaw,raider,gang,club,crime,prison|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17068 | K1 | I used to rob people for a living, and now I'm hiding from the same people I used to rob
+17069 | K2 | They're not the same people
+17070 | K1 | They were exactly those people, I recognized one
+
+##### fw_ld6_shelter_lawmil_1_0147 · reg=outlaw,raider,gang,club,crime,prison|day=6,10|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17071 | K1 | I got a plan, we hit the gas station off 31W, they've got a whole cooler
+17072 | K2 | It's been a week, the cooler's off
+17073 | K1 | It's a very full cooler, I'm telling you, something's in there
+17074 | K3 | Something's in there for sure, that's the problem
+
+##### fw_ld6_shelter_lawmil_1_0148 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17075 | K1 | I'm so tired of this stupid group
+17076 | K2 | We're all tired of this stupid group
+17077 | K3 | Leave, you'll be back by dinner
+
+##### fw_ld6_shelter_lawmil_1_0149 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17078 | K1 | You're a coward
+17079 | K2 | And I'm alive, you're welcome
+
+##### fw_ld6_shelter_lawmil_1_0150 · reg=outlaw,raider,gang,club,crime,prison|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17080 | K1 | I miss my dog, I never told anybody that
+17081 | K2 | What was his name?
+17082 | K1 | Duke, he was a mutt, he ate a whole ham once and never apologized
+
+##### fw_ld6_shelter_lawmil_1_0151 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17083 | K1 | Prison was better, at least they fed us
+17084 | K2 | They fed you gruel
+17085 | K1 | It was hot gruel, with a spoon, on a tray
+17086 | K3 | Gruel's better than this
+
+##### fw_ld6_shelter_lawmil_1_0152 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17087 | K1 | Let's draw straws
+17088 | K2 | For what
+17089 | K1 | For who sleeps in the good corner
+17090 | K2 | There's no good corner
+
+##### fw_ld6_shelter_lawmil_1_0153 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17091 | K1 | Whose turn to watch?
+17092 | K2 | Not mine, you lying prick
+17093 | K1 | It was yours last night
+17094 | K3 | It was nobody's last night, we all slept, that's why we're still alive
+
+##### fw_ld6_shelter_lawmil_1_0154 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17095 | K1 | I fucking hate the sound of crickets
+17096 | K2 | They're just crickets
+17097 | K1 | They're just crickets with a plan
+
+##### fw_ld6_shelter_lawmil_1_0155 · reg=outlaw,raider,gang,club,crime,prison|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17098 | K1 | I heard the boss say something about moving us out
+17099 | K2 | Moving us where?
+17100 | K1 | He didn't say, he said soon
+17101 | K3 | Soon's a long time when you're counting
+
+##### fw_ld6_shelter_lawmil_1_0156 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17102 | K1 | Anybody got a cigarette that isn't wet
+17103 | K2 | I got one that's damp
+17104 | K1 | Damp's a start
+17105 | K2 | Damp's a gamble, it's a gamble with your mouth
+
+##### fw_ld6_shelter_lawmil_1_0157 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17106 | K1 | You steal one more thing from me and I'll tie your boots together
+17107 | K2 | I didn't steal it
+17108 | K1 | It's in your pocket
+17109 | K3 | It's in the left pocket, I saw it, it's a lighter
+
+##### fw_ld6_shelter_lawmil_1_0158 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17110 | K1 | What's your favorite thing about the end of the world?
+17111 | K2 | No cops
+17112 | K1 | No taxes
+17113 | K3 | No one telling me what to do, besides the three of you
+
+##### fw_ld6_shelter_lawmil_1_0159 · reg=outlaw,raider,gang,club,crime,prison|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17114 | K1 | I-- I never thought I'd say it, but I miss working
+17115 | K2 | Working?
+17116 | K1 | I had a job once, at a tire place, I liked the smell of the rubber
+17117 | K3 | I liked the smell of the rubber too
+
+##### fw_ld6_shelter_lawmil_1_0160 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17118 | K1 | Don't talk to me about God
+17119 | K1 | Good, because I've got a lot to say to Him, and it's not nice
+
+##### fw_ld6_shelter_lawmil_1_0161 · reg=military|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17120 | K1 | This is some bullshit, we're sitting here like targets
+17121 | K2 | It's the order
+17122 | K1 | What order? Who gave it? Show me the order!
+17123 | K3 | There's no order, that's the order
+
+##### fw_ld6_shelter_lawmil_1_0162 · reg=military,elite|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17124 | K1 | I'm so fucking tired of MREs I could cry!
+17125 | K2 | Then cry
+17126 | K1 | I don't have the fucking water!
+
+##### fw_ld6_shelter_lawmil_1_0163 · reg=military|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17127 | K1 | Sergeant says if I touch my face one more time he's gonna cut my hands off
+17128 | K2 | What were you touching it for
+17129 | K1 | It itches, it's a goddamn beard
+17130 | K3 | You've got three whiskers
+
+##### fw_ld6_shelter_lawmil_1_0164 · reg=military,elite|day=1,13|hour=4,11|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17131 | K1 | I saw something in the road this morning I'm not gonna tell you about
+17132 | K2 | Then don't
+17133 | K1 | I'm just saying, I'm not the same as Friday
+
+##### fw_ld6_shelter_lawmil_1_0165 · reg=military|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17134 | K1 | Who the fuck lost the radio battery?
+17135 | K2 | It's in the radio
+17136 | K1 | The radio's dead, I need the battery
+17137 | K2 | It's the battery that's dead, you moron
+17138 | K3 | Both of you shut up, I'm trying to hear the squelch
+
+##### fw_ld6_shelter_lawmil_1_0166 · reg=military,elite|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17139 | K1 | Man, I'd sell my own mother for a cold Coke and a hot shower
+17140 | K2 | You'd kill for a cold Coke, you'd negotiate the shower
+17141 | K1 | Fuck you, I'd kill for both!
+17142 | K3 | I'd take a bathroom with a door
+
+##### fw_ld6_shelter_lawmil_1_0167 · reg=military|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17143 | K1 | I got somebody back in Georgia, they're gonna think I'm dead
+17144 | K2 | You're not dead
+17145 | K1 | I-- I don't know that, how do I know that, I don't know a goddamn thing anymore
+
+##### fw_ld6_shelter_lawmil_1_0168 · reg=military,elite|day=1,6|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17146 | K1 | If the Army doesn't give me a plan by Friday I'm going home
+17147 | K2 | Home where?
+17148 | K1 | Wherever home is, I'll find it
+17149 | K3 | You'll find it at the bottom of a ditch, shut the hell up
+
+##### fw_ld6_shelter_lawmil_1_0169 · reg=military|day=5,13|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17150 | K1 | The Army never taught me how to make fire with wet wood
+17151 | K2 | They did, it was Tuesday, you slept through it
+17152 | K1 | I slept through everything, that's how I got through basic
+
+##### fw_ld6_shelter_lawmil_1_0170 · reg=military,elite|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17153 | K1 | I'm so fucking dirty I could grow potatoes in my armpits
+17154 | K1 | Seriously, there's a little farm back there
+17155 | K3 | Plant something useful, a tomato
+
+##### fw_ld6_shelter_lawmil_1_0171 · reg=military|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17156 | K1 | They were kids, some of them, you know that
+17157 | K1 | I try not to look at their faces
+17158 | K3 | Then don't look, and don't talk about it
+
+##### fw_ld6_shelter_lawmil_1_0172 · reg=military,elite|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17159 | K1 | Sergeant's an asshole
+17160 | K2 | Sergeant's the only thing between us and chaos
+17161 | K1 | That's what I said, he's an asshole, a necessary asshole
+
+##### fw_ld6_shelter_lawmil_1_0173 · reg=military|day=8,12|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17162 | K1 | What the fuck is that smell?
+17163 | K2 | It's me, I haven't showered in nine days
+17164 | K1 | Nine? I'm at ten and you smell worse
+17165 | K3 | You both smell like a wet goat in a Humvee
+
+##### fw_ld6_shelter_lawmil_1_0174 · reg=military,elite|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17166 | K1 | The thing I can't get over is nobody told us, we were just standing at a gate one day
+17167 | K2 | That's the Army
+17168 | K1 | That's every goddamn thing...
+
+##### fw_ld6_shelter_lawmil_1_0175 · reg=military|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17169 | K1 | Anybody got a pen? I wanna write the Lieutenant a nasty letter
+17170 | K2 | You can't write
+17171 | K1 | I can write 'fuck you' and I can spell it
+
+##### fw_ld6_shelter_lawmil_1_0176 · reg=military,elite|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17172 | K1 | I'd give my left arm to be back in Fort Knox, eating bad pizza
+17173 | K2 | It's thirty miles
+17174 | K1 | It's thirty miles through hell, I'm not walking it
+17175 | K3 | Then enjoy the pizza in your head
+
+##### fw_ld6_shelter_lawmil_1_0177 · reg=military,elite|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17176 | K1 | Who touched my rifle?
+17177 | K1 | It's been moved, it was on the left side of my bag
+17178 | K3 | I moved it, it was in my way, calm down
+
+##### fw_ld6_shelter_lawmil_1_0178 · reg=elite|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17179 | K1 | Weapons
+17180 | K1 | Ammo
+17181 | K2 | Light
+17182 | K1 | Resupply is zero
+17183 | K2 | Then we conserve
+
+##### fw_ld6_shelter_lawmil_1_0179 · reg=law,swat|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17184 | K1 | Goddamn it, I've been awake for sixty hours!
+17185 | K2 | Go to sleep
+17186 | K1 | I can't, every time I close my eyes I hear the radio
+17187 | K3 | There's no radio, that's the problem
+
+##### fw_ld6_shelter_lawmil_1_0180 · reg=law,swat|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17188 | K1 | If I see that asshole from the gas station again I'm gonna arrest him for being an asshole
+17189 | K2 | Is that a crime?
+17190 | K1 | It is today
+
+##### fw_ld6_shelter_lawmil_1_0181 · reg=law,swat|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17191 | K1 | What the hell is that smell?
+17192 | K2 | It's the corner
+17193 | K1 | There's a dead mouse in the corner, or a live one that's been in the same shirt for a week
+17194 | K3 | Shit, it's the Sheriff's old jacket!
+
+##### fw_ld6_shelter_lawmil_1_0182 · reg=law,swat|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17195 | K1 | Twenty-two years and I never been this scared on a call, and I've been shot at
+17196 | K1 | I'd rather be shot at, you know where the shot is coming from
+
+##### fw_ld6_shelter_lawmil_1_0183 · reg=law,swat|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17197 | K1 | Get this shit off the table, somebody's gonna spill it
+17198 | K2 | It's a can of beans
+17199 | K1 | It's a can of beans on a map, we'll never find the road
+17200 | K3 | We'll never find the road anyway...
+
+##### fw_ld6_shelter_lawmil_1_0184 · reg=law,swat|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17201 | K1 | I told dispatch four times I needed backup
+17202 | K1 | And she said ten-four, and then nothing, ten-fucking-four, that's all anybody says
+
+##### fw_ld6_shelter_lawmil_1_0185 · reg=law,swat|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17203 | K1 | The only thing worse than not having a plan is having a plan nobody follows
+17204 | K2 | We have both
+17205 | K1 | Great, we're overachievers
+
+##### fw_ld6_shelter_lawmil_1_0186 · reg=law,swat|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17206 | K1 | Quit tapping that goddamn pen!
+17207 | K1 | Tap, tap, tap, it's been an hour, I'm gonna lose my mind
+17208 | K3 | That's the clock, genius
+
+##### fw_ld6_shelter_lawmil_1_0187 · reg=law,swat|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17209 | K1 | I've been a cop for nineteen years and I still can't parallel park
+17210 | K2 | You don't have to now
+17211 | K1 | Best thing about the end of the world
+
+##### fw_ld6_shelter_lawmil_1_0188 · reg=law,swat|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17212 | K1 | Radio's got nothing
+17213 | K3 | You sign the log yet
+17214 | K2 | Try channel two
+17215 | K4 | Not yet, I'll do it at the change
+17216 | K1 | Channel two's got nothing either
+17217 | K3 | Do it now, the Sheriff always wanted the time
+
+##### fw_ld6_shelter_lawmil_1_0189 · reg=law,swat|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17218 | K1 | I don't like how quiet it got
+17219 | K3 | Cap's been in the back an hour
+17220 | K2 | Quiet's fine
+17221 | K4 | It's not quiet, there's a hum
+17222 | K1 | There's always a hum, that's the hum
+17223 | K3 | I'll check on the Captain
+
+##### fw_ld6_shelter_lawmil_1_0190 · reg=law,swat|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17224 | K1 | Take the shotgun to the back, I'll take the front
+17225 | K3 | Anybody hear that
+17226 | K2 | I'll take the shotgun, you take the front
+17227 | K4 | Hear what
+17228 | K1 | Switch if it gets loud
+17229 | K3 | Nothing, I thought I heard a truck
+
+##### fw_ld6_shelter_lawmil_1_0191 · reg=military,elite|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17230 | K1 | I don't think we're getting extracted
+17231 | K3 | Too hot to talk about anything
+17232 | K2 | Shut up
+17233 | K4 | Don't talk about it
+17234 | K1 | I'm just saying what everybody's thinking
+17235 | K3 | Then keep thinking it, don't say it
+
+##### fw_ld6_shelter_lawmil_1_0192 · reg=elite|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17236 | K4 | Twenty-two hundred
+17237 | K3 | Copy, rotating
+
+##### fw_ld6_shelter_lawmil_1_0193 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17238 | K1 | It's got a swallow
+17239 | K3 | A swallow's not empty, ask any drunk
+
+##### fw_ld6_shelter_lawmil_1_0194 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17240 | K1 | Don't deal me that
+17241 | K4 | A bunch of nothing
+17242 | K1 | I'm folding
+17243 | K3 | Don't fold, you're the only one who knows how to count
+
+##### fw_ld6_shelter_lawmil_1_0195 · reg=outlaw,raider,gang,club,crime,prison|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17244 | K1 | That's my spot
+17245 | K3 | Is that your sock
+17246 | K2 | It's the floor
+17247 | K4 | It's his sock
+17248 | K1 | Then move your sock
+17249 | K3 | It's a very ripe sock
+
+##### s13_law_school_cafeteria_042 · reg=law|world=door #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17250 | K1 | They're putting families in the high school cafeteria and asking us to keep order
+17251 | K3 | With our faces, I guess, four of us and two hundred and something of them
+17252 | K1 | Two hundred and sixty, I counted at the door 'cause somebody ought to have the number
+
+##### fw_ld4_story_b_0015 · reg=law,swat #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17253 | K2 | Is he alive?
+
+##### p_story_any_best_meal ·  #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17254 | K1 | Describe the best meal you ever had
+17255 | K2 | Fried chicken on a Sunday, mashed potatoes, green beans cooked in bacon, and a glass of sweet tea
+17256 | K1 | That's mine, too
+17257 | K2 | Everyone's, probably, it's the whole county in a plate
+17258 | K1 | With a slice of pecan pie
+17259 | K2 | Now you're just being cruel
+17260 | K1 | I'm being hopeful
+
+##### p_story_any_campfire_first ·  #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17261 | K1 | I never thought I'd get used to the quiet at night
+17262 | K2 | Funny, I hear more now than I ever did
+17263 | K1 | Crickets, wind, something far off that I don't want to name
+17264 | K2 | Funny how it gets to you
+17265 | K1 | It reminds me of camping as a kid, same smell, same stars, only the ending is different
+17266 | K2 | Doesn't have to be
+17267 | K1 | I'd like that to be true
+
+##### p_story_any_lucky_coin ·  #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17268 | K1 | I've carried the same quarter in my pocket for twenty years, nineteen seventy-six, the bicentennial one
+17269 | K1 | It hasn't done much, but it's never left me, which is better than most things
+17270 | K2 | May I see?
+17271 | K1 | Here, careful, it's got a dent from the time I bit it
+17272 | K2 | You bit a quarter?
+17273 | K1 | I was seven, I thought it'd be chocolate
+
+##### p_story_any_old_song · hour=16,5|world=rain #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17274 | K1 | There's a song I can't get out of my head, I can't remember the name
+17275 | K2 | Hum it
+17276 | K1 | Da da dum, da da dum, something about rain
+17277 | K2 | That's every song ever
+17278 | K1 | It's the one my mother sang while she did the dishes, if I could find the words, I think I could cry
+17279 | K1 | Not tonight, I'll tell you but not tonight
+
+##### p_story_any_star_story · hour=20,5 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17280 | K1 | My grandfather taught me the stars on his back porch, Orion first
+17281 | K2 | The belt
+17282 | K1 | Three in a row, easiest thing to find, he said that if you can find the belt, you're never lost
+17283 | K2 | Is that true?
+17284 | K1 | It's only true if you remember to look up
+17285 | K2 | Let's look up
+17286 | K1 | Give me a second, there it is, still there
+
+##### p_story_civ_kitchen_table · reg=civilian,family,worker,rescue #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17287 | K2 | The dog?
+
+##### p_story_civ_phone_call · reg=civilian,family,worker,rescue|hour=16,5 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17288 | K2 | God
+
+##### p_story_civ_wedding_dance · reg=civilian,family,worker,rescue|world=window,building #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17289 | K2 | Where's Dale?
+
+##### p_story_civ_widow_ring · reg=civilian,family,worker,rescue #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17290 | K2 | How long ago?
+
+##### p_story_crim_mc_funeral · reg=club,outlaw,gang,raider #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17291 | K2 | That's something
+17292 | K2 | Both can be true
+
+##### p_story_mil_basic_training · reg=military,elite #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17293 | K2 | Where's he now?
+
+##### p_story_mil_dog_tags · reg=military,elite #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17294 | K2 | Where is he?
+
+##### fw_ld6_walk_civ_1_0033 · reg=civilian,family,worker,rescue|world=trees #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17295 | K1 | I gotta pee
+
+##### fw_ld6_walk_civ_1_0047 · reg=civilian,family,worker,rescue|mood=fear #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17296 | K2 | Who
+
+##### fw_ld6_walk_civ_1_0050 · reg=family|mood=warm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17297 | K2 | ...Okay
+
+##### fw_ld6_walk_civ_1_0066 · reg=civilian,family,worker,rescue #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17298 | K2 | ...Fine
+
+##### fw_ld6_walk_civ_1_0086 · reg=civilian,family,worker,rescue|day=1,13|mood=sad|world=fence #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17299 | K2 | Don't look
+
+##### fw_ld6_walk_civ_1_0094 · reg=civilian,family,worker,rescue #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17300 | K1 | We're gonna be fine
+
+##### fw_ld6_walk_civ_1_0117 · reg=civilian,family,worker,rescue|mood=fear #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17301 | K2 | You think
+
+##### fw_ld6_walk_civ_1_0127 · reg=civilian,family,worker,rescue #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17302 | K1 | I'm not touching it
+
+##### fw_ld6_walk_civ_1_0132 · reg=civilian,family,worker,rescue|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17303 | K3 | Somebody's out there
+
+##### fw_ld6_walk_civ_1_0147 · reg=civilian,family,worker,rescue|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17304 | K2 | It's the only light we've got
+
+##### fw_ld6_walk_other_1_0027 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17305 | K1 | You will
+
+##### fw_ld6_walk_other_1_0082 · reg=elite #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17306 | K1 | Eight
+
+##### fw_ld6_walk_other_1_0084 · reg=elite|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17307 | K2 | I'm careful
+
+##### fw_ld6_walk_other_1_0110 · reg=law,swat,civilian,family,worker,rescue|r1=law,swat|r2=civilian,family,worker,rescue|r3=civilian,family,worker,rescue|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17308 | K3 | How far?
+
+##### fw_ld6_walk_other_1_0114 · reg=civilian,family,worker,rescue,military,elite|r1=civilian,family,worker,rescue|r2=civilian,family,worker,rescue|r3=military,elite|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17309 | K2 | Don't start
+
+##### fw_ld6_walk_raw_1_0005 · reg=civilian,family,worker,rescue|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17310 | K2 | You can
+
+##### fw_ld6_walk_raw_1_0008 · reg=civilian,worker|mood=angry|world=road #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17311 | K2 | I'm not
+
+##### fw_ld6_walk_raw_1_0042 · reg=outlaw,raider,gang,club,crime,prison|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17312 | K2 | Quit it
+
+##### fw_ld6_walk_raw_1_0045 · reg=outlaw,raider,gang,club,crime,prison|hour=16,22|mood=angry #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17313 | K3 | Don't look at ME!
+
+##### war_argent_mask · faction=alife_argent_isolation #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17314 | K1 | I dream about taking this mask off
+17315 | K2 | I dream about washing my face
+17316 | K1 | With warm water?
+17317 | K2 | Don't make it worse
+
+##### war_argent_name · faction=alife_argent_isolation #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17318 | K1 | Do you think anyone remembers Argent?
+17319 | K2 | We do
+17320 | K1 | That's not many people
+17321 | K2 | It's enough to keep answering each other
+
+##### war_argent_tape · faction=alife_argent_isolation #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17322 | K1 | I used to hate the smell of this tape
+17323 | K1 | Now it means I can patch something
+17324 | K2 | Save me a strip if there's any left
+
+##### war_blackglass_clean · faction=alife_blackglass #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17325 | K1 | You're cleaning that rifle again
+17326 | K2 | It gives my hands something to do
+17327 | K2 | For a little while
+
+##### war_blackglass_home · faction=alife_blackglass #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17328 | K1 | What would you do if you could go home?
+17329 | K2 | Sit down without listening for anything
+17330 | K1 | Just sit?
+17331 | K2 | You asked what I'd do first
+
+##### war_blackglass_names · faction=alife_blackglass #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17332 | K1 | I still count the people who aren't with us
+17333 | K2 | So do I
+17334 | K1 | I don't want to forget their names
+17335 | K2 | Tell me one, I'll remember it too
+
+##### war_orchard_apples · faction=alife_iron_orchard #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17336 | K1 | We called ourselves Orchard and nobody can grow a damn apple
+17337 | K2 | My dad could
+17338 | K1 | Did he teach you?
+17339 | K2 | I wish I'd listened
+
+##### war_orchard_coat · faction=alife_iron_orchard #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17340 | K1 | This coat's older than both of us
+17341 | K2 | At least it's got pockets
+17342 | K1 | One's got a hole
+17343 | K2 | Keep the food in the other one
+
+##### war_orchard_shells · faction=alife_iron_orchard #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+17344 | K1 | I keep counting the same shells
+17345 | K2 | Hoping there'll be another?
+17346 | K1 | Hoping I counted wrong
+17347 | K2 | Save one for when you really need it
+
+##### ASK_DEN #####
+# Konuşma penceresinde. NPC oyuncuya bir şey sordu ya da teklif etti, oyuncu EVET düğmesine bastı; bu, NPC'nin o cevaba yüz yüze tepkisi. Oyuncu okuyup konuşmaya devam eder. Oyuncunun sorusu, örnekler: "where are the robbers" / "where do those raiders hide" / "where is their hideout"
+17348 | world=road | {den}, there's a lookout on the road before you ever get there, folks miss that
+17349 | hour=4,9 | Alright. {den}, go at first light, they sleep late and they sleep hard
+17350 | world=trees | Then listen. {den}, don't take the drive in, come up through the trees on foot
+17351 | NPC | Okay... {den}, I don't know how many, more than four, I've seen four at once
+17352 | NPC | {den}, that's all I've got, don't say my name out there, whatever else you do
+
+##### GENERIC #####
+# Konuşma penceresinde. NPC oyuncuya bir şey sordu ya da teklif etti, oyuncu EVET düğmesine bastı; bu, NPC'nin o cevaba yüz yüze tepkisi. Oyuncu okuyup konuşmaya devam eder. Genel bir soruya verilen cevap.
+17353 | reg=civilian,family,worker,rescue|tmp=fresh|st=careful,neutral | Stay right there, keep saying yes like that, nice and easy
+17354 | reg=civilian,family,worker,rescue|tmp=seasoned|st=careful,neutral | Good, keep being straight with me and we'll get along
+
+##### NPC_OPEN #####
+# Konuşma penceresinde. NPC oyuncuya bir şey sordu ya da teklif etti, oyuncu EVET düğmesine bastı; bu, NPC'nin o cevaba yüz yüze tepkisi. Oyuncu okuyup konuşmaya devam eder. NPC açılışta 'iyi misin / her şey yolunda mı' gibi bir şey sormuştu.
+17355 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Glad to hear it, keep it up, whatever you're doing
+17356 | reg=civilian,family,worker,rescue|st=friendly | Good, good, you're a tough one, aren't you?!
+17357 | reg=civilian,family,worker,rescue|st=friendly | Aw, you had me worried, silly
+17358 | NPC | Good, I mean... as good as anybody gets right now, what's on your mind?
+17359 | NPC | Fine, then I'll ask you a favor instead of the other way round
+17360 | world=road | Then you're doing better than this whole road, say what you came to say
+
+##### hopeful #####
+# 
+17361 | NPC | *{v:He} leans in a little, trying to read your face*
+17362 | NPC | *{v:His} shoulders loosen, just slightly*
+17363 | NPC | *{v:He} gives a small, tired half-smile*
+17364 | NPC | *{v:He} nods, afraid to believe it yet*
+17365 | NPC | *{v:His} eyes soften while {v:he} waits for your answer*
+
+##### hungry #####
+# 
+17366 | NPC | *{v:He} glances at your hands, then the house, then away*
+17367 | NPC | *{v:His} stomach growls and {v:he} pretends not to notice*
+17368 | NPC | *{v:He} swallows hard, eyes drifting toward the windows*
+17369 | NPC | *{v:He} licks cracked lips and stands a little straighter*
+17370 | NPC | *{v:His} coat hangs loose on a frame it used to fit*
+17371 | tr=wary,hates | *{v:He} keeps both hands open and empty at {v:his} sides*
+17372 | tr=wary,hates | *{v:He} asks without begging, and it clearly costs {v:him}*
+17373 | tr=warm,friend | *{v:He} manages a crooked, hopeful smile*
+17374 | tr=warm,friend | *{v:His} eyes brighten at the sound of your voice*
+
+##### hurt #####
+# 
+17375 | NPC | *{v:He} holds {v:his} side and tries to hide the wince*
+17376 | NPC | *{v:He} leans on the frame like it is holding {v:him} up*
+17377 | NPC | *{v:His} face is gray, and {v:his} breath comes in short pulls*
+17378 | NPC | *{v:He} takes the weight off one leg, jaw tight*
+17379 | NPC | *{v:He} keeps one hand pressed under {v:his} ribs*
+17380 | tr=wary,hates | *{v:He} stays upright out of stubbornness, jaw clenched*
+
+##### nervous #####
+# 
+17381 | NPC | *{v:He} fidgets with a strap on {v:his} bag and waits*
+17382 | NPC | *{v:He} shifts {v:his} weight, unsure what to do with {v:his} hands*
+17383 | NPC | *{v:He} clears {v:his} throat and glances at the door handle*
+17384 | NPC | *{v:His} eyes dart to the windows, then back to you*
+17385 | NPC | *{v:He} offers a polite, uncertain nod*
+17386 | NPC | *{v:He} wipes {v:his} palms on {v:his} jacket*
+
+##### scared #####
+# 
+17387 | NPC | *{v:He} keeps glancing back over {v:his} shoulder*
+17388 | NPC | *{v:His} hands shake, and {v:he} cannot make them stop*
+17389 | NPC | *{v:He} flinches at every sound from the street*
+17390 | NPC | *{v:He} breathes like {v:he}'s been running for a long time*

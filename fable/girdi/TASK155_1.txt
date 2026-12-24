@@ -1,0 +1,238 @@
+# PAKET TASK155 · parça 1/1 · satır 1-133 (133 satır)
+# Çıktı dosyası TASK155_1.txt.
+# Project A-Life 1.5.5 · 1993 Kentucky’si. Yalnız numaralı satırları aynı sırayla N | Türkçe biçiminde ver.
+# NPC repliğinin muhatabı başlık veya etikette belirtilir. Oyuncuya doğrudan sesleniyorsa tekil hitap kullan. Gerçek grup hitabını koru.
+# Onaylı terimler: fraksiyon, tim, ekip, karakol, güvenli ev, itibar, yağmacı, hayatta kalan.
+# Bu pakette doldurulacak yer tutucu veya literal %% / ters eğik çizgi-n yok. Numarasız sahne notları ile · satırlarını yalnızca bağlam olarak oku.
+# Oyunda dizili alternatifler arasından biri seçilir. Bir havuzun satırlarını art arda söylenen konuşma gibi çevirme.
+# KOŞUL alanında reg konuşanın konuşma profili, st oyuncuya tutumu, role NPC rolü, tmp mizacı, rep oyuncu itibarı, faction fraksiyonu. Aynı alanda virgülle yazılan değerler alternatif. friendly dost, neutral tarafsız, careful temkinli, hostile düşman tutumdur. law kolluk, swat özel tim, military asker, elite seçkin asker, rescue kurtarma, worker işçi, family aile mensubu, civilian sivil, club motosiklet kulübü, prison mahpus, gang/raider/outlaw çete/yağmacı/kanun dışı profillerdir. Başlık kodları çeviri metni değildir.
+# Girdi biçimi: N | etiket | İngilizce
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=civilian,family,worker,rescue · st=friendly,neutral
+1 | NPC | Hey, listen.. I could use some help here, you up for it?
+2 | NPC | Got a minute? I really need a hand with something
+3 | NPC | Okay, this is awkward.. but I need help, can you hear me out?
+4 | NPC | You look like you can handle yourself.. got time for a favor?
+5 | NPC | Please, hey- I got a problem nobody else can help with
+6 | NPC | I hate asking, I really do.. but would you help me out?
+7 | NPC | Hey! Wait up, you busy? I need somebody for a job
+8 | NPC | I can't do this one alone.. you in?
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=civilian,family,worker,rescue · st=careful,hostile
+9 | NPC | Stay right there.. I might have work, if you're not trouble
+10 | NPC | Don't come closer. But.. I do need help. Can I count on you?
+11 | NPC | I don't know you, and I don't like asking.. but I'm stuck
+12 | NPC | Hands where I can see 'em. Now.. you want a job or not?
+13 | NPC | I'm desperate, not stupid.. you want work, keep it honest
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=law,swat · st=friendly,neutral
+14 | NPC | You. Got a minute? I need a hand with something
+15 | NPC | Hey, listen up.. I could use somebody steady
+16 | NPC | Citizen- sorry, old habit. I need help, you willing?
+17 | NPC | Short on people, long on problems.. you want in?
+18 | NPC | I've got a job that needs doing. You interested?
+19 | NPC | Hold up. You look capable.. how'd you like to help out?
+20 | NPC | The badge doesn't mean much now.. but I still need backup
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=law,swat · st=careful,hostile
+21 | NPC | Keep your hands visible. I may have work for you
+22 | NPC | Don't make me regret this.. I need a hand, you clean?
+23 | NPC | Stop there. Talk straight with me and maybe there's a job
+24 | NPC | I've got my eye on you.. but yeah, I need help. You in?
+25 | NPC | One wrong move and we're done. Now.. want some work?
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=military,elite · st=friendly,neutral
+26 | NPC | Hey, you! Need a hand on something, you up for it?
+27 | NPC | Listen. We're stretched thin.. could use another pair of hands
+28 | NPC | Got a task here and nobody free to run it. Interested?
+29 | NPC | You look like you can move. Want to make yourself useful?
+30 | NPC | Straight up.. I need help, and you're what I've got
+31 | NPC | Got a job if you want it. Easy in, easy out.. probably
+32 | NPC | Hey. HEY! Over here.. I've got work for you
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=military,elite · st=careful,hostile
+33 | NPC | Halt. Hands visible. There's work, if you behave
+34 | NPC | Don't get cute. I might have a job for you.. might
+35 | NPC | You're on thin ice already. Still want work?
+36 | NPC | I don't like you. But I need bodies.. so, you in?
+37 | NPC | Easy. Slow. Now listen.. there's a job, take it or walk
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=gang,crime,raider,outlaw · st=friendly,neutral
+38 | NPC | Yo, listen.. got a little job, you up for it?
+39 | NPC | Hey, c'mere. I need a hand and you look hungry enough
+40 | NPC | You want to earn? I got something for you
+41 | NPC | Psst. Hey. Got work, quick and quiet.. interested?
+42 | NPC | I could use somebody with guts.. that you?
+43 | NPC | Got a job nobody else wants. Pays fair.. mostly
+44 | NPC | Hey, you. Wanna do me a favor? I'll remember it
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=gang,crime,raider,outlaw · st=careful,hostile
+45 | NPC | Don't get ideas. I got work, if you can keep your mouth shut
+46 | NPC | I don't like your face.. but I need help. You in or what?
+47 | NPC | Stay right there. Maybe there's a job.. maybe there's a problem
+48 | NPC | You cross me on this and you're done. Still want the work?
+49 | NPC | Keep your hands off your belt.. now, you want a job?
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=club · st=friendly,neutral
+50 | NPC | Hey, partner.. need a hand with something, you game?
+51 | NPC | We're short a rider.. you up for a job?
+52 | NPC | You look solid. Want to help us out with something?
+53 | NPC | Got work, if you're not scared of a little dirt
+54 | NPC | Real talk.. I need help, and I pay back what I owe
+55 | NPC | C'mere, got a job for somebody with a spine
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=club · st=careful,hostile
+56 | NPC | Easy, stranger. Maybe there's work.. if you earn it
+57 | NPC | Don't push your luck. But yeah.. I might need a hand
+58 | NPC | I don't know you. Want work? Prove yourself first
+59 | NPC | Stay where you are and listen.. job's there if you want it
+60 | NPC | Screw this up and everybody hears about it. Still in?
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=prison · st=friendly,neutral
+61 | NPC | Hey, you. Need somebody to do a thing for me.. you up?
+62 | NPC | I can't walk around out there easy.. help me out?
+63 | NPC | You got legs and time. I got a job. Interested?
+64 | NPC | Psst.. c'mere. Need a favor, I'll owe you one
+65 | NPC | Look, I'm asking nice.. I need help with something
+66 | NPC | Wanna be useful? Got work for you, real simple
+
+##### TASK_TAB_ASK #####
+# Oyuncu konuşma penceresinde Görevler sekmesini açar. NPC’nin verebileceği iş vardır ve NPC oyuncunun dinlemeye razı olup olmadığını sorar. Görevin ayrıntıları oyuncu dinlemeyi seçince açılır.
+# KOŞUL reg=prison · st=careful,hostile
+67 | NPC | Don't crowd me. I got a job.. if you ain't a snitch
+68 | NPC | Back up a step. Now.. you want work or you want trouble?
+69 | NPC | I been burned before. You want this job, you play straight
+70 | NPC | Eyes on me, hands down.. maybe I got something for you
+71 | NPC | I don't trust nobody. But I need this done.. you in?
+
+##### TASK_TAB_CHECK #####
+# Oyuncu Görevler sekmesini açar. Teslim edilebilir bir görev vardır. NPC oyuncuya işin yapılıp yapılmadığını sorar.
+# KOŞUL reg=civilian,family,worker,rescue
+72 | NPC | Well?! Did you get it done?
+73 | NPC | Hey, you're back.. so? How'd it go?
+74 | NPC | Tell me you did it.. please tell me you did it
+75 | NPC | So.. that thing I asked you for, any luck?
+76 | NPC | Oh thank God, you made it back.. is it done?
+77 | NPC | You did the job? Don't keep me hanging here
+
+##### TASK_TAB_CHECK #####
+# Oyuncu Görevler sekmesini açar. Teslim edilebilir bir görev vardır. NPC oyuncuya işin yapılıp yapılmadığını sorar.
+# KOŞUL reg=law,swat
+78 | NPC | Report. Is it done?
+79 | NPC | So? Give it to me straight, did you finish the job?
+80 | NPC | You're back. Status on that job?
+81 | NPC | Talk to me.. did you handle it or not?
+82 | NPC | Well? I need an answer, is it taken care of?
+
+##### TASK_TAB_CHECK #####
+# Oyuncu Görevler sekmesini açar. Teslim edilebilir bir görev vardır. NPC oyuncuya işin yapılıp yapılmadığını sorar.
+# KOŞUL reg=military,elite
+83 | NPC | Sitrep! Is it done?
+84 | NPC | You're back in one piece.. good. Job done?
+85 | NPC | Talk. Did you complete the task or not?
+86 | NPC | Well?! Don't make me drag it out of you
+87 | NPC | So.. mission accomplished, or do we have a problem?
+
+##### TASK_TAB_CHECK #####
+# Oyuncu Görevler sekmesini açar. Teslim edilebilir bir görev vardır. NPC oyuncuya işin yapılıp yapılmadığını sorar.
+# KOŞUL reg=gang,crime,raider,outlaw
+88 | NPC | So?! You do it or what?
+89 | NPC | Back already? Tell me it's handled
+90 | NPC | Well? Don't just stand there, did you get it?
+91 | NPC | Talk to me.. job done, or are we gonna have words?
+92 | NPC | Ayy, there you are. So.. we good? It's done?
+
+##### TASK_TAB_CHECK #####
+# Oyuncu Görevler sekmesini açar. Teslim edilebilir bir görev vardır. NPC oyuncuya işin yapılıp yapılmadığını sorar.
+# KOŞUL reg=club
+93 | NPC | So? You get it done or not?
+94 | NPC | There you are.. we square? Job's handled?
+95 | NPC | Spit it out, did you do what I asked?
+96 | NPC | Still on your feet, good.. now, is it done?
+97 | NPC | Well?! Tell me you came through
+
+##### TASK_TAB_CHECK #####
+# Oyuncu Görevler sekmesini açar. Teslim edilebilir bir görev vardır. NPC oyuncuya işin yapılıp yapılmadığını sorar.
+# KOŞUL reg=prison
+98 | NPC | So? You do it?
+99 | NPC | Hey, hey.. tell me you got it done
+100 | NPC | Well?! Don't leave me hanging
+101 | NPC | You're back.. so what happened, it's done?
+102 | NPC | Talk. Did it go down like I said?
+
+##### TASK_TAB_NONE #####
+# Oyuncu Görevler sekmesini açar. NPC yeni teklif veya teslim edilecek iş olmadığını söyler.
+# KOŞUL reg=civilian,family,worker,rescue
+103 | NPC | Nothing right now.. honestly, I'm just trying to breathe
+104 | NPC | Sorry, I got nothing for you today
+105 | NPC | No jobs, no.. come back later, maybe something turns up
+106 | NPC | Not today.. we're barely scraping by as it is
+107 | NPC | I wish I had something for you, I really do
+108 | NPC | Nah, nothing.. check back in a day or two?
+
+##### TASK_TAB_NONE #####
+# Oyuncu Görevler sekmesini açar. NPC yeni teklif veya teslim edilecek iş olmadığını söyler.
+# KOŞUL reg=law,swat
+109 | NPC | Nothing for you right now. Stay out of trouble
+110 | NPC | No work today. Move along.. carefully
+111 | NPC | We're covered for now, check back later
+112 | NPC | Not right now. If that changes, you'll hear it from me
+113 | NPC | Nothing open.. keep your head down out there
+
+##### TASK_TAB_NONE #####
+# Oyuncu Görevler sekmesini açar. NPC yeni teklif veya teslim edilecek iş olmadığını söyler.
+# KOŞUL reg=military,elite
+114 | NPC | Nothing for you. We're holding for now
+115 | NPC | Negative. No tasks open, stand by
+116 | NPC | Not today. Orders are thin.. check back later
+117 | NPC | We've got it covered. Go on, get out of here
+118 | NPC | No work right now, sorry.. keep your head low
+
+##### TASK_TAB_NONE #####
+# Oyuncu Görevler sekmesini açar. NPC yeni teklif veya teslim edilecek iş olmadığını söyler.
+# KOŞUL reg=gang,crime,raider,outlaw
+119 | NPC | Nah, nothing for you. Beat it
+120 | NPC | No work. Come back when I'm in a better mood
+121 | NPC | Got nothing right now.. quit hanging around
+122 | NPC | Not today. I'll find you if I need you
+123 | NPC | Dry spell, nothing going.. swing by later
+
+##### TASK_TAB_NONE #####
+# Oyuncu Görevler sekmesini açar. NPC yeni teklif veya teslim edilecek iş olmadığını söyler.
+# KOŞUL reg=club
+124 | NPC | Nothing right now. Ride on
+125 | NPC | No work today, friend. Maybe tomorrow
+126 | NPC | We're good for now.. come by later
+127 | NPC | Got nothing for you, sorry. Things are quiet
+128 | NPC | Not now. I'll holler if something comes up
+
+##### TASK_TAB_NONE #####
+# Oyuncu Görevler sekmesini açar. NPC yeni teklif veya teslim edilecek iş olmadığını söyler.
+# KOŞUL reg=prison
+129 | NPC | Nothing. Go on, scram
+130 | NPC | Got no work for you, not now
+131 | NPC | Quiet day.. come back later, maybe
+132 | NPC | Nah. Nothing worth your time right now
+133 | NPC | I got nothing. Leave me be for a bit

@@ -1,0 +1,768 @@
+# ESKI31RD_26.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_26.txt. Yalnızca N | Türkçe yaz. 9251–9620 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### WHO_ARE_YOU · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9251 | NPC | an old woman who's seen a thing or two
+9252 | NPC | and I'm tired
+
+##### WHO_ARE_YOU · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9253 | NPC | that's about all there is to me
+9254 | NPC | that's the most important part
+
+##### WHO_ARE_YOU · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9255 | NPC | I mean, I'm seventeen, so, an adult-ish
+
+##### WHO_ARE_YOU · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9256 | NPC | with a rifle and a bad attitude
+9257 | NPC | but a good heart
+9258 | NPC | don't let the word scare you, it just means "neighbors with rifles"
+
+##### WHO_ARE_YOU · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9259 | NPC | and cooks, when there's something to cook
+9260 | NPC | the only one left, I think
+
+##### WHO_ARE_YOU · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9261 | NPC | volunteer, mostly
+9262 | NPC | and still on call
+9263 | NPC | there are a lot to put out
+
+##### WHO_ARE_YOU · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9264 | NPC | or fixed things
+9265 | NPC | before everything broke
+9266 | NPC | I've been all three
+
+##### s1_c01_iga_okra_012 · reg=civilian|tmp=fresh|day=1,5|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9267 | K1 | IGA in {town} is stripped, bread, water, milk, batteries, all gone by noon Saturday
+
+##### s1_c02_chainsaw_trade_035 · reg=civilian|tmp=fresh|day=3,12|world=door,trees,road #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9268 | K3 | Pull that cord one time and every one of them in {town} comes to see what's running
+
+##### s1_c02_two_xs_027 · reg=civilian|tmp=fresh|day=1,6|mood=funny|world=cars #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9269 | K1 | Went by the Guard armory in {town}, gate's chained, trucks are gone
+
+##### s1_kids_weekday_confusion_046 · reg=family|tmp=fresh|day=5,14|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9270 | K2 | It's {weekday}, baby
+
+##### s2_c04_hearing_aid_029 · reg=civilian,family|tmp=seasoned|day=30,400|hour=16,5|mood=angry|world=fence #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9271 | K1 | That bunch out of {den} hit the Coopers last night, took the goats
+
+##### s2_routine_declared_sunday_059 · reg=civilian,family|tmp=seasoned|day=20,400 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9272 | K2 | It's {weekday}
+
+##### s2_routine_keeping_date_041 · reg=civilian,family|tmp=seasoned|day=62,400 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9273 | K1 | So it's maybe {date}
+9274 | K2 | It's {date} because I say so, somebody has to say so
+
+##### s2_routine_keeping_date_041 · any #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9275 | NPC | {date}, or near it, I lost a day in August when I had the fever
+
+##### s3_c01_parsonage_burn_006 · reg=rescue|role=rescue_firefighter|day=2,120|mood=grim|world=building #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9276 | K1 | The parsonage on {street} burned all night, we stood in the church lot and watched it go
+
+##### s3_c02_boarded_kitchen_010 · reg=worker|role=worker|day=3,90|mood=grim|world=door,window,building,generator #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9277 | K1 | Family on {street}, generator running in the kitchen, every window boarded up tight
+
+##### s3_hosp_011 · reg=rescue|role=rescue_medical|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9278 | K1 | I'm smiling like somebody who hasn't slept since {date}
+
+##### s4_calls_nine_dogs_018 · reg=law|day=0,2|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9279 | K1 | You notice every dog in {town} has been barking since Thursday night?
+
+##### s4_jail_gentry_den_006 · reg=law|day=10,120|mood=angry|world=door #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9280 | K1 | Saw Tyler Gentry with that crowd hitting houses out by {den}, I let him out of C pod my own self
+
+##### s5_camp_radio_check_006 · any #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9281 | NPC | {callsign}, this is Kilo-Two-Six, radio check, over
+9282 | NPC | {callsign}, Kilo-Two-Six, how copy, over
+
+##### s5_cordon_including_our_own_023 · reg=military|day=1,20|hour=0,5|mood=grim #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9283 | K1 | Net traffic at {time} changed the orders again, nobody in or out, including our own
+
+##### s6_c01_request_unchanged_019 · any #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9284 | NPC | {callsign}, this is Six, Sitrep follows
+
+##### s6_c01_where_they_were_013 · any #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9285 | NPC | {callsign} missed three checks
+
+##### s6_c01_any_station_035 · reg=elite|tmp=veteran|day=7,999|hour=0,4|mood=sad #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9286 | K1 | Any station this net, this is {callsign}
+
+##### s6_c02_tape_in_garage_040 · reg=elite|tmp=veteran|hour=19,1|mood=grim|world=door,generator #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9287 | K1 | House on {street} is running a generator in the garage, door up, TV on
+
+##### s6_c05_write_down_sheriff_041 · reg=elite|tmp=veteran|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9288 | K1 | Sheriff in {town} shook my hand, didn't ask one question
+
+##### s6_gear_peeling_sole_014 · reg=elite|tmp=veteran|day=10,999|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9289 | K2 | Shoe store in {town}, pick your size and don't sit down in the aisle to try them on
+
+##### s6_gear_show_me_feet_015 · reg=elite|role=elite_operator,elite_delta|tmp=veteran|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9290 | K2 | Dry
+
+##### s6_gear_soft_points_011 · reg=elite|tmp=veteran|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9291 | K1 | Gun counter in {town} had four boxes of five-five-six
+
+##### s6_gear_wall_rifles_029 · reg=elite|tmp=veteran|mood=funny|world=building #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9292 | K1 | Gun shop on {street} is picked clean
+
+##### s7_c01_barking_short_list_019 · reg=raider|tmp=predator|day=5,200|mood=grim|world=road #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9293 | K1 | Every house on {street} that's still got a family has a dog that barks at night
+
+##### s7_c01_blue_chalk_021 · reg=raider|tmp=predator|day=6,200|mood=fear|world=road #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9294 | K1 | Somebody's marking doors on {street}, blue chalk, little X by the knob
+
+##### s7_c01_clothesline_diapers_001 · reg=raider|tmp=predator|day=3,200|mood=grim|world=door #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9295 | K1 | Yellow house on {street}, cloth diapers on the clothesline, washed yesterday
+
+##### s7_c01_family_census_003 · reg=raider|tmp=predator|day=5,200|mood=funny #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9296 | K1 | How many houses in {town} still got families in 'em? Real number
+
+##### s7_c01_ice_cream_truck_028 · reg=raider|mood=funny|world=vehicle,water,road,rain #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9297 | K2 | Rip the speaker out before it calls every dead thing in {town} to line up
+
+##### s7_c01_july_chimney_014 · reg=raider|tmp=predator|hour=5,10|mood=calm|world=summer #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9298 | K1 | Smoke out of a chimney in summer, north end of {town}
+
+##### s7_c01_mailbox_names_008 · reg=raider|tmp=predator|day=3,200|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9299 | K1 | Mailboxes on {street} still got the names, Hollins, Sapp, Mercer, Dobbs
+
+##### s7_c01_neighbor_names_026 · reg=raider|tmp=predator|day=4,200|mood=grim|world=generator #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9300 | K1 | Lady on {street} didn't have nothing, so she paid us in names
+
+##### s7_c03_the_house_with_bars_045 · reg=prison|tmp=predator|day=5,200|mood=funny|world=building #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9301 | K1 | Family in {town} put bars on all their windows, welded 'em on
+
+##### s7_c04_before_the_sweep_010 · reg=raider|tmp=predator|day=7,200|mood=calm|world=cars #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9302 | K1 | If the Army sweeps {town} next week, everything in them houses goes to the Army
+
+##### s7_c04_mutter_my_old_house_022 · reg=raider|tmp=predator,seasoned|mood=sad|world=door,window,building #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9303 | K1 | Kicked a door on {street} and it was my own house, from before the divorce, she kept the curtains I hated
+
+##### s7_c04_walk_up_hands_high_006 · reg=raider|day=8,200|mood=fear|world=vehicle #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9304 | K3 | Take off your face, then, half of {town} has seen it through a windshield
+
+##### s7_haul_ammo_ledger_017 · reg=raider|day=5,200|mood=calm #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9305 | K1 | No idea, came out of a nightstand in {town}, doesn't fit a single gun we own
+
+##### s7_haul_generator_023 · reg=raider|tmp=predator|mood=grim|world=door,generator #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9306 | K1 | Family on {street} had a generator running in the garage, you could hear it three blocks off
+
+##### fw_ld4_quick_c_0021 · reg=civilian,family,worker,rescue|tmp=seasoned #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9307 | K1 | Can I tell you something dumb?
+
+##### fw_l23_cl_ambulance · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=sad|world=vehicle|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9308 | K1 | An ambulance went by with the lights on and nobody inside but the driver, he was screaming...
+9309 | K2 | I heard it, I couldn't make myself follow
+9310 | K2 | Because I was scared too... I'll tell you that straight...
+
+##### fw_l23_cl_are_you_arresting · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=fear|world=door|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9311 | K1 | Are you going to arrest us? We took food from the grocery on Main, the door was already open
+9312 | K2 | Nobody's arresting anybody for groceries today, I'm not even writing it down
+9313 | K1 | Thank God, I thought we were done for
+9314 | K2 | Just don't take more than you can carry out quiet, noise brings them
+
+##### fw_l23_cl_arrest_dog_thief · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,14|mood=funny|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9315 | K1 | Somebody stole my chickens, is that something we do anymore?
+9316 | K2 | Ma'am, I've seen the whole county on fire in the last week and you're asking about chickens
+9317 | K1 | They were good layers
+9318 | K2 | I'll keep an eye out for a man with feathers on him
+
+##### fw_l23_cl_bad_dream · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=sad|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9319 | K1 | I keep thinking I'll wake up and it will be a regular Tuesday
+9320 | K2 | I've thought the same thing a few mornings, I don't wake up to it
+9321 | K1 | Do you ever stop?
+9322 | K2 | Not yet, but I get less surprised, if that counts
+
+##### fw_l23_cl_badge_for_hire · r1=civilian,family,worker|r2=law,swat|x1=m|day=0,10|mood=angry|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9323 | K1 | Are you going to protect us or just stand there?
+9324 | K2 | I'm going to do both, sir
+9325 | K1 | Then do one of them faster
+9326 | K2 | Point taken!
+
+##### fw_l23_cl_badge_still_means · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=calm|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9327 | K1 | Does the badge still mean anything now?
+9328 | K2 | It means I'm obliged to try, that's all it ever meant
+9329 | K1 | Then try to find my boy, he's fourteen, red jacket, about this tall
+9330 | K2 | Red jacket, I'll ask every person I meet, go to the school and wait there
+
+##### fw_l23_cl_bitten_husband · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,12|hour=4,11|mood=sad|world=hot|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9331 | K1 | My husband got scratched on the arm, it's shallow, he says he's fine
+9332 | K1 | This morning, he's in the van, he's sweating, but it's hot out
+9333 | K2 | Ma'am, listen to me, keep your face away from his, if he stops answering you, you walk away
+
+##### fw_l23_cl_call_from_inside · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,8|mood=fear|world=door,building|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9334 | K1 | My husband called from the grocery, said the doors were locked from outside
+9335 | K1 | Ten minutes ago! Can you go?
+9336 | K2 | I'll check it, stay on the porch with the dog
+
+##### fw_l23_cl_checkpoint_ahead · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=grim|world=vehicle|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9337 | K1 | There's a roadblock up ahead, Army or yours?
+9338 | K2 | Not mine... I've got no roadblocks, only a patrol car with a flat
+9339 | K1 | They pointed rifles at us and told us to turn around
+9340 | K2 | Then do what they say, they don't ask twice
+
+##### fw_l23_cl_checkpoint_pass · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=grim|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9341 | K1 | We showed our papers to a soldier, he just shook his head
+9342 | K2 | He say anything?
+9343 | K1 | Nothing, he pointed back at the town
+9344 | K2 | Then I wouldn't push it
+
+##### fw_l23_cl_chicken_pox · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=sad|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9345 | K1 | My girl asked if it's like the chicken pox, something that goes away...
+9346 | K2 | What did you tell her?
+9347 | K1 | That yes, it's a lot like that...
+9348 | K2 | I'd have told her the same, some days a lie is easier to carry than the truth
+
+##### fw_l23_cl_church · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=warm|world=road|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9349 | K1 | Everybody at our church is gone, I looked for the pastor and found his shoes in the road
+9350 | K2 | His shoes
+9351 | K1 | Just the shoes, set down neat like he'd stepped out of them
+9352 | K2 | I'm sorry, I don't have a better word for you than that
+
+##### fw_l23_cl_curfew · r1=civilian,family,worker|r2=law,swat|day=0,10|hour=16,5|mood=grim|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9353 | K1 | Is there a curfew now? We saw a flyer on a pole
+9354 | K2 | Not from my office, that's the Army's paper, and they posted it before they left
+9355 | K2 | North, I'd stay in after dark whoever's name is on it
+
+##### fw_l23_cl_deputy_tired · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=sad|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9356 | K1 | You look like you haven't sat down since Friday
+9357 | K2 | I sat down yesterday, for eleven minutes
+9358 | K1 | Can we do anything for you?
+9359 | K2 | Pour me a cup of something... I'll consider that a favor
+
+##### fw_l23_cl_dog · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=sad|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9360 | K1 | My dog bit one of them, did that put her at risk?
+9361 | K2 | I honestly can't say, nobody has told me what a dog can catch
+9362 | K1 | She's been licking her paw all morning
+9363 | K2 | Keep her away from the little ones for a day or two... I'm sorry, that's the only advice I have
+
+##### fw_l23_cl_dont_go_into_town · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=fear|world=door|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9364 | K1 | We're heading into town to find my mother's pills
+9365 | K2 | Don't! Muldraugh is bad past the water tower
+9366 | K1 | She's got a heart condition, she's running out
+9367 | K2 | Then go to the pharmacy on the edge of town and nowhere farther, in and out, front door only
+
+##### fw_l23_cl_dont_run · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=fear|world=road|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9368 | K1 | They're slow, we could just outrun them, right?
+9369 | K2 | Some of them are slow, I watched one cover a parking lot faster than I ever could
+9370 | K1 | Oh, God
+9371 | K2 | So you walk, and you keep your head, your legs won't save you
+
+##### fw_l23_cl_dont_trust_army · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,8|mood=angry|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9372 | K1 | They told us on the TV to wait for the Army, I waited two days, nobody came
+9373 | K2 | I wouldn't count on them coming for you, ma'am, they've got their own priorities
+9374 | K2 | Meaning I saw convoys heading north and none of them stopped
+
+##### fw_l23_cl_drunk_deputy · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=funny|world=trees|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9375 | K1 | A deputy back at the bridge smelled like a whole distillery
+9376 | K2 | Hale, I'll speak to him
+9377 | K1 | He told us everything was fine and then he waved at a tree
+9378 | K2 | Everything isn't fine, but I understand why he'd want to believe it
+
+##### fw_l23_cl_fence_line · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=calm|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9379 | K1 | We fenced off the lane with wire, is that all right with the county?
+9380 | K2 | The county's whatever I say it is today, it's fine
+9381 | K1 | Any advice?
+9382 | K2 | Hang cans on it, they'll tell you before you see anything
+
+##### fw_l23_cl_found_baby · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=warm|out=walk #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9383 | K1 | We found a baby in a shopping cart behind the church, a note was pinned to the blanket
+9384 | K1 | Please keep her safe, her name is Ruby
+9385 | K2 | Bring her with me, there's a woman at the aid station who will know what to do
+
+##### fw_l23_cl_gas_station · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=calm|world=road|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9386 | K1 | Is there any gas left? Our tank is nearly dry
+9387 | K2 | Mackey's on the highway still has a pump that works if you hand-crank it
+9388 | K2 | Two men in lawn chairs with shotguns, tell them the deputy said it was fine
+
+##### fw_l23_cl_gun_question · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=grim|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9389 | K1 | If I find my daddy's shotgun, am I allowed to carry it, or would you take it off me?
+9390 | K2 | I'd rather you knew how to handle it. Muzzle down and finger outside the guard
+9391 | K1 | I never shot at anything but a can before
+9392 | K2 | Then don't let having a gun talk you into a fight you could avoid
+
+##### fw_l23_cl_hold_here · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=calm|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9393 | K1 | We were told to wait at the school, is that still the plan?
+9394 | K2 | As far as I know, yes, there's a unit set up there and a nurse
+9395 | K1 | Then we'll go on, thank you
+9396 | K2 | Stay together on the way, if somebody falls behind, don't go back for them alone
+
+##### fw_l23_cl_hospital_rumor · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=fear|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9397 | K1 | We heard the hospital took everyone in, is that true?
+9398 | K2 | The one in Louisville did, for the first day... I've heard nothing since then
+9399 | K1 | Should we try for it?
+9400 | K2 | I'd think very hard before I drove into a place where everyone was taken in
+
+##### fw_l23_cl_i_know_you · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=warm|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9401 | K1 | Deputy, you pulled my brother over last spring for the taillight
+9402 | K2 | The Chevy with the duct tape? Yeah, I remember that
+9403 | K1 | He's still driving it, or he was, I haven't heard from him since Friday
+9404 | K2 | Hold onto that, people turn up, I've seen it happen twice this week
+
+##### fw_l23_cl_join_us · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=warm|out=walk #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9405 | K1 | We're short on people who know how to fight, would you travel with us a while?
+9406 | K2 | I'm still sworn to this county, I can't just leave
+9407 | K1 | Just to the crossroads, we'd feel safer with a badge
+9408 | K2 | The crossroads I can do, after that you're on your own
+
+##### fw_l23_cl_kids_hungry · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=sad|world=generator|out=walk #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9409 | K1 | I keep thinking about families stuck without anything to eat
+9410 | K2 | If we meet any, we ask, no point saying we've got food before we check
+9411 | K1 | What if we haven't got enough?
+9412 | K2 | Then we say so, we don't send them somewhere on a guess
+
+##### fw_l23_cl_listening_radio · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=grim|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9413 | K1 | We got the AM station for a minute last night, it said to stay in our homes
+9414 | K2 | Mine said that too... then the signal went to hiss
+9415 | K1 | Is that good or bad?
+9416 | K2 | I decided not to think about it, you shouldn't either
+
+##### fw_l23_cl_lock_your_door · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=calm|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9417 | K1 | Anything else we ought to do?
+9418 | K2 | Lock your door and keep a flashlight by the bed, do not use the front steps at night
+9419 | K1 | Why not the front steps?
+9420 | K2 | They're the loudest part of any house
+
+##### fw_l23_cl_looters · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=angry|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9421 | K1 | Somebody's been through the hardware store and they were carrying more than they needed
+9422 | K2 | I know the type, we're not able to chase them down right now
+9423 | K1 | You're the law! Isn't that the entire point?
+9424 | K2 | The point today is keeping people breathing, the rest of it can wait on a judge
+
+##### fw_l23_cl_lost_kid · r1=civilian,family,worker|r2=law,swat|day=0,8|mood=sad|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9425 | K1 | Have you seen a little girl in a yellow raincoat? She's six
+9426 | K2 | How long since you saw her?
+9427 | K1 | An hour ago, she let go of my hand at the gas station
+9428 | K2 | Walk me through where you were, we'll start there...
+
+##### fw_l23_cl_louisville · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,8|mood=grim|world=door|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9429 | K1 | My sister is in Louisville, do you know anything about the city?
+9430 | K2 | I know the interstate's shut... I've heard the hospitals went first
+9431 | K1 | Went how?
+9432 | K2 | I'd rather not guess, ma'am, if she's smart she's somewhere high up with the door barred
+
+##### fw_l23_cl_monsters · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,6|mood=fear|world=vehicle|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9433 | K1 | What the hell is this?! Officer, please, there are monsters everywhere!
+9434 | K2 | Ma'am, I know... I've seen them
+9435 | K1 | It got my mother... and my brother, right in front of me!
+9436 | K2 | I'm sorry, come stand behind the cruiser while I figure out where we can send you
+
+##### fw_l23_cl_my_mother · r1=civilian,family,worker|r2=law,swat|day=0,12|hour=16,5|mood=sad|world=window,building|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9437 | K1 | They got my mother, she was on the porch and I was at the window...
+9438 | K2 | I'm sorry, where was this?
+9439 | K1 | Hollis Road, my brother is still in there with her, please, somebody has to go back...
+9440 | K2 | I can't leave this post tonight... I'll put the address on the list, and that's the best I can do
+
+##### fw_l23_cl_neighbor_locked · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=sad|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9441 | K1 | My neighbor won't come out of his house and he's been calling for help since last night
+9442 | K2 | Calling from the inside?
+9443 | K1 | He's got a bite on him, I think, I could hear it in his voice
+9444 | K2 | Then he's gone, I'm sorry, we'll go by and do what needs doing, you stay here, don't watch...
+
+##### fw_l23_cl_old_cop_friend · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=warm|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9445 | K1 | Is your name Hale? You used to work the night shift?
+9446 | K1 | You gave me a ride home once when my car quit, I never thanked you
+9447 | K2 | Consider it accepted
+
+##### fw_l23_cl_old_man · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=warm|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9448 | K1 | My father won't leave the house, he says he's lived there fifty years
+9449 | K2 | How old is he?
+9450 | K1 | Eighty-one, he keeps telling me to go on without him
+9451 | K2 | I'd be careful about arguing with him, leave a little water and a note, and come back for him when it's calm
+
+##### fw_l23_cl_phones_dead · r1=civilian,family,worker|r2=law,swat|day=0,6|hour=20,5|mood=angry|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9452 | K1 | I tried every payphone from here to the Dairy Bar, nothing but a busy tone
+9453 | K2 | Lines went down Friday night, my own phone at the station was dead by midnight
+9454 | K1 | Then how does anybody find out anything?
+9455 | K2 | They don't! That's what I keep running into
+
+##### fw_l23_cl_post_office · r1=civilian,family,worker|r2=law,swat|day=0,6|mood=fear|world=road|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9456 | K1 | Did you see what's at the post office? There's something in the lot, a lot of somethings
+9457 | K2 | I saw it, we're staying clear of that end of the street
+9458 | K1 | Should we go around?
+9459 | K2 | Go around it, and go slow, running makes them follow
+
+##### fw_l23_cl_ration_plan · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=calm|world=door|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9460 | K1 | Is there a plan for food? Anybody giving out portions?
+9461 | K2 | The VFW hall has a rice sack and a few cases of peaches, we're keeping a list
+9462 | K1 | Put us on it
+9463 | K2 | Names and head count, give them to the man at the door and he'll mark you
+
+##### fw_l23_cl_report_a_crime · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=funny|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9464 | K1 | I want to report a man who shot at my truck, he did it twice
+9465 | K2 | Which direction was he shooting from?
+9466 | K1 | The overpass, the one on 31W
+9467 | K2 | Okay, I'll make a note, I don't have anybody to send but I'll make a note
+
+##### fw_l23_cl_siren · r1=civilian,family,worker|r2=law,swat|day=0,6|mood=fear|world=trees|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9468 | K1 | Your siren set them off, they came out of the trees when you turned it on
+9469 | K2 | Yeah, shut it off already, force of habit
+9470 | K1 | A habit like that gets people killed
+9471 | K2 | You're right, nobody's going to hear it from me again
+
+##### fw_l23_cl_stay_in_house · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=calm|world=door,road|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9472 | K1 | Is it safe in our house or should we move?
+9473 | K2 | I can't judge a house without checking it, think about a way out as well as keeping people out
+9474 | K1 | Would pushing a dresser against the front help?
+9475 | K2 | Maybe, but don't block your only escape. Work out which exits you can actually use
+
+##### fw_l23_cl_stay_in_pairs · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=calm|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9476 | K1 | Anything we should do different when we're out walking?
+9477 | K2 | Go in pairs, no more than four, a big crowd makes noise and a lone person makes a meal
+9478 | K1 | And if one of us gets hurt?
+9479 | K2 | Then you stop and look, and you do not guess, look at the skin
+
+##### fw_l23_cl_stolen_truck · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=funny|world=vehicle,road|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9480 | K1 | We borrowed a pickup from the lot at the feed store, the keys were in it
+9481 | K2 | Borrowed, right
+9482 | K1 | I left a note with my name on the windshield
+9483 | K2 | Then I've got nothing to write up. Drive careful
+
+##### fw_l23_cl_take_my_son · r1=civilian,family,worker|r2=law,swat|day=0,10|mood=sad|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9484 | K1 | Please take my son with you, he's nine and he's quiet, he won't be any trouble...
+9485 | K2 | I can't do that, we're headed toward the worst of it
+9486 | K1 | Then where is he supposed to go?
+9487 | K2 | Where you go, keep him by you, that's the safest place he's got
+
+##### fw_l23_cl_thank_the_law · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=warm|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9488 | K1 | I just want to say thanks, you didn't have to stay
+9489 | K1 | Most of the others left
+9490 | K2 | I noticed, I'm not planning on it
+
+##### fw_l23_cl_the_bridge · r1=civilian,family,worker|r2=law,swat|x1=m|day=0,8|mood=fear|world=cars,water|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9491 | K1 | The bridge at the river, is it open? We want to get across to my wife's family
+9492 | K2 | It's closed! The Army put up wire and they've got vehicles parked across it
+9493 | K1 | Can't we talk to them?
+9494 | K2 | Tell your wife's family to come to you, because you won't be getting there
+
+##### fw_l23_cl_the_church_bell · r1=civilian,family,worker|r2=law,swat|day=0,8|hour=4,11|mood=fear|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9495 | K1 | You hear that bell? It started this morning and hasn't stopped
+9496 | K2 | I heard it!
+9497 | K1 | Is somebody in there?
+9498 | K2 | I sent a man to see, he hasn't come back
+
+##### fw_l23_cl_the_last_boy · r1=civilian,family,worker|r2=law,swat|day=0,8|hour=4,11|mood=sad|world=water|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9499 | K1 | My son went to the creek this morning to fish, he hasn't come back
+9500 | K2 | Did he take the dog?
+9501 | K1 | He did
+9502 | K2 | Dogs sometimes find a way home, give it the night
+
+##### fw_l23_cl_thin_blue · r1=civilian,family,worker|r2=law,swat|day=0,14|mood=funny|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9503 | K1 | Officer, I want to report a robbery
+9504 | K2 | What was taken?
+9505 | K1 | My faith in humanity
+9506 | K2 | I'm afraid that's out of my jurisdiction
+
+##### fw_l23_cl_trust_me · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=warm|out=walk #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9507 | K1 | How do I know I can trust you? You could be anyone with a badge
+9508 | K2 | You can't know it, you can walk a few feet behind me and see what I do
+9509 | K2 | Then we're going the same direction, fall in
+
+##### fw_l23_cl_water_running · r1=civilian,family,worker|r2=law,swat|day=0,12|hour=4,11|mood=calm|world=water,rain|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9510 | K1 | Is the tap water safe? Mine ran brown this morning
+9511 | K2 | I wouldn't drink from it, plant at the river was one of the first things that stopped
+9512 | K1 | What else is there?
+9513 | K2 | Boil it twice if you have to use it, rain barrels are better
+
+##### fw_l23_cl_we_are_armed · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=calm|world=vehicle,road|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9514 | K1 | We've got four guns between us, where do you want us?
+9515 | K2 | I want you home, honestly, but if you won't go, then stay out of our line
+9516 | K1 | We can watch the south road
+9517 | K2 | Fine, two of you at a time, and nobody shoots at a car before looking inside it
+
+##### fw_l23_cl_what_is_this · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,8|mood=fear|world=road|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9518 | K1 | What the hell is this?! Officer, what is going on out here?
+9519 | K2 | Ma'am, slow down, anybody in your group bitten?
+9520 | K1 | No, no, nobody, we only just got out of the house
+9521 | K2 | Then keep it that way, stay off the road and keep your doors locked
+
+##### fw_l23_cl_where_is_help · r1=civilian,family,worker|r2=law,swat|x1=f|day=0,8|mood=angry|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9522 | K1 | Is anyone coming? A real answer please, I won't get upset
+9523 | K2 | I haven't had a word from the state in days, as far as I know nobody is on the way
+9524 | K1 | You said that very flat!
+9525 | K2 | I've said it a dozen times today, ma'am, it doesn't get easier to say
+
+##### fw_l23_cl_where_is_sheriff · r1=civilian,family,worker|r2=law,swat|x1=m|day=0,10|mood=angry|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9526 | K1 | Where's the sheriff? Somebody in charge has to know what this is
+9527 | K2 | The sheriff's been gone since Saturday, I've got a radio that says nothing
+9528 | K2 | No, sir, I don't, I wish I could tell you different
+
+##### fw_l23_cl_which_way_safe · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=fear|world=vehicle,cars,water,road|out=walk #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9529 | K1 | Which way is clear? We came from Rosewood and the whole road was stopped cars
+9530 | K2 | I can't tell you a clear route, a familiar road isn't necessarily a safer one now
+9531 | K1 | We're on foot
+9532 | K2 | Then let's keep looking as we walk, I'm not promising a bridge or an open way through
+
+##### fw_l23_cl_whose_side · r1=civilian,family,worker|r2=law,swat|day=0,12|mood=angry|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9533 | K1 | Are you the ones taking people's cars? A man said you took his!
+9534 | K2 | That wasn't us! There are folks wearing old uniforms who are not working for me
+9535 | K1 | How do I tell the difference?
+9536 | K2 | You can't, always, watch what they do, not what they wear
+
+##### fw_l23_cm_airstrike_rumor · r1=civilian,family,worker|r2=military,elite|day=0,6|mood=fear|world=building|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9537 | K1 | I heard you're going to bomb the whole county
+9538 | K2 | I've heard that too... nobody has told me it's true
+9539 | K2 | I wouldn't build a house on it, and I wouldn't ignore it, stay near a cellar
+
+##### fw_l23_cm_appreciate_help · r1=civilian,family,worker|r2=military,elite|day=0,10|mood=calm|world=door,road|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9540 | K1 | We've got rifles, we can help you hold this street
+9541 | K2 | We appreciate it, stay inside your house and let us do the job
+9542 | K1 | You don't want more hands?
+9543 | K2 | I want fewer civilians in my line of fire, keep your family behind a locked door
+
+##### fw_l23_cm_are_you_scared · r1=civilian,family,worker|r2=military,elite|day=0,14|mood=funny|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9544 | K1 | Are you scared? You look so calm
+9545 | K2 | Yes, I look calm because that's the training
+9546 | K1 | That's comforting, I guess
+9547 | K2 | It is for them, you can be scared as long as you stay quiet about it
+
+##### fw_l23_cm_be_ready_to_move · r1=civilian,family,worker|r2=military,elite|day=0,10|hour=16,5|mood=calm|world=door|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9548 | K1 | What should we do if it gets worse?
+9549 | K2 | Keep a bag by the door with water and a first aid kit, and keep the lights off after dark
+9550 | K1 | Why the lights?
+9551 | K2 | They go toward light and noise, give them nothing to go toward
+
+##### fw_l23_cm_boy_shot · r1=civilian,family,worker|r2=military,elite|day=0,8|mood=fear|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9552 | K1 | One of your men shot at us last night! Someone could have died!
+9553 | K2 | At what time?
+9554 | K1 | Eleven, we were at the barn
+9555 | K2 | I don't know who fired.. and I won't pretend I can order them to stop, I'm sorry
+
+##### fw_l23_cm_cant_sleep · r1=civilian,family,worker|r2=military,elite|day=0,14|mood=sad|world=building|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9556 | K1 | I haven't slept since Friday, I keep hearing it in the walls
+9557 | K2 | Hearing what?
+9558 | K1 | Scratching, footsteps, I don't know anymore...
+9559 | K2 | Take turns with someone, even an hour, the mind makes things up when it's tired...
+
+##### fw_l23_cm_clinic_open · r1=civilian,family,worker|r2=military,elite|day=0,10|mood=calm|out=walk #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9560 | K1 | Is there a medical station? We have a woman with a broken leg
+9561 | K2 | There's an aid tent behind the church, Corporal can walk you over
+9562 | K1 | Just us?
+9563 | K2 | Just you, the rest of your group waits here with me
+
+##### fw_l23_cm_close_the_windows · r1=civilian,family,worker|r2=military,elite|day=0,12|mood=calm|world=window,building|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9564 | K1 | Should we board up the windows?
+9565 | K2 | Yes, use plywood or furniture, leave a slit so you can see out
+9566 | K1 | And if they break through?
+9567 | K2 | The upstairs bathroom has a lock, get everybody in there
+
+##### fw_l23_cm_curfew_start · r1=civilian,family,worker|r2=military,elite|x1=m|day=0,8|hour=16,22|mood=grim|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9568 | K1 | Is it true there's a curfew at dark?
+9569 | K2 | Yes, sir, anyone outside after dusk may be treated as a threat
+9570 | K1 | A threat to who?
+9571 | K2 | To everyone, including themselves, please be home by then
+
+##### fw_l23_cm_dead_eyes · r1=civilian,family,worker|r2=military,elite|x1=f|day=0,8|mood=fear|out=stay1 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9572 | K1 | They're not breathing... I put my ear right up against one and it wasn't breathing
+9573 | K2 | That's consistent with what we've seen
+9574 | K1 | How is that even possible?
+9575 | K2 | I don't know, ma'am, and I'm trained to say so
+
+##### fw_l23_cm_dead_radio · r1=civilian,family,worker|r2=military,elite|day=0,8|mood=sad|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9576 | K1 | You've got a radio, does it work?
+9577 | K2 | It works, there's just no one on the other end
+9578 | K1 | Do you try anyway?
+9579 | K2 | Every hour on the hour
+
+##### fw_l23_cm_dont_follow · r1=civilian,family,worker|r2=military,elite|day=0,10|mood=grim|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9580 | K1 | Can we follow you? We'd feel better
+9581 | K2 | No, we'll be moving through places you can't survive
+9582 | K1 | So we just sit?
+9583 | K2 | You sit, you eat what you have and you wait for the all-clear
+
+##### fw_l23_cm_dont_look · r1=civilian,family,worker|r2=military,elite|day=0,8|mood=fear|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9584 | K1 | Is that a body under the tarp?
+9585 | K2 | Yes, please don't lift it!
+9586 | K1 | Someone I know could be under there
+9587 | K2 | Then you'll have to remember them the way they were
+
+##### fw_l23_cm_dont_trust_trucks · r1=civilian,family,worker|r2=military,elite|day=0,10|mood=fear|world=cars|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9588 | K1 | If we see Guard trucks should we go toward them?
+9589 | K2 | I wouldn't assume they're ours.. treat them like anyone else
+9590 | K1 | Which means what?
+9591 | K2 | Which means don't wave and don't run toward them, let them pass
+
+##### fw_l23_cm_dry_orders · r1=civilian,family,worker|r2=military,elite|day=0,12|mood=calm|world=road|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9592 | K1 | Is there anything we can bring you? Food, coffee?
+9593 | K2 | Don't promise food you might need yourself, thank you
+9594 | K1 | Anything at all
+9595 | K2 | A little room to think would be a good gift
+
+##### fw_l23_cm_empty_house · r1=civilian,family,worker|r2=military,elite|day=0,10|hour=4,11|mood=sad|world=door|out=part #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9596 | K1 | There's a house on the corner with the door wide open... no one inside
+9597 | K2 | We cleared it this morning
+9598 | K1 | What was in there?
+9599 | K2 | Nothing you'd want to see
+
+##### fw_l23_cm_gas_mask · r1=civilian,family,worker|r2=military,elite|day=0,6|mood=fear|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9600 | K1 | Why are you wearing masks? Is it in the air?
+9601 | K2 | Precaution, we don't know the vector yet
+9602 | K1 | Should we be wearing them?
+9603 | K2 | If you have a bandana, tie it on, it won't hurt and it might help
+
+##### fw_l23_cm_ground_rules · r1=civilian,family,worker|r2=military,elite|day=0,12|mood=calm|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9604 | K1 | What are the rules, exactly? So we don't break any by accident
+9605 | K2 | No fires, no lights, no gunfire without a target
+9606 | K1 | What if there's a target?
+9607 | K2 | Then make it count, and don't miss
+
+##### fw_l23_cm_gunfire_overnight · r1=civilian,family,worker|r2=military,elite|day=0,8|mood=fear|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9608 | K1 | We heard shooting all night from the south, was that you?
+9609 | K2 | It was a team clearing the retail strip
+9610 | K1 | Did you get them all?
+9611 | K2 | We got what we could, more will come toward the noise, so keep your own noise down
+
+##### fw_l23_cm_hands_up · r1=civilian,family,worker|r2=military,elite|day=0,8|mood=fear|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9612 | K1 | Please don't shoot, we're not infected!
+9613 | K2 | Nobody's shooting, hands where I can see them, then turn around slowly
+9614 | K1 | Are you going to check us?
+9615 | K2 | Yes, it takes a minute, then you go back the way you came
+
+##### fw_l23_cm_headshots · r1=civilian,family,worker|r2=military,elite|day=0,10|mood=grim|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9616 | K1 | Is it true you have to shoot them in the head?
+9617 | K2 | The head.. that's where I'd aim
+9618 | K1 | I didn't know that... I shot one three times
+9619 | K2 | I wouldn't count on another three doing it.. make each shot count
+
+##### fw_l23_cm_heroes · r1=civilian,family,worker|r2=military,elite|day=0,14|mood=warm|out=stay2 #####
+# Oyuncunun yakından duyduğu NPC konuşması. Sahnedeki sözler sırayla söylenir.
+9620 | K1 | My kids think you're all heroes

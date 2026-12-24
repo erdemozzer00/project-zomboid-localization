@@ -1,0 +1,381 @@
+# ESKI31IG_4.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31IG_4.txt. Yalnızca N | Türkçe yaz. 1111–1480 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### IG_UI #####
+# Oyun içi arayüz metni.
+1111 | IGUI_ALifeUI_003da3bc2e2ea6df | WARNING: THIS TANKS PERFORMANCE WHILE IT IS ON. Leave it off unless you are testing or sending a bug report. Shows the A-Life admin tools in the right-click menu: dumps, spawner, map layers and the Creator. In multiplayer the server accepts them only from an admin.
+1112 | IGUI_ALifeUI_7c8646d05ba0f664 | Help
+1113 | IGUI_ALifeUI_7be08dfc6de35f27 | Questions and bug reports: discord.gg/alife. In game, use A-Life > Report a bug.
+1114 | IGUI_ALifeUI_45ea72336e988bc1 | Normal
+1115 | IGUI_ALifeUI_4042b0e701ce698a | Larger
+1116 | IGUI_ALifeUI_7c868a305ba5245a | Huge
+1117 | IGUI_ALifeUI_33e870504ea6f298 | This is how A-Life text will look.
+1118 | IGUI_ALifeUI_15a60f7724feaee0 | Project A-Life {version}, build {build}
+1119 | IGUI_ALifeUI_63614c2000a66fae | Project A-Life {version}
+1120 | IGUI_ALifeUI_6049d86004ad5576 | Opening the folder. If nothing opens, use Copy folder path.
+1121 | IGUI_ALifeUI_656d083b492de5cf | Could not open the folder. Use Copy folder path.
+1122 | IGUI_ALifeUI_115ef35d05b5819a | Folder path copied.
+1123 | IGUI_ALifeUI_168c0f297ea5ecaf | Could not copy the folder path.
+1124 | IGUI_ALifeUI_69d0f86122dfbd3e | Message copied. Paste it into #bugreport and write what happened.
+1125 | IGUI_ALifeUI_3b3e56cb02a420e2 | Could not copy the message.
+1126 | IGUI_ALifeUI_24a6b43e00339e04 | {what}: saved ({file})
+1127 | IGUI_ALifeUI_484d23c250f1651a | {what}: saved ({file}), the game could not check the file
+1128 | IGUI_ALifeUI_42e2680e2da80827 | {what}: saved on the SERVER ({file})
+1129 | IGUI_ALifeUI_30a06c7a60177ca6 | {what}: the game says it saved, but {file} is missing or old
+1130 | IGUI_ALifeUI_29f87ef6455fcb35 | {what}: only a server admin can save this, the server owner has it
+1131 | IGUI_ALifeUI_73cade2d7a87e01d | {what}: not saved, {reason}
+1132 | IGUI_ALifeUI_66b924342dd2d853 | {what}: waiting for the game...
+1133 | IGUI_ALifeUI_7a65953708e7f6be | console.txt: the game cannot add it for you, attach it yourself: {path}
+1134 | IGUI_ALifeUI_122a7a4405115f87 | console.txt: the game cannot add it for you, attach it yourself (Zomboid folder)
+1135 | IGUI_ALifeUI_4b174a2a226f84c9 | coop-console.txt: hosted games also have this one: {path}
+1136 | IGUI_ALifeUI_1bc46551393deef0 | coop-console.txt: hosted games also have this one in the same folder
+1137 | IGUI_ALifeUI_27678c6e6d67bbf3 | 1. Collect the files. This window did it when it opened; press Collect again after you reproduce the bug.
+1138 | IGUI_ALifeUI_043b762b1e80a8d2 | 2. Open the folder.
+1139 | IGUI_ALifeUI_4445c11855700be9 | 3. Drag the files and console.txt into #bugreport on discord.gg/alife and write what happened.
+1140 | IGUI_ALifeUI_4c5bef240676dce5 | You are on a server. The blackbox, QA, census and safehouse files are written on the SERVER, in its Lua folder, so the server owner has to send them. Your own part is console.txt: it already holds your client lines.
+1141 | IGUI_ALifeUI_5adffc5c33d919cb | No internet on this PC? Copy the folder to a phone or another computer and post it from there, or join discord.gg/alife when you can; the files stay in the Lua folder.
+1142 | IGUI_ALifeUI_3fcc070a5b236b44 | Waiting for the game to answer.
+1143 | IGUI_ALifeUI_50c546571515a315 | One collection every 30 seconds. This turns on by itself.
+1144 | IGUI_ALifeUI_34139e4020bfadee | Collect again
+1145 | IGUI_ALifeUI_666e99e50ea03805 | Open folder
+1146 | IGUI_ALifeUI_101c59d921039ce4 | Opening folders is not available here. Use the path in the lines above.
+1147 | IGUI_ALifeUI_6f34d1f4354938cf | Copy folder path
+1148 | IGUI_ALifeUI_04781ea45362d77c | Copy message
+1149 | IGUI_ALifeUI_6d851b3611d346e1 | Open Discord
+1150 | IGUI_ALifeUI_3706d00670c23dbe | Send the A-Life team a package: the files below and console.txt. The team reads #bugreport on discord.gg/alife.
+1151 | IGUI_ALifeUI_0375e586715059b7 | Collecting the files...
+1152 | IGUI_ALifeUI_55f69b585452bc22 | Blackbox dump
+1153 | IGUI_ALifeUI_7909aee463cfbc13 | QA dump
+1154 | IGUI_ALifeUI_2676b4125851d1ca | Town census
+1155 | IGUI_ALifeUI_19c89678370db14e | Safehouse dump
+1156 | IGUI_ALifeUI_2812550a26b63860 | Director state
+1157 | IGUI_ALifeUI_2775d3047626475f | on the SERVER in Lua/{file} (the server owner has it)
+1158 | IGUI_ALifeUI_61735bb56148256c | Lua/{file} in your Zomboid folder
+1159 | IGUI_ALifeUI_3ff29057415c09dd | too soon, try again in {n} s
+1160 | IGUI_ALifeUI_198f26306471b321 | the game could not write the file
+1161 | IGUI_ALifeUI_19a8cea13af46c3c | {what} not requested: {reason}
+1162 | IGUI_ALifeUI_3d41ef220d375d07 | Director state: the encounter director is not running
+1163 | IGUI_ALifeUI_1b945dec0c47ce7f | Director state: {rolls} rolls, {spawned} spawned, {forfeits} forfeits, {live} live encounters, enabled {on}
+1164 | IGUI_ALifeUI_647763ec7a3ba741 | Town census saved ({n} towns): {where}
+1165 | IGUI_ALifeUI_5cdd09686b03043a | {what} saved: {where}
+1166 | IGUI_ALifeUI_156f3bcd5c54d432 | {what} refused: {reason}
+1167 | IGUI_ALifeUI_3b5e07667c19cb01 | Opening your Zomboid folder: {path}
+1168 | IGUI_ALifeUI_41b1c5b965f1b06d | Could not open the folder. It is here: {path}
+1169 | IGUI_ALifeUI_3f14244626c646c7 | Could not find your Zomboid folder.
+1170 | IGUI_ALifeUI_1ec102ad0f539c7b | Folder path copied: {path}
+1171 | IGUI_ALifeUI_43ddb14b7bc0fdcd | Diagnostics turned on. It slows the game; turn it off when you are done.
+1172 | IGUI_ALifeUI_635d455e30caa19c | Diagnostics turned off.
+1173 | IGUI_ALifeUI_5896bd2c7e21e089 | Flight recorder turned on.
+1174 | IGUI_ALifeUI_6b6e48200b53f43c | Flight recorder turned off.
+1175 | IGUI_ALifeUI_5a63bb1d39044dd0 | Report a bug
+1176 | IGUI_ALifeUI_6477d6d75461ac72 | Join the Discord
+1177 | IGUI_ALifeUI_565888fa2797e52b | Diagnostics: ON
+1178 | IGUI_ALifeUI_2169a78e42ba4427 | Diagnostics: OFF
+1179 | IGUI_ALifeUI_20849a0312d7e18b | Flight recorder
+1180 | IGUI_ALifeUI_74c2bb673b45e9b7 | Open the Zomboid folder
+1181 | IGUI_ALifeUI_4ea460985a58e0b7 | Play a meta event...
+1182 | IGUI_ALifeUI_7a91bedb1242e507 | Encounter arrows
+1183 | IGUI_ALifeUI_272b33e16c2ea708 | Squads on the map
+1184 | IGUI_ALifeUI_1ef7bf8d45b9be98 | Refresh
+1185 | IGUI_ALifeUI_2f1858361918a659 | Turn these on only to test or to send a bug report. The dumps are under A-Life > Diagnostics.
+1186 | IGUI_ALifeUI_03bd471546bcb021 | Someone
+1187 | IGUI_ALifeUI_78e269563f39139a | answer {name}
+1188 | IGUI_ALifeUI_18e7012a577976d0 | 1-{n} answer   MMB or Esc close
+1189 | IGUI_ALifeUI_76979e0f5401d1cb | 1-{n} answer   MMB, {key} or Esc close
+1190 | IGUI_ALifeUI_687de3e90b5322d0 | Helicopter drop
+1191 | IGUI_ALifeUI_79e5f49970aacb19 | A helicopter that hovers near you, lowers ropes and puts its squad on the ground to attack, then flies on. Used for backup calls; weight 0.
+1192 | IGUI_ALifeUI_1a370c7c382519d8 | Remove the selected batch
+1193 | IGUI_ALifeUI_272801bf3ee1d61d | Aiming
+1194 | IGUI_ALifeUI_0cd799906a3c4e74 | Armed
+1195 | IGUI_ALifeUI_0ce671977afcbe53 | Blood
+1196 | IGUI_ALifeUI_42e606b1390cd6fb | NPC check
+1197 | IGUI_ALifeUI_2f58bb461e2efd8d | Nothing blocks spawns
+1198 | IGUI_ALifeUI_7c8c681e5d1bdcba | Skip
+1199 | IGUI_ALifeUI_6f0047421b58d0fc | Diagnostics switches itself off when the game starts and after 30 minutes.
+1200 | IGUI_ALifeUI_12f6f5542857e91e | A-Life cost
+1201 | IGUI_ALifeUI_5b0592154685707e | Companions
+1202 | IGUI_ALifeUI_700a983041c8d48e | Animated text
+1203 | IGUI_ALifeUI_299f1bd438bf872e | On: text writes itself like a typewriter, and a click or a key skips it. Off: text appears at once. Also in the journal settings.
+1204 | IGUI_ALifeUI_2b3a98e34201830e | Server check
+1205 | IGUI_ALifeUI_3cfa33b9330aec9c | Mod files, options and mods look right
+1206 | IGUI_ALifeUI_41af26ff2c3f12ce | Special spawns
+1207 | IGUI_ALifeUI_2bd978cd6a8c8a84 | Spawn (classic)
+1208 | IGUI_ALifeUI_1db03a26439bf520 | Black Hawk crew: circle
+1209 | IGUI_ALifeUI_2c7803e7724c1e5a | A Black Hawk with a crew and door gunners that circles you. The gunners fire only when the crew is hostile to you.
+1210 | IGUI_ALifeUI_01f57431000ca9f7 | Black Hawk crew: fly past
+1211 | IGUI_ALifeUI_512120f916267978 | A Black Hawk with a crew and door gunners that flies past you and leaves.
+1212 | IGUI_ALifeUI_5db3b020317e4521 | Black Hawk drop
+1213 | IGUI_ALifeUI_125001817321bdc5 | REC {seconds} s
+1214 | IGUI_ALifeUI_0b8820e1172f4a70 | TAG
+1215 | IGUI_ALifeUI_00d79ff769ad7a99 | REC write failed, stopped
+1216 | IGUI_ALifeUI_0abfba63311be92c | TAG {label}
+1217 | IGUI_ALifeUI_1f1bb80c28dc7624 | Tag text
+1218 | IGUI_ALifeUI_3a8d81e26b57ac7b | REC is for admins
+1219 | IGUI_ALifeUI_690ab7d55de3c3ed | REC started
+1220 | IGUI_ALifeUI_2f84d73a77e0cd7e | REC saved {file}
+1221 | IGUI_ALifeUI_77555c0157644f7d | Talk to someone nearby
+1222 | IGUI_ALifeUI_611f88db0819320d | Turn it on here or in Options > Project A-Life. It slows the game, so leave it off unless you are testing.
+1223 | IGUI_ALifeUI_39ad5c6e21c8c672 | More dumps
+1224 | IGUI_ALifeUI_0a8cc5de2eeca669 | The crew is already outside the car.
+1225 | IGUI_ALifeUI_00d5c410295f92de | No road was found around the car.
+1226 | IGUI_ALifeUI_7c8378b05af4694e | Cars
+1227 | IGUI_ALifeUI_4484eed644c0f4c1 | It is locked
+1228 | IGUI_ALifeUI_029b0eb1484dd62f | {key} or 1-{n} answer   wheel select   RMB close
+1229 | IGUI_ALifeUI_50dbdc4a27d50395 | Select
+1230 | IGUI_ALifeUI_0b881d2c172ed6f3 | Rep
+1231 | IGUI_ALifeUI_47e6f72059bffd13 | Nobody to talk to
+1232 | IGUI_ALifeUI_3c4cab9c1a5153c6 | Squad route lines on the map
+1233 | IGUI_ALifeUI_14041ab42881c4db | Admin squad map: draws a thin arrow line from each squad to where it is going. Dashed means planned, solid means moving now. Also a button on the map.
+1234 | IGUI_ALifeUI_43976bba739c6fe2 | Moving
+1235 | IGUI_ALifeUI_4c8bf0910613a6e7 | {up} up  {down} down
+1236 | IGUI_ALifeUI_0da99a6f3b22a67f | Melee
+1237 | IGUI_ALifeUI_0ed410b4235a8101 | Stealth
+1238 | IGUI_ALifeUI_0da978e93b209041 | Medic
+1239 | IGUI_ALifeUI_484464ba55b601e8 | Marksman
+1240 | IGUI_ALifeUI_0e1523952431229c | Scout
+1241 | IGUI_ALifeUI_58efd33a34b05b74 | Mechanic
+1242 | IGUI_ALifeUI_337266e245e87c63 | Friend
+1243 | IGUI_ALifeUI_6aa01297428776ad | Condition
+1244 | IGUI_ALifeUI_5a2aa6f4146fc891 | Weapon
+1245 | IGUI_ALifeUI_0dd4ca635ff9ebc5 | Order
+1246 | IGUI_ALifeUI_1f7f85fe7533a422 | Weapons
+1247 | IGUI_ALifeUI_72f6797451f702aa | Automatic
+1248 | IGUI_ALifeUI_32fd434865cfd1ed | Vehicles
+1249 | IGUI_ALifeUI_29578405317ba5de | Outposts
+1250 | IGUI_ALifeUI_0e14267a23ee5465 | Saved
+1251 | IGUI_ALifeUI_3803d4ee72199f2e | Workers
+1252 | IGUI_ALifeUI_4a91686664d2488c | Police
+1253 | IGUI_ALifeUI_45d0c1e45ad287ac | Medical staff
+1254 | IGUI_ALifeUI_16ec961e08d17900 | Biker club
+1255 | IGUI_ALifeUI_15d1b9280a716f88 | Raiders
+1256 | IGUI_ALifeUI_61e2561745a16666 | friendly
+1257 | IGUI_ALifeUI_0b67220a10eb8d6a | neutral
+1258 | IGUI_ALifeUI_7c9ffc6a61ec2cd0 | wary
+1259 | IGUI_ALifeUI_54b8f5e304c50bca | hostile
+1260 | IGUI_ALifeUI_35ee2dcb4075b457 | Roaming
+1261 | IGUI_ALifeUI_7fe2df7d3023d2e9 | Falling back
+1262 | IGUI_ALifeUI_69f9616639810312 | Scavenging
+1263 | IGUI_ALifeUI_154b78f65b42ef7c | Manhunt
+1264 | IGUI_ALifeUI_4dc2a7d32663181d | on the move
+1265 | IGUI_ALifeUI_7cb6bc9d72828133 | warning someone off
+1266 | IGUI_ALifeUI_7c95cd5f5f641751 | down
+1267 | IGUI_ALifeUI_6b56130728b8a3cf | scavenging
+1268 | IGUI_ALifeUI_32bec907522ce8dd | camping
+1269 | IGUI_ALifeUI_6268799329cc9809 | patrolling
+1270 | IGUI_ALifeUI_0f173f1f1b2335c0 | alert
+1271 | IGUI_ALifeUI_4f47fb7c3fdba146 | talking
+1272 | IGUI_ALifeUI_609b4c0767d68934 | standing up
+1273 | IGUI_ALifeUI_51e585ce2dad538d | Status
+1274 | IGUI_ALifeUI_7d9f946d6bcbf7c9 | outpost
+1275 | IGUI_ALifeUI_22df46c10be1ff7d | planned place
+1276 | IGUI_ALifeUI_105ff7e557c9b36c | squad
+1277 | IGUI_ALifeUI_0fd1544c2d532e03 | nearby
+1278 | IGUI_ALifeUI_0b8890891735eaf0 | min
+1279 | IGUI_ALifeUI_0002b60d00695d9d | h
+1280 | IGUI_ALifeUI_2424b02f71eef4f7 | That did not work
+1281 | IGUI_ALifeUI_083d6de4475d397e | Dropped
+1282 | IGUI_ALifeUI_60e8329a0c5bca8c | Standing
+1283 | IGUI_ALifeUI_7c8ccb3a5d3b9114 | Task
+1284 | IGUI_ALifeUI_37e8f6be288dd44f | [Optional]
+1285 | IGUI_ALifeUI_3a27c88e71d69404 | Infamy
+1286 | IGUI_ALifeUI_07f27cd2237ffff5 | Strength
+1287 | IGUI_ALifeUI_0d8cae93309a35c0 | Fitness
+1288 | IGUI_ALifeUI_75601d862ba47ebb | Intimidate
+1289 | IGUI_ALifeUI_42ddf03342fec5e2 | Menace
+1290 | IGUI_ALifeUI_0a5630d50ee0191e | You? Don't make me laugh.
+1291 | IGUI_ALifeUI_24d050342a2b108d | Try that on someone who scares easy.
+1292 | IGUI_ALifeUI_717de67678251bab | Look at you. No.
+1293 | IGUI_ALifeUI_492092e52f149f5d | Not a chance. Not from you.
+1294 | IGUI_ALifeUI_5fab151e27606288 | {stat} {need} needed, you have {have}
+1295 | IGUI_ALifeUI_0059753d35eadcdd | SE
+1296 | IGUI_ALifeUI_0002b5f800695d88 | S
+1297 | IGUI_ALifeUI_0059754f35eadcef | SW
+1298 | IGUI_ALifeUI_0002b5fc00695d8c | W
+1299 | IGUI_ALifeUI_005974aa35eada60 | NW
+1300 | IGUI_ALifeUI_0002b5f300695d83 | N
+1301 | IGUI_ALifeUI_0059749835eada4e | NE
+1302 | IGUI_ALifeUI_1e1397916efc9ac6 | Objective updated
+1303 | IGUI_ALifeUI_3926101230866cd2 | {n} more
+1304 | IGUI_ALifeUI_4f905d2e77a4640e | STATUS
+1305 | IGUI_ALifeUI_4142431a3d938076 | MOVING
+1306 | IGUI_ALifeUI_0f99d9791b0e1470 | Select a faction
+1307 | IGUI_ALifeUI_0b87d5be172a66eb | All
+1308 | IGUI_ALifeUI_7c82ea585ad213fe | Back
+1309 | IGUI_ALifeUI_7c8491995b39050d | Easy
+1310 | IGUI_ALifeUI_7c8636865b9fed46 | Hard
+1311 | IGUI_ALifeUI_0b8804f7172d49e2 | Low
+1312 | IGUI_ALifeUI_7c8657275ba1fff1 | High
+1313 | IGUI_ALifeUI_35000a8e47ff41be | Very high
+1314 | IGUI_ALifeUI_693f5dba61a8b11a | Default
+1315 | IGUI_ALifeUI_0251d37a0764e9fa | Drive-by
+1316 | IGUI_ALifeUI_7b5908e55044cfdd | Helicopter drop-off
+1317 | IGUI_ALifeUI_7276921c3960fde1 | Black Hawk drop-off
+1318 | IGUI_ALifeUI_785b71146ddb03ea | Helicopter flyby
+1319 | IGUI_ALifeUI_4d409bc80b92808b | Backup call: car
+1320 | IGUI_ALifeUI_2ffb4ca13204ff92 | Backup call: helicopter
+1321 | IGUI_ALifeUI_3167c38637bd5101 | A-Life: {what} requested
+1322 | IGUI_ALifeUI_7892f07959f782f3 | Cars and aircraft...
+1323 | IGUI_ALifeUI_6ec503fa63b4a140 | New game
+1324 | IGUI_ALifeUI_036499f7543b51f2 | Difficulty cards on every new game
+1325 | IGUI_ALifeUI_127fbf0b0609ce50 | Shows the difficulty and population cards after the spawn point on every new single player game, not only in custom sandbox. Your pick is written to the same A-Life options. Esc keeps the game mode settings
+1326 | IGUI_ALifeUI_2a73d50501f6136f | Hardcore
+1327 | IGUI_ALifeUI_476c72587b19582d | Nell Brannock
+1328 | IGUI_ALifeUI_59d4c0444ac8e38e | Cass Brannock
+1329 | IGUI_ALifeUI_2e557b6a0062a6e3 | Harlan Voss
+1330 | IGUI_ALifeUI_5752fe2316f106ec | Not interested
+1331 | IGUI_ALifeUI_6d11b66330224646 | Show me what you've got
+1332 | IGUI_ALifeUI_6bc114d1420d0626 | Dale Whitcomb
+1333 | IGUI_ALifeUI_7ac4de505de75067 | I can't help you, I'm sorry
+1334 | IGUI_ALifeUI_4c11543878896ba8 | Ellie Marsh
+1335 | IGUI_ALifeUI_7c8bed825cfa9e50 | Rook
+1336 | IGUI_ALifeUI_7c8aa9d45cb36338 | Pell
+1337 | IGUI_ALifeUI_6a8e23c0454409ab | That's far enough
+1338 | IGUI_ALifeUI_5dd622c23a522c0a | Evening
+1339 | IGUI_ALifeUI_099b33743fae6343 | Orrin Fitch
+1340 | IGUI_ALifeUI_0505e8ba1296a688 | Ingrid Solheim
+1341 | IGUI_ALifeUI_1de96edf6a3a23f0 | Sister Wren
+1342 | IGUI_ALifeUI_17cc89ce141afcfe | Brother Ansel
+1343 | IGUI_ALifeUI_2578433f5686786f | A friend may warn you of a real raid
+1344 | IGUI_ALifeUI_44e11d3870c9b57f | Needs a bond with them
+1345 | IGUI_ALifeUI_7477bb382fae83ed | Marks a real crew den on your map
+1346 | IGUI_ALifeUI_3f306eb6529ddb1e | They only tell people they trust
+1347 | IGUI_ALifeUI_7443084370ba2a56 | Free advice, they warm to you
+1348 | IGUI_ALifeUI_361bf289706f0821 | Shows how they treat the bitten
+1349 | IGUI_ALifeUI_69dba6b820293c75 | Marks a real den if they trust you
+1350 | IGUI_ALifeUI_14c669156954de39 | Tells you what they check for
+1351 | IGUI_ALifeUI_61185797692447a3 | A veteran earns quick respect
+1352 | IGUI_ALifeUI_0f842d6933c52cb5 | A trusted contact gives a real briefing
+1353 | IGUI_ALifeUI_720346ae0902c03e | Needs their trust
+1354 | IGUI_ALifeUI_41b011bd575d73c8 | Easy talk, small gain in standing
+1355 | IGUI_ALifeUI_225e5df926402f4a | They may hand over food
+1356 | IGUI_ALifeUI_038025aa17df4c75 | They size up what you carry
+1357 | IGUI_ALifeUI_39afd0237f3e9dbc | They warn you about the roads
+1358 | IGUI_ALifeUI_0df4dbcd1a9345a8 | They soften, standing goes up
+1359 | IGUI_ALifeUI_0ccc402e3eaf1509 | Earns respect from hard cases
+1360 | IGUI_ALifeUI_6b1dfa8c409f7abf | 1 in 4 hear a liar and turn on you
+1361 | IGUI_ALifeUI_27eb5f645a3526fe | A badge can end the standoff
+1362 | IGUI_ALifeUI_5a5c8bae06044877 | Half of them see through it and turn
+1363 | IGUI_ALifeUI_123d9d9848e624b8 | Needs a badge in your pack
+1364 | IGUI_ALifeUI_15c194c46faaf0ec | They follow you for two minutes
+1365 | IGUI_ALifeUI_3d06a9b434e02854 | They need to trust you
+1366 | IGUI_ALifeUI_4a641306694c71a2 | They stand their ground for five minutes
+1367 | IGUI_ALifeUI_5e57f8e078d2e79b | They need to know you
+1368 | IGUI_ALifeUI_0064f37d6f6ff487 | They man a window for three hours
+1369 | IGUI_ALifeUI_521393394f72b741 | They leave the area
+1370 | IGUI_ALifeUI_303cbee63d31fe33 | Strangers may take it badly
+1371 | IGUI_ALifeUI_62d025d4347817d1 | A friend may hand over supplies
+1372 | IGUI_ALifeUI_738f485b3dd42d64 | Asking too often costs standing
+1373 | IGUI_ALifeUI_0904cb3c58310c7e | Ends their current order
+1374 | IGUI_ALifeUI_445e8ac0072fe838 | A friend may hand over food
+1375 | IGUI_ALifeUI_3143eb6a39f7b2cf | Strangers say no
+1376 | IGUI_ALifeUI_515bebec560e025c | A friend may hand over water
+1377 | IGUI_ALifeUI_7f5a70b531a704e0 | A friend may hand over medical supplies
+1378 | IGUI_ALifeUI_42d01c7e7ea31384 | They may take you in
+1379 | IGUI_ALifeUI_06e3341746b857a2 | Low standing means a no
+1380 | IGUI_ALifeUI_652b14c2274a5e6c | They walk with you for a while
+1381 | IGUI_ALifeUI_1aabc4e94e0f34ba | Marks their home on your map
+1382 | IGUI_ALifeUI_3bb95d155f21059a | Only if they trust you
+1383 | IGUI_ALifeUI_0ec8bbeb3d816afa | Tells you what they heard about you
+1384 | IGUI_ALifeUI_3eac4c552cb73a8d | Learn the price to pass
+1385 | IGUI_ALifeUI_4009f4940ba4e8a4 | Learn how to get past a checkpoint
+1386 | IGUI_ALifeUI_1add61f632217b4a | Learn how to earn their trust
+1387 | IGUI_ALifeUI_37cd606115eb54cd | They share what they heard
+1388 | IGUI_ALifeUI_52afc34851373457 | They warn you about local trouble
+1389 | IGUI_ALifeUI_416184d75205b8cf | They hint where supplies might be
+1390 | IGUI_ALifeUI_627efc1d107a0a40 | Learn their name
+1391 | IGUI_ALifeUI_3387602c2461c15a | Learn who they run with
+1392 | IGUI_ALifeUI_1251aa7b765c344e | Learn what they are guarding
+1393 | IGUI_ALifeUI_2cc2fa9f147cf628 | Learn where people take shelter
+1394 | IGUI_ALifeUI_366f3fc62e89631e | Learn what they know about the army
+1395 | IGUI_ALifeUI_3671f1882f342094 | Learn what they know about the fort
+1396 | IGUI_ALifeUI_2ffb5d4d5a516e72 | Small talk, they relax a little
+1397 | IGUI_ALifeUI_7688ba841867e748 | Free advice from someone who survived
+1398 | IGUI_ALifeUI_416741966dcd4660 | Learn what they lived through
+1399 | IGUI_ALifeUI_2d6c14715bcd6f1a | Learn where they are heading
+1400 | IGUI_ALifeUI_23d305c87a1acf6e | Small talk lifts their mood
+1401 | IGUI_ALifeUI_17462c4618bb96cc | Your badge buys you a hearing
+1402 | IGUI_ALifeUI_271622b038deb286 | Your training buys you a hearing
+1403 | IGUI_ALifeUI_34a19e105bcecb5a | Your service buys you a hearing
+1404 | IGUI_ALifeUI_0a34b7c41c6127bb | Your skills buy you a hearing
+1405 | IGUI_ALifeUI_0a1a0e7c2f274a61 | Makes them raise their hands
+1406 | IGUI_ALifeUI_442f9d4a72dbe8cf | Armed people may fight back
+1407 | IGUI_ALifeUI_161ce9de7e2dd7cd | Makes them drop the weapon
+1408 | IGUI_ALifeUI_32e7ad6561c35c60 | Makes them leave at once
+1409 | IGUI_ALifeUI_63580cf9229a20c7 | Makes them hand over their things
+1410 | IGUI_ALifeUI_73ecfd6a66754dd8 | Costs standing, may start a fight
+1411 | IGUI_ALifeUI_31aa2a0b789ca722 | Opens a trade if they have stock
+1412 | IGUI_ALifeUI_12e0c7ad6bb4c28a | Learn if you can cross their ground
+1413 | IGUI_ALifeUI_1a4251993ebe2382 | They point out a real danger
+1414 | IGUI_ALifeUI_56e9e210426abe48 | ASSAULT
+1415 | IGUI_ALifeUI_67efaf9c4ac45dd5 | HOLDING
+1416 | IGUI_ALifeUI_7c8491945b390508 | East
+1417 | IGUI_ALifeUI_0e1bd17a25ce5787 | South
+1418 | IGUI_ALifeUI_7c8e816a5da38612 | West
+1419 | IGUI_ALifeUI_331cf73275a0da42 | Traveler car
+1420 | IGUI_ALifeUI_736812c34ff1f1d0 | A battered car on a long trip to another town, nearly out of fuel. It passes you and keeps going.
+1421 | IGUI_ALifeUI_070a553e0379a6bd | They get fuel and warm to you
+1422 | IGUI_ALifeUI_5d096a970eef5d2d | Uses fuel from your can
+1423 | IGUI_ALifeUI_663d005d7c3199e5 | Drains your car
+1424 | IGUI_ALifeUI_143ccf925c93f826 | They hear a no
+1425 | IGUI_ALifeUI_549e44f86dc78601 | Costs standing
+1426 | IGUI_ALifeUI_462fffa2188e0832 | Brings a dead battery back
+1427 | IGUI_ALifeUI_2343008362ef89bb | Needs your car close
+1428 | IGUI_ALifeUI_1021c5da1c42f065 | Fixes some engine damage
+1429 | IGUI_ALifeUI_1aa8660b305906e1 | They follow you to your car
+1430 | IGUI_ALifeUI_246c6be7218c2074 | You pour fuel, they pay in supplies
+1431 | IGUI_ALifeUI_791ba41d17fd556c | Small talk that earns a little standing
+1432 | IGUI_ALifeUI_64f6ed9e2ca84529 | Watch duty
+1433 | IGUI_ALifeUI_626f4ce34b8beafe | Hold the post for a while
+1434 | IGUI_ALifeUI_690d1a0779bee86c | Lookout
+1435 | IGUI_ALifeUI_139fa15b192f220f | Watch from up high for a while
+1436 | IGUI_ALifeUI_75f807f817be98cd | Post held
+1437 | IGUI_ALifeUI_328417847c15cfb8 | Report back to the one who asked
+1438 | IGUI_ALifeUI_5b0c1cbc350a1387 | Job lapsed
+1439 | IGUI_ALifeUI_512a51287112854c | You missed the window
+1440 | IGUI_ALifeUI_0e86510e717b7a52 | Job done
+1441 | IGUI_ALifeUI_3b77f1301e487a34 | Task complete
+1442 | IGUI_ALifeUI_39f812643eae9f86 | Pays for a few hours at a window
+1443 | IGUI_ALifeUI_2428a82349ea038d | Pays for watching from upstairs
+1444 | IGUI_ALifeUI_041b39a43c81514b | Needs a good name around here
+1445 | IGUI_ALifeUI_259c3d7e0986928e | Points you at a paying job
+1446 | IGUI_ALifeUI_67fc154167bc2b16 | Collect what you were promised
+1447 | IGUI_ALifeUI_291d5318703478a9 | Do it before the offer lapses
+1448 | IGUI_ALifeUI_529c5d3a20428aeb | The whole crew mans the building for three hours
+1449 | IGUI_ALifeUI_6cc1d5491d22d567 | Piper Lund
+1450 | IGUI_ALifeUI_33b2650b27c2a91f | Wes Lund
+1451 | IGUI_ALifeUI_4384e930382726f4 | Greta Halloran
+1452 | IGUI_ALifeUI_13de64c530a4d6cb | Amos Pike
+1453 | IGUI_ALifeUI_3e632e643f2ce132 | Cal Dreyer
+1454 | IGUI_ALifeUI_20e6c2cc43849c66 | Ines Moreau
+1455 | IGUI_ALifeUI_50cbcd7a0cc65ea9 | They pass on word about people you met on the band
+1456 | IGUI_ALifeUI_209d1d8453762cd6 | Small talk, nothing more
+1457 | IGUI_ALifeUI_5556f93c0af9f0ac | A Black Hawk that hovers near you, throws down two ropes and puts its squad on the ground to attack, then flies on. Used for backup calls in place of the helicopter some of the time; weight 0.
+1458 | IGUI_ALifeUI_2be667cb2c230f88 | out here
+1459 | IGUI_ALifeUI_7c8e1f6a5d9db240 | WORK
+1460 | IGUI_ALifeUI_2304df485d260098 | someone
+1461 | IGUI_ALifeUI_10045a527fbfc930 | north
+1462 | IGUI_ALifeUI_65c5b3ce5896f1b3 | north-east
+1463 | IGUI_ALifeUI_3ec1ae6e6935072c | south-east
+1464 | IGUI_ALifeUI_3ecb9e446b9f8836 | south-west
+1465 | IGUI_ALifeUI_7ca00d8a61ed3972 | west
+1466 | IGUI_ALifeUI_65cfa3a45b0172bd | north-west
+1467 | IGUI_ALifeUI_3c72d2d60f81cd84 | around here
+1468 | IGUI_ALifeUI_46d3e8981e2c44ea | Alright, I'll take the job
+1469 | IGUI_ALifeUI_3d6a0ac32d40c941 | Starts the job they offered you
+1470 | IGUI_ALifeUI_22a6e1ae7b583e78 | Not now, find someone else
+1471 | IGUI_ALifeUI_3a81fd530601dafa | They drop it and move on
+1472 | IGUI_ALifeUI_295c503327050078 | They will not ask again for a while
+1473 | IGUI_ALifeUI_05230f7f6db80ffd | Somebody wants a word
+1474 | IGUI_ALifeUI_08fecdb77a81ff4b | A neighbour has a job for you
+1475 | IGUI_ALifeUI_5060b1714f52b041 | Swap something with me
+1476 | IGUI_ALifeUI_1111efd34d4e7ba9 | Trades one of their items for one of yours
+1477 | IGUI_ALifeUI_5a9094d807715219 | The better they know you the fairer the rate
+1478 | IGUI_ALifeUI_2352fa85573b5c44 | Special forces
+1479 | IGUI_ALifeUI_331c25b1189d2cf5 | Rescue crews
+1480 | IGUI_ALifeUI_2eacb7170dcffc8f | Crime crews

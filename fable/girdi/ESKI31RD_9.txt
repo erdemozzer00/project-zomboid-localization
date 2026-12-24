@@ -1,0 +1,453 @@
+# ESKI31RD_9.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_9.txt. Yalnızca N | Türkçe yaz. 2961–3330 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_NIGHT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is it safe at night" / "do they come out at night" / "what about the dark"
+2961 | reg=civilian,family,worker,rescue|st=careful|hour=20,5 | It's dark
+2962 | reg=raider|st=neutral,careful | Night is mine, the dead can have the day, I'm happy with the trade
+2963 | reg=raider|st=neutral,careful | They don't sleep, I don't sleep, we have that in common
+2964 | reg=raider|st=neutral,careful | Safe at night? I wouldn't know, I'm the one making it unsafe
+2965 | reg=raider|st=neutral,careful | Worse at night, always, because you can't see what's coming
+2966 | reg=raider|st=hostile | Night is when I find people like you!
+2967 | reg=raider|st=friendly|hour=4,9 | Honestly? It's terrifying, every sound, every shadow, I don't sleep much, I just wait for dawn
+2968 | reg=raider|st=friendly | Stay inside, stay quiet, lock everything, pray, that's all I do
+2969 | reg=gang|st=neutral,careful | Night's rough, you hear them moaning, shuffling, never stopping
+2970 | reg=gang|st=neutral,careful | Dark's when the crews come out, so we stay low
+2971 | reg=gang|st=neutral,careful | My people take shifts, one stays awake, always
+2972 | reg=gang|st=neutral,careful|hour=16,22 | I wouldn't leave it till dark, get where you're going while you can still see
+2973 | reg=gang|st=hostile | Night's when I get to hurt people like you
+2974 | reg=club|st=neutral,careful | We camp with a fire low and a watch posted
+2975 | reg=club|st=neutral,careful | They hunt by sound, so we sit still and shut up
+2976 | reg=club|st=neutral,careful | Never ride at night, one pothole and you're dinner
+2977 | reg=club|st=hostile | Night is when you disappear
+2978 | reg=club|st=friendly | Stick with your group at night, that's all I got
+2979 | reg=crime|st=neutral,careful | Night offers cover, which is useful to some and dangerous to others
+2980 | reg=crime|st=neutral,careful | Infected don't distinguish between day and night, but visibility does
+2981 | reg=crime|st=neutral,careful|hour=16,5 | I conduct most of my business after dark, it's quieter
+2982 | reg=crime|st=friendly | I'd advise you not to travel at night, it's not worth the risk
+2983 | reg=prison|st=neutral,careful | Night is worst, I hear everything, I see shadows moving
+2984 | reg=prison|st=neutral,careful | Lights out in the cell was the worst, now it's all the time
+2985 | reg=prison|st=neutral,careful | I don't sleep, I can't, I just listen
+2986 | reg=prison|st=hostile | Don't talk about night, please!
+2987 | reg=prison|st=friendly | I sleep in the daytime, it's safer, somehow
+2988 | reg=outlaw|st=neutral,careful|world=cold | Dead are less active when it's cold, but the living are worse
+2989 | reg=outlaw|st=neutral,careful | Night's good for hunting, bad for hiding
+2990 | reg=outlaw|st=neutral,careful | Be careful with a fire at night, I wouldn't assume nobody will notice it
+2991 | reg=outlaw|st=friendly | I keep my fire low, and my ears open
+2992 | role=deserter|st=neutral,careful | At night I move, in the day I hide
+2993 | reg=law|st=neutral,careful|hour=4,9 | Curfew is in effect from dusk until dawn, remain indoors
+2994 | reg=law|st=neutral,careful | We've seen increased activity at night
+2995 | reg=law|st=neutral,careful | Night patrols are dangerous, we've lost two officers
+2996 | reg=law|st=hostile | Stay inside at night, that is an order
+2997 | reg=law|st=friendly | It's dangerous at night, so stay with us if you can
+2998 | role=law_sheriff|st=neutral,careful | Night calls are the worst, I've stopped answering the phone
+2999 | reg=military|st=neutral,careful | Night operations are restricted
+3000 | reg=military|st=neutral,careful|hour=16,5 | Infected activity increases after dark
+3001 | reg=military|st=hostile|hour=16,5 | Remain in your shelter after dark
+3002 | reg=military|st=friendly | At night? Get indoors and stay put
+3003 | role=soldier_nco|st=neutral,careful | Night is for watch rotations, not wandering
+3004 | role=soldier_green|st=neutral,careful | I hate the night shift, every shadow looks like one of them
+3005 | reg=elite|st=neutral,careful | Night is an advantage, if you know how to use it
+3006 | role=mercenary|st=neutral,careful | Night rates are double
+3007 | role=militia|st=neutral,careful | We keep guard all night, in shifts, with the dogs
+3008 | role=militia|st=neutral,careful|hour=16,22 | Go wandering after dusk if you want, I'm telling you to wait till you can see where you're stepping
+3009 | role=militia|st=friendly|world=door | Bolt the door and say your prayers, friend
+3010 | reg=civilian,family|tmp=fresh|st=friendly,neutral|hour=16,5|world=window | They don't sleep, I lie there and listen to them walk past the window, please don't go out after dark, okay?
+3011 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Night's the worst, you can hear them but you can't see them, I keep a flashlight, but I'm scared to turn it on
+3012 | reg=family|tmp=fresh|st=friendly,neutral|world=building | We turn off every light and sit in the hallway, my boy thinks we're camping, I let him think that
+3013 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,6 | Somebody on the radio said they're more active at night, or maybe I dreamed it, I don't sleep much
+3014 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | They don't come out at night, they're already out, you just can't see them anymore
+3015 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Nights are cooler, so they wander more, or maybe we just hear more, either way, stay in
+3016 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=vehicle,building | Night's for hiding, not moving, caught out, find a roof or a locked car and wait for gray light
+3017 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Use a light if you need to see, just don't assume nobody else can notice you using it
+3018 | reg=civilian,family,worker,rescue|st=careful|hour=16,21 | Night's dangerous, so is a stranger right before dark, keep moving while you've got light
+3019 | reg=civilian,family,worker,rescue|st=hostile | Dark's coming, and you're not spending it anywhere near me
+3020 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | Most bites I treated happened at night, people step outside to pee, keep a bucket in the house
+3021 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=window,road | I keep a candle in the church window, I know I shouldn't, it's for whoever's lost out on the road
+3022 | reg=law|tmp=seasoned,veteran|st=friendly,neutral | Night calls were the worst of it, nobody could see what they were walking up on, stay indoors
+3023 | reg=law,swat|st=careful,hostile | Night's no excuse to hang around me, move on
+3024 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | Half the squad's got no night vision, night belongs to them, we just wait it out
+3025 | reg=elite | You can move at night if you're careful, and you're not, so stay put
+3026 | reg=military|st=careful,hostile|hour=16,5 | Anything moving near us after dark gets shot, don't be that
+3027 | reg=outlaw,raider,crime|st=friendly,neutral | Night's the best time, everybody's hiding, and nobody's watching their stuff
+3028 | reg=club|st=friendly,neutral|world=road | We don't ride at night anymore, hit one of them at forty on a dark road, once
+3029 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Night's when we come looking, sleep tight
+3030 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Safe at night? Not with us out and about
+3031 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=fear | They don't sleep, nobody tells you that, they just stand out there in the dark
+3032 | reg=family|st=neutral | We're inside by eight, lantern under a blanket so it don't show
+3033 | reg=worker|tmp=seasoned|st=neutral | Night's better for moving and worse for everything else, pick your poison
+3034 | role=rescue_medical|st=neutral | Don't work on anybody at night, you'll miss something and you'll both pay
+3035 | role=rescue_clergy|st=neutral,friendly | Night's when folks tell the truth, that's the only good thing about it
+3036 | reg=civilian|tmp=seasoned|st=neutral | The dark ain't the problem, your ears are, you'll hear things that ain't there
+3037 | role=law_deputy|st=neutral|hour=16,5|world=window | No lights after dark, a flashlight in a window pulls people, not just them
+3038 | role=soldier_nco|tmp=veteran|st=neutral|hour=16,5 | They don't get any better after dark, but you get worse, that's the difference
+3039 | role=elite_delta|tmp=veteran|st=neutral | Night belongs to whoever sits still the longest, that's usually not people
+3040 | reg=club|st=neutral | Can't ride at night, one headlight brings the whole county down on your head
+3041 | role=crime_member|st=neutral | Night's when business gets done, always was, nothing's changed about that part
+3042 | role=civilian_loner|st=careful|mood=grim | Same woman walks past my fence about six every evening, never turns her head
+3043 | reg=family|tmp=fresh|st=careful|mood=sad | My girl won't sleep unless I'm holding her hand, so I don't sleep, that's night
+3044 | reg=raider,gang|tmp=predator|st=hostile | Night's ours, y'all sleep, that arrangement has worked out real well for us
+3045 | reg=raider|st=neutral,careful | At night? That's when I do my best work, {g:pal|lady}
+3046 | reg=gang|st=friendly | At night I can't tell what's moving and what I'm just expecting to move, {g:man|lady}. I'd rather not find out alone
+3047 | reg=club|st=neutral,careful | Night is rough, {g:brother|sister}, no lights, no cops, just us and them
+3048 | reg=law,swat|st=friendly,neutral|hour=4,9 | Curfew was dusk to dawn before the radios went down, I'd still honor it, {sir}
+
+##### ASK_NIGHT · reg=civilian,family,worker,rescue|st=careful|hour=20,5 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3049 | NPC | and you're loud
+
+##### ASK_NIGHT · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3050 | NPC | it's just different
+
+##### ASK_NIGHT · role=civilian_loner|st=friendly,neutral|hour=16,22 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3051 | NPC | the dark is a blanket if you know it
+
+##### ASK_ALONE_NIGHT · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3052 | NPC | far from me
+
+##### ASK_BASE · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3053 | NPC | and if I did, you'd be the last to know
+3054 | NPC | so stop looking
+
+##### ASK_BASE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3055 | NPC | before dark
+
+##### ASK_BASE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3056 | NPC | five stars, no plumbing
+
+##### ASK_BASE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3057 | NPC | now it's a place to sleep
+3058 | NPC | now we have a shed
+
+##### ASK_NOISE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do they hear noise" / "should i be quiet" / "do gunshots attract them"
+3059 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | YES, keep it down, please, I don't know what's within earshot and I don't want to find out by shouting
+3060 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I worry about every cough and footstep now, I know that sounds mad, but please talk quietly
+3061 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Gunshots scare the hell out of me, one more reason not to fire unless you have to
+3062 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Whisper, please, and look where you're walking; I'm nervous enough without you rushing ahead
+3063 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I stopped talking out loud on the second day... I use my hands now, like a mime, a very scared mime!
+3064 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Noise can bring trouble, keep your voice low, and don't take being quiet for being safe
+3065 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I fired once and had more trouble than I wanted, I don't know how far it carried; I remember having to run
+3066 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I'd avoid breaking a window if there's another way in, no sense making a racket for nothing
+3067 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | They don't need to understand the conversation for noise to be a problem, let's keep ours down
+3068 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Keep your voice below a whisper, your steps soft, your breathing slow, and your fears to yourself
+3069 | reg=civilian,family,worker,rescue|st=friendly | You're right to ask, quiet's the best weapon we've got, and there are tricks, small ones
+3070 | reg=civilian,family,worker,rescue|st=careful | You're making noise right now, keep it down
+3071 | reg=civilian,family,worker,rescue|st=careful | Shut up and listen, if you hear anything, that's the answer
+3072 | reg=civilian,family,worker,rescue|st=careful | Yes... keep your voice low and give me some room
+3073 | reg=civilian,family,worker,rescue|st=careful | They hear it... I don't want this talk carrying any farther than it has to
+3074 | role=civilian_loner | Don't rush through the woods, stop and listen now and then; it's easy to get careless when you're tired
+3075 | role=family_man,family_woman | The kids know to whisper, they know to freeze, we practice it like a game
+3076 | role=militia | Noise discipline, always, even a radio squelch can give us away
+3077 | role=rescue_medical|st=friendly,neutral | I ask people to lower their voices. Fear can get a whole room talking at once
+3078 | role=rescue_medical|st=friendly,neutral | Noise can draw them, I ask for quiet, but I'm not going to yell at somebody for being frightened
+3079 | role=rescue_medical|st=careful | Quiet, please, you're making noise
+3080 | role=civilian_loner|st=friendly,neutral | Noise carries
+3081 | role=civilian_loner|st=friendly,neutral | Don't count on some little trick to make you silent
+3082 | role=civilian_loner|st=friendly,neutral | Stop and listen before you choose a way through
+3083 | role=civilian_loner|st=careful | Quiet!!
+3084 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | Nights are loud, even when they're quiet
+3085 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | Be quiet
+3086 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | It's dark, keep your voice low and don't wander off while we're talking
+3087 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 | Morning's no excuse to start making a racket, keep a little attention for what's around us
+3088 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 | Even a whisper stands out in the dawn hush
+3089 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 | It's daylight, not a free pass, I'd still rather keep this conversation quiet
+3090 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 | Evening's the time to pipe down
+3091 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear | Shhh!! Not so loud!! I keep thinking they'll hear us!
+3092 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear | E- every little noise makes me flinch, I can't help it
+3093 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=angry | Stop making noise, you'll get us killed, you idiot
+3094 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Silent as a mouse, that's me!
+3095 | reg=raider|st=neutral,careful | Noise? Yeah, it brings them, but it also brings fools like you to me, so I'm not complaining
+3096 | reg=raider|st=neutral,careful | Be quiet, genius, you're louder than a hog in a thunderstorm
+3097 | reg=raider|st=neutral,careful | A gunshot can draw trouble, so don't pull that trigger unless it's worth it
+3098 | reg=raider|st=neutral,careful | Don't ask me how far they hear, keep your damn voice down and don't test it
+3099 | reg=raider|st=neutral,careful | Keep your voice down and your boots soft, or you'll be dinner
+3100 | reg=raider|st=hostile | Shut up, you're making too much noise!
+3101 | reg=raider|st=friendly | Yeah, noise is bad, I once stuffed socks in my boots thinking it'd help. Mostly I just hurt my feet
+3102 | reg=gang|st=neutral,careful | Quiet, always quiet, I don't want to be the one that brings trouble over here
+3103 | reg=gang|st=neutral,careful | Never shoot unless you have to, the bang is a dinner bell
+3104 | reg=gang|st=neutral,careful | Use a knife, a bat, anything that doesn't go boom
+3105 | reg=gang|st=hostile | Quiet down, or I'll quiet you permanently!
+3106 | reg=gang|st=friendly | I whisper everything now, even in my sleep, my girl says I scare her
+3107 | reg=club|st=neutral,careful | Loud pipes save lives, they used to say, now they get you killed
+3108 | reg=club|st=neutral,careful | Keep your engine off and your voice down
+3109 | reg=club|st=hostile | Noise? You're the noise, and I'm about to silence you!
+3110 | reg=club|st=friendly | I lost three friends to a single gunshot, never again
+3111 | reg=crime|st=neutral,careful | Discretion is paramount, in all things
+3112 | reg=crime|st=neutral,careful | Noise is the enemy of survival, as it was of my profession
+3113 | reg=crime|st=friendly | I've learned to move like a ghost, it's served me well
+3114 | reg=prison|st=neutral,careful | Shh, shh, don't talk so loud, they'll hear us, they'll hear us!
+3115 | reg=prison|st=neutral,careful | I learned silence in the cell, now it saves my life
+3116 | reg=prison|st=hostile | Shut up! SHUT UP! They'll hear you!
+3117 | reg=prison|st=friendly | Please, keep your voice low, I'm begging you
+3118 | reg=outlaw|st=neutral,careful | Keep your voice down in the hills, I don't know who else is out there listening
+3119 | reg=outlaw|st=neutral,careful | Never fire unless you must, the echo gives you away
+3120 | reg=outlaw|st=friendly | I move slow, speak soft, and breathe quiet
+3121 | reg=law|st=neutral,careful | Kill the sirens and keep radios low, noise brings them
+3122 | reg=law|st=neutral,careful | Keep voices low and weapons holstered unless necessary
+3123 | reg=law|st=neutral,careful | Gunfire draws the infected, use it sparingly
+3124 | reg=law|st=hostile | Quiet! Shut it!
+3125 | reg=law|st=friendly | Whisper when you can, it works, believe me
+3126 | reg=military|st=neutral,careful | Hand signals, not talking, noise gets us found
+3127 | reg=military|st=neutral,careful | I'd rather avoid a shot if we can, don't make a promise you can't keep about how quiet a gun will be
+3128 | reg=military|st=friendly | Just keep it down, I'd like to get through this without any more surprises
+3129 | role=soldier_green|st=neutral,careful | I dropped my canteen once and it sounded like a gunshot, we had to run for an hour
+3130 | role=militia|st=neutral,careful | My uncle hunted with a bow. Me, I'd be glad just to find supper without firing a shot
+3131 | role=militia|st=neutral,careful | Never fire near the house, the dead come running
+3132 | role=militia|st=friendly | Quiet prayers, friend, quiet footsteps, quiet hearts
+3133 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=generator | Yes! Oh my God, yes, Mr. Hollis started his generator and by morning his whole yard was full of them
+3134 | reg=family|tmp=fresh|st=friendly,neutral | My boy dropped a pot lid and I thought my heart would stop, please talk quieter; I'm jumpy enough
+3135 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=vehicle,road | I think so, car alarms went off on our street the first night, and they came from everywhere
+3136 | reg=civilian,family|tmp=fresh|st=friendly,neutral|sex=f | I stopped wearing my bracelets because they jingle, silly, huh? I loved those bracelets
+3137 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | A gunshot can draw company you don't want. Shoot like it costs you something, 'cause it does
+3138 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=vehicle,generator | Noise is a dinner bell, a car alarm's a church bell, a generator's a whole marching band
+3139 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Don't rely on a clever little trick to keep you quiet, take your time and watch what you're doing
+3140 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=road | A distraction's no promise of a clear way out, watch what they actually do before you make your move
+3141 | reg=civilian,family,worker,rescue|st=hostile | They hear noise... and I don't want company so get lost
+3142 | reg=worker|st=friendly,neutral | Plant horn went off at shift change the second day, Automatic timer, pulled them in from all over town
+3143 | reg=worker|st=friendly,neutral | Chainsaw's about the worst thing you can run, might as well hit a dinner bell with a sledgehammer
+3144 | reg=rescue|role=rescue_firefighter|st=friendly,neutral|world=vehicle | We ran the siren day one to clear traffic, worst call of my career, they followed the engine for miles
+3145 | reg=rescue|role=rescue_medical|st=friendly,neutral | I remember trying to calm a mother while her baby cried, she was terrified we'd be heard, and so was I
+3146 | reg=rescue|role=rescue_clergy|st=friendly,neutral | We quit ringing the bell, the Lord hears us fine at a whisper
+3147 | reg=law,swat|st=friendly,neutral | It does... if you're carrying a gun don't fire unless you have to... every shot draws attention
+3148 | reg=law|st=friendly,neutral|world=cars | Sirens pulled them to the cruisers day one, we learned fast, lights only, and then nothing
+3149 | reg=law,swat|st=careful,hostile | Quiet down and step back
+3150 | reg=military|st=friendly,neutral | Gunfire can draw the infected, I can't give you a safe distance; avoid the shot if you can
+3151 | reg=military|tmp=seasoned,veteran|st=friendly,neutral|world=generator | We lost a checkpoint to a generator, loudest thing for miles, and they all came to it
+3152 | reg=elite | Don't fire just to solve a problem you haven't looked at yet
+3153 | reg=military|st=careful,hostile | Quiet, now, back off
+3154 | reg=outlaw,raider,crime|st=friendly,neutral | A horn might bring them out, or leave plenty inside, I don't call that a cleared house
+3155 | reg=prison|st=friendly,neutral | Riot bell at the prison rang two days straight, nobody to shut it off, I haven't gone back to see what's there now
+3156 | reg=gang|st=friendly,neutral|world=vehicle,road | We tried leaving a boombox behind us once, I still checked the shops before stepping inside; not everybody takes the bait
+3157 | reg=club|st=friendly,neutral | Loud pipes save lives, we used to say, now we ride slow and quiet
+3158 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Shout all you want, nobody's coming to help, Plenty's coming, though
+3159 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Keep it down, or I'll keep it down for you
+3160 | reg=civilian|tmp=fresh|st=friendly,neutral | Yes! Everything! I dropped a pan on the fourth and I'm still thinking about it
+3161 | reg=family|st=neutral|world=building | We put rugs down in the kitchen. Felt like making a home again, even if it didn't solve a damn thing
+3162 | reg=worker|tmp=seasoned|st=neutral|world=vehicle | I'd rather not leave an engine running for nothing. More noise than I care to make
+3163 | role=rescue_medical|st=neutral|mood=grim | A scream scares me more than anything now, you want to help, but you don't know what's waiting
+3164 | reg=civilian|tmp=seasoned|st=neutral|world=road | Talk low and watch your route, I wouldn't trust the grass to keep you hidden any more than the road
+3165 | role=law_deputy|st=neutral | Sirens were the worst mistake we made that first week, every one of us made it
+3166 | role=soldier_nco|tmp=veteran|st=neutral | One shot can bring more trouble, think on that before you touch a trigger
+3167 | role=elite_delta|tmp=veteran|st=neutral | Don't put a number on how far a sound carries. Plan for somebody hearing it, and keep looking
+3168 | reg=club|st=neutral | A bike is a dinner bell, I push it the last quarter mile every time now
+3169 | role=crime_member|st=neutral | Make your noise somewhere else and keep my corner quiet, that's how business gets done here
+3170 | role=civilian_loner|st=careful|mood=grim | I dreamed about the saw at work last night. Same cut, over and over. Woke up listening for it
+3171 | reg=raider,gang|tmp=predator|st=hostile | We like noise, noise means somebody's careless, and careless means we eat
+3172 | reg=club|st=neutral,careful | Whispers only, {g:brother|sister}, even when you're drunk
+
+##### ASK_NOISE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3173 | NPC | the quiet is coming
+
+##### ASK_NOISE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3174 | NPC | every creak carries
+3175 | NPC | the night has big ears
+
+##### ASK_NOISE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3176 | NPC | a very large mouse
+
+##### ASK_NOISE · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3177 | NPC | a snapped twig sounds like a rifle shot
+3178 | NPC | tie your gear tight
+
+##### ASK_OKAY · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3179 | NPC | that's the nicest thing anyone's said today
+
+##### ASK_OKAY · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3180 | NPC | tired, mostly
+3181 | NPC | tired and a little sore
+3182 | NPC | I'm always fine
+3183 | NPC | ask my mother
+3184 | NPC | like a boot
+3185 | NPC | I'm upright, and I'm breathing
+3186 | NPC | is that okay?
+3187 | NPC | most days, anyway
+3188 | NPC | don't ask me about tomorrow
+3189 | NPC | I just don't feel like talking about my body
+3190 | NPC | okay as in not dead, that's about it
+3191 | NPC | the rest, well
+
+##### ASK_ORIGIN_TODAY #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "where did you come from" / "where have you been" / "where did you come in from"
+3192 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | From- from over there, I don't know exactly, I got turned around, everything looks the same
+3193 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Back THERE, a ways, I had to leave, it wasn't safe, it hasn't been safe for days
+3194 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Home, I walked from home, and I wanted to turn back every ten steps!!
+3195 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I slept in a house... last night, the owners weren't home, I'm sorry, I'm sorry, I didn't take anything
+3196 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | From a hiding spot, a closet, a cabinet, a crawl space, I've been hiding for days
+3197 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | J-just wandering, I think, I don't remember where I started, it's all a blur
+3198 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I've been moving since I woke up, I can't stop, if I stop I'll cry!!
+3199 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Out there, scavenging, looking for anything, anything that isn't nailed down
+3200 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Same place I go every day, checking traps, checking fences, checking my sanity
+3201 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Made the rounds, checked on the neighbors, buried one, fed another
+3202 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I've been to the east side, nothing there, then back, same as yesterday
+3203 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Went out for supplies, found a little, lost a little, came back
+3204 | reg=civilian,family,worker,rescue|st=careful | None of your business where I've been
+3205 | reg=civilian,family,worker,rescue|st=careful | Why? you tracking me?
+3206 | reg=civilian,family,worker,rescue|st=careful | Out of your way, and I'd like to keep it that way!
+3207 | reg=civilian,family,worker,rescue|st=careful | Around
+3208 | reg=civilian,family,worker,rescue|st=careful | Where I've been is my business
+3209 | reg=civilian,family,worker,rescue|st=careful | Far from you
+3210 | role=civilian_loner|st=friendly,neutral | Followed a deer trail for six miles, ended nowhere, same as always
+3211 | role=worker|st=friendly,neutral | Checked the plant... then the yard, then the warehouse, nothing, but at least I walked
+3212 | role=rescue_medical|st=friendly,neutral | Visiting patients, house to house, it's slow work, and a lot of the doors don't open
+3213 | role=rescue_medical|st=friendly,neutral | The clinic, there were supplies left, there were also patients left, I'll leave it there
+3214 | role=rescue_clergy|st=friendly,neutral | Walking my parish, such as it is, door to door, offering what I can
+3215 | role=rescue_clergy|st=friendly,neutral | A service out by the cemetery, a short one, we keep them short now
+3216 | role=rescue_firefighter|st=friendly,neutral | Making rounds, checking for survivors, knocking on doors, listening
+3217 | role=militia|st=friendly,neutral | Perimeter walk, east to west, nothing but silence, which is never good...
+3218 | reg=raider|st=neutral,careful | From wherever I took something, why, you missing something?
+3219 | reg=raider|st=neutral,careful | Back where I came from, and I wasn't leaving anything behind
+3220 | reg=raider|st=neutral,careful | I come from a place that's got no use for questions
+3221 | reg=raider|st=neutral,careful | None of your business, but it was a bad place, I'm glad I left
+3222 | reg=raider|st=neutral,careful | From the last place that had something worth taking
+3223 | reg=raider|st=hostile | From where I made a mess, and I'm happy to make another
+3224 | reg=raider|st=friendly | Came up the road from a farmhouse, nice place, big pantry
+3225 | reg=gang|st=neutral,careful | From the block, we got people everywhere
+3226 | reg=gang|st=neutral,careful | Back from a run, don't need to tell you what for
+3227 | reg=gang|st=neutral,careful | Over there, around the corner, that's all you get
+3228 | reg=gang|st=hostile | From somewhere you don't want to be, step off
+3229 | reg=club|st=neutral,careful | Rode in from the north, bad road, worse company
+3230 | reg=club|st=neutral,careful | From a meeting with some brothers, you wouldn't know them
+3231 | reg=club|st=neutral,careful | Been checking on the clubhouse, everything intact, mostly
+3232 | reg=club|st=hostile | From the last place I told someone to shut up
+3233 | reg=crime|st=neutral,careful | A business associate's, nothing you need to know
+3234 | reg=crime|st=neutral,careful | From a conversation that didn't go my way
+3235 | reg=crime|st=neutral,careful | I was visiting someone who owed me
+3236 | reg=prison|st=neutral,careful | Back there, behind me, I don't wanna say, I don't wanna go back
+3237 | reg=prison|st=neutral,careful | Ran from a bad place, that's all
+3238 | reg=prison|st=neutral,careful | I came from... out there, I don't know the road names
+3239 | reg=prison|st=neutral,careful | Walked all night, scared, I don't remember where it started
+3240 | reg=prison|st=hostile | Wherever you aren't, now leave me alone!
+3241 | reg=prison|st=friendly | Walked out of the county place, been on the road three days, you got any water?
+3242 | reg=outlaw|st=neutral,careful | Over the ridge, and I wouldn't go back that way if I were you
+3243 | reg=outlaw|st=neutral,careful | A hollow back there, quiet, until it wasn't
+3244 | reg=outlaw|st=neutral,careful | From a place I'd rather forget, thanks
+3245 | reg=outlaw|st=friendly | From a camp a few miles back, folks were friendly, I left before they got tired of me
+3246 | role=deserter|st=neutral,careful | From the base, and that's all I'm telling you
+3247 | role=deserter|st=neutral,careful | Fort Knox, but I'm not going back
+3248 | reg=law|st=neutral,careful | From the station, we're on patrol
+3249 | reg=law|st=neutral,careful | Back from checking on a report, nothing there
+3250 | reg=law|st=hostile | That's what I should be asking you, where did YOU come from
+3251 | reg=law|st=friendly | Left the station earlier today, long day already, but I'm glad to meet you
+3252 | role=law_sheriff|st=neutral,careful | From a hard day, it's been seven of them
+3253 | role=law_trooper|st=neutral,careful | From the highway, there's nothing but wrecks and silence
+3254 | role=law_corrections|st=neutral,careful | From the facility, it's gone, all of it
+3255 | reg=swat|st=neutral,careful | From a staging area, can't disclose
+3256 | reg=military|st=neutral,careful | From the checkpoint, they pulled us back
+3257 | reg=military|st=neutral,careful | The base, and it's not the same place anymore
+3258 | reg=military|st=neutral,careful | From the north, they're all gone up there
+3259 | reg=military|st=hostile | From where I was posted, that's all you're getting
+3260 | reg=military|st=friendly | From a medical station, we were helping folks, you need anything?
+3261 | role=soldier_nco|st=neutral,careful | Out of a bad spot, sergeant said keep moving so I'm moving
+3262 | role=soldier_green|st=neutral,careful | From the-- from the base? I think? It's all a blur, sorry
+3263 | role=mercenary|st=neutral,careful | From the last job, it ended badly
+3264 | role=militia|st=neutral,careful | From the farm, we came down to check the road
+3265 | role=militia|st=neutral,careful | Home, to our place on the ridge
+3266 | reg=civilian,family|tmp=fresh|st=friendly,neutral | From Riverside, I walked all night, I don't think I can feel my feet anymore
+3267 | reg=civilian|tmp=fresh|st=friendly,neutral|hour=4,11 | The walk-in cooler at the grocery, I hid in there since this morning, you'd think I'd have liked the cold more
+3268 | role=family_woman,civilian_woman|st=friendly,neutral|world=door | Mama's house, she wasn't there, the door was open and the TV was still on, just static
+3269 | role=family_man,civilian_man|st=friendly,neutral|world=vehicle | The car, it's on the shoulder a mile back with a flat, I carried the boy the rest of the way
+3270 | role=family_youth|st=friendly,neutral | The high school, me and some guys were holed up in the gym, it's just me now
+3271 | role=family_elder|st=friendly,neutral | Walked down to check on the Pruitts, their dog came out, nobody else did
+3272 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral|world=water | Over from the river, took the long way by the rail line to stay off 31W
+3273 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Picking through houses on the east side, mostly empty, one wasn't
+3274 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Came down out of March Ridge, wouldn't go back up there if you paid me in coffee
+3275 | role=militia|st=friendly,neutral|world=fence | Walked the fence line north, found a hole in it, fixed the hole
+3276 | reg=worker|st=friendly,neutral | The lumber yard, got a chainsaw going, and the noise brought company, chainsaw's still there
+3277 | role=rescue_firefighter|st=friendly,neutral|world=fire | A house fire on Maple, no one to call it in, it just burned, and we stood there and watched it go
+3278 | reg=civilian,family|tmp=fresh|st=careful | Just, back there, why? Did something follow me? Did you see something?
+3279 | reg=civilian,family,worker,rescue|tmp=seasoned,veteran|st=careful | Doesn't matter where I came from, I'm here, and you're too close
+3280 | reg=civilian,family,worker,rescue|st=hostile | I came from none of your business, and I'm headed the same place
+3281 | role=law_trooper|st=friendly,neutral | Roadblock on 31W, got relieved, if you want to call it that, nobody came, I just left
+3282 | role=law_corrections|st=friendly,neutral|world=door | The county jail, I held that door as long as there was a reason to
+3283 | role=law_sheriff|st=friendly,neutral|hour=4,9|world=road | Drove every road in this end of the county since dawn, counted the houses with lights, didn't take long
+3284 | reg=law,swat|st=careful | My route's not your concern, what were you doing out here?
+3285 | reg=law,swat|st=hostile | I'm asking the questions, and you're answering them on your knees
+3286 | reg=swat|st=friendly,neutral | Structure clearance, east side, done now
+3287 | reg=military|tmp=seasoned|st=friendly,neutral|world=cars | The checkpoint south of the bridge, twelve hours of turning back cars
+3288 | reg=military|tmp=veteran|st=friendly,neutral | Back from a sweep on the south end of Louisville, don't go there, ain't much else worth telling you
+3289 | reg=military|tmp=fresh|st=friendly,neutral,careful|day=1,12|hour=4,11 | The base, they sent us out this morning, I'm still wearing the same socks from Friday
+3290 | reg=military|st=careful,hostile | Our movements are not for release, you're approaching an Army position
+3291 | reg=elite|st=careful,hostile | You didn't see us come in, you won't see us leave
+3292 | reg=outlaw|st=friendly,neutral|world=water | Been keeping off the busy routes. Takes longer, and I still don't let my guard down
+3293 | role=deserter|st=friendly,neutral|world=trees | Up from Fort Knox, if you gotta know, took a week through the woods
+3294 | reg=outlaw|st=careful,hostile | Where I been ain't for sale
+3295 | reg=raider|st=friendly,neutral|world=road | Muldraugh, cleaned out a whole street, you might've known some of those folks, heh
+3296 | reg=gang|st=friendly,neutral | Riverside, had business with some people, business is done
+3297 | reg=club|st=friendly,neutral|hour=4,11|world=road | Rode in off the Dixie this morning, left some rubber and a couple of problems back on the road
+3298 | reg=prison|st=friendly,neutral|world=fence | Lockup, originally, since then? Wherever the fence wasn't
+3299 | reg=raider,gang,club,prison|st=careful | Came up behind you, which is where you should've been looking
+3300 | reg=raider,gang,club,prison|st=hostile | Where'd I come from? From the last fella who asked me questions, he's still lying there
+3301 | reg=crime|st=friendly,neutral | A meeting, it went well for some of us
+3302 | reg=crime|st=careful,hostile | Where we've been is the kind of thing people pay to forget
+3303 | reg=raider|st=friendly | Over in {town}, a little rough there, nothing I couldn't handle
+3304 | reg=gang|st=friendly | Been in {town}, crazy over there, you been?
+3305 | reg=club|st=friendly | Came in from {town}, not much left, but the beer's still warm
+3306 | reg=crime|st=friendly | Meeting in {town}, went fine... why, you following me?
+3307 | reg=law|st=neutral,careful | I came from {town}, we cleared it, as much as we could
+3308 | role=militia|st=friendly | From {town}, folks there are scared, but good people
+3309 | role=law_deputy,law_officer,law_sergeant|st=friendly,neutral|hour=4,9 | House to house on {street} since sunup, nobody answered who could
+
+##### ASK_OTHER_SURVIVORS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3310 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|day=8,9999 | There's a few of us left in {town}, we keep to ourselves and look out for each other, that's the arrangement
+3311 | reg=civilian|tmp=fresh|st=neutral|world=window | There was a family in the brick house on {street}, curtains are drawn, I don't knock
+
+##### ASK_OTHER_SURVIVORS · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3312 | NPC | and a good one
+
+##### ASK_OTHER_SURVIVORS · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3313 | NPC | I leave a can on the fence post for them
+3314 | NPC | it's gone in the morning
+3315 | NPC | over and over
+3316 | NPC | nobody answered
+3317 | NPC | we wave
+3318 | NPC | that's the extent of it
+3319 | NPC | they sing at night
+3320 | NPC | it carries
+3321 | NPC | we just hide from each other
+3322 | NPC | shared a fire
+3323 | NPC | he was gone by dawn, and so was my knife
+3324 | NPC | I gave him my coat, and he gave me a look
+3325 | NPC | I don't know what it meant
+3326 | NPC | I haven't gone to any of them
+
+##### ASK_OTHER_SURVIVORS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,3 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3327 | NPC | the whole street is holding its breath
+
+##### ASK_OTHER_SURVIVORS · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3328 | NPC | tiny ones
+3329 | NPC | and with a few wanderers
+
+##### ASK_OTHER_SURVIVORS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+3330 | NPC | I'm not sure he counts

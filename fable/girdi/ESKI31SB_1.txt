@@ -1,0 +1,65 @@
+# ESKI31SB_1.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31SB_1.txt. Yalnızca N | Türkçe yaz. 1–54 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### Sandbox #####
+# Dünya oluşturma ayarı veya açıklaması.
+1 | Sandbox_ProjectALife.Raid_CheckMinutes_tooltip | How often the raid director checks automatic eligibility.
+2 | Sandbox_ProjectALife.Raid_WaveDelayMinutes_tooltip | Paces reinforcement waves after the initial warning.
+3 | Sandbox_ProjectALife.Raid_ScoutLifetimeHours_tooltip | An expired scout report cannot authorize a raid; new scouts must be sent.
+4 | Sandbox_ProjectALife.Support_Chance | Backup call success (percent)
+5 | Sandbox_ProjectALife.NpcNight_option1 | Flashlights
+6 | Sandbox_ProjectALife.NpcNight_option2 | Night vision
+7 | Sandbox_ProjectALife.Regroup_tooltip | Members that fall behind close back up on their group instead of drifting.
+8 | Sandbox_ProjectALife.GroupMarch_tooltip | Groups travel together in formation rather than as separate walkers.
+9 | Sandbox_ProjectALife.DropsWeaponCondition_option1 | Per NPC profile
+10 | Sandbox_ProjectALife.DropsWeaponCondition_option2 | Broken (0/10)
+11 | Sandbox_ProjectALife.DropsWeaponCondition_option3 | Scrap, a shot or two (1/10)
+12 | Sandbox_ProjectALife.DropsWeaponCondition_option4 | Very poor, a few shots (2/10)
+13 | Sandbox_ProjectALife.DropsWeaponCondition_option5 | Poor (3/10)
+14 | Sandbox_ProjectALife.DropsWeaponCondition_option6 | Worn (4/10)
+15 | Sandbox_ProjectALife.DropsWeaponCondition_option7 | Used, half gone (5/10)
+16 | Sandbox_ProjectALife.DropsWeaponCondition_option8 | Serviceable (6/10)
+17 | Sandbox_ProjectALife.DropsWeaponCondition_option9 | Good (7/10)
+18 | Sandbox_ProjectALife.DropsWeaponCondition_option10 | Very good (8/10)
+19 | Sandbox_ProjectALife.DropsWeaponCondition_option11 | Near new (9/10)
+20 | Sandbox_ProjectALife.DropsWeaponCondition_option12 | Issue fresh (10/10)
+21 | Sandbox_ProjectALife.PopulateOnStart_option1 | Off
+22 | Sandbox_ProjectALife.PopulateOnStart_option2 | Rare
+23 | Sandbox_ProjectALife.PopulateOnStart_option3 | Uncommon
+24 | Sandbox_ProjectALife.PopulateOnStart_option4 | Common
+25 | Sandbox_ProjectALife.Search_tooltip | NPCs walk to where a target was last seen and sweep the area before giving up.
+26 | Sandbox_ProjectALife.SearchCallout_tooltip | An NPC that spots something tells its group where, once. Not a live feed.
+27 | Sandbox_ProjectALife.ShowAdminTools | Show admin tools in the right-click menu
+28 | Sandbox_ProjectALife.ModuleCover_tooltip | Armed NPCs get out of the line of fire to reload, break contact when hurt, and fight from behind walls and corners.
+29 | Sandbox_ProjectALife.ModuleWithdraw_tooltip | A shooter that is losing breaks contact, runs about a block back, holes up out of sight -- inside a building when there is one -- then comes back in from another side. Ranged only; melee always closes.
+30 | Sandbox_ProjectALife.ModuleHealing_tooltip | After a fight, a wounded NPC stops, bandages, and loses the limp and the bleeding.
+31 | Sandbox_ProjectALife.Wounds | NPC wounds and bleeding
+32 | Sandbox_ProjectALife.SprintEnabled_tooltip | Allows sprint windows for melee closing, cover moves, and retreats. Off keeps those moves at a run or walk.
+33 | Sandbox_ProjectALife.ModuleGunner_tooltip | A shooter that loses sight of its target dumps the magazine into the last known position, full auto, spraying left and right. Pistols magdump too.
+34 | Sandbox_ProjectALife.ModuleBehaviors_tooltip | The conduct layer: squad leaders that deploy and rally their group, snipers that keep distance, medics that dress their wounded, ambushers that wait in the dark, stealth killers. Off disables every conduct at once.
+35 | Sandbox_ProjectALife.ModuleStrafe_tooltip | Armed NPCs keep the gun on their target, or on where it was last seen, while they walk, back off or sidestep.
+36 | Sandbox_ProjectALife.WorldMode_option1 | Full A-Life (offline squads roam the map)
+37 | Sandbox_ProjectALife.RateEncounters_option1 | Low
+38 | Sandbox_ProjectALife.RateEncounters_option2 | Normal
+39 | Sandbox_ProjectALife.RateEncounters_option3 | High
+40 | Sandbox_ProjectALife.RateEncounters_option4 | Very High
+41 | Sandbox_ProjectALife.RateEncounters_option5 | Abundant
+42 | Sandbox_ProjectALife.RateGroups_option1 | Low
+43 | Sandbox_ProjectALife.RateGroups_option2 | Normal
+44 | Sandbox_ProjectALife.RateGroups_option3 | High
+45 | Sandbox_ProjectALife.RateGroups_option4 | Very High
+46 | Sandbox_ProjectALife.RateGroups_option5 | Abundant
+47 | Sandbox_ProjectALife.RateSurvivors_option1 | Low
+48 | Sandbox_ProjectALife.RateSurvivors_option2 | Normal
+49 | Sandbox_ProjectALife.RateSurvivors_option3 | High
+50 | Sandbox_ProjectALife.RateSurvivors_option4 | Very High
+51 | Sandbox_ProjectALife.RateSurvivors_option5 | Abundant
+52 | Sandbox_ProjectALife.AmmoBottomless | Infinite NPC ammunition
+53 | Sandbox_ProjectALife.AmmoBottomless_option1 | Creator profiles only
+54 | Sandbox_ProjectALife.AmmoBottomless_option3 | Never

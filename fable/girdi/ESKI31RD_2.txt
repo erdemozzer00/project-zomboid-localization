@@ -1,0 +1,480 @@
+# ESKI31RD_2.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_2.txt. Yalnızca N | Türkçe yaz. 371–740 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### COME_WITH_ME_REFUSE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı.
+371 | reg=civilian,family|tmp=fresh | No thank you, I trusted people once this week, they're sitting at {den} now with my rifle
+372 | reg=civilian,family|tmp=fresh | I'm not going anywhere, this is my house, but the ones who shot Mr. Hensley are camped at {den}
+373 | reg=civilian,family|tmp=fresh | I can't, my legs are shot, you seem decent, they robbed us near {den}, please be careful if you go
+374 | reg=civilian,family|tmp=fresh | I don't know you, I'm sorry, I don't know anyone anymore, the robbers are at {den}, that's all I know for sure
+375 | reg=civilian,family|tmp=fresh | Not today, maybe not ever, whoever robbed the church was last seen heading into {den}
+376 | reg=civilian,family|tmp=fresh | I'm too tired, but you look like somebody who could make them stop, they're at {den}, they killed Jimmy
+377 | reg=civilian,family|tmp=fresh | Maybe if things were different, they took my boy's bike and laughed about it, then rode it back toward {den}
+378 | reg=civilian,family|tmp=fresh | You're kind to ask, but no, if you ever reach {den}, tell them somebody still remembers Curtis
+379 | reg=civilian,family|tmp=fresh | Can't, won't, the ones who took everything I had are hiding at {den}, please, bring some peace to this county
+380 | reg=civilian,family|tmp=fresh | I'll only slow you down, the ones you want are at {den}, they tie red rags around their arms
+381 | reg=civilian,family|tmp=fresh | I've got nothing left to go with you for, they shot my dog at {den}, just shot him for barking
+382 | reg=civilian,family|tmp=fresh | No, I'm sorry, no, if you want to be a hero, start at {den}, that's where they took Linda's truck
+383 | reg=civilian,family|tmp=fresh | I have to stay by the CB, my sister might call in, the robbers are at {den}, by the way, keep away, or don't
+384 | reg=civilian,family|tmp=fresh | I don't go anywhere anymore, not since {den}, they left me for dead there, and I just about was
+385 | reg=civilian,family|tmp=fresh | Not me, I'd be useless in a fight... but {den}, somebody's gotta go, they took our water and our Frank
+386 | reg=civilian,family|tmp=fresh | No, but thank you, it's nice to be asked, the robbers are camped at {den}, I heard their truck all night
+387 | reg=civilian,family|tmp=fresh | I'm staying, I don't have much, but it's mine, those thieves at {den} would take even that
+388 | reg=civilian,family|tmp=fresh | I don't trust anybody enough to walk with them, not after {den}, they acted friendly too, at first
+389 | reg=civilian,family|tmp=fresh | Please, I can't, my hands still shake, the ones who did this are at {den}, you look like you don't shake
+390 | reg=civilian,family|tmp=fresh | I'm headed to Rosewood alone, sorry, if you go anywhere near {den}, go armed, that's where the robbers are
+391 | reg=civilian,family|tmp=fresh | No, no, I've lost my whole family, I can't lose a stranger too, the robbers who shot my father are at {den}
+392 | reg=civilian,family|tmp=fresh | I told my mother I'd stay put till she gets back, the ones who robbed us went to {den}, please don't get hurt
+393 | reg=civilian,family|tmp=fresh | The Army said stay indoors, so I'm staying, nobody said a word about those crooks at {den}, though
+394 | reg=civilian,family|tmp=fresh | Go with you? I'd be one more thing for you to lose, the people at {den} haven't lost anything, maybe they should
+395 | reg=civilian,family|tmp=fresh | I'm sorry, I'm really sorry, they took my daughter's stuffed rabbit at {den}, who takes that?
+396 | reg=civilian,family|tmp=fresh | No, I tried leaving once, got as far as {den} before they caught me, I'm not trying again
+397 | reg=civilian,family|tmp=fresh | Thank you, honestly, but I'd rather die in my own kitchen, the robbers? They're at {den}, go carefully
+398 | reg=civilian,family|tmp=fresh | I'm not a fighter, I teach piano, taught, the ones who broke my fingers are at {den}
+399 | reg=civilian,family|tmp=fresh | Sorry, no, I keep thinking they'll come back, the robbers from {den}, they said they would
+400 | reg=civilian,family|tmp=fresh | I... I can't, I'm sorry, my friend Marcy is still out there somewhere, they dragged her off to {den}
+401 | reg=civilian,family|tmp=fresh | No, my legs don't work right and my nerve don't either, the ones you want sit at {den}
+402 | reg=civilian,family|tmp=fresh | Thank you, no, I'd be dead weight, there's a crew at {den} that ain't dead weight at all
+403 | reg=civilian,family|tmp=fresh | I'm staying with the grave, it's fresh, the men who made it went back to {den}
+404 | reg=civilian,family|tmp=fresh | I'd slow you down and then I'd get you killed, the robbers are at {den}, go careful
+405 | reg=civilian,family|tmp=fresh | Can't, I promised Wanda I'd be here when she got back, they took her truck to {den}
+406 | reg=civilian,family|tmp=fresh | No thank you, if you head toward {den}, there's a dog tied up there, cut him loose
+407 | reg=civilian,family|tmp=fresh|sex=f | I can't leave, my husband might come back here, but if you want to help people, the robbers are holed up at {den}
+408 | reg=civilian,family|tmp=fresh|sex=f | I can't go with you... but the ones at {den} took our medicine
+409 | reg=civilian,family|tmp=fresh|world=vehicle | Me? No, I'd slow you down, but I watched a truck full of robbers pull into {den} yesterday, just so you know
+410 | reg=civilian,family|tmp=fresh|world=vehicle | I stay by the CB, if you reach {den}, there's a green truck, that truck is theirs
+411 | reg=civilian,family|tmp=fresh|world=building | No, I... no, I keep the porch light on for my son, but the thieves who took our food, they're at {den}
+412 | reg=civilian,family|tmp=fresh|world=building | Go with you? I can barely walk to the mailbox, the ones at {den} killed my neighbor, do some good if you can
+413 | reg=civilian,family|tmp=fresh|world=building | I can't go... not after what happened, the ones at {den} ought to answer for it
+414 | reg=civilian,family|tmp=fresh|world=road | I'd just get us both killed, listen, the people at {den} robbed half the families on my street
+415 | reg=civilian,family|tmp=fresh|world=road | No, not the road, and not anywhere near {den}
+416 | reg=civilian,family|tmp=fresh|world=road | Sorry, I'm the one who stays, somebody cleans out {den}, this road could breathe again
+417 | reg=civilian,family|tmp=fresh|sex=m | I buried my wife in the garden, I'm not leaving her, the ones who did it ride out of {den}
+418 | reg=civilian,family|tmp=fresh|sex=m | No, I carried mail here thirty years, I know every house, the robbers took over {den}, wasn't theirs to take
+419 | reg=family|tmp=fresh | I can't go... somebody should stop the men at {den} before they come here
+420 | reg=civilian,family,rescue|tmp=fresh | I can't, somebody keeps the gate at Cedar Grove, those men came from {den}
+421 | reg=civilian,family,rescue|tmp=fresh | No... I need to stay here, if you're going to {den} be careful
+422 | reg=civilian,worker|tmp=fresh | No, but listen, they come down Tanner Road from {den} every third day, every third
+423 | reg=civilian,worker|tmp=fresh | I'm done walking, the ones who shot Roy are at {den}, Roy Buckner, say his name to 'em
+424 | reg=civilian,worker|tmp=fresh | Not me, if you're going to {den}, be careful
+425 | role=family_woman | I've got a baby and no milk, I can't walk anywhere, they're at {den}, if that helps
+426 | reg=civilian|tmp=fresh|world=building | I don't go past the mailbox anymore, not since {den}, you'll understand when you see it
+427 | role=family_elder | No, hon, I'm seventy-eight, the ones that need seeing to are camped at {den}
+428 | reg=family,civilian|tmp=fresh|world=road | I can't leave, my boy might come up this road, the robbers stay at {den}, everybody knows
+429 | reg=civilian,family|tmp=fresh|hour=17,23 | No, I go inside at dark and I stay inside, the men from {den} come at dark
+
+##### GOSSIP_VISITOR #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu (ziyaretçi) hakkında arkadaşına dedikodu; oyuncu kenardan duyar.
+430 | reg=family,civilian,worker | Y'all hush a minute, you alright, {mister}?
+
+##### GUN_FEAR #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Silahtan/silah sesinden korkuyor.
+431 | tmp=fresh | Oh God oh God {he}'s got a gun-- RUN!
+432 | reg=civilian,family,worker|tmp=fresh | Somebody help me! HELP! {He}'s going to shoot!
+433 | role=family_elder|sex=f | Don't, {g:son|young lady}, don't, I'm an old woman, I'm going
+434 | role=family_youth | MOM! MOMMA! {He}'s got a gun!
+435 | role=family_woman,civilian_woman|tmp=fresh | Please {mister}, I only came out for water! Please!
+436 | tmp=seasoned,veteran | {he}'s got the drop, break off! Break off!
+437 | reg=civilian,family,worker | {he}'s armed! Scatter! SCATTER!
+
+##### LONG_WALK #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Uzun yürüyüşten yakınma ya da yolda laflama.
+438 | tmp=seasoned | How far to {town}? Don't lie to me, either
+439 | tmp=veteran | We'll hit {street} by dark if nobody stops to gawk
+
+##### OUT_OF_AMMO #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Mermisi bitti; ekibe.
+440 | NPC | Nothing left to shoot!
+441 | NPC | I'm out... shit, I'm OUT!
+442 | NPC | That was all I had!
+443 | reg=civilian,family,worker,rescue | I'm out! I'm out of bullets! What do I do?
+444 | reg=civilian,family,worker,rescue | Click, click, it's empty, it's empty!
+445 | reg=civilian,family,worker,rescue | No more shells, I'm out
+446 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | CLICK- no no no no, that's it, that's ALL of them?!
+447 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Empty- the gun's empty- they're coming and it's EMPTY
+448 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Stupid- I should've counted, I should've COUNTED!
+449 | reg=civilian,family,worker,rescue|tmp=fresh | Click, that's it, I'm empty
+450 | reg=civilian,family,worker,rescue|tmp=fresh | Hey, hey, I'm dry here, anyone got a spare?
+451 | reg=civilian,family,worker,rescue|mood=calm | I'm out of ammunition, going hand to hand
+452 | role=family_elder | Oh, dear, it's gone empty, I haven't any more
+453 | role=family_elder | It's clicking, it's just clicking, what's wrong with it?
+454 | role=family_youth | Dad! Dad, it's empty! It's empty, Dad!
+455 | role=family_youth | Wait, how many did it hold? Because it's empty!
+456 | role=family_woman | Out, I'm out, I don't have more, who has more?
+457 | role=family_man | Out of rounds, take the rear, I'm switching
+458 | role=rescue_firefighter | Empty, empty, keep them back a second!
+459 | role=rescue_firefighter | No more rounds, hold them off, I need a moment
+460 | role=rescue_medical | I'm out, I don't know where I'd even find more
+461 | role=rescue_medical | Nothing left in it, I'm so sorry
+462 | role=worker | Out of rounds, out of rounds, that's all I had
+463 | role=worker | Damn thing's empty, I need another way through this
+464 | role=civilian_loner | Empty, switching
+465 | role=civilian_loner | No rounds, moving on
+466 | role=civilian_woman | Out of bullets, I need more, anyone?
+467 | role=civilian_woman | It's empty, help me, help me
+468 | role=civilian_man | Empty, going melee, cover me
+469 | role=civilian_man | Out, out, last round spent
+
+##### PLEAD #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Yalvarıyor (öldürme, bırak).
+470 | role=family_elder | {g:Son|Young lady}, I have grandchildren, I have grandchildren
+471 | role=family_elder | {sir}, I'm eighty-one and I bruise, Point that at the ground, please
+472 | role=family_youth | I'm fifteen, I'm FIFTEEN, please, {mister}
+473 | tmp=seasoned|sex=m | {sir}, please, {Sir}, I'm asking you as a {g:man|woman}
+474 | reg=civilian,family|tmp=fresh | Please, whoever you are, I just want to get home to {town}
+475 | reg=civilian,family|tmp=fresh|sex=m | I cut hair on {street}, I cut everybody's hair, I'm just a barber, please
+
+##### RETREAT #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Geri çekilme; ekibe.
+476 | reg=civilian,family,worker,rescue | {He}'s got a gun! I'm leaving, I'm leaving, don't shoot!
+
+##### SURRENDER #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Teslim olma / canını bağışlama konusu (NPC yalvarmıştı).
+477 | role=rescue_clergy | I'm a preacher, {g:son|young lady}, put it down and I'll pray with you
+
+##### ORD_DROP_OK #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu bu NPC'ye bir emir verdi (eller yukarı, takip et, git, çantayı bırak vb.); NPC'nin oyuncuya cevabı, 'sen'.
+478 | reg=family | Put it down... easy don't give {him} a reason
+
+##### ORD_GROUP_HANDS_UP #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu bu NPC'ye bir emir verdi (eller yukarı, takip et, git, çantayı bırak vb.); NPC'nin oyuncuya cevabı, 'sen'.
+479 | reg=civilian,family | Do what {he} says, everyone, hands up
+480 | reg=civilian,family,worker,rescue|tmp=fresh | Everybody up with 'em!! Do what {he} says, PLEASE!
+481 | reg=civilian,family,worker,rescue|tmp=fresh | ALL of you, hands up!! Do what {he} says!!
+482 | reg=family | Hands up... it's alright just keep them where {he} can see
+
+##### ORD_LEAVE_OK #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu bu NPC'ye bir emir verdi (eller yukarı, takip et, git, çantayı bırak vb.); NPC'nin oyuncuya cevabı, 'sen'.
+483 | reg=civilian,family,worker,rescue|tmp=fresh | Come on, come on, quick, quick, before {he} changes {his} mind!
+
+##### ORD_REFUSE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu bu NPC'ye bir emir verdi (eller yukarı, takip et, git, çantayı bırak vb.); NPC'nin oyuncuya cevabı, 'sen'.
+484 | reg=family | No, {sir}, not a chance, and shame on you for asking
+
+##### ORD_RESIST_FIGHT #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu bu NPC'ye bir emir verdi (eller yukarı, takip et, git, çantayı bırak vb.); NPC'nin oyuncuya cevabı, 'sen'.
+485 | reg=worker | Not today, {g:pal|lady}, not a chance
+486 | reg=civilian,family,worker,rescue | {he} ain't taking it!! Grab it back, GRAB it!
+
+##### ORD_ROBBED_RELIEF #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu NPC'yi soydu; NPC'nin tepkisi (rahatlama ya da kaçış).
+487 | reg=civilian,family | I thought {he}'d shoot us, I really did
+488 | reg=civilian,family | Okay, breathe, {he}'s gone
+489 | reg=civilian,family,worker,rescue|tmp=fresh | {he}'s gone... {he}'s really gone, oh thank God, we're okay
+490 | reg=civilian,family,worker,rescue|tmp=fresh | Is {he} gone? Is {he} really gone? Oh God, I'm shaking, I'm shaking so hard
+491 | reg=civilian,family,worker,rescue|tmp=seasoned | {he} took the stuff, but we kept the skin, count your blessings
+492 | reg=civilian,family,worker,rescue|tmp=seasoned | Well, {he} got the stuff, but we're still breathing, that's something
+493 | reg=civilian,family,worker,rescue|tmp=seasoned | {he} got the stuff, but we kept our skin, that's something
+
+##### ORD_ROBBED_RUN #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncu NPC'yi soydu; NPC'nin tepkisi (rahatlama ya da kaçış).
+494 | reg=civilian,family | {he} took everything, run, just run
+495 | reg=rescue | Quickly, before {he} changes {his} mind
+496 | reg=civilian,family,worker,rescue|tmp=fresh | {he} took it all!! Every last bit, God, I can't stop shaking
+497 | reg=civilian,family,worker,rescue|tmp=fresh | {he} took everything, everything, we've got to go, we've got to go now!!
+498 | reg=civilian,family,worker,rescue|tmp=fresh | Oh God, run, run, {he} might change {his} mind!
+499 | reg=civilian,family,worker,rescue|tmp=fresh | {he} cleaned us out!! Everything we had!! Go, GO!
+500 | reg=civilian,family,worker,rescue|tmp=fresh | Please don't let {him} come after us, Jesus, please
+501 | reg=civilian,family,worker,rescue|tmp=seasoned | That bastard, that low-down bastard, I'll remember {his} face
+502 | reg=civilian,family,worker,rescue|tmp=seasoned | Go, just walk, {he}'s got what {he} wants- keep walking
+503 | reg=civilian,family,worker,rescue|tmp=seasoned | That son of a bitch, that low-life piece of shit, I'll find {him}
+504 | reg=civilian,family,worker,rescue|tmp=seasoned | Go, go, go, get out of {his} sight
+505 | reg=civilian,family,worker,rescue|tmp=seasoned | Go, go, {he} might change {his} mind
+506 | reg=civilian,family,worker,rescue|tmp=seasoned | Son of a bitch took it all, damn {him} to hell
+507 | reg=family | Hurry... don't look at {him} just keep going
+508 | reg=family | Quick... don't look at {him} keep moving!
+
+##### PANIC #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Panik anı.
+509 | reg=civilian,family,worker,rescue|tmp=fresh|day=0,2|mood=fear | Nonono, wait, that's my arm, let go of my ARM!
+510 | reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear | Backing up, backing up, backing into something, oh God!
+511 | reg=civilian,family,worker,rescue | {He} has a knife! {He} has a knife!
+512 | reg=civilian,family,worker,rescue | {He}'s got a bat! Stay away from {him}!
+513 | reg=civilian,family,worker,rescue | {He}'s going to punch me! Somebody stop {him}!
+514 | reg=civilian,family,worker,rescue | {He}'s driving at us! Run!
+515 | reg=civilian,family,worker,rescue | {He}'s swinging it! Back up!
+
+##### PANIC_DAY_GROUP #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Salgının ilk günlerinde panik (zombi görme, silah sesi, saklanma, grup halinde).
+516 | reg=civilian,family,worker,rescue|tmp=fresh|day=0,4|mood=fear | Don't let go of the stroller, don't let go, it's the only one we've got
+
+##### PARTY_JOIN_OK #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncunun ekibine katılmayı kabul ediyor.
+517 | reg=civilian,family,worker,rescue | Come on in, {name}, there's room, we could use the hands
+
+##### PARTY_KICK #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Bu NPC oyuncunun ekibinde ya da ekibe girmek istiyor; oyuncuya konuşuyor, 'sen'.
+518 | reg=civilian,family,worker,rescue | I'm sorry, {name}, we can't keep traveling with you, please go
+
+##### PARTY_LAG #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Bu NPC oyuncunun ekibinde ya da ekibe girmek istiyor; oyuncuya konuşuyor, 'sen'.
+519 | reg=civilian,family,worker,rescue | {name}, keep up! We can't wait forever
+
+##### PARTY_LEAVE_OK #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Bu NPC oyuncunun ekibinde ya da ekibe girmek istiyor; oyuncuya konuşuyor, 'sen'.
+520 | reg=civilian,family,worker,rescue | Aw, alright... you were good company, {name}, I'll miss you
+
+##### PARTY_LEFT_BEHIND #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Bu NPC oyuncunun ekibinde ya da ekibe girmek istiyor; oyuncuya konuşuyor, 'sen'.
+521 | reg=civilian,family,worker,rescue | We can't stay here any longer, good luck, {name}, really
+
+##### PARTY_TASK_DONE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+522 | reg=civilian,family,worker,rescue | Thank you, {name}, that really helps all of us
+
+##### PARTY_TASK_FAIL #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+523 | reg=civilian,family,worker,rescue | We were counting on you, {name}, never mind, we'll manage
+
+##### PARTY_TASK_NOT_YET #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+524 | reg=civilian,family,worker,rescue | I don't think that's it yet, {name}
+
+##### PARTY_TASK_SCOUT #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+525 | reg=civilian,family,worker,rescue | {name}, could you check the building I've marked on your map? Tell us what's in there
+
+##### PARTY_TASK_WATCH #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Oyuncunun verdiği görev (yiyecek/su/ilaç bul, keşif, nöbet vb.) hakkında oyuncuya.
+526 | reg=civilian,family,worker,rescue | Would you keep watch for a while, {name}? Stay near us and shout if anything shows up
+
+##### PARTY_WARN_HORDE #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Ekip arkadaşı olarak oyuncuyu tehlikeye karşı uyarıyor.
+527 | reg=civilian,family,worker,rescue | That's a lot of them! {name}, get back here!
+
+##### PARTY_WARN_ZOMBIES #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Ekip arkadaşı olarak oyuncuyu tehlikeye karşı uyarıyor.
+528 | reg=civilian,family,worker,rescue | {name}, some of them up ahead, get behind me
+
+##### PASSING_NPC_GREET #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Yoldan geçerken başka bir NPC'yi ya da grubu selamlıyor; oyuncu kenardan duyar.
+529 | reg=civilian | You folks from town? Anybody left in {town}?
+
+##### PASSING_PLAYER #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Yoldan geçerken oyuncuya laf atıyor, 'sen'.
+530 | reg=worker,civilian|tmp=seasoned | Wickham's got feed but no food, that difference matters
+531 | role=family_elder,civilian_woman | Bless your heart, you look worn out
+532 | reg=family|st=friendly,neutral | Mind the squeaky board, the cat is asleep on it, and she has opinions
+533 | reg=family|st=friendly,neutral | Do you know if anyone's holding church? Even a prayer circle?
+534 | reg=worker|st=friendly,neutral | Twenty-two years at the plant and the world ends on my day off
+535 | reg=worker|st=friendly,neutral | Foreman's gone, so I'm the foreman, congratulations to me
+536 | reg=worker|st=friendly,neutral | You got a wrench? Never mind, I got one, habit
+537 | reg=worker|st=friendly,neutral | Anybody over there still got a job? I'll trade you mine
+538 | reg=worker|st=friendly,neutral | Foreman always said hard work pays off, I'd like a word with him
+539 | reg=worker|st=friendly,neutral | Hey, we're short a hand, if you're feeling friendly, no pay, just beans
+540 | reg=worker|st=friendly,neutral | Sawmill's quiet now, no more whine, I miss the whine
+541 | reg=rescue|st=friendly,neutral | Hi. We're not the Army, if that's what you were hoping
+542 | reg=rescue|st=friendly,neutral | We've got a first aid kit with a few things left, just holler
+543 | reg=civilian,family,worker,rescue|rep=bad | That's the one folks whisper about, don't get near
+544 | reg=civilian,family,worker,rescue|rep=bad | I know your face, and I'd rather not
+545 | reg=civilian,family,worker,rescue|rep=bad | Folks said you'd come through here, I hoped they were wrong
+546 | reg=civilian,family,worker,rescue|rep=bad | Word gets around, and yours isn't nice
+547 | reg=civilian,family,worker,rescue|rep=bad | We've all heard what you did, so, no thanks
+548 | reg=civilian,family,worker,rescue|rep=bad | Folks warn each other about you, so don't be surprised when nobody waves back at you
+549 | reg=civilian,family,worker,rescue|rep=good | Folks talk about you, you know. Mostly good
+550 | reg=civilian,family,worker,rescue|rep=good | You're looking thin. Somebody ought to feed you a real supper
+551 | reg=civilian,family,worker,rescue|rep=good | Oh- hey, uh... bye, I guess
+552 | reg=civilian,family,worker,rescue|rep=good | There you are, heard you've been helping folks, thank you
+553 | reg=civilian,family,worker,rescue|rep=good | I heard about you, nothing but good, hi
+554 | reg=civilian,family,worker,rescue|rep=good | That's the one I was telling you about, don't crowd them
+555 | reg=civilian,family,worker,rescue|rep=good | Hi. You're a good egg, that's what folks say
+556 | reg=civilian,family,worker,rescue|rep=good | You're the one who's been helping people, right?
+557 | reg=civilian,family,worker,rescue|rep=good | Folks say when you show up, you can relax a bit
+558 | reg=civilian,family,worker,rescue|rep=good | Hello, stranger, everybody's got something nice to say about you
+559 | reg=civilian,family,worker,rescue|rep=good | Everybody says you're one of the good ones, and from here you look like it
+560 | reg=civilian,family,worker,rescue|rep=best | I told my kids about you, can I tell them I saw you?
+561 | reg=civilian,family,worker,rescue|rep=best | We've been praying for somebody like you, and here you are
+562 | reg=civilian,family,worker,rescue|rep=best | I'm gonna cry, sorry, I'm gonna cry, it's just you
+563 | reg=civilian,family,worker,rescue|rep=best | Say something, anything, so I can remember it
+564 | reg=civilian,family,worker,rescue|rep=best | I'll be telling this story for years, to anybody who'll sit still for it
+565 | reg=civilian,family,worker,rescue | Stay down, {g:man|lady}, it's bad around here!
+566 | reg=family|st=friendly,neutral | {He} looks lost, poor thing
+567 | reg=worker|st=friendly,neutral | Somebody's out there, {he}'s by {himself}
+568 | reg=worker|st=friendly,neutral | Wave at {him}, no, don't, never mind
+569 | reg=worker|st=friendly,neutral | Anybody know {him}? Looks like {he} knows where {he}'s going
+570 | reg=worker|st=friendly,neutral | Not one of ours, but {he} walks like a person, so that's something
+571 | reg=worker|st=friendly,neutral | {He}'s heading straight into {town}, God help {him}
+572 | reg=worker|st=friendly,neutral | Don't stare, let {him} pass, we don't need a fight today
+573 | reg=civilian,family,worker,rescue|rep=worst | Oh God, that's {him}, that's the one from the stories
+574 | reg=civilian,family,worker,rescue|rep=worst | Get inside, get inside, it's {him}!
+575 | reg=civilian,family,worker,rescue|rep=worst | Everybody stay quiet, maybe {he}'ll walk on by
+576 | reg=civilian,family,worker,rescue|rep=worst | My heart's going a hundred miles an hour, it's really {him}
+577 | reg=civilian,family,worker,rescue|rep=worst | It's {him}!
+578 | reg=civilian,family,worker,rescue|rep=best | That's {him}, that's actually {him}, I'm shaking
+579 | reg=civilian,family,worker,rescue|rep=best | It's {him}
+580 | reg=civilian,family,worker,rescue|rep=best | Look... there {he} is
+581 | reg=civilian|tmp=fresh|st=friendly,neutral | Sorry, I'm jumpy, I thought you were one of them
+582 | reg=civilian|tmp=fresh|st=friendly,neutral | Whoever you're with, tell them I said hi, I guess
+583 | reg=civilian|tmp=fresh|st=friendly,neutral | You hear the helicopters earlier? Which way did they go?
+584 | reg=civilian|tmp=fresh|st=friendly,neutral | Wait, wait, don't go that way, I heard a noise, I think it's nothing
+585 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=sad | I keep waving at people who aren't there, so, hi
+586 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=funny | Hell of a week for the end of the world, huh?
+587 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=funny | You wouldn't happen to be carrying lunch? Worth asking
+588 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=warm | Hey, good to see another face, really good
+589 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=warm | Hi, you got anybody looking after you?
+590 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=angry | Don't stare, I've had a day, a whole week of days
+591 | reg=civilian|tmp=fresh|st=friendly,neutral|mood=grim | Hope you've got somebody to bury you, I do, I think
+592 | reg=civilian|tmp=fresh|st=careful | Not coming any closer, no offense, okay?
+593 | reg=civilian|tmp=fresh|st=careful | I've got a bat and I'm not afraid to look stupid
+594 | reg=civilian|tmp=fresh|st=careful | Don't take this wrong, you can't come this way
+595 | reg=civilian|tmp=fresh|st=careful | You just- go around, please, around
+596 | reg=civilian|tmp=fresh|st=careful | I can see you, you can see me, let's leave it there
+597 | role=civilian_loner|st=friendly,neutral | Found a dog yesterday, then lost him, so I'm feeling sorry for myself
+598 | role=civilian_loner|st=friendly,neutral | Nobody told me I'd miss people, and here I am
+599 | reg=family|tmp=fresh|st=friendly,neutral | Hello... we're still here that's about all I know what to say
+600 | reg=family|tmp=fresh|st=friendly,neutral|mood=warm | Hi. Hello. You look like you need a real meal
+601 | reg=family|tmp=fresh|st=friendly,neutral|mood=sad | My mother's gone, I'm just walking, sorry
+602 | reg=family|tmp=fresh|st=friendly,neutral|mood=angry|world=building | Can't a person go to the mailbox without a parade
+603 | reg=family|st=careful | That's close enough for today
+604 | role=family_youth|st=friendly,neutral | My Walkman died, so I'm just listening to the quiet, it's awful
+605 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|hour=5,10 | Morning, no coffee, so don't expect much
+606 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=11,13 | Noon already? Lord, where'd the morning go
+607 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=11,13 | Can't remember the last time I had a hot lunch, a real one
+608 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=13,17 | Afternoon, you look like you've been walking all day
+609 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=13,17 | Hey there, afternoon, still got some daylight left
+610 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=13,17 | Everybody's napping, the dead and the living, it's that kind of afternoon
+611 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=17,20 | Supper time, if anybody's still doing that
+612 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=21,4 | Dark's a bad time to be out, you know that?
+613 | reg=civilian,family,worker,rescue|st=friendly,neutral|hour=21,4 | Bright moon, good for walking, bad for hiding
+614 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|hour=21,4 | Night shift, same as before, different pay
+615 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|hour=21,4 | Quiet night, I don't trust it
+616 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|hour=21,4 | Quiet nights are the only good nights
+617 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=hot | Ninety-six in the shade, if there was any shade
+618 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=hot | You drink anything today? You're a little red
+619 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=hot | Could use a pool, any pool, even a dirty one
+620 | reg=civilian|tmp=fresh|st=friendly,neutral | You headed into {town}? I wouldn't
+621 | reg=family|tmp=fresh|st=friendly,neutral|mood=funny | Hello {g:walking man|walking lady}... sorry I don't know your name
+622 | role=family_elder|st=friendly,neutral | You look thin, {g:son|hon}, you eating anything?
+623 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=fog | Fog's so thick you hear everything before you see it
+624 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=storm | Get under cover, it's about to open up
+625 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=snow | Don't touch the snow, I read that somewhere, maybe it's wrong
+626 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=autumn | Leaves are turning, pretty, who cares
+627 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=autumn | Cooler mornings, at least, I'll take that
+628 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=autumn | Autumn smells like woodsmoke and rot, and I'm tired of both
+629 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=winter | Winter's coming and I'm not ready, I'm not even close
+630 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=winter | Winter used to mean cocoa, now it means firewood
+631 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=spring | Spring was the best part, wasn't it, back when
+632 | reg=worker|st=friendly,neutral|mood=angry|world=road | Goddamn road crew never filled that pothole, and now this
+633 | reg=worker|st=friendly,neutral|mood=sad | Haven't heard from Dottie since Friday, if you see a short woman in a blue Pontiac
+634 | reg=worker|st=friendly,neutral|mood=sad | Lost my whole crew by Saturday, so, I'm just walking...
+635 | reg=worker|st=friendly,neutral|mood=grim | Know what I did Friday? Worked my shift, can you believe that
+636 | reg=worker|st=friendly,neutral|mood=warm | Hey, good to see you, honest, I keep running into dead ends
+637 | reg=worker|st=friendly,neutral|day=0,4 | Is it a strike? Is that what this is? Tell me it's a strike
+638 | reg=worker|st=friendly,neutral|day=0,4 | I walked off the line, there's something wrong with half the guys
+639 | reg=worker|st=friendly,neutral|day=0,4 | You hear that on the radio? About the rabies? That's crazy
+640 | reg=worker|st=friendly,neutral|day=0,4 | I punched out at four and drove home through hell, I'm not exaggerating
+641 | reg=worker|st=careful | I don't know you, you don't know me, let's keep it that way
+642 | reg=worker|st=hostile | Stay out of range, I'm warning you
+643 | role=rescue_firefighter|st=friendly,neutral | Station's got coffee, and I use the word loosely
+644 | role=rescue_medical|st=friendly,neutral | Clean water first, then food, then I'll look at your foot
+645 | role=rescue_medical|st=friendly,neutral|mood=grim | Anybody bit goes in the back room, that's all I'll say
+646 | role=rescue_medical|st=friendly,neutral|mood=calm | You're breathing fine, color's fine, keep walking
+647 | role=rescue_clergy|st=friendly,neutral | Been afraid since Friday. Hard to get a prayer out like this
+648 | role=rescue_clergy|st=friendly,neutral|mood=warm | Welcome, welcome, any friend of the Lord's is a friend of mine
+649 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=14,29 | I eat when I find it, sleep when I can, that's my schedule
+650 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=30,9999 | I forgot what the news sounds like
+651 | reg=civilian,family,worker,rescue|st=friendly,neutral | Oh... hello, didn't mean to stare
+652 | reg=civilian,family,worker,rescue|st=careful | We'll go around, you go around, okay?
+653 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey, {mister}, wait up a second
+654 | reg=civilian,family,worker,rescue|st=friendly,neutral | Excuse me, {sir}, did you come from the east side?
+655 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Sir}, are you alone? You shouldn't be alone
+656 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey there, {g:buddy|miss}, got a minute?
+657 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sorry, {sir}, I don't mean to stare, I'm just so relieved
+658 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey, {g:man|lady}, you doing okay out there?
+659 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Sir}, over here, please, one question
+660 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hi, {mister}, you wouldn't happen to know where the evacuation is?
+661 | reg=civilian,family,worker,rescue|st=friendly,neutral | {Mister}, you're a long way from anywhere, aren't you?
+662 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hey, {g:pal|ma'am}, don't go that way, it's a dead end
+663 | reg=civilian,family,worker,rescue|st=friendly,neutral | Say, {sir}, spare a cigarette? I'll owe you
+664 | reg=civilian,family,worker,rescue|st=friendly,neutral | Somebody's coming, {he}'s alone
+665 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hold on, don't wave yet, watch how {he} walks
+666 | reg=civilian,family,worker,rescue|st=friendly,neutral | Okay, {he} looks normal, I think
+667 | reg=civilian,family,worker,rescue|st=friendly,neutral | Anybody know {him}? No? Me neither
+668 | reg=civilian,family,worker,rescue|st=friendly,neutral | {He}'s got a pack, so {he}'s been traveling
+669 | reg=civilian,family,worker,rescue|st=friendly,neutral | Don't stare, you'll scare {him}
+670 | reg=civilian,family,worker,rescue|st=friendly,neutral | Wait, {he}'s not limping, that's a good sign
+671 | reg=civilian,family,worker,rescue|st=friendly,neutral | Let {him} pass, it's easier
+672 | reg=civilian,family,worker,rescue|st=friendly,neutral | {He}'s not running, so that's good
+673 | reg=civilian,family,worker,rescue|st=friendly,neutral | {He} looks hungry, doesn't {he}?
+674 | reg=civilian,family,worker,rescue|st=friendly,neutral | Shh, {he}'s looking over here
+675 | reg=civilian,family,worker,rescue|st=friendly,neutral | Is {he} one of ours? No? Alright
+676 | reg=civilian,family,worker,rescue|st=friendly,neutral | Somebody tell {him} not to go that way
+677 | reg=civilian,family,worker,rescue|st=friendly,neutral | {He}'s heading for the bridge, someone say something
+678 | reg=civilian,family,worker,rescue|st=friendly,neutral | Smile at {him}, smile, we're nice, remember?
+679 | reg=civilian,family,worker,rescue|st=friendly,neutral | Is {he} bitten? Can you see {his} arms?
+680 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'll bet {he}'s tired, I'd be tired
+681 | reg=civilian,family,worker,rescue|st=friendly,neutral | Nobody move, {he} hasn't noticed us yet
+682 | reg=civilian,family,worker,rescue|st=friendly,neutral | {He}'s waving, wave back, wave back
+683 | reg=civilian,family,worker,rescue|st=friendly,neutral|world=road | {Sir}, careful, the road's a mess past the bridge
+684 | reg=civilian,family,worker,rescue|st=friendly,neutral|psex=f|hour=5,10 | Morning, {sir}, are you alone?
+
+##### RELOAD #####
+# Dünyada, NPC'nin başının üstünde birkaç saniye görünen yazı. Oyuncu yanından geçerken, yakınında dolaşırken ya da olay anında görür; kimse cevap vermez, söylenip geçilen kısa söz. Bir bakışta okunacak, ağızdan çıktığı gibi olmalı. Şarjör değiştiriyor/silahı dolduruyor; ekibe 'koruyun'.
+685 | NPC | Need a second to reload!
+686 | NPC | Damn it, let me reload!
+687 | NPC | Almost-- let me reload!
+688 | NPC | Stay with me while I reload!
+689 | NPC | Keep your eyes up, I'm reloading
+690 | NPC | Wait, wait, I need to reload
+691 | NPC | Reloading, don't rush me!
+692 | reg=civilian,family,worker,rescue|tmp=fresh | I'm reloading! Hey, I'm reloading! Don't go anywhere!
+693 | reg=civilian,family,worker,rescue|tmp=fresh | My hands are shaking, give me a second!
+694 | reg=civilian,family,worker,rescue|tmp=fresh | Hang on, reloading, give me a second
+695 | reg=civilian,family,worker,rescue|tmp=fresh | Gotta reload, cover me for a sec
+696 | reg=civilian,family,worker,rescue|tmp=fresh | Loading, almost there, almost-
+697 | reg=civilian,family,worker,rescue|tmp=fresh | One moment, one moment, I'm reloading
+698 | reg=civilian,family,worker,rescue|tmp=fresh | Let me load up, keep them off me
+699 | reg=civilian,family,worker,rescue|tmp=fresh | Hang on, I'm reloading, stay right where you are
+700 | reg=civilian,family,worker,rescue|tmp=fresh | Oh, that's empty, hang on, loading more
+701 | reg=civilian,family,worker,rescue|tmp=fresh | Need more ammo in this thing, hold on
+702 | reg=civilian,family,worker,rescue|tmp=fresh | Putting in a fresh load, don't wait on me
+703 | reg=civilian,family,worker,rescue|tmp=fresh | One sec, one sec, almost loaded
+704 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Hold on- hold on- reloading, RELOADING, don't let them get me!
+705 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Come on come on come on, load, LOAD, why are my hands shaking-
+706 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Uhh- the, the bullets, where do the bullets- there! There!
+707 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Dropped one, I dropped one, forget it, forget it, just go in
+708 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Wait for me, wait, wait, I'm putting more in, one second
+709 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Shit, fumbling it, come on... THERE, it's in!
+710 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Gimme a second, a second, I'm trying to- oh God, it won't- there!
+711 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | Go in, you stupid thing, GO IN- click- okay, okay!
+712 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | My fingers won't work, why won't my fingers WORK?
+713 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | I'm reloading! Don't let them near me! I'M RELOADING!
+714 | reg=civilian,family,worker,rescue|tmp=fresh|mood=fear | I can't see what I'm doing, I can't see, just- feel it, feel it-
+715 | reg=civilian,family,worker,rescue|tmp=seasoned | Gotta reload, stay with me
+716 | reg=civilian,family,worker,rescue|tmp=seasoned | Changing mags, cover
+717 | reg=civilian,family,worker,rescue|tmp=seasoned | Loading up, give me a beat
+718 | reg=civilian,family,worker,rescue|tmp=seasoned | I'm reloading, don't charge in yet
+719 | reg=civilian,family,worker,rescue|tmp=seasoned | Two seconds, I'm reloading, no more
+720 | reg=civilian,family,worker,rescue|tmp=seasoned | Let me get this loaded, keep watching
+721 | reg=civilian,family,worker,rescue|tmp=seasoned | Fill it back up, quick, quick, quick
+722 | reg=civilian,family,worker,rescue|tmp=seasoned | Loading, keep your heads down while I do
+723 | reg=civilian,family,worker,rescue|tmp=seasoned | Swap, swap, done, back in the fight
+724 | reg=civilian,family,worker,rescue|tmp=seasoned | Eyes on them while I reload, thanks
+725 | reg=civilian,family,worker,rescue|tmp=seasoned|mood=angry | Hold your damn horses, I'm reloading, I'M RELOADING
+726 | reg=civilian,family,worker,rescue|tmp=seasoned|mood=angry | I'm reloading, shut up, I know, I KNOW
+727 | reg=civilian,family,worker,rescue|mood=calm | Gotta reload, back in a moment
+728 | reg=civilian,family,worker,rescue|mood=calm | Changing out, I've got it
+729 | reg=civilian,family,worker,rescue|mood=calm | Loaded, ready, go on
+730 | role=family_elder | My old fingers, hold on, honey, they're slow
+731 | role=family_youth | I'm reloading! Don't look at me, look at them!
+732 | role=rescue_firefighter | Keep them away from me, I'm reloading
+733 | role=rescue_firefighter | Never thought I'd do this on the job, hold on, loading
+734 | role=rescue_medical | I'm a medic, not a soldier, give me a second to reload
+735 | role=rescue_medical | Hands are slippery, wait, almost done
+736 | role=worker | Aw hell, reloading, give me a sec, boys
+737 | role=worker | Loading up, loading up, don't wait on me
+738 | role=worker | Gotta reload, damn thing's empty
+739 | role=civilian_loner | Bear with me, bear with me, I'm reloading
+740 | role=civilian_loner | Out, swapping, hold them

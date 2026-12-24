@@ -1,0 +1,411 @@
+# ESKI31RD_13.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_13.txt. Yalnızca N | Türkçe yaz. 4441–4810 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_SMOKE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "got a smoke" / "got a cigarette" / "got a light"
+4441 | reg=civilian,family,worker,rescue|st=friendly,neutral | One left, it's yours, I can't watch you suffer, too
+4442 | reg=civilian,family,worker,rescue|st=friendly,neutral | A smoke? I quit, in May, and I'm sorry I did, because I'd love one right now
+4443 | reg=civilian,family,worker,rescue|st=friendly,neutral | Smokes? I wish, I've been out for days, I've been chewing on a toothpick like a maniac
+4444 | reg=civilian,family,worker,rescue|st=friendly,neutral | Got one cigarette left, and I'm saving it, don't take it personally
+4445 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sorry, no, I'm a non-smoker, but if I found a pack, I'd start tomorrow
+4446 | reg=civilian,family,worker,rescue|st=friendly,neutral | You and me both, friend, I'd kill for a cigarette, I'd kill for a light
+4447 | reg=civilian,family,worker,rescue|st=friendly,neutral | A light? sure, I've got a match, but no smokes, funny how that works
+4448 | reg=civilian,family,worker,rescue|st=friendly,neutral | Never smoked, never had a reason to, but today I'm tempted
+4449 | reg=civilian,family,worker,rescue|st=friendly,neutral | Last pack I had, I traded for bandages, best trade I ever made, worst trade I ever regretted
+4450 | reg=civilian,family,worker,rescue|st=careful | No cigarettes, please move along
+4451 | reg=civilian,family,worker,rescue|st=careful | Smokes? for you? dream on!
+4452 | reg=law|st=friendly,neutral | Don't smoke on duty, but I've got a pack in the glove box, if you're desperate
+4453 | reg=law|st=careful | Not while I'm on duty, move on
+4454 | reg=military,swat,elite|st=friendly,neutral | Smokes are rationed, I don't have extra
+4455 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Hah, everybody wants smokes, everybody's out
+4456 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | I'd kill for one myself, ask the next guy
+4457 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Smokes? That's a luxury, friend, you can't afford it
+4458 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Cigarettes? You'll get a fist
+4459 | st=friendly,neutral | Out of them, out for days, honestly
+4460 | role=civilian_loner | Roll my own from leaf, if you've got papers, I've got tobacco
+4461 | role=family_elder | Dear, I gave those up in '72, but my husband would've shared
+4462 | reg=raider|st=neutral,careful | A smoke? Man, I'd kill for one, ask me again when I've found a pack
+4463 | reg=raider|st=neutral,careful | Got a light, but no cigarettes, how's that for irony
+4464 | reg=raider|st=neutral,careful | You want a cigarette? Join the club, we're all desperate
+4465 | reg=raider|st=neutral,careful | Last pack went three days ago, and I've been irritable ever since, so tread lightly
+4466 | reg=raider|st=hostile | Smoke? I'll give you smoke, from the barrel of a gun!
+4467 | reg=raider|st=friendly | I've got one left, I've been saving it, but you look like you need it more
+4468 | reg=gang|st=neutral,careful | Smoke? Even the dealers are out, the whole neighborhood's shaking
+4469 | reg=gang|st=neutral,careful | Wish I had one, my hands are trembling
+4470 | reg=gang|st=neutral,careful | Check the gas station, maybe there's a pack under the counter
+4471 | reg=gang|st=hostile | Smoke? I'll light you up!
+4472 | reg=gang|st=friendly | Split one with you, if you've got a light
+4473 | reg=club|st=neutral,careful | Out of tobacco for two days, and I'm ready to murder somebody
+4474 | reg=club|st=neutral,careful | Got some rolling papers, but no leaf, anyone got leaf?
+4475 | reg=club|st=hostile | Smoke? How about I put you on the ground instead
+4476 | reg=club|st=friendly | Here, I've got half a cigarette, we'll share
+4477 | reg=club|st=friendly | Here, prospect, don't get used to it
+4478 | reg=crime|st=neutral,careful | I don't smoke, and if I did, I'd be a bit more discriminating about whom I share with
+4479 | reg=crime|st=neutral,careful | I could acquire some, if you're interested
+4480 | reg=crime|st=friendly | Not at the moment, but perhaps later
+4481 | reg=prison|st=neutral,careful | Smokes were currency in there, I'd trade anything for a pack
+4482 | reg=prison|st=neutral,careful | I'd kill for a cigarette, honestly, don't tempt me
+4483 | reg=prison|st=neutral,careful | No smokes, no nothing, I'm clean, nobody's gonna find me
+4484 | reg=prison|st=neutral,careful | Cigarettes were money inside before any of this, I'm rich now, you're not getting one
+4485 | reg=prison|st=hostile | Don't ask me for a smoke, I'm shaking enough already!
+4486 | reg=prison|st=friendly | I wish, I really do, I'd give you my last one
+4487 | reg=outlaw|st=neutral,careful | Roll your own with dried leaves, tastes awful, but it's something
+4488 | reg=outlaw|st=neutral,careful | Tobacco's worth more than ammo to some folks
+4489 | reg=outlaw|st=friendly | I've got a pouch of tobacco, you can have a pinch
+4490 | reg=outlaw|st=friendly | Here, light off mine, now you owe me, and I remember debts
+4491 | role=deserter|st=neutral,careful|world=building | I quit, thank God, or I'd be climbing the walls
+4492 | reg=law|st=neutral,careful | I don't smoke on duty
+4493 | reg=law|st=neutral,careful | No, and I'm trying to quit anyway
+4494 | reg=law|st=hostile | Smoking is the least of your concerns
+4495 | reg=law|st=friendly | Sorry, friend, I'm out too
+4496 | role=law_sheriff|st=neutral,careful | Quit twenty years ago, and I'm glad every day now
+4497 | reg=military|st=neutral,careful | Smoking is prohibited in this area
+4498 | reg=military|st=neutral,careful | No, and I wouldn't share if I did
+4499 | reg=military|st=hostile | No smoking, that's an order
+4500 | reg=military|st=friendly | Sorry, friend, I don't smoke, but I wish I did right now
+4501 | role=soldier_nco|st=neutral,careful | Smoke break's over, soldier
+4502 | role=soldier_green|st=neutral,careful | I don't smoke, but I'd start if it helped
+4503 | role=mercenary|st=neutral,careful | I charge extra for cigarettes
+4504 | role=militia|st=neutral,careful | Pap's got a pipe, but no tobacco left
+4505 | role=militia|st=neutral,careful | We grow our own, but it's not ready yet
+4506 | role=militia|st=friendly | Come by the farm, we'll find you something
+4507 | reg=civilian|tmp=fresh|st=friendly,neutral | I quit in March, twelve years, and I quit in March, can you believe that?
+4508 | reg=civilian|tmp=fresh|st=friendly,neutral | I quit in March, nine days ago I started again, not proud of the timing
+4509 | reg=civilian|tmp=fresh|st=friendly | I found a carton at the gas station, here, take a pack, my hands won't stop shaking anyway
+4510 | reg=family|tmp=fresh|st=friendly,neutral|world=building | Not around the kids, please, there's matches in the kitchen drawer if you just need a light
+4511 | reg=civilian,family|tmp=fresh|st=careful,hostile | No, please, go smoke somewhere else, the smell carries
+4512 | reg=civilian|tmp=seasoned|st=friendly|world=building | Rolled my own since the store ran dry, it's half pipe tobacco, half something off the porch, try one
+4513 | reg=civilian,worker|tmp=seasoned|st=neutral|hour=16,5 | Two left, one's for tonight and one's for when something worse happens, so, no
+4514 | reg=family|role=family_elder|st=friendly | Mamaw's snuff tin is on the mantel, she won't be needing it, help yourself, honey
+4515 | reg=worker|st=friendly | Here, break's over in three minutes, same as always, old habits
+4516 | reg=worker,civilian|tmp=seasoned|st=neutral | I'd give you one, but these are the last Kentucky-grown I'll ever see, tobacco barn burned on the tenth
+4517 | reg=rescue|role=rescue_medical|st=friendly | As a nurse I'm obligated to tell you it's bad for you, as a person, here, keep it low, the glow shows at night
+4518 | reg=rescue|role=rescue_firefighter|st=friendly,neutral | Firehouse guys smoked like chimneys, irony wasn't lost on anybody, take one
+4519 | reg=rescue|role=rescue_clergy|st=neutral,careful | Don't smoke here, not on church steps
+4520 | reg=law,swat|st=neutral,careful | Not on duty, and I'm still on duty, whatever it looks like
+4521 | reg=law,swat|st=hostile | Move along, I'm not your corner store
+4522 | reg=military|tmp=seasoned,veteran|st=neutral,friendly|hour=16,5 | No lights after dark, no smoking, no lighters, you wait till sunup
+4523 | reg=military|tmp=veteran|st=friendly|world=wind | Take the whole pack, I quit when the wind shifted and they smelled us, long story
+4524 | reg=elite | Negative, they smell it
+4525 | reg=outlaw,crime|st=neutral | Smokes are money, I'll sell you three for a can of anything
+4526 | reg=raider,prison|tmp=predator|st=hostile | Sure, I'll put it out on your arm when I'm done, want one now?
+4527 | reg=raider,gang|tmp=predator|st=careful,hostile | Bum a smoke off me? Man, you got brass, empty your pockets and we'll see who's bumming
+4528 | reg=gang|st=neutral|world=vehicle,road | Everybody on this street smokes mine now, whole carton truck, gone, price just went up
+4529 | reg=club|st=neutral,careful,hostile|world=vehicle | Get your own from the truck stop, patches only here
+4530 | reg=family|st=friendly,neutral | Not round the baby, come to the side of the house and I'll split one with you
+4531 | reg=worker|tmp=seasoned|st=friendly,neutral | Got about four left and a Zippo with no fluid, we've all got our problems
+4532 | role=rescue_medical|st=neutral|mood=funny | I'd tell you it'll kill you, then I'd hear myself say it and shut my mouth
+4533 | role=rescue_clergy|st=friendly,neutral | I don't, but Delbert does and he'll trade for about anything, go see Delbert
+4534 | reg=civilian|tmp=seasoned|st=neutral | Smoke at night and everything in half a mile sees the cherry, learned that hard
+4535 | role=law_deputy|st=neutral|mood=funny | There's a carton in the evidence locker, I've thought about it more than I'll admit
+4536 | role=soldier_nco|tmp=veteran|st=neutral | Field strip it after, not for tidiness, so nobody knows how long you sat there
+4537 | role=soldier_green|tmp=fresh|st=neutral | I don't smoke, everybody here smokes, I figure I'm probably going to start
+4538 | reg=club|st=neutral | Pouch and papers, roll your own and it lasts three times as long
+4539 | role=crime_member|st=neutral | Cigarettes are money now, a pack buys a meal, two packs buys a favor
+4540 | role=family_elder|st=friendly,neutral | I dipped forty years and quit in '81, don't start, that's all I've got for you
+4541 | role=civilian_loner|st=careful | No, and you shouldn't out here, you can smell a man smoking a hundred yards off
+4542 | reg=raider,gang|tmp=predator|st=hostile | A smoke, sure, what's in the bag? That's the price, you just ain't heard it yet
+4543 | reg=raider|st=neutral,careful | Smokes? Gone, {g:pal|lady}, all gone, some bastard cleaned out the corner store
+4544 | reg=club|st=neutral,careful | Smoke? {g:Brother|Sister}, nothing would make me happier
+4545 | reg=law|st=friendly | Got a pack of menthols in the visor, go ahead, {sir}, don't flick the butt in the grass, it's dry
+4546 | reg=military|tmp=fresh|st=friendly,neutral | Yeah, {g:man|lady}, I got a pack from the PX, here, don't let the Sergeant see
+
+##### ASK_SNOW #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "have you seen snow like this" / "you ever see snow like this" / "what about the snow"
+4547 | NPC | Not around here, not like this
+4548 | NPC | Seen it up north, never expected it here
+4549 | NPC | It's pretty, I won't lie
+4550 | reg=civilian,family,worker,rescue|st=friendly,neutral | Snow's pretty
+4551 | reg=civilian,family,worker,rescue|st=friendly,neutral | I love it
+4552 | reg=civilian,family,worker,rescue|st=careful | It's snow!
+
+##### ASK_SNOW · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4553 | NPC | and treacherous
+4554 | NPC | both at once
+4555 | NPC | I hate what it hides
+
+##### ASK_SPORTS #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you like sports" / "wildcats fan" / "baseball"
+4556 | reg=civilian,family,worker,rescue|st=friendly,neutral | The Reds! man, I miss the Reds, I miss the radio broadcast, I miss the crack of the bat
+4557 | reg=civilian,family,worker,rescue|st=friendly,neutral | Wildcats basketball, all winter long, nothing beats Rupp Arena on a cold night
+4558 | reg=civilian,family,worker,rescue|st=friendly,neutral | Baseball, mostly, my dad took me to Louisville to see the Bats, we ate peanuts, we lost, we loved it
+4559 | reg=civilian,family,worker,rescue|st=friendly,neutral | Football, Friday nights, the high school team, the band, the cheerleaders, the hot chocolate
+4560 | reg=civilian,family,worker,rescue|st=friendly,neutral | Racing! the Derby, the horses, the hats, I miss the Derby
+4561 | reg=civilian,family,worker,rescue|st=friendly,neutral | I don't follow sports, never did, I'm more of a crossword person
+4562 | reg=civilian,family,worker,rescue|st=friendly,neutral | Fishing counts, right? the biggest bass I ever caught was nine pounds
+4563 | reg=civilian,family,worker,rescue|st=friendly,neutral | We had a softball league at church, I was terrible, I was the worst, and I loved it
+4564 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hoops in the driveway with my boy, rim had no net, ball had no air
+4565 | reg=civilian,family,worker,rescue|st=friendly,neutral | Basketball, mostly, Wildcats, you can't live here without it
+4566 | reg=civilian,family,worker,rescue|st=friendly,neutral | Baseball on the radio, in the evening, with the windows open
+4567 | reg=civilian,family,worker,rescue|st=friendly,neutral | High school football on Friday nights
+4568 | reg=civilian,family,worker,rescue|st=friendly,neutral | I played a little ball in school
+4569 | reg=civilian,family,worker,rescue|st=friendly,neutral | The Derby, every May
+4570 | reg=civilian,family,worker,rescue|st=friendly,neutral | My dad took me fishing every Saturday
+4571 | reg=civilian,family,worker,rescue|st=friendly,neutral | Bowling league
+4572 | reg=civilian,family,worker,rescue|st=friendly,neutral | Softball at the church picnic
+4573 | reg=civilian,family,worker,rescue|st=careful | Sports? Now? You've got to be kidding
+4574 | reg=civilian,family,worker,rescue|st=careful | Sports? Now
+4575 | reg=civilian,family,worker,rescue|st=careful | Sports? You walked up on me to talk about sports? Stay back
+4576 | role=civilian_loner | Hunting season is my sport, and the only trophy I need is a full freezer
+4577 | role=family_elder | Honey, I followed the Cardinals back before television, before anybody cared about the Wildcats
+4578 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | I'm a champion couch potato
+4579 | reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny | Sports? I run from the dead, that's my cardio
+4580 | reg=civilian,family,worker,rescue|st=friendly | We could play a game sometime
+4581 | reg=raider|st=neutral,careful | Sports? I used to bet on the Wildcats every March, lost a car once, still worth it
+4582 | reg=raider|st=neutral,careful | Basketball, mostly, I was a point guard in high school, could've gone somewhere if I hadn't broken my knee
+4583 | reg=raider|st=neutral,careful | Baseball, the Reds, my daddy took me to Riverfront once, best day of my life
+4584 | reg=raider|st=neutral,careful | Football, I guess, though I haven't watched a game since the dead rose
+4585 | reg=raider|st=hostile | Sports? The only game I play is shoot-the-stranger!
+4586 | reg=raider|st=friendly | Man, I miss the Wildcats, do you think they'll ever play again?
+4587 | reg=gang|st=neutral,careful | Basketball, all day, I could ball when I was younger
+4588 | reg=gang|st=neutral,careful | The Cardinals, Louisville born and raised, red through and through
+4589 | reg=gang|st=neutral,careful | Boxing, I used to box at the gym on Broadway, I was decent
+4590 | reg=gang|st=friendly | I wish I could watch a game, just one, even a bad one
+4591 | reg=club|st=neutral,careful | Wildcats basketball, I never missed a game on the radio
+4592 | reg=club|st=neutral,careful | Baseball, the Reds, my daddy's favorite team
+4593 | reg=club|st=friendly | I coached Little League for a decade, I miss it more than I can say
+4594 | reg=crime|st=neutral,careful | Horse racing, naturally, I have a fondness for the Derby
+4595 | reg=crime|st=neutral,careful | I follow the Cardinals, from a respectable distance
+4596 | reg=crime|st=friendly | I used to go to Churchill Downs every first Saturday in May, a fine tradition
+4597 | reg=prison|st=neutral,careful | They had a rec yard, I played basketball, I was decent
+4598 | reg=prison|st=neutral,careful | Sports? I used to watch the Wildcats on a small TV in the common room
+4599 | reg=prison|st=friendly | I miss watching games, it made me feel normal, even in there
+4600 | reg=outlaw|st=neutral,careful | Hunting's my sport, and fishing, and that's about it
+4601 | reg=outlaw|st=neutral,careful | Never cared for ball games, too much noise and not enough fish
+4602 | reg=outlaw|st=friendly | I coached high school football once, no joke
+4603 | reg=law|st=neutral,careful | The department had a softball team, we lost every game, I miss it
+4604 | reg=law|st=neutral,careful | Wildcats basketball, my wife and I had season tickets
+4605 | reg=law|st=friendly | I played baseball in college, had a decent arm, now I just throw it at zombies
+4606 | reg=military|st=neutral,careful | Football, I played linebacker in high school, now I play defensive end in a different league
+4607 | reg=military|st=neutral,careful | The Army-Navy game, the only sports event I ever watched in full
+4608 | reg=military|st=friendly | I miss pickup basketball at the rec center, good times
+4609 | role=soldier_green|st=neutral,careful | I played soccer in high school, I wasn't very good, but I loved running
+4610 | role=militia|st=neutral,careful | High school football, Friday nights, the whole town in the stands
+4611 | role=militia|st=neutral,careful | Tractor pulls at the county fair, now that's sport
+4612 | role=militia|st=friendly | Wildcats basketball on the radio, the whole family gathered around
+4613 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Wildcats, always, we'd have won it all this year if not for that overtime in New Orleans, Daddy cussed for a week
+4614 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Went to the Derby once, lost twelve dollars and got a sunburn on the back of my neck, best day
+4615 | reg=civilian,family|role=family_man,family_woman,civilian_man,civilian_woman|tmp=fresh|st=friendly,neutral | My son plays Little League, played, plays, he batted fourth, coach said he had a real good eye
+4616 | reg=civilian,family|role=family_woman,civilian_woman|tmp=fresh|st=friendly,neutral | I don't know sports, my husband did, he'd yell at the TV so loud the dog hid under the bed
+4617 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Big Blue till I die, which, around here, might not be all that long
+4618 | reg=civilian,family,worker,rescue|st=hostile | Here's a sport, see how fast you can run
+4619 | reg=worker|st=friendly,neutral | Company softball league, we lost to the bank every single year, turns out bankers can hit
+4620 | reg=rescue|role=rescue_firefighter|st=friendly,neutral | Firehouse bowling team, I had a hundred and fifty average and a lot of opinions
+4621 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | Watched the Final Four in the break room with the sound turned way down, we lost in overtime, and I still got paged
+4622 | reg=rescue|role=rescue_clergy|st=friendly,neutral | Church league basketball, I'm a minister, so when I fouled somebody, I fouled them in love
+4623 | reg=law,swat|st=friendly,neutral | Louisville Cardinals, I know, I know, in this county that's a fighting word
+4624 | reg=law,swat|st=friendly,neutral|world=vehicle | Reds games on the radio in the cruiser, night games, that's what summer was
+4625 | reg=law,swat|st=careful,hostile | Not a conversation for right now, keep your distance
+4626 | reg=military|tmp=fresh|st=friendly,neutral | Played safety in high school, second string, we went four and six, coach called me Hands, not a compliment
+4627 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | Ran cross-country, still running, different reasons
+4628 | reg=elite|st=friendly,neutral | No time for it
+4629 | reg=military,elite|st=careful,hostile | Not now, move along
+4630 | reg=outlaw,crime|st=friendly,neutral | Only sport I followed was the horses, my bookie in Louisville owes me sixty bucks, guess he's off the hook
+4631 | reg=outlaw,crime|st=friendly,neutral | Bengals, yeah, I've been miserable a long time, this is just more practice
+4632 | reg=raider,gang,club|st=friendly,neutral | I like hunting, the two-legged kind's more fun
+4633 | reg=prison|st=friendly,neutral | Yard basketball in the pen, no fouls called, out here's the same game, just a bigger yard
+4634 | reg=outlaw,raider,gang,club,crime,prison|st=careful | You're trying real hard to be friendly, why?
+4635 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Only sport going is target practice, wanna be the target?
+4636 | reg=civilian|tmp=fresh|st=friendly,neutral | Wildcats, Obviously, that was fixing to be a good year, too
+4637 | reg=family|st=neutral|mood=sad | My boy was starting at short this year, season made it four games...
+4638 | reg=worker|tmp=seasoned|st=friendly,neutral | Softball league out of the plant, we were in second, second forever, that team
+4639 | role=rescue_medical|st=neutral | I'd watch anything, I worked nights, so I watched whatever was on at four in the morning
+4640 | role=rescue_clergy|st=friendly|mood=funny | Never could get anybody to church on a Derby Saturday, quit trying after '78
+4641 | role=rescue_firefighter|st=neutral|mood=sad | Firehouse against the police every Fourth, we won this year... then, well
+4642 | reg=civilian|tmp=seasoned|st=neutral | Bass tournaments, everybody laughs about it and then everybody watches
+4643 | role=family_elder|st=neutral,friendly|world=window,building | Listened to ball games on a kitchen radio fifty years, radio's still in that window
+4644 | role=law_deputy|st=neutral | I worked the high school games, stood on a sideline getting paid, best detail there was
+4645 | role=law_sheriff|st=neutral | Friday night football and the whole county in one place, sure was easy to find folks
+4646 | role=soldier_nco|tmp=veteran|st=neutral | Post league basketball, I was the old fella who fouled everybody, proud of it
+4647 | role=soldier_green|tmp=fresh|st=neutral|mood=funny | I ran the two mile in school, turns out that one came in handy
+4648 | reg=club|st=neutral | Flat track, little bikes, dirt ovals, everybody bleeding by Sunday, that was living
+4649 | role=crime_member|st=neutral | I took action on ball games, that's all I've got to say about sports
+4650 | reg=raider,gang|tmp=predator|st=hostile | I like the kind where somebody loses and everybody watches, so, all of 'em
+4651 | reg=club|st=neutral,careful | Stock car racing, {g:brother|sister}, the roar of the engines, nothing like it
+4652 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Used to coach girls' softball in {town}, we were terrible, they had fun, I think about those girls
+
+##### ASK_SPORTS · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4653 | NPC | cards, anyway
+
+##### ASK_SPORTS · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4654 | NPC | my whole family cried in March
+4655 | NPC | the band, the cheerleaders, the cold hot chocolate
+4656 | NPC | I was terrible, and I loved it
+4657 | NPC | the hats, the julep, the horses
+4658 | NPC | you haven't lived
+4659 | NPC | that counts as sports, doesn't it?
+4660 | NPC | Thursday nights, the pins, the beer, the laughter
+4661 | NPC | I hit one over the fence once
+
+##### ASK_STAY_WARM #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "how do you stay warm" / "how do you keep warm" / "any trick for staying warm"
+4662 | NPC | Layers, mostly, two pair of socks
+4663 | NPC | Fire when I can, blankets when I can't
+4664 | NPC | A good coat, and I don't sit on the ground
+4665 | NPC | Same as you, probably, I just try not to think about it
+4666 | hour=7,18 | I find a house and I stay put until the sun's up
+4667 | reg=civilian,family,worker,rescue|st=friendly,neutral | Blankets, layers, and hot water in a jug
+4668 | reg=civilian,family,worker,rescue|st=friendly,neutral | Wet is what kills you, so dry socks, hat on
+4669 | reg=civilian,family,worker,rescue|st=friendly,neutral | Eat something greasy and sleep bunched up with somebody
+4670 | reg=civilian,family,worker,rescue|st=careful | Not telling, you'll just steal my trick
+4671 | reg=raider|st=neutral,careful | I steal blankets, I steal coats, I steal what I need
+4672 | reg=gang|st=neutral,careful | Burn trash in a barrel, huddle up, keep moving
+4673 | reg=crime|st=neutral,careful | I own a fireplace, and the means to keep it fed
+4674 | reg=prison|st=neutral,careful | Blankets, as many as I can find, and curl up
+4675 | reg=outlaw|st=neutral,careful | Dry wood, a small fire in a hole, and a thick blanket
+4676 | reg=law|st=neutral,careful | Layers, shared shelter, and a thermos of coffee
+4677 | reg=military|st=neutral,careful | Thermal layers, bivouac, hot rations
+4678 | role=militia|st=neutral,careful | Woodstove, wool, and quilts my wife made
+4679 | NPC | Dry socks, {g:man|lady}, dry socks make all the difference
+4680 | reg=club|st=neutral,careful | Whiskey, leather, and company, {g:brother|sister}
+
+##### ASK_STAY_WARM · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4681 | NPC | and a friend to huddle with
+
+##### ASK_TIME #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "what time is it" / "whats the time" / "got the time"
+4682 | reg=civilian|st=friendly,neutral | My watch stopped Tuesday, late afternoon, I'd guess
+4683 | reg=family|st=friendly,neutral | Almost supper time, not that we have supper
+4684 | reg=worker|st=friendly,neutral | Quitting time, I think, used to be, anyway
+4685 | reg=rescue|st=friendly,neutral | Shift change, whatever shift that is now
+4686 | reg=military|st=friendly,neutral | Oh-nine-hundred, give or take
+4687 | reg=outlaw|st=friendly,neutral | Don't own a watch, sun says afternoon
+4688 | reg=raider|st=friendly,neutral | Time to be somewhere else
+4689 | reg=gang|st=friendly,neutral | Time you moved along
+4690 | reg=prison|st=friendly,neutral | Doesn't matter in the end, hours drag
+4691 | st=friendly,neutral | Time is when the clock on the church tower stops arguing, which it never does
+4692 | reg=civilian,family,worker,rescue|st=careful | Why? you got somewhere to be? somewhere to rob?
+4693 | reg=civilian,family,worker,rescue|st=careful | Buy your own watch
+4694 | reg=civilian,family,worker,rescue|st=careful | Check the sun
+4695 | reg=civilian,family,worker,rescue|st=careful | Look at the sky!!
+4696 | reg=civilian,family,worker,rescue|st=careful | Time's up, that's the time
+4697 | reg=raider|st=hostile | It's time you left, that's what time it is!
+4698 | reg=gang|st=hostile | Time to leave, that's what time it is
+4699 | reg=club|st=hostile | Time you got lost, that's what time it is
+4700 | reg=prison|st=neutral,careful | Time? I don't know, I just count days
+4701 | reg=prison|st=neutral,careful | They took my watch, I lost track
+4702 | reg=prison|st=hostile | Why do you care what time it is?!
+4703 | reg=law,swat|st=careful,hostile | Time for you to step back
+4704 | reg=military|st=careful,hostile | Doesn't matter what time it is, you're leaving now
+4705 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Time for you to empty your pockets
+4706 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Don't have a watch, you do, though, nice one
+4707 | reg=raider,gang|tmp=predator|st=hostile | Time? It's late, it's real late for you in particular
+4708 | reg=club|st=friendly,neutral | Always time to ride, {g:man|lady}
+4709 | reg=worker|st=friendly,neutral | {time}, I'd be on break right now, smoking behind the loading dock, guess I'm on break for good
+4710 | reg=worker|st=friendly,neutral | {time}, punch clock at the plant stopped at 4:17 on Friday, I checked
+4711 | reg=law|st=friendly,neutral|hour=16,5 | By my watch, it's {time}, don't be out after dark
+4712 | reg=swat|st=friendly,neutral | {time}, move on
+4713 | reg=military|st=friendly,neutral | {time}, local, keep your watch set right, it matters more than you'd think
+4714 | reg=elite|st=friendly,neutral | {time}
+4715 | reg=gang|st=friendly,neutral | It's {time}, what, you gotta clock in somewhere?
+4716 | reg=club|st=friendly,neutral | {time}, bar's open, always is now
+4717 | reg=crime|st=friendly,neutral | {time}, time is money
+4718 | reg=prison|st=friendly,neutral | {time}, no count, no lights out, no guard, best time of day, every hour of the day
+4719 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Uh- {time}? about {time}, I think, my watch died on Saturday, so I'm going by my stomach
+4720 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It's {time}, give or take, I keep checking the sun like an idiot, like it's going to change its mind
+4721 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | {time}! already? no way, it feels like the day never moves
+4722 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | {time}, maybe a little past, why? are you late for something? are WE late for something?!
+4723 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Around {time}, I stopped wearing a watch, it just reminded me of things I couldn't do
+4724 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know, honest, {time}? it's all been one long day since Friday
+4725 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It's {time}... and I've been awake for most of it, so, you tell me how I'm doing
+4726 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Round about {time}, give or take a prayer
+4727 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {time}... and still nothing to show for it, that's about how it goes
+4728 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {time}, I'd say, I go by the light, and the light says {time}
+4729 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Almost {time}, I think, I keep the old clock wound, it's wrong, but it's something
+4730 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | It's {time}, and the dead keep time better than the living
+4731 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | {time}, probably, don't hold me to it
+4732 | reg=civilian,family,worker,rescue|st=friendly | It's {time}- and God, nobody's asked me the time in weeks!
+4733 | reg=civilian,family,worker,rescue|st=friendly | {time}, near enough, want to sit a minute and talk?
+4734 | reg=civilian,family,worker,rescue|st=careful | It's {time}, now back off
+4735 | reg=civilian,family,worker,rescue|st=careful | {time}, now go on your way
+4736 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | It's {time}, and it's dark as pitch, so keep your voice low, whatever you do
+4737 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | {time}, deep night, nothing good happens this late, believe me...
+4738 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,9 | {time}, and the sun's just coming up, my favorite part of the day, the quiet part
+4739 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,9 | Early, {time}, I haven't had coffee, I don't have coffee, I miss coffee
+4740 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=10,16 | {time}, and the day's wide open, we should get a move on
+4741 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=10,16 | Past {time}, I'd guess, the sun's high and my shadow's short
+4742 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 | {time}... near dusk, we should find a place to settle in before it gets dark...
+4743 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 | {time}, evening, the best time to pack up and hole up, if you ask me...
+4744 | reg=raider|st=neutral,careful | It's {time}, buy a watch
+4745 | reg=raider|st=neutral,careful | {time}, and you've wasted enough of it already
+4746 | reg=raider|st=neutral,careful | Time? Time for you to move along, it's {time}
+4747 | reg=raider|st=neutral,careful | Why, got somewhere to be? It's {time}, and I've got all day
+4748 | reg=raider|st=neutral,careful | {time}, if my watch isn't lying, it usually is
+4749 | reg=raider|st=friendly | Around {time}, I think, I stopped looking, time doesn't mean much anymore
+4750 | reg=gang|st=neutral,careful | {time}, you late for something
+4751 | reg=gang|st=neutral,careful | {time}, {g:man|lady}, why you asking
+4752 | reg=gang|st=neutral,careful | It's {time}, check your own wrist
+4753 | reg=gang|st=friendly | It's about {time}, I lost my watch in the chaos
+4754 | reg=club|st=neutral,careful | {time}, give or take, got a long ride ahead?
+4755 | reg=club|st=neutral,careful | It's {time}, {g:brother|sister}, time flies when you're running for your life
+4756 | reg=club|st=neutral,careful|world=building | My watch says {time}, but the clock on the wall stopped Friday
+4757 | reg=club|st=friendly | Around {time}, I think, easy to lose track, huh?
+4758 | reg=crime|st=neutral,careful | It is {time}, and I have an appointment
+4759 | reg=crime|st=neutral,careful | {time}, if you must know
+4760 | reg=crime|st=neutral,careful | My watch says {time}, a gift from an old associate
+4761 | reg=crime|st=friendly | It's {time}, my friend, and still plenty to do
+4762 | reg=prison|st=neutral,careful | It's {time}, I think, I only know the schedule from the yard
+4763 | reg=prison|st=friendly | About {time}, I'd say, maybe it's later, hard to tell
+4764 | reg=outlaw|st=neutral,careful | {time}, close enough, I read the sun
+4765 | reg=outlaw|st=neutral,careful | Around {time}, my watch broke on day two
+4766 | reg=outlaw|st=neutral,careful | It's {time}, but who's counting
+4767 | reg=outlaw|st=friendly | It's {time}, friend, and there's still time to find shelter
+4768 | role=deserter|st=neutral,careful | {time}, but I'm off the clock, permanently
+4769 | reg=law|st=neutral,careful | It is {time}, curfew is in effect
+4770 | reg=law|st=neutral,careful | {time}, and you should be indoors
+4771 | reg=law|st=neutral,careful | My watch says {time}, and I need to get moving
+4772 | reg=law|st=hostile | It's {time}, which means you should be home
+4773 | reg=law|st=friendly | It's {time}, friend, want me to walk you somewhere?
+4774 | role=law_sheriff|st=neutral,careful | {time}, and I've been up since yesterday
+4775 | reg=military|st=neutral,careful | {time}, zulu minus four
+4776 | reg=military|st=neutral,careful | Current time is {time}
+4777 | reg=military|st=neutral,careful | {time}, and I'm due for a patrol
+4778 | reg=military|st=hostile | It is {time}, now go
+4779 | reg=military|st=friendly | It's {time}, but I've lost track of the days
+4780 | role=soldier_nco|st=neutral,careful | {time}, and the clock's ticking on our situation
+4781 | role=soldier_green|st=neutral,careful | Um, {time}? I think? My watch stopped
+4782 | reg=elite|st=neutral,careful | {time}, and we're behind schedule
+4783 | role=mercenary|st=neutral,careful | {time}, and the meter's running
+4784 | role=militia|st=neutral,careful | {time}, give or take, the rooster's off schedule
+4785 | role=militia|st=neutral,careful | It's {time}, which means chores
+4786 | role=militia|st=friendly|hour=7,18 | Around {time}, neighbor, plenty of daylight left, if there's daylight
+4787 | reg=civilian,family|tmp=fresh|st=friendly,neutral | It's {time}, I think, my watch still runs, I wind it every morning, it's the one thing that still works right
+4788 | reg=civilian,family|tmp=fresh|st=friendly,neutral|hour=16,5 | Around {time}? I stopped looking, there's just before dark and after dark now
+4789 | reg=family|tmp=fresh|st=friendly,neutral|hour=20,23 | {time}, the kids should be in bed, we don't really have a bedtime anymore, everybody sleeps when it's quiet
+4790 | reg=civilian,family|tmp=fresh|st=friendly | {time}, why, got somewhere to be? Sorry, that was a joke, I'm bad at jokes
+4791 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|hour=12,17 | {time}, few hours of light left, so don't waste them standing here
+4792 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Sun says about {time}, close enough for anybody that matters
+4793 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | {time}, a clock's only good for one thing now, counting how long till dark
+4794 | reg=civilian,family,worker,rescue|st=careful,hostile | It's {time}, and it's time you kept walking
+4795 | reg=rescue|role=rescue_medical|st=friendly,neutral | {time}, I still write it down for every patient, it's how you know how fast the fever's moving
+4796 | reg=rescue|role=rescue_clergy|st=friendly,neutral | {time}, I still ring the church bell at noon, just the once, folks like knowing somebody's keeping time
+4797 | reg=law|st=friendly,neutral | {time}, {sir}, I log it every hour, nobody's reading the log
+4798 | reg=law,swat|st=friendly,neutral|day=1,6|world=vehicle | It's {time}, been on shift since Friday, give or take a nap in the cruiser
+4799 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | It's {time}, next patrol rotation's in an hour, and you don't want to be here for it
+4800 | reg=elite | {time}, move along
+4801 | reg=outlaw,raider,crime|st=friendly,neutral | {time}, happy hour somewhere, huh? Around here it's all day
+4802 | reg=civilian|tmp=fresh|st=friendly,neutral | About {time}, I'd say, the watch quit and I never wound it
+4803 | reg=family|st=neutral|mood=warm | {time}, we keep the clock going, kids need something to be normal about
+4804 | reg=worker|tmp=seasoned|st=neutral | Near enough {time}, I go by the shadow on the shed and I'm usually close
+4805 | role=rescue_medical|st=neutral | {time}, I've been writing times on people all week, it's the one thing I'm sure of
+4806 | role=rescue_clergy|st=neutral,friendly | {time}, feels later than that, it always feels later than it is now
+4807 | reg=civilian|tmp=seasoned|st=neutral | {time}, you've got about four hours of light, I'd use 'em
+4808 | role=law_deputy|st=neutral | {time}, dash clock still works, which is more than the radio does
+4809 | role=law_sheriff|st=neutral | {time}, I've quit looking, honestly, there's day and then there's the other one
+4810 | role=soldier_nco|tmp=veteran|st=neutral|mood=funny | {time}, set your watch to mine and we'll both be wrong together

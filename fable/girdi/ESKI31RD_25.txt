@@ -1,0 +1,672 @@
+# ESKI31RD_25.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_25.txt. Yalnızca N | Türkçe yaz. 8881–9250 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### TELL_STORY · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8881 | NPC | I never got her name
+8882 | NPC | I've been paying it forward ever since
+8883 | NPC | he said, "somebody'll do it for your daughter one day"
+8884 | NPC | I think about that more than you'd guess
+8885 | NPC | I ate it standing in the kitchen and bawled
+8886 | NPC | best week of my life, forty people, a thousand hot dogs
+8887 | NPC | I whistle it now, when I'm scared, and it helps!!
+8888 | NPC | that dog's been dead twenty years, and I still thank him
+8889 | NPC | he was seventy, and he stood the whole ride
+8890 | NPC | I cried at the next stop
+
+##### TELL_STORY · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8891 | NPC | it's about my wife and a bad pot roast
+8892 | NPC | she'd have liked you
+8893 | NPC | Mama cried, Daddy laughed, and we ate it standing up in our coats because the wood was wet and the house was cold
+8894 | NPC | Nobody ever found out whose ham it was, we still say grace over it every year
+
+##### TELL_STORY · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8895 | NPC | Gerald was in front
+8896 | NPC | I think about that
+8897 | NPC | The only tree in the whole lot
+8898 | NPC | Best day of my life, compared to this
+8899 | NPC | I've got one in my pocket right NOW!
+8900 | NPC | The goat was fine, the pie wasn't
+8901 | NPC | That's the only good story I have
+8902 | NPC | Now I wish I'd stayed on the shore
+
+##### TELL_STORY · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8903 | NPC | I never used it
+8904 | NPC | but I held it so tight my hand cramped for a week
+8905 | NPC | my husband said "drive"
+8906 | NPC | and I did, and I don't remember anything after that
+8907 | NPC | I stayed
+8908 | NPC | I can't tell that story... I'm sorry, I thought I could
+8909 | NPC | I counted them
+
+##### TELL_STORY · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8910 | NPC | He's gone now, but I still listen to engines
+8911 | NPC | Best customer we ever had
+
+##### TELL_STORY · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8912 | NPC | it landed on the foreman's truck
+8913 | NPC | he never found out it was mine
+8914 | NPC | he came in for a nail
+8915 | NPC | the day before this started, someone took his spot
+8916 | NPC | he was furious
+8917 | NPC | of all the things
+
+##### TELL_STORY · reg=civilian,family|st=friendly|hour=4,11 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8918 | NPC | I remembered Mom laughing, this morning, could actually hear her
+8919 | NPC | Couldn't yesterday, that's... that's good, I guess
+
+##### TELL_STORY · reg=civilian,family|tmp=fresh,seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8920 | NPC | He'd carried it all the way from Muldraugh. By the Ekron turnoff he set it down, lay out flat on it, and told me he was done walking
+8921 | NPC | I left him my canteen. Came back that way next day and the mattress was still there, and the canteen was gone, and so was he
+
+##### TELL_STORY · reg=civilian,family|tmp=seasoned|st=friendly,neutral|hour=20,5 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8922 | NPC | Third night I walked up there with a lantern and stood in the doorway, the rope was still swinging, slow, like somebody had just let go of it
+8923 | NPC | I didn't go in. Next morning I cut that rope down and burned it, and the bell hasn't rung since
+
+##### TELL_STORY · reg=club|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8924 | NPC | He told me the world's divided into people who work with their hands and people who take from them
+8925 | NPC | I took a third way, I joined the club, and I've been trying to figure out which one I am ever since
+
+##### TELL_STORY · reg=club|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8926 | NPC | Name was Hank, we rode together twenty-two years, never missed a rally
+8927 | NPC | Day it got him, he stopped to help a woman on the side of the road
+8928 | NPC | I put the last round in him myself, and I'd do it again, God help me
+8929 | NPC | Right in the middle of the eulogy, the dead guy sits up in the casket
+8930 | NPC | Chaos, {g:brother|sister}, absolute chaos, we lost a dozen in ten minutes
+8931 | NPC | Now when I hear a eulogy I check the exits first
+8932 | NPC | Slept in ditches, ate gas station hot dogs, fell in love with a waitress in Georgia
+8933 | NPC | Never saw her again... never forgot her, though
+8934 | NPC | That's the one I tell when I'm sentimental, which is more and more lately
+
+##### TELL_STORY · reg=crime|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8935 | NPC | He cut hair for judges and thieves alike, same price for both
+8936 | NPC | He used to say, son, every man's the same under the cape
+8937 | NPC | I think about that when the dead walk past, they're all the same under the cape
+
+##### TELL_STORY · reg=crime|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8938 | NPC | It lasted eleven days, which, in my line of work, is a record
+8939 | NPC | Everyone was happy, until someone's cousin brought up an old debt
+8940 | NPC | That was the last peaceful meal I had
+8941 | NPC | One of the partners, a very polite man, offered me a better life
+8942 | NPC | I said yes, and I've been doing his sums for thirteen years
+8943 | NPC | Strange to think the end of the world is the first honest job I've had
+
+##### TELL_STORY · reg=family,civilian|st=friendly,neutral|sex=m|world=water #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8944 | NPC | I CAN swim, didn't wanna get in with that asshole she was dating
+8945 | NPC | Whole family still worries if I go near a pond, thanks, sis
+
+##### TELL_STORY · reg=family|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8946 | NPC | We skated to church, every Sunday, all of us
+8947 | NPC | I've never been so cold, or so happy
+
+##### TELL_STORY · reg=gang|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8948 | NPC | Voice like an angel, no lie, people stopped on the street
+8949 | NPC | Day it started, she was at rehearsal, I haven't seen her since
+8950 | NPC | I still hum her songs, when nobody's around, I hum them
+
+##### TELL_STORY · reg=gang|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8951 | NPC | Never carried a gun, never raised his voice, everybody loved him
+8952 | NPC | Day it all fell apart, he stood on the corner and handed out groceries
+8953 | NPC | They got him anyway, but he went smiling, hand to God
+8954 | NPC | Then somebody's uncle starts walking funny, bites a girl on the neck
+8955 | NPC | We ran, scattered like roaches, six of us made it out of twenty-two
+8956 | NPC | I still hear that music in my head, I can't shake it
+8957 | NPC | I left at fifteen, thought I knew better, found the block, found my brothers
+8958 | NPC | Never thought I'd miss her cooking more than I miss my own freedom
+8959 | NPC | If I find her alive, I'm going to church, I'm going to church every day
+8960 | NPC | Pair of white sneakers, brand new, I'd saved for two months
+8961 | NPC | Guy laughed at me, I laughed back, he shot, I walked it off
+8962 | NPC | Funny thing is, now I'd trade the whole world for an hour in those sneakers
+
+##### TELL_STORY · reg=law,swat|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8963 | NPC | A cat in a tree, a cow in the road, a drunk in a fountain
+8964 | NPC | I thought, 'this is easy', then the real calls came
+
+##### TELL_STORY · reg=law|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8965 | NPC | He kept a thermos of terrible coffee, drank it black, swore it kept him alive
+8966 | NPC | Day he was bitten, he handed me the thermos and said, finish it
+8967 | NPC | I haven't been able to, it's still in my bag
+
+##### TELL_STORY · reg=law|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8968 | NPC | Finally I found the house number and knocked. Woman came out in a hairnet, mad before I said a word
+8969 | NPC | I asked where the car was, she asked why I was at her back door on a Sunday morning
+8970 | NPC | Right house number, wrong road, I backed across that whole yard apologizing, and she followed me to the car
+8971 | NPC | Three hours, freezing rain, he just wanted somebody to ask how his day was
+8972 | NPC | I asked, he told me, we both cried, and he climbed back over
+8973 | NPC | Haven't heard from him since this started, I hope he made it
+8974 | NPC | Delivered the baby on the shoulder of I-65, in the rain, in my uniform
+8975 | NPC | They named him after me, little Calvin, I get a Christmas card every year
+8976 | NPC | This year I'm praying to get one
+
+##### TELL_STORY · reg=military,elite|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8977 | NPC | A drill sergeant named Hill, who could curse for ten minutes without repeating himself
+8978 | NPC | I miss him, I mean it, I miss that foul-mouthed bastard
+
+##### TELL_STORY · reg=military|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8979 | NPC | Wandered for an hour, finally asked a janitor, he led me there
+8980 | NPC | Turned out he was the base commander in a work shirt, I almost died
+8981 | NPC | He laughed and gave me extra pie, that's the Army I miss
+
+##### TELL_STORY · reg=military|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8982 | NPC | Then the laundry mixed up two barracks, he was the only man who got all his own socks back
+8983 | NPC | Next evening there were half a dozen men bent over their socks, asking whether anybody had a laundry marker
+8984 | NPC | I used a ballpoint, got a blue mark on each heel the first time I sweated
+8985 | NPC | I didn't hear a word, all I could think was my mother's meatloaf
+8986 | NPC | He asked, what are you smiling at, private? and I said, meatloaf, sergeant
+8987 | NPC | Made me do push-ups till I cried, but he slipped me a candy bar that night
+8988 | NPC | He weighed nothing, nothing at all, dehydrated to a rail
+8989 | NPC | He lived, got a medal, I got a bad knee and a letter
+8990 | NPC | That's one I'll keep until I'm gone
+
+##### TELL_STORY · reg=outlaw,raider,gang,club,crime,prison|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8991 | NPC | The pastor chased me with a Bible, I ran so fast I lost a shoe
+8992 | NPC | I still have the Bible, never opened, but I keep it
+
+##### TELL_STORY · reg=outlaw|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8993 | NPC | Only way they found out was when he died and left me the recipe in his will
+8994 | NPC | I never made a drop, but I keep the paper, it's all I've got of him
+
+##### TELL_STORY · reg=outlaw|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+8995 | NPC | Fourteen years I've been watching him, never a problem between us
+8996 | NPC | Day the dead came through, he stood on his hind legs and roared at them
+8997 | NPC | God's honest truth, that bear's the only reason I'm still here
+8998 | NPC | Finally had him in my sights, perfect shot, and I couldn't pull the trigger
+8999 | NPC | He looked right at me, calm as a church, then walked off
+9000 | NPC | I've thought about that deer more than most people I've known
+
+##### TELL_STORY · reg=prison|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9001 | NPC | Snuck bread crumbs, named him Charlie, he sat on my shoulder
+9002 | NPC | Then a guard found out, and... never mind, I just like remembering the good part
+
+##### TELL_STORY · reg=prison|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9003 | NPC | Had this cellmate, Dewey, from Paducah, made flowers out of toilet paper
+9004 | NPC | Roses, daisies, even a sunflower, handed them out on Fridays
+9005 | NPC | I don't know if he's alive, but I hope somebody's giving him flowers
+9006 | NPC | The guard, big guy named Burke, said, kid, it gets easier
+9007 | NPC | It didn't, but I never forgot he said it
+9008 | NPC | He turned on the third day, I had to... I can't talk about that
+
+##### TELL_STORY · reg=raider|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9009 | NPC | Eleven hours, {g:man|lady}, every scream I can still hear
+9010 | NPC | When I finally climbed out, the sun was up and it was so quiet, so wrong
+9011 | NPC | I haven't been the same since, I don't think I ever will be
+
+##### TELL_STORY · reg=raider|st=hostile #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9012 | NPC | The end
+
+##### TELL_STORY · reg=raider|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9013 | NPC | Looked like brass, so I took it to a pawnshop. Man tapped the little bowler and said it was painted plastic
+9014 | NPC | I told him I'd won it. Hell knows why, because then he asked what league I bowled in
+9015 | NPC | Couldn't name one. Kept the damn thing on the floor of the car for weeks afterward
+9016 | NPC | Sunday collection plate, easy as pie, he wept like a baby
+9017 | NPC | Funny thing is, I felt nothing, and that scared me more than the shaking
+9018 | NPC | Then the dead came, and suddenly I wasn't the scariest thing around
+9019 | NPC | Boss screamed at me every day for six years, six damn years
+9020 | NPC | Day it all fell apart, I walked into his office, and he was already... gone
+9021 | NPC | I took his chair, his keys, and his gun, best promotion I ever got
+9022 | NPC | He saved me from three dead guys in the alley on day two
+9023 | NPC | Took a bite that was meant for me, I held him until he stopped
+9024 | NPC | Haven't cried since, but I think about that dog every single night
+9025 | NPC | Took four of us to carry it, we dropped it on the interstate, played it all night
+9026 | NPC | Wasn't even a good song, honestly, but we laughed so hard we cried
+9027 | NPC | Wish I could go back there for one night, just one
+9028 | NPC | Nice ones, steel toes, perfect fit, he cried about it
+9029 | NPC | Found out later he was a vet who'd lost his legs, boots were for his brother
+9030 | NPC | I kept the boots, but I still dream about his face, funny how that works
+9031 | NPC | I said, mama, if there's a Heaven, I'm not on the list
+9032 | NPC | She said, baby, everybody's on the list, they just have to knock
+9033 | NPC | I don't know about knocking, but I sure as hell am knocking now
+9034 | NPC | A big guy named Dutch tossed me a can of peaches, didn't say a word
+9035 | NPC | I ate it all in one go, cried, and followed him for three days
+9036 | NPC | That's the nicest thing anyone's ever done for me, and he's dead now
+
+##### TELL_STORY · reg=worker,civilian|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9037 | NPC | New guy starts, we tell him don't touch that drawer, went on for years
+9038 | NPC | I opened it once, paper clips
+9039 | NPC | That's it, nobody knew why we weren't allowed in there
+
+##### TELL_STORY · role=biker_boss|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9040 | NPC | He emptied his pockets onto the table and told me to count it myself, there wasn't enough there to pay for his supper
+9041 | NPC | Two days later I found the missing bill folded into the receipt book, I'd put it there
+9042 | NPC | I apologized at the next meeting, he asked me to say it louder, so I did
+
+##### TELL_STORY · role=biker|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9043 | NPC | I spread the parts on his mother's good table, then had to move the whole mess when she brought the cake in
+9044 | NPC | He kept asking when he'd get it back, I kept telling him soon, until the party was over and he'd gone to bed
+9045 | NPC | I finished it when everybody else was asleep and left it by his door, his mother made me come back the next day to clean the table
+
+##### TELL_STORY · role=civilian_loner|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9046 | NPC | I walked it over and said the name wrong, so he thought I was there to sell him something
+9047 | NPC | We had a whole argument through the screen before I could show him the envelope, then he asked if I wanted coffee
+9048 | NPC | I said no, automatically. Went back the next morning and knocked before I'd thought of a reason
+
+##### TELL_STORY · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9049 | NPC | ended up face to face
+9050 | NPC | we both stood there
+9051 | NPC | then I let him go
+9052 | NPC | my dog pulled me out
+9053 | NPC | best dog I ever had
+9054 | NPC | before he taught me to read a book
+9055 | NPC | I think I got the better end
+9056 | NPC | it looked at me
+9057 | NPC | I looked at it
+9058 | NPC | we agreed to go different ways
+
+##### TELL_STORY · role=civilian_man|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9059 | NPC | I read the directions twice, still planted them where the roof kept the rain off
+9060 | NPC | The woman next door finally came over with a watering can and asked whether I was trying to dry them on the vine
+9061 | NPC | After that she checked them whenever she checked her own, I got four tomatoes and gave her the two that weren't split
+
+##### TELL_STORY · role=civilian_woman|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9062 | NPC | The man said he'd fix both, otherwise I'd walk crooked, and I argued because I'd only brought enough cash for one
+9063 | NPC | He waved me out and told me to bring the rest Friday, it was nearly a month before I went back
+9064 | NPC | He didn't mention the money until I did. Asked whether the shoes had quit hurting first
+
+##### TELL_STORY · role=crime_member|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9065 | NPC | I pointed at the menu like I knew exactly what it was, he asked me straight out, and I told him I'd had it before
+9066 | NPC | The waiter brought out snails, my brother started laughing, and I got so angry I asked for the check before we'd eaten
+9067 | NPC | He made the waiter leave the plates. Ate his and half of mine while I sat there, then asked if we were still going to the movies
+
+##### TELL_STORY · role=deserter|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9068 | NPC | I had the leave. Spent it with some friends instead, figuring she'd be too busy to notice who wasn't there
+9069 | NPC | She mailed a photograph afterward and wrote that the ceremony had been boring anyway
+9070 | NPC | I started a letter about it twice. Both times I got stuck trying to make my excuse sound less stupid
+
+##### TELL_STORY · role=elite_delta|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9071 | NPC | He was sweating through his shirt and kept checking his watch, so I told him nobody would blame him for being late
+9072 | NPC | He said the flowers were for his wife, not a delivery, it was their first anniversary, and he'd already been late for the wedding
+9073 | NPC | We were in there long enough that he pulled out the card and rewrote it, never saw what he put
+
+##### TELL_STORY · role=elite_operator|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9074 | NPC | One woman kept leaning over her husband's cards and whispering to him, loudly enough that I figured everybody knew
+9075 | NPC | I finally said something, my aunt told me his eyesight had gone and he couldn't read his own hand
+9076 | NPC | Then she reached under the table and took a card off him herself, I never did work out the rules they were using
+
+##### TELL_STORY · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9077 | NPC | he stepped on my foot
+9078 | NPC | forty-nine years later, he stepped on it again
+9079 | NPC | the preacher gave the whole sermon wet to the knees
+9080 | NPC | I milked at four
+9081 | NPC | I still wake at four
+
+##### TELL_STORY · role=family_elder|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9082 | NPC | I spent so long straightening collars that the little ones sat down in the grass, and my brother sat with them
+9083 | NPC | The photographer went ahead without me. In the picture I'm off to one side with a comb in my mouth
+9084 | NPC | My sister ordered that one, not the one I finally lined up. Gave me the biggest copy she could get
+
+##### TELL_STORY · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9085 | NPC | I'd driven that road a thousand times
+9086 | NPC | I was crying too hard to see
+9087 | NPC | the cat ran
+9088 | NPC | he ran after it
+9089 | NPC | he hasn't stopped
+9090 | NPC | the kids thought it was hilarious
+9091 | NPC | and now I wish we'd kept it up
+
+##### TELL_STORY · role=family_man|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9092 | NPC | No, not that one, don't wanna tell that one
+9093 | NPC | You got a story? Let's hear yours
+
+##### TELL_STORY · role=family_man|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9094 | NPC | My wife picked a pattern with ducks on it, and I got most of one wall done before she came to look
+9095 | NPC | She stood there a while before she asked whether ducks usually swam upside down, I'd been matching the wrong ends
+9096 | NPC | We put the crib in front of the worst bit. She'd point out my wall whenever somebody said the baby looked like me
+
+##### TELL_STORY · role=family_woman|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9097 | NPC | Every time I stalled it, he'd reach for the dashboard like that would help, and it made me madder than anything he said
+9098 | NPC | Finally I told him to get out, he did, and stood by the fence while I tried again
+9099 | NPC | When I got it moving, I went straight past him, clear to the next gate, he had a good long walk before I let him back in
+
+##### TELL_STORY · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9100 | NPC | it was horrifying
+9101 | NPC | and kind of the best night of my life
+9102 | NPC | we got a flat tire
+9103 | NPC | we walked home
+9104 | NPC | my mom grounded me for a month
+
+##### TELL_STORY · role=family_youth|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9105 | NPC | On the night, the drummer's dad brought the kit in his truck but left the stool in their kitchen
+9106 | NPC | We borrowed a chair with a bent leg, so he had to brace it with one foot through the whole song, we only knew one song anyway
+9107 | NPC | He wanted to quit afterward. Mostly he wanted someone to ask why nobody had helped him carry anything
+
+##### TELL_STORY · role=gang_boss|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9108 | NPC | He kept telling us which way to turn it from the landing, where he wasn't carrying anything
+9109 | NPC | We wedged it so tight a woman upstairs couldn't get past, she stood there with a bag of frozen peas going soft while we argued
+9110 | NPC | We got it loose by taking it back down. Told him he could sleep on it there if he was that attached
+
+##### TELL_STORY · role=gang_member|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9111 | NPC | Missed the start twice, and the disc jockey talked over the ending when I finally got it
+9112 | NPC | My brother had the record all along. Watched me keep restarting the tape and didn't say a damn thing until supper
+9113 | NPC | I made him record it for me after that. Left his voice saying to push the other button right before the song
+
+##### TELL_STORY · role=law_corrections|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9114 | NPC | Men kept passing it back because they wanted the ending, and the librarian couldn't find another copy
+9115 | NPC | One of the older inmates wrote an ending in pencil on the blank pages, wasn't much of a mystery after he put himself in it
+9116 | NPC | They argued about his version for days. Somebody asked me to check it back in under his name
+
+##### TELL_STORY · role=law_deputy|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9117 | NPC | He opened the door and called me Deputy, real formal, before I'd even got the paper out
+9118 | NPC | I gave him the whole explanation I'd practiced, then he asked if I was still coming over to help move his freezer
+9119 | NPC | I said yes, sir, he shut the door laughing, and I had to knock again because I'd forgotten to hand him the summons
+
+##### TELL_STORY · role=law_officer|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9120 | NPC | He was wearing a suit in that heat, and I made some joke about being dressed for trouble
+9121 | NPC | Said he'd just come from signing divorce papers, I apologized, but he kept telling me it was a good suit
+9122 | NPC | When his brother arrived, he took the tie off and folded it very carefully before he got in
+
+##### TELL_STORY · role=law_sergeant|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9123 | NPC | I asked for the list that went with them and he said he'd kept it in his head for twenty-six years
+9124 | NPC | We spent his last afternoon trying doors instead of having the cake, some numbers didn't fit anything in that building
+9125 | NPC | He called two weeks later to ask for number fourteen, it opened his sister's shed
+
+##### TELL_STORY · role=law_sheriff|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9126 | NPC | Thirty-one years, I didn't, not once
+9127 | NPC | This week I've fired more rounds than all those years combined
+9128 | NPC | That's the kind of story I don't tell, but there it is
+
+##### TELL_STORY · role=law_sheriff|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9129 | NPC | She used the leftover pink from her bathroom because she didn't see a reason to buy more
+9130 | NPC | I put one up at the feed store and a man asked if I was running for something or announcing a baby, had to stand there while he finished laughing
+9131 | NPC | My sister made me return every sign after the election, she wanted the boards for her garden
+
+##### TELL_STORY · role=law_trooper|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9132 | NPC | The father got out already arguing about his speed, while his wife kept trying to tell him why I'd stopped them
+9133 | NPC | He finally saw a quilt hanging out and went quiet, his little boy asked if I'd arrested the quilt
+9134 | NPC | The mother laughed so hard she had to lean on the car, the father wouldn't look at either of us
+
+##### TELL_STORY · role=mercenary|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9135 | NPC | I couldn't play, but there was one upright by the window with a note taped over a broken key
+9136 | NPC | Spent most of a week trying to pick out a tune without touching that note. On Friday the owner came in early and stood listening
+9137 | NPC | He asked if I'd like lessons instead of more hours, I needed the hours, so I said no before he could tell me what they'd cost
+
+##### TELL_STORY · role=militia|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9138 | NPC | He chased the sheriff off our porch once, in front of the whole congregation
+9139 | NPC | Last week he crowed at dawn, loud as ever, the whole farm cheered
+9140 | NPC | Small things, friend, small things keep us going
+
+##### TELL_STORY · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9141 | NPC | my dad wept with pride
+9142 | NPC | my mother nearly skinned me
+9143 | NPC | he outranked everyone
+
+##### TELL_STORY · role=militia|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9144 | NPC | Whole community came, brought lumber, built a new one in a weekend
+9145 | NPC | Forty families, working side by side, singing hymns
+9146 | NPC | That's what I'm defending now, not the land, the people on it
+9147 | NPC | One Christmas he got drunk and told me everything, all night, in a whisper
+9148 | NPC | Said he only bleeds for neighbors who'd bleed for him
+9149 | NPC | I think about that every time I take watch
+
+##### TELL_STORY · role=militia|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9150 | NPC | One summer I got into a bitter argument with another father about where home plate ought to be
+9151 | NPC | We measured it twice and were still at it when the kids came out, they took their ball over behind the bleachers and started without us
+9152 | NPC | We left the plate where it was. Stood at the fence and argued about whose turn it was to umpire
+
+##### TELL_STORY · role=outlaw|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9153 | NPC | The motor wouldn't start, and every time I leaned over it she asked if she should hold my feet
+9154 | NPC | We finally tied up close enough to shore that she could step out and go buy sandwiches, I caught one little bluegill while she was gone
+9155 | NPC | She asked me out again. Said she'd arrange the boat next time
+
+##### TELL_STORY · role=prisoner|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9156 | NPC | People yelled at him to stop fussing and come with them, but he wanted the corners pulled tight
+9157 | NPC | I was near the door already, he asked if I'd give him a hand with the mattress, and I told him there wasn't time
+9158 | NPC | Then I went back and helped, angry the whole minute it took, he walked out ahead of me without looking at the bed
+
+##### TELL_STORY · role=raider_boss|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9159 | NPC | He kept ducking away, so I held his head still and told him to quit whining. Made a bare stripe right above his ear
+9160 | NPC | Tried to even it up, which made it worse. By the time she came back, he had a towel over his head and wouldn't speak to me
+9161 | NPC | She took him to a barber and made me pay, he sat in the front seat on the way home, though I was older
+
+##### TELL_STORY · role=raider|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9162 | NPC | Big damn thing, stretched across a branch in a glass tank. Turned its head every time I moved
+9163 | NPC | I got my little cousin to come over, told him I was letting him help, he reached straight in while I stood by the door
+9164 | NPC | He made me hand over half the money before he'd come back the next day, wouldn't take my word for it
+
+##### TELL_STORY · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9165 | NPC | and wouldn't get out
+9166 | NPC | the congregation sang louder
+9167 | NPC | we had to tip it
+9168 | NPC | the widow laughed, and I've never forgotten that laugh
+9169 | NPC | the year I was ordained, it cracked
+
+##### TELL_STORY · role=rescue_clergy|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9170 | NPC | I stood under the menu board trying to get through a funeral announcement, with Tuesday Tacos over my head
+9171 | NPC | A boy started laughing and his mother dragged him out, I wanted to call them back, but I couldn't look at that sign without laughing either
+9172 | NPC | We moved the lectern after that, the boy helped, very solemn, like we'd both been caught
+
+##### TELL_STORY · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9173 | NPC | the owner thanked the cat
+9174 | NPC | the chief heard me praying out loud
+9175 | NPC | the goat wouldn't leave
+9176 | NPC | we named her Betty
+
+##### TELL_STORY · role=rescue_firefighter|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9177 | NPC | She'd just had pale carpet put down, and she wanted us to go round to the kitchen entrance
+9178 | NPC | After it was out, she brought a kettle to the truck and apologized so much I couldn't get a word in
+9179 | NPC | I went back past that house a week later, there was a stack of old towels by the front door
+
+##### TELL_STORY · role=rescue_medical|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9180 | NPC | I told him we hadn't touched it, but he asked again every few minutes, so I started wondering if I'd missed something
+9181 | NPC | Turned out his daughter was driving in from Lexington and had never seen the house, that light was how he'd told her to find it
+9182 | NPC | We got someone to call her at home before she left, I remember him asking if she'd sounded annoyed
+
+##### TELL_STORY · role=soldier_green|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9183 | NPC | A friend finally asked her for me without telling me he was going to. Came back and said she'd said yes
+9184 | NPC | I thought he was kidding, so I never called her, found out after the dance she'd waited half the evening
+9185 | NPC | When I tried to apologize, she asked why I'd believed him about everything except that, I didn't have much to say
+
+##### TELL_STORY · role=soldier_green|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9186 | NPC | A woman had left her purse, I was supposed to call her up front, but I started reading her shopping list
+9187 | NPC | It was the first paper I pulled out, I got as far as baking powder before the manager stopped me
+9188 | NPC | She was only two aisles over. Came up and said she'd forgotten the baking powder
+9189 | NPC | My mom packed me a lunch, the whole bus ride, I ate it on day one
+9190 | NPC | Now I'd give anything for a sandwich cut diagonally, the way she did
+9191 | NPC | Is that a story? I don't know, it's all I have
+
+##### TELL_STORY · role=soldier_nco|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9192 | NPC | I could inspect one, but tying the damn things had always been my wife's job, didn't tell him that
+9193 | NPC | We shut the door and worked at it until he was late, he had the same anxious look every time I undid it
+9194 | NPC | In the end he wore an open collar. Came back and told me her father hadn't worn a tie either
+
+##### TELL_STORY · role=soldier|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9195 | NPC | Both wings came off in the mail, so I spent a free afternoon trying to glue it back before I wrote him
+9196 | NPC | A man down the hall came over with tweezers and made me leave it alone while he worked, had built models with his own boy
+9197 | NPC | He put one wing on crooked and got more upset than I did, we left it that way when the glue dried
+
+##### TELL_STORY · role=swat_lead|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9198 | NPC | A little girl told me her mother needed a washing machine, and I sat there with a bag of candy canes like an idiot
+9199 | NPC | I asked what she wanted for herself, she said her mother had to wash everything in the sink
+9200 | NPC | One of the women running the party came over and took the girl to find her mother, I was glad to let her do the talking
+
+##### TELL_STORY · role=swat_operator|st=neutral,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9201 | NPC | They gave me a mouthful of insults to yell, but the first person in line was the woman who'd taught me fifth grade
+9202 | NPC | I called her ma'am and asked how she'd been, she hit the target before I'd finished
+9203 | NPC | The water was cold enough that I came up swearing, she told me she hoped I didn't talk like that at work
+
+##### TELL_STORY · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9204 | NPC | with a coat hanger and a prayer
+9205 | NPC | it ran for ten more years
+9206 | NPC | for twenty years
+9207 | NPC | he cried at my retirement party
+9208 | NPC | came up laughing
+9209 | NPC | nobody else did
+
+##### TELL_STORY · role=worker|st=neutral,careful,friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9210 | NPC | I swept up a little pencil stub with the shavings and got a louder dressing-down than I'd had for being late
+9211 | NPC | The man had sharpened that thing down until it hardly stuck out of his fist, there were new pencils in a drawer, but he wanted that one
+9212 | NPC | I found it under the bench after everybody left. Set it by his cup next morning, and neither of us said anything
+
+##### TELL_STORY · st=friendly,neutral|sex=m #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9213 | NPC | Bought flowers to apologize to my wife, then asked HER where the vase was
+9214 | NPC | She just stared at me, should've found the vase first, heh
+
+##### THANKS · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9215 | NPC | it's what anyone would do
+9216 | NPC | it makes me feel less helpless
+9217 | NPC | I mean it, don't mention it, it embarrasses me
+9218 | NPC | and I mean that
+9219 | NPC | it means more than you think
+9220 | NPC | think of the next person
+9221 | NPC | but thank you for noticing
+9222 | NPC | and thanks for thanking me
+9223 | NPC | we're in this together
+
+##### THANKS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9224 | NPC | preferably pepperoni
+9225 | NPC | any meal
+
+##### THANKS · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9226 | NPC | you've made my day
+
+##### THANKS · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9227 | NPC | don't tell anybody I'm soft
+
+##### THANKS · role=civilian_woman|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9228 | NPC | No, thank you for saying it
+
+##### THANKS · role=prisoner|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9229 | NPC | Don't hear that much looking like I do
+
+##### THREATEN #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9230 | reg=civilian,family|tmp=fresh|st=hostile | You'll have to catch me first, and I ran the mile for {town} High!
+
+##### WARN_DANGER · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9231 | NPC | but thanks, thanks for caring
+9232 | NPC | I've got it, I'm on it
+
+##### WARN_ZOMBIES · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=recent_zombie_contact #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9233 | NPC | SHiTTTTT, where?! WHERE?!
+
+##### WARN_ZOMBIES · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9234 | NPC | I'll watch it
+
+##### WARN_ZOMBIES · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|fact=recent_zombie_contact #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9235 | NPC | easy, easy, back off slow
+9236 | NPC | here we go again
+9237 | NPC | quiet, and follow me
+9238 | NPC | don't run... don't yell, back up!
+9239 | NPC | not now, not NOW
+9240 | NPC | easy... easy now
+
+##### WHO_ARE_YOU #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9241 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | A local, been here all my life, never thought I'd have to explain myself in my own town
+9242 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Not a threat, not a friend, not a problem, I'm just a face you'll forget by tomorrow
+9243 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | What does it matter? we're all the same now, just people trying not to die
+9244 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Somebody who's seen better days, and worse ones, depends on the hour
+9245 | role=family_youth|st=friendly,neutral | I was gonna start at UK in the fall, so, a freshman? Of nothing, I guess
+9246 | role=worker|st=friendly,neutral | A working stiff, a regular Joe, somebody who showed up on time and went home tired
+
+##### WHO_ARE_YOU · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9247 | NPC | and I'd keep it that way
+9248 | NPC | and doesn't plan to be next
+
+##### WHO_ARE_YOU · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer.
+9249 | NPC | that's about all
+9250 | NPC | I've answered to worse

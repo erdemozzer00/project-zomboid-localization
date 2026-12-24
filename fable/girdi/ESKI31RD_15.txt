@@ -1,0 +1,429 @@
+# ESKI31RD_15.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_15.txt. Yalnızca N | Türkçe yaz. 5181–5550 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5181 | NPC | I can't eat ice cream anymore
+5182 | NPC | she was at the school, she was already at the school
+5183 | NPC | I'm sorry, I can't finish
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5184 | NPC | I heard glass, and a scream, and I just stood there, dripping
+5185 | NPC | I put on wet clothes and ran
+5186 | NPC | people were getting out of their cars, screaming, running into the fields
+5187 | NPC | I locked my doors and prayed
+5188 | NPC | I opened the curtain
+5189 | NPC | and it was my whole street
+
+##### ASK_WHAT_HAPPENED · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|mood=grim #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5190 | NPC | the short version is, it got loose, and nobody was ready
+5191 | NPC | that's the order it took
+
+##### ASK_WHAT_HAPPENED · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5192 | NPC | the dogs knew first
+5193 | NPC | on the wind, from the valley
+5194 | NPC | that sweet rot
+5195 | NPC | I gave him water
+5196 | NPC | he took it, and then he took a bite
+5197 | NPC | and the folks in town were too crowded to run
+5198 | NPC | deer came down from the ridge, and the crows left town
+
+##### ASK_WHAT_HAPPENED · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5199 | NPC | I thought it was the Fourth of July
+5200 | NPC | it was something else
+5201 | NPC | that's what Doc Harrison said, before he went
+5202 | NPC | a cough in the church
+5203 | NPC | then a cough in every pew
+5204 | NPC | and the Korean war
+5205 | NPC | I've never seen anything like this
+
+##### ASK_WHAT_HAPPENED · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5206 | NPC | my father-in-law stood up and went to the window
+5207 | NPC | he never sat back down
+5208 | NPC | I don't remember the drive
+5209 | NPC | she came home with her arm wrapped in a shirt
+5210 | NPC | and a look I'll never forget
+
+##### ASK_WHAT_HAPPENED · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5211 | NPC | it's so messed up
+5212 | NPC | and the news just stopped
+5213 | NPC | like, the anchor stood up and walked off camera
+5214 | NPC | Dad said it was something
+5215 | NPC | now they're both quiet
+5216 | NPC | the phones, the TV, the lights
+5217 | NPC | and then the screaming
+
+##### ASK_WHAT_HAPPENED · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5218 | NPC | thought it was a drill
+5219 | NPC | it wasn't a drill
+5220 | NPC | then they stopped
+5221 | NPC | fog of war, they call it
+5222 | NPC | it was fog of fear
+
+##### ASK_WHAT_HAPPENED · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5223 | NPC | a man stumbled in, calling for water
+5224 | NPC | he died at the altar
+5225 | NPC | and the Book said nothing about it
+5226 | NPC | by Tuesday I'd stopped counting
+5227 | NPC | I can only tell you what I saw: love, and fear, and then the quiet
+
+##### ASK_WHAT_HAPPENED · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5228 | NPC | we arrived
+5229 | NPC | he sat up
+5230 | NPC | nobody there but the dead
+5231 | NPC | only four were breathing
+5232 | NPC | they just got worse
+
+##### ASK_WHAT_HAPPENED · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5233 | NPC | we thought it was heat
+5234 | NPC | then he got up
+5235 | NPC | half of us never made it
+5236 | NPC | I stopped the line
+5237 | NPC | that's the last thing I did as a foreman
+5238 | NPC | one week
+5239 | NPC | that's all it took
+
+##### ASK_WHAT_IS_THAT #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "whats that noise" / "did you hear that" / "what was that"
+5240 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I heard it too, I heard it, oh God, what was that? shh, shh, quiet, listen
+5241 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | That noise, that WAS a noise, it wasn't just me, right? please say it wasn't just me
+5242 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Don't move... don't breathe, don't make a sound, wait for it to pass
+5243 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | It sounded like something dragging, or scratching, or moaning, I can't tell, it's everywhere!
+5244 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I don't know, I don't want to know, let's go the other way, quietly, now
+5245 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Could be anything, a branch, a raccoon, a dead one, wait and listen
+5246 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Not one of ours, I know all our sounds, this is new
+5247 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Freeze... get low, weapon up, and don't go poking at it
+5248 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | That's a bad noise, a noise that wants something
+5249 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral|world=wind | Give it a minute, if it repeats, it's a person, if it doesn't, it was the wind
+5250 | reg=civilian,family,worker,rescue|st=friendly | Stay with me, we'll look together, or better, we'll leave together
+5251 | reg=civilian,family,worker,rescue|st=careful | Why are you asking me? you made it
+5252 | reg=civilian,family,worker,rescue|st=careful | You did that, didn't you?
+5253 | reg=civilian,family,worker,rescue|st=careful | You made that noise, didn't you?!
+5254 | reg=civilian,family,worker,rescue|st=careful | What was that? Did you bring somebody with you?
+5255 | reg=civilian,family,worker,rescue|st=careful | Don't move, if that's your friends, you tell them to stay put, right now
+5256 | role=civilian_loner | Deer, maybe, or a fox, or a man, I'll know in a second, quiet
+5257 | role=militia | I don't know. Give me a second to listen
+5258 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=recent_zombie_contact | SHH! shh, shh, did you hear that?! DID YOU HEAR THAT?!
+5259 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=recent_zombie_contact | That was close- that was too close- listen- LISTEN
+5260 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=recent_zombie_contact | Oh God, it's coming this way, it's coming this WAY
+5261 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=recent_zombie_contact | I don't know, I don't know... just don't move
+5262 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|fact=recent_zombie_contact | What was that?! what the hell was that?!
+5263 | reg=civilian,family,worker,rescue|st=friendly,neutral | That? ...I don't know
+5264 | reg=civilian,family,worker,rescue|st=friendly,neutral | Hear it? Hear it? There it is again
+5265 | reg=civilian,family,worker,rescue|st=friendly,neutral | What the hell was THAT? Did you do that?
+5266 | reg=civilian,family,worker,rescue|st=friendly,neutral | I heard it, I heard it, I'm trying not to throw up
+5267 | reg=raider|st=neutral,careful | That? I heard it too... stay quiet, don't move
+5268 | reg=raider|st=neutral,careful | Probably nothing, probably, but keep your hand on your weapon
+5269 | reg=raider|st=neutral,careful | Shh, listen, there it is again, did you hear that?
+5270 | reg=raider|st=neutral,careful | What was what? I didn't hear anything, are you hearing things
+5271 | reg=raider|st=neutral,careful | Could be one of them, could be a person, either way, get ready
+5272 | reg=raider|st=hostile | Quiet! Shut your mouth! Something's out there!
+5273 | reg=raider|st=friendly | I don't know... I really don't know, and that scares me worse than anything
+5274 | reg=raider|st=friendly | Oh God, I heard it- what do we do?!
+5275 | reg=gang|st=neutral,careful | Hold up, I heard it too, stay low
+5276 | reg=gang|st=neutral,careful | Could be nothing, could be trouble, let's not find out
+5277 | reg=gang|st=neutral,careful | Be quiet, I'm listening
+5278 | reg=gang|st=hostile | Shhh! Shut up! I can't hear!
+5279 | reg=gang|st=friendly | Man, I'm freaked out, I heard it too, stay close to me
+5280 | reg=club|st=neutral,careful | Don't move, let it come to us
+5281 | reg=club|st=hostile | Get down! Down, now!
+5282 | reg=club|st=friendly | I heard something, too, I'm not afraid, I'm... cautious
+5283 | reg=crime|st=neutral,careful | I heard it, too, an unwelcome interruption
+5284 | reg=crime|st=neutral,careful | Let us remain calm and still, it may pass
+5285 | reg=crime|st=friendly | I suggest we withdraw quietly, just in case
+5286 | reg=prison|st=neutral,careful | Oh God... I heard that, what IS that!
+5287 | reg=prison|st=neutral,careful | Shhh! Freeze!
+5288 | reg=prison|st=hostile | Shut up! Shut up! It's coming!
+5289 | reg=prison|st=friendly | Hold my hand, please, I'm so scared
+5290 | reg=outlaw|st=neutral,careful | Could be a deer, could be a dead one, wait for it
+5291 | reg=outlaw|st=neutral,careful | Listen, don't speak, you'll hear it again
+5292 | reg=outlaw|st=friendly | I heard it too, stay close, we'll check it out together
+5293 | reg=law|st=neutral,careful | Hold your position, I'll investigate
+5294 | reg=law|st=neutral,careful | Stay behind me, I'll check it out
+5295 | reg=law|st=neutral,careful | Could be a patrol, could be hostile, remain alert
+5296 | reg=law|st=hostile | Get down! Stay behind cover!
+5297 | reg=law|st=friendly | I heard it too, stay calm, we'll handle it
+5298 | reg=military|st=neutral,careful | Maybe something, keep quiet a second and listen
+5299 | reg=military|st=neutral,careful | Hold position, scan your sector
+5300 | reg=military|st=friendly | Stay behind me, friend, I've got you
+5301 | role=soldier_green|st=neutral,careful | I heard it, I HEARD it, it's behind us, right? It's behind us!
+5302 | role=militia|st=neutral,careful | Hang back, I'll look, I know every sound on this land
+5303 | role=militia|st=friendly | Old well pump, probably... I'm not sure, stay close
+5304 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I can't place it... please tell me it wasn't one of them
+5305 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I don't know! Don't look at me like I know! Let's just go the other way, okay?
+5306 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=door,wind | Could be a door catching the wind... don't make me go see which one okay?
+5307 | reg=family|tmp=fresh|st=friendly,neutral|hour=20,5 | Every night, scratching, then nothing, then scratching again... I tell the kids it's raccoons
+5308 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=door | Door banging, maybe, or one of them, or somebody, freeze and count to thirty
+5309 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Couldn't tell you... keep still a minute and listen before we decide to go anywhere
+5310 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral | Hush, let it happen again, once is a noise, twice is a direction
+5311 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|world=vehicle | Makes me think of the car alarms on my street... let's give it a minute
+5312 | reg=civilian,family,worker,rescue|st=hostile | If that's your people out there, you're the first one I shoot
+5313 | reg=worker|st=friendly,neutral | Dunno... used to blame every noise on the grain dryer at the co-op... can't do that anymore
+5314 | reg=worker|st=friendly,neutral | Reminds me of transformers popping in that ice storm... I'd like it to be something you could just repair
+5315 | reg=rescue|role=rescue_firefighter|st=friendly,neutral|world=building | Can't tell from here... stay back a minute I don't want you hurt finding out
+5316 | reg=rescue|role=rescue_medical|st=friendly,neutral | Don't know yet... if somebody's hurt they might call out... give me a moment to listen
+5317 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=wind | Wind carries things funny... I'd like to tell you it's nothing but I can't
+5318 | reg=law,swat|st=friendly,neutral | I can't tell what made it... get low a moment and let me listen
+5319 | reg=law|st=friendly,neutral | Hold up, quiet, I'll check it, you stay right here with your hands where I can see them
+5320 | reg=law,swat|st=careful,hostile | Don't move, if that's your partner out there, tell him to show himself
+5321 | reg=military|st=friendly,neutral | Hold... don't decide what it is before we hear more
+5322 | reg=military|tmp=seasoned,veteran|st=friendly,neutral|world=vehicle,road | Could be somebody scavenging... stay close till we can tell
+5323 | reg=elite | Wait one
+5324 | reg=military|st=careful,hostile | Hold still... if somebody's with you this would be the time to say so
+5325 | reg=outlaw,raider,crime|st=friendly,neutral | That? That was the last guy who asked me dumb questions, kidding, mostly
+5326 | reg=prison|st=friendly,neutral | Maybe somebody got caught... maybe nothing... I ain't volunteering to find out
+5327 | reg=gang|st=friendly,neutral | Hell if I know... the boys I ran with used to make noise just to hear themselves
+5328 | reg=club|st=friendly,neutral|world=vehicle | Could be a backfire... don't go running off on a guess
+5329 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Dunno... keep worrying about that and see if I wait for you
+5330 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Whatever it is it can wait... you answer to me first
+5331 | reg=civilian|tmp=fresh|st=friendly,neutral | I don't know, been hearing it since yesterday and I've quit asking about it
+5332 | reg=family|st=neutral | That's the screen door on the empty house, been doing that for six days
+5333 | reg=worker|tmp=seasoned|st=neutral|world=generator | That's a belt squealing on something still running, somebody's generator
+5334 | role=rescue_medical|st=neutral | Don't matter what it is, matters which way it is, and it's that way
+5335 | role=rescue_clergy|st=neutral|mood=grim|world=door | Church bell went off in the night, I've got the only key to that door
+5336 | reg=civilian|tmp=seasoned|st=neutral|mood=grim | Probably nothing, probably a raccoon in a can, I still moved where I sleep
+5337 | role=law_deputy|st=neutral | I heard it too, I've been not driving toward it for about an hour now
+5338 | role=soldier_nco|tmp=veteran|st=neutral | Unidentified, get low, quit talking, and let it come to us or go on past
+5339 | role=elite_delta|tmp=veteran|st=neutral | That's a vehicle, two miles, coming this way, decide now, not in a minute
+5340 | reg=club|st=neutral | That's a two-stroke, somebody's got a dirt bike running and that ain't good news
+5341 | role=civilian_loner|st=careful|mood=grim|world=road | Something matched my steps out on the road, I stopped, it stopped, I run after that
+5342 | reg=raider,gang|tmp=predator|st=hostile | That? That's ours, you want to be somewhere else in about a minute
+5343 | reg=club|st=neutral,careful | Sounds like trouble, {g:brother|sister}, grab your piece
+
+##### ASK_WHAT_IS_THAT · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+5344 | NPC | stay still
+
+##### ASK_WHERE_AM_I #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "where am i" / "what town is this" / "where are we"
+5345 | reg=civilian,family,worker,rescue|st=careful | You don't know? how'd you get here
+5346 | reg=raider|st=neutral,careful | Where are you? Somewhere you shouldn't be, that's where
+5347 | reg=prison|st=neutral,careful | I don't know, I was never here before the world ended
+5348 | reg=prison|st=hostile | Why? You lost? Don't come near me!
+5349 | reg=civilian,family,worker,rescue|st=hostile | You're in the wrong place, that's where you are
+5350 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | You're in our town now
+5351 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Somewhere you shouldn't be
+5352 | reg=civilian,family|tmp=fresh|st=careful | I don't know, I've walked since morning, I was hoping you'd tell me, honestly
+5353 | reg=raider,prison|tmp=predator|st=hostile | You're where you shouldn't be, that's the only geography that matters now
+5354 | reg=civilian,family,worker,rescue|st=friendly,neutral | This is {town}, or what's left of it, welcome, I guess
+5355 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}, Knox County, Kentucky, if that helps, and I doubt it does
+5356 | reg=civilian,family,worker,rescue|st=friendly,neutral | You're in {town}, friend, and you picked a lousy time to visit
+5357 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}, the one with the water tower and the diner, 'cept nobody's left in it
+5358 | reg=civilian,family,worker,rescue|st=friendly,neutral | Lost, are you? this is {town}, population, uh, I don't know anymore
+5359 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}, and I'd tell you to enjoy your stay, but I'd be lying
+5360 | reg=civilian,family,worker,rescue|st=friendly,neutral | You're in {town}... you're not dreaming, as far as I can tell
+5361 | reg=civilian,family,worker,rescue|st=friendly,neutral | {town}! right in the middle of it, no way out that doesn't have teeth
+5362 | reg=civilian,family,worker,rescue|st=careful | {town}, now move along!
+5363 | reg=civilian,family,worker,rescue|st=careful | {town}, now where'd you come from that you don't know that?
+5364 | reg=civilian,family,worker,rescue|st=careful | You don't know where you are? That makes me nervous, it's {town}, keep your distance
+5365 | role=family_youth | {town}, duh, but, I mean, like, also hell
+5366 | role=civilian_loner|world=trees | {town}, back country, wrong side of the tracks, right side of the woods
+5367 | reg=raider|st=neutral,careful | {town}, genius, and you're standing on my side of it
+5368 | reg=raider|st=neutral,careful | You're in {town}, and if you're lost, that's your problem, not mine
+5369 | reg=raider|st=neutral,careful | Welcome to {town}, population: shrinking
+5370 | reg=raider|st=neutral,careful | {town}, you walked in without even knowing the name? That's how people die
+5371 | reg=raider|st=hostile | You're in {town}, and you're about to be in a world of hurt!
+5372 | reg=raider|st=friendly | This is {town}, friend, I'd tell you it's nicer than it looks, but I'd be lying
+5373 | reg=raider|st=friendly | You're in {town}, you look lost, you okay? Need some water?
+5374 | reg=gang|st=neutral,careful | {town}, don't you know where you are
+5375 | reg=gang|st=neutral,careful | This is {town}, and it's ours, you're just visiting
+5376 | reg=gang|st=neutral,careful | You're in {town}, my turf, so watch yourself
+5377 | reg=gang|st=neutral,careful | {town}, {g:man|lady}, what, you been living under a rock
+5378 | reg=gang|st=hostile | {town}, and you're on the wrong side of it
+5379 | reg=gang|st=friendly | You're in {town}, you want me to point you somewhere safe?
+5380 | reg=club|st=neutral,careful | {town}, {g:brother|sister}, same as yesterday
+5381 | reg=club|st=neutral,careful | You're in {town}, for whatever that's worth now
+5382 | reg=club|st=neutral,careful | {town}, where else would you be
+5383 | reg=club|st=hostile | {town}, now state your business
+5384 | reg=club|st=friendly | You're in {town}, you look like you could use a beer, {g:man|lady}
+5385 | reg=crime|st=neutral,careful | You are in {town}, and I would recommend not lingering
+5386 | reg=crime|st=neutral,careful | {town}, a place with a surprising number of opportunities, once
+5387 | reg=crime|st=friendly | {town}, my friend, welcome, such as it is
+5388 | reg=prison|st=neutral,careful | {town}, I think, I've lost track, everything looks the same
+5389 | reg=prison|st=neutral,careful | {town}? I don't care, I just want out
+5390 | reg=prison|st=friendly | {town}, I think, I wish I could tell you more
+5391 | reg=outlaw|st=neutral,careful | {town}, last I looked, the sign's still there
+5392 | reg=outlaw|st=neutral,careful | You're in {town}, a good place to be quiet
+5393 | reg=outlaw|st=neutral,careful | {town}, and you're far from anything useful
+5394 | reg=outlaw|st=friendly | This is {town}, you need directions somewhere?
+5395 | role=deserter|st=neutral,careful | {town}, and I'm trying not to be seen here
+5396 | reg=law|st=neutral,careful | You're in {town}, this area is under curfew
+5397 | reg=law|st=neutral,careful | {town}, you should not be wandering here
+5398 | reg=law|st=neutral,careful | This is {town}, are you lost? We can escort you somewhere safe
+5399 | reg=law|st=hostile | {town}, and you're in a restricted area, state your business
+5400 | reg=law|st=friendly | You're in {town}, you look worn out, can I help you?
+5401 | role=law_sheriff|st=neutral,careful | This is {town}, and it's still my jurisdiction, so behave
+5402 | reg=military|st=neutral,careful | {town}, you're in a restricted area
+5403 | reg=military|st=neutral,careful | You are in {town}, return to your place of shelter
+5404 | reg=military|st=hostile | {town}, you are not authorized to be here
+5405 | reg=military|st=friendly | {town}, friend, you look lost, need a hand?
+5406 | role=soldier_nco|st=neutral,careful | {town}, and it's off limits to civilians, so move along
+5407 | role=soldier_green|st=neutral,careful | Um, {town}? I think? I'm still learning the map
+5408 | reg=elite|st=neutral,careful | {town}, and you aren't supposed to be here
+5409 | role=mercenary|st=neutral,careful | {town}, and the pay's lousy
+5410 | role=militia|st=neutral,careful | {town}, and it's our land, so tread softly
+5411 | role=militia|st=neutral,careful | You're in {town}, neighbor, we don't get many visitors
+5412 | role=militia|st=friendly | {town}, friend, welcome, you look like you've been walking a long time
+5413 | reg=civilian,family|tmp=fresh|st=friendly | You're in {town}, are you okay? Did you hit your head? Here, sit down a second
+5414 | reg=civilian,family|tmp=fresh|st=friendly,neutral | This is {town}, or it was, I guess it still is, the sign's still up
+5415 | reg=civilian,family|tmp=fresh|st=friendly,neutral | {town}, I've lived here my whole life, and some days I don't recognize it either
+5416 | reg=civilian,family|tmp=fresh|st=friendly,neutral|day=0,5 | {town}, you should get inside somewhere, the radio said stay indoors
+5417 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | {town}, don't let the quiet fool you
+5418 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | You're in {town}, and you're standing out in the open, let's fix the second thing first
+5419 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral|day=6,9999 | {town}, population... well, don't ask me that part
+5420 | reg=worker|st=friendly,neutral|world=inside,road | {town}, I clocked in here every day, plant's just down the road
+5421 | reg=rescue|role=rescue_medical,rescue_firefighter|st=friendly,neutral | {town}, how many fingers am I holding up? You look dry as a bone, drink something
+5422 | reg=rescue|role=rescue_clergy|st=friendly,neutral | {town}, friend, and you're welcome in it, whatever else is walking around
+5423 | reg=law,swat|st=friendly,neutral | You're in {town}, {sir}, Knox County, do you need medical attention?
+5424 | reg=law|st=friendly,neutral | {town}, are you disoriented? Any blow to the head? Look at me for a second
+5425 | reg=law,swat|st=careful,hostile | {town}, you're also too close to me, step back
+5426 | reg=military|st=friendly,neutral | Map says {town}, you're inside the quarantine area
+5427 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | {town}, you're lost, and you're inside the cordon, that's two problems
+5428 | reg=elite | {town}, keep moving
+5429 | reg=military|st=careful,hostile | {town}, now turn around
+5430 | reg=outlaw,raider,crime|st=friendly,neutral | {town}, welcome, hope you brought something good
+5431 | reg=prison|st=friendly,neutral | {town}, I think, everything outside looks the same to me still
+5432 | reg=gang|st=friendly,neutral | {town}, our town, now
+5433 | reg=club|st=friendly,neutral | {town}, nice little place, used to have a bar, we drank it
+5434 | reg=raider,prison,gang|st=hostile | {town}, might be the last town you see, too
+5435 | reg=civilian|tmp=fresh|st=friendly,neutral | {town}, I think, there was a sign, but somebody took the sign
+5436 | reg=family|st=neutral|world=road | You're on our road, is where. {town}'s that way about two mile
+5437 | reg=worker|tmp=seasoned|st=neutral|mood=funny | {town}, or the outside edge of it, depends who you ask and what year it is
+5438 | role=rescue_medical|st=neutral,friendly | {town}, sit down, if you don't know where you are, you're dried out or worse
+5439 | role=rescue_clergy|st=friendly|mood=warm | You're in {town}, {g:son|young lady}, and you're welcome here, whoever you turn out to be
+5440 | reg=civilian|tmp=seasoned|st=neutral | {town}, a whole lot of folks have asked me that this week, a whole lot
+5441 | role=law_deputy|st=neutral|world=road | {town}, Knox County, Kentucky, you want the road number too, or is that enough?
+5442 | role=soldier_nco|tmp=veteran|st=neutral | {town}, if you're asking, you've got no map, get a map before you get anything
+5443 | role=elite_delta|tmp=veteran|st=neutral | {town}, and you always know where you are, I've seen what lost looks like
+5444 | reg=club|st=neutral | {town}, near enough, the line's out past the old feed store somewhere
+5445 | role=crime_member,gang_boss|st=neutral,hostile | You're in {town}, more to the point, you're on my end of {town}
+5446 | role=family_elder|st=friendly,neutral | {town}, been {town} since before my daddy was born and it'll be after too
+
+##### ASK_WHY_HOSTILE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "why are you shooting at me" / "why did you rob me" / "what did i do to you"
+5447 | reg=raider|st=neutral,careful | You were there, I was here, simple as that
+5448 | reg=raider|st=neutral,careful | Do you need a reason? Reasons are for people with consciences
+5449 | reg=raider|st=neutral,careful | Because you've got something I want, and I've got something you don't want to see
+5450 | reg=raider|st=neutral,careful | What did you do? You breathed, that was enough
+5451 | reg=raider|st=hostile | Why?! Because you're alive, and I don't like that!
+5452 | reg=raider|st=hostile | You're asking WHY?! Because I felt like it!
+5453 | reg=raider|st=friendly | Because I'm hungry, and scared, and I made a bad call, okay?
+5454 | reg=gang|st=neutral,careful | You walked on our block, that's all the reason we need
+5455 | reg=gang|st=neutral,careful | It's just business, that's all it is
+5456 | reg=gang|st=neutral,careful | You looked at me wrong, that's why
+5457 | reg=gang|st=neutral,careful | Because it's what we do
+5458 | reg=gang|st=hostile | You wanna know why? Because you're here!
+5459 | reg=gang|st=friendly | Man, I'm sorry, I thought you were somebody else
+5460 | reg=club|st=neutral,careful | Because you crossed a line you didn't know was there
+5461 | reg=club|st=neutral,careful | You were just there, that's all
+5462 | reg=club|st=hostile | Because I felt like it, and you're in my way!
+5463 | reg=crime|st=neutral,careful | It's a matter of business, I'm afraid
+5464 | reg=crime|st=neutral,careful | You've become an obstacle, nothing more
+5465 | reg=crime|st=neutral,careful | Your presence was inconvenient
+5466 | reg=crime|st=hostile | Because I said so, and that's reason enough
+5467 | reg=crime|st=friendly | A misunderstanding, I assure you, let's rectify it
+5468 | reg=prison|st=neutral,careful | I thought you were one of them, I'm sorry, I thought you were a guard
+5469 | reg=prison|st=neutral,careful | Because I'm scared, I'm so scared of everyone
+5470 | reg=prison|st=neutral,careful | I don't know, I don't know why, I panicked
+5471 | reg=prison|st=neutral,careful | Why'd I rob you? Man, why'd I rob the first guy? Habit, they never did fix me
+5472 | reg=prison|st=hostile | Because you came at me! Because everybody comes at me!
+5473 | reg=prison|st=friendly | I'm sorry, I'm so sorry, I thought you were going to hurt me
+5474 | reg=outlaw|st=neutral,careful | Out here, you shoot first, ask questions later
+5475 | reg=outlaw|st=neutral,careful | Because I don't know you, and I don't trust you
+5476 | reg=outlaw|st=neutral,careful | You look like trouble
+5477 | reg=outlaw|st=friendly | I'm sorry, I was jumpy, no hard feelings?
+5478 | reg=law|st=neutral,careful | You fit the description of a suspect, that's all
+5479 | reg=law|st=neutral,careful | You were acting suspiciously, and I have to be careful
+5480 | reg=law|st=neutral,careful | I'm sorry, I'm under a lot of pressure
+5481 | reg=law|st=neutral,careful | I can't check a stranger's intentions by asking politely
+5482 | reg=law|st=hostile | Because you refused to comply with a lawful order
+5483 | reg=law|st=friendly | I'm sorry, I made a mistake, I thought you were someone else
+5484 | reg=law|st=friendly | Sorry, partner, scanner had a man about your build breaking into houses, guess it isn't you
+5485 | reg=military|st=neutral,careful | You entered a restricted area
+5486 | reg=military|st=neutral,careful | You were deemed a threat
+5487 | reg=military|st=hostile | You failed to follow commands
+5488 | reg=military|st=hostile | You came at the wire after the warning shot, there's no second warning shot
+5489 | reg=military|st=friendly | I'm sorry, we're all on edge, it was a mistake
+5490 | role=soldier_green|st=neutral,careful | I thought you were infected, I'm so sorry, I panicked
+5491 | role=militia|st=neutral,careful | You were on our land, stranger, what did you expect
+5492 | role=militia|st=friendly | I'm sorry, neighbor, I thought you were trouble
+5493 | st=friendly,neutral | Being cautious isn't the same as wanting you dead
+5494 | st=careful | Because I don't know you, and you're close enough to matter
+5495 | st=careful | You came around that corner fast with something in your hand, that's why
+5496 | st=careful | Because I don't know what you are yet, that's all it takes now
+5497 | st=hostile | You don't need my reasons, you need to stay away
+5498 | st=hostile | You were breathing and close, that's reason enough these days
+5499 | reg=civilian,family|tmp=fresh|st=neutral,careful | I jump at everything now, it isn't just you
+5500 | reg=military,swat,elite|st=careful | You're an unknown close to my position, that's enough for caution
+5501 | reg=rescue|st=neutral,careful | Exhaustion, worry, not knowing who needs help and who wants a target
+5502 | reg=worker|st=neutral,careful | I've been on edge so long I don't remember the other side of it
+5503 | reg=worker|st=neutral,careful | Twenty years being nice to customers, my patience ran out about the same time as the power
+5504 | reg=club,prison,outlaw|st=neutral,careful | Trust takes longer than a handshake, longer now than before
+5505 | reg=raider,gang,crime|st=hostile | You keep asking like there's an answer that'll make you feel better
+5506 | st=friendly | I'm not trying to be, I'm sorry, it's been a week where everybody's a stranger
+5507 | st=friendly | I didn't mean anything by it, the last person who walked up on me smiled too
+5508 | st=neutral | You didn't do anything, somebody who looked like you did
+5509 | st=neutral | You didn't do anything, the last three people did
+5510 | st=hostile|world=road | Why? Because you're on this side of the road, pick the other one
+5511 | reg=civilian,family|tmp=fresh|st=careful | A man in a jacket like yours shot our dog on the Tuesday! I'm sorry! I can't tell anybody apart anymore!
+5512 | reg=civilian,family|tmp=fresh|st=careful,neutral|world=wind | I don't know what you want from me, I keep thinking if I let my guard down... just give me some room
+5513 | reg=civilian,family|tmp=fresh|st=neutral,friendly | I'm sorry I screamed, I thought you were one of them, you kind of walk stiff
+5514 | reg=civilian,family|tmp=fresh|st=hostile | People like you took my car! How do I know you're not with them?
+5515 | reg=family|tmp=fresh|st=careful,hostile|world=building | My kids are in the basement, anybody who walks up that driveway is a threat, even nice ones
+5516 | reg=civilian,family|tmp=fresh|st=friendly | I wasn't! Oh, the bat, I carry the bat everywhere now, I even sleep holding it
+5517 | reg=civilian,family,worker|tmp=seasoned|st=neutral,careful|world=road | Trusted a nice lady in the IGA parking lot the second day, she drove off in my truck, so
+5518 | reg=civilian,family|tmp=seasoned|st=careful,hostile | Friendly is how they get close out here, I let two friendly ones close last week, one of mine's buried
+5519 | role=family_elder|st=careful,hostile | I'm eighty and slow, only thing I've got going for me is being mean first
+5520 | role=rescue_medical|st=careful,neutral | I've stitched up six people this week who trusted a stranger, seven isn't going to be me
+5521 | role=rescue_clergy|st=friendly,neutral,careful | Forgive me, fear's a sin I've been committing hourly, it isn't you
+5522 | role=rescue_firefighter|st=careful,neutral|world=door,summer | I've gone through doors for strangers my whole career, this summer, half the strangers bit
+5523 | role=law_deputy,law_officer|st=careful | You match a description, everybody matches a description right now, hands where I can see them
+5524 | role=law_sheriff|st=careful,neutral | Because I had nine deputies on the first of July, I've got two
+5525 | role=law_trooper|st=hostile | You approached a state officer with a weapon in your hand, that's why, drop it
+5526 | role=law_officer,law_sergeant|st=careful,neutral | You ran when I called out, Innocent folks didn't used to run, now everybody runs
+5527 | role=law_corrections|st=careful,hostile | Three hundred men walked out of that jail when the power went, you could be any one of them
+5528 | reg=swat|st=careful | You're armed, unidentified and inside our perimeter, ain't no more to explain than that
+5529 | reg=swat|st=hostile | Stop asking questions! Hands up!
+5530 | role=swat_lead|st=neutral,careful | Rules changed Friday, anybody armed who closes on this team is a threat
+5531 | role=soldier_nco|st=careful,hostile | You're on the wrong side of a quarantine line, the line doesn't care what you did
+5532 | reg=military|tmp=veteran,seasoned|st=careful | Orders say anybody coming out of the county is presumed infected, you're coming out of the county
+5533 | role=soldier_green|st=careful,hostile | They told us everybody out here is sick! You look sick! Do you feel sick? Are you bit?
+5534 | role=soldier|st=careful,neutral | Buried three guys from my platoon who stopped to answer a civilian, stay back
+5535 | role=elite_delta|st=careful,hostile | You were in the lane, get out of the lane
+5536 | role=elite_operator|st=careful,neutral | I don't trust you yet, don't crowd me, and we might keep this a conversation
+5537 | role=mercenary|st=hostile,careful|world=road | I'd rather you turned around, don't make us find out how serious I am
+5538 | role=outlaw|st=neutral,hostile | Somebody robbed me first, I'm just passing it down the line
+5539 | role=deserter|st=careful,hostile | The Army shot at me for leaving, figure I shoot first from here on out
+5540 | reg=raider|tmp=predator|st=hostile | Why? 'Cause it's fun, and you had a nice backpack, that's two good reasons
+5541 | reg=raider|tmp=predator|st=hostile,careful | What'd you do? You got caught walking, that's a crime now, I'm the judge
+5542 | reg=gang|st=careful,neutral | Your face ain't one I know, faces I don't know get treated like trouble
+5543 | reg=club|tmp=predator|st=hostile|world=road | Our road, our gas, our county, you were using all three, that's three strikes
+5544 | role=biker_boss|st=careful,neutral|hour=16,22 | You didn't do a thing to me, maybe to a brother of mine, everybody looks alike on 31W at dusk
+5545 | reg=crime|st=neutral,hostile | It was a business decision, you'd understand if you'd ever been in business
+5546 | reg=crime|st=careful | My employer wants this neighborhood quiet, you were loud
+5547 | reg=prison|tmp=predator|st=hostile | What'd you do to me? Nothing, what'd the state do to me? Everything, you're just closer
+5548 | reg=civilian,family,worker|tmp=seasoned|st=hostile,careful | You want the truth? It ain't flattering to either one of us
+5549 | reg=raider,gang,outlaw|tmp=predator|st=hostile | You really don't know? Alright, do you want me to say it out loud?
+5550 | reg=raider|st=neutral,careful | Why? Because I can, {g:pal|lady}, why else

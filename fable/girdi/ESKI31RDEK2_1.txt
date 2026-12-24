@@ -1,0 +1,925 @@
+# ESKI31RDEK2_1.txt · Project A-Life · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RDEK2_1.txt. Yalnızca N | Türkçe yaz. 1–349 numaralarını sırayla birer kez kullan. Numarasız satırlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare.
+# vp kodu aynıysa konuşan aynı kişi. Aynı sorunun yanıtları alternatif. 141 ve 238 önceki itirafa geri dönüyor. Güven, geri dönüş ve varsa koşul etiketlerini çevirme. Son alandaki repliği çevir.
+# Oyuncunun bir evi (sığınağı) var. Yabancılar kapısını çalar; oyuncu kapıdan konuşur, isterse içeri alır, misafir bir gece kalır, yiyecek/su/yatak alabilir, sohbet eder, sonra gider ya da tekrar gelir. Satırların hepsi ZİYARETÇİNİN oyuncuya söylediği sözler; oyuncuya 'sen' de. Her başlıkta konuşanın kim olduğu yazıyor: sesini yaşına, geçmişine ve karakterine göre kur (yaşlı köylü, genç anne, eski asker…); aynı kişinin bütün satırları aynı ağızdan çıksın. 'güven=lo/mid/hi' ziyaretçinin oyuncuya güveni (düşük: çekingen, kısa; yüksek: açık, sıcak); 'any' her durumda. '..' kısa duraklama ya da yarım kalan düşünce: Türkçede '...' ya da cümleyi bölerek ver. Kasaba ve kişi adları İngilizce kalır. Birimleri çevir (mil → km, Fahrenheit → Celsius). 'oyuncunun sorusu' satırı oyuncunun kapıda sorduğu soru, numaralı satırlar ziyaretçinin cevabı.
+
+##### vp_1227.VQ_PAST_REGRET.d3 #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Anything you'd do over?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+1 | güven=any | Enough.. leave my daughter's call out of this till I say
+
+##### vp_1227.VQ_PAST_SCHOOL #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Where did you go to school?"
+2 | güven=any | trust>=25 | Liked science at school.. borrowed a French record too, learned two polite sentences and kept claiming I spoke it.. couldn't even ask for a bathroom
+
+##### vp_1227.VQ_PAST_SCHOOL.d #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Where did you go to school?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+3 | güven=any | Science classes suited me.. there's school in one short answer
+
+##### vp_1227.VQ_PAST_SCHOOL.d2 #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Where did you go to school?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+4 | güven=any | Not listing grades or proving what I learned
+
+##### vp_1227.VQ_PAST_SCHOOL.d3 #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Where did you go to school?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+5 | güven=any | School's not an examination you get to give me.. stop
+
+##### vp_1227.VQ_PAST_TRAVEL #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Been far from here?"
+6 | güven=any | trust>=10 & partnerGone & alone | Mostly between Vine Grove and the hospital.. drove farther searching for Connie in Marla's car, taken without asking.. called it borrowed, left it out of fuel instead of returning it
+
+##### vp_1227.VQ_PAST_TRAVEL.d #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Been far from here?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+7 | güven=any | Hospital road mostly.. not giving you the whole search route yet
+
+##### vp_1227.VQ_PAST_TRAVEL.d2 #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Been far from here?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+8 | güven=any | My travel choices aren't Connie's to account for
+
+##### vp_1227.VQ_PAST_TRAVEL.d3 #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Been far from here?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+9 | güven=any | Stop following my road through questions.. won't tell it yet
+
+##### vp_1227.VQ_PAST_WORK #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What did you do for work?"
+10 | güven=lo | Nurse.. worked in x-ray before I qualified
+11 | güven=mid | Small hospital.. knew the sound of the trolley with the bad wheel before I saw it
+12 | güven=hi | Marla taught me that louder wasn't clearer.. apparently need the lesson outside the hospital too
+
+##### vp_1227.VQ_TALK_ADVICE #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Got any advice?"
+13 | güven=any | Ask who wrote the jar label before trusting my reading of it.. Irene's pears sometimes looked like peas
+14 | güven=any | Let the person finish answering.. advice meant for me as much as you
+
+##### vp_1227.VQ_TALK_AGE #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Mind if I ask how old you are?"
+15 | güven=any | Thirty-six.. apparently old enough to sound like Irene when I tell somebody to sit
+16 | güven=any | Born in fifty-seven.. yes, Connie's eighteen, the subtraction works
+
+##### vp_1227.VQ_TALK_DISLIKES #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What can't you stand?"
+17 | güven=any | Someone answering while I ask another person.. yes, I can hear myself saying it
+18 | güven=any | Pen that quits halfway through a name.. kept a spare for years and left it behind
+
+##### vp_1227.VQ_TALK_FEAR #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What scares you most?"
+19 | güven=lo | Sirens.. keep listening for one that doesn't stop here
+20 | güven=mid | Used to know what a siren brought through the hospital door.. don't anymore
+21 | güven=hi | A siren starts and I count who I'm responsible for.. still counting people who aren't here
+
+##### vp_1227.VQ_TALK_FOOD #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What's your favorite thing to eat?"
+22 | güven=lo | Beans.. anything I don't have to eat while standing
+23 | güven=mid | Irene's green beans with too much pepper.. she called that keeping me awake
+24 | güven=hi | Want the thing I didn't can myself.. don't need to recognize every meal as work
+
+##### vp_1227.VQ_TALK_FROM #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Where are you from?"
+25 | güven=any | Vine Grove.. our rented place was the one with jars crowding the window
+26 | güven=any | Near Vine Grove.. Irene would give you directions by who lived there in sixty-three
+
+##### vp_1227.VQ_TALK_HABIT #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Got any little habits you never got rid of?"
+27 | güven=any | Read a jar label twice.. once for what's in it, once because Irene's handwriting wanders
+28 | güven=any | Say answer that bit when I want to stop a whole story.. doesn't make me pleasant company
+
+##### vp_1227.VQ_TALK_HOPE #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What are you hoping for?"
+29 | güven=lo | A church door with somebody answering from inside
+30 | güven=mid | Connie choosing where to sit without checking my reaction first
+31 | güven=hi | Enough ordinary evenings to complain about canning again.. I'd like that tedious life back
+
+##### vp_1227.VQ_TALK_HOWARE #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "How are you holding up?"
+32 | güven=lo | Me?.. was about to ask you the same thing and avoid answering
+33 | güven=mid | Still counting doorways like they're hospital rooms.. give me a minute
+34 | güven=mid | I know the answer I'd write down. Doesn't mean it's the answer I'd give you
+35 | güven=mid | Could use a conversation where I'm allowed not to know
+36 | güven=mid | Better with somebody who doesn't turn every pause into a symptom
+37 | güven=hi | Still looking for work to do.. hard to leave a hospital even after walking out
+
+##### vp_1227.VQ_TALK_JOKE #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Got a joke?"
+38 | güven=any | Hospital coffee could bring a tired person round.. mostly to ask who'd made it
+39 | güven=any | Irene labeled an empty jar disappointment.. claimed it had preserved beautifully
+
+##### vp_1227.VQ_TALK_LIKES #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What do you like to do?"
+40 | güven=any | A jar lid that catches without a fight.. there, off duty for one answer
+41 | güven=any | Mystery stories where I get the answer before the clever detective.. doesn't happen often
+42 | güven=any | Finishing a cup without hearing my name called halfway through it
+
+##### vp_1227.VQ_TALK_NAME #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What's your name?"
+43 | güven=any | Kim Webb.. Kim's enough unless I'm getting a bill
+44 | güven=any | Webb.. Connie's mother, though you can ask her own name
+
+##### vp_1227.VQ_TALK_NERVOUS #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Anything making you uneasy?"
+45 | güven=lo | Need the blanket where I can see it.. not under somebody else's bag
+46 | güven=mid | Checking the door isn't an instruction to you.. trying to remember I'm a guest
+47 | güven=hi | Could you say whether this is a short stop?.. answer that bit and I'll quit repacking
+
+##### vp_1227.VQ_TALK_QUIET #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Want a quiet minute?"
+48 | güven=any | I'll take a minute outside if smoking's allowed.. no need to come supervise
+49 | güven=any | Quiet's fine.. don't mistake it for me waiting to question you
+50 | güven=any | Please. I don't need to explain the benefit of every little thing
+51 | güven=any | Stay if you like. That wasn't a discharge instruction
+
+##### vp_1227.VQ_TALK_SLEEP #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Sleeping okay?"
+52 | güven=any | Woke up asking for the pen.. had nothing to write down, just the habit
+53 | güven=any | If I start answering a call light in my sleep don't encourage me
+
+##### vp_1227.VQ_TALK_STORY #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Tell me a story"
+54 | güven=mid | Snowed in during seventy-eight.. Irene made me sit while she fed Connie from a red cup, kept saying the stove wouldn't improve under observation
+55 | güven=hi | Connie remembers the red cup Irene fed her from when we were snowed in during seventy-eight.. I watched the stove like it was a job.. glad she remembers Irene instead
+
+##### vp_1227.VQ_TALK_WEATHER #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "What do you make of the weather?"
+56 | güven=any | Dry weather for the gray flood blanket please.. hauling wet wool is a punishment
+57 | güven=any | Irene would say it's canning weather.. said that in nearly every sort of weather
+
+##### vp_1227.VQ_WORLD_CHURCH #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Is the church still open?"
+58 | güven=any | Church roof isn't proof of safety.. still the first door I think of trying
+59 | güven=any | Know what the church did in sixty-three.. doesn't tell me what waits inside now
+
+##### vp_1227.VQ_WORLD_HOSPITAL #####
+# KONUŞAN: kadın 36 yaşında; (Nurse aide); görünüş: a woman with dark hair pinned back above rumpled scrubs and a wool cardigan; geldiği yer: a small rented house near Vine Grove; eski işi: nurse in a small hospital after working in its x-ray department. DURUM: Oyuncunun sorusu: "Is the hospital still open?"
+60 | güven=any | Our place was overwhelmed when I left.. can't name a working hospital now
+61 | güven=any | Connie needs somebody who can examine her properly.. I can't substitute a confident guess
+
+##### vp_1250.react.gave_book #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: oyuncu ona kitap ödünç verdi
+62 | güven=any | gave:book | Will see what it says once these cuffs are clean
+63 | güven=any | gave:book | Thank you.. Dee would say read it before claiming I knew it already
+
+##### vp_1250.react.gave_food #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: oyuncu ona yiyecek verdi
+64 | güven=any | gave:food | Thanks.. can't talk my way out of being grateful for food
+65 | güven=any | gave:food | That helps.. Mavis would ask if I said thank you properly
+
+##### vp_1250.react.gave_water #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: oyuncu ona su verdi
+66 | güven=any | gave:water | Appreciate the water.. whistle stays dry in my pocket
+67 | güven=any | gave:water | Thank you.. was doing more talking than asking for what I needed
+
+##### vp_1250.react.insult #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: oyuncu ona hakaret etti
+68 | güven=any | Funny stopped being funny there
+69 | güven=any | Heard it.. don't need you polishing the insult for me
+
+##### vp_1250.react.refused #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: oyuncu isteğini geri çevirdi
+70 | güven=any | All right.. won't try joking you into it
+71 | güven=any | Fair enough.. will stop working my mouth at it
+
+##### vp_1250.react.threat #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: oyuncu onu tehdit etti
+72 | güven=any | Whoa.. whistle's staying put
+73 | güven=any | Don't.. can be quiet without getting hurt over it
+
+##### vp_1250.return.arrive #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: daha sonra yine kapına geldiğinde söylüyor
+74 | güven=any | visits>=1 | Farley back.. whistle still in the pocket
+75 | güven=any | visits>=1 | Kevin again.. remembered your place without Brent correcting the turn
+
+##### vp_1250.return.gave_food #####
+# KONUŞAN: erkek 25 yaşında; (Utility lineman); görünüş: a grinning young man with close dark hair and rolled shirt sleeves; geldiği yer: a rented room near his cousins in Brandenburg; eski işi: worked on a line crew after starting as an electrician's helper. DURUM: tekrar geldi; geçen sefer ona yiyecek vermiştin
+76 | güven=any | visits>=1 & gaveever:food | Remember the food you shared.. made the walk easier to face
+77 | güven=any | visits>=1 & gaveever:food | Your help with food mattered.. wouldn't want to return acting like it didn't
+
+##### vp_1256.VQ_HOUSE_BATH #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Would you like a chance to wash?"
+78 | güven=any | Yes.. show me which water is for washing
+79 | güven=any | A little water and a place to stand would be plenty, please
+
+##### vp_1256.VQ_HOUSE_CHORES #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Anything you want to do around here?"
+80 | güven=any | Can wash something.. say what may be touched before I start
+81 | güven=any | Give me one small kitchen job.. not reorganizing your cupboards, I promise
+
+##### vp_1256.VQ_HOUSE_KITCHEN #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Could you use something to eat, if there's any spare?"
+82 | güven=any | Something to eat would help.. can tell me where to wait instead of putting me straight to work
+83 | güven=any | Yes, if there's spare food.. don't need a special supper made
+
+##### vp_1256.VQ_HOUSE_PHONE #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Anybody you'd try calling?"
+84 | güven=any | That phone?.. leave it where it is, please.. don't test it for my sake
+85 | güven=any | Would rather not hold the receiver.. just seeing one makes me expect bad news
+
+##### vp_1256.VQ_HOUSE_SHELF #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Want to see if there's anything worth reading?"
+86 | güven=any | A western would suit me.. even one Roy would call too sentimental
+87 | güven=any | Cookbooks are work to me.. something with no quantities, if you have it
+
+##### vp_1256.VQ_HOUSE_WELCOME #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Anything I should know to make this easier?"
+88 | güven=any | Thank you.. where may I put the dirty cloth?
+89 | güven=any | Will ask before touching the kitchen.. being a cook isn't permission
+
+##### vp_1256.VQ_NOW_CARRYING #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "What are you carrying?"
+90 | güven=any | Keys, notebook, that chain link.. none of them substitutes for gas
+91 | güven=any | Cleaning cloth and some car pages.. bag isn't a repair shop, despite Roy's expectations
+
+##### vp_1256.VQ_NOW_HELP #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Can you help with anything?"
+92 | güven=any | Can cook or look at a car.. choose one, please, not both at once
+93 | güven=any | May be able to diagnose a noise.. won't promise a part I haven't got
+
+##### vp_1256.VQ_NOW_PARTNER #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "How's your traveling companion?"
+94 | güven=any | Laurel looks worn out.. wants somewhere safe to stop, but ask her what that means
+95 | güven=any | Tired from the road.. know her from school paperwork, not well enough to answer every feeling for her
+
+##### vp_1256.VQ_NOW_PLAN #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Where are you headed?"
+96 | güven=hi | trust>=58 & alone & partnerGone & flag:church_told | Get fuel and reach Rena's relatives if possible.. at a farm gate I offered Laurel's help copying accounts for gas, without asking her.. promised not to volunteer her again and did exactly that.. no deal resulted, but need to tell her before seeking another
+97 | güven=hi | trust>=58 & alone & partnerGone & flag:church_told | Need to decide what comes next before I start telling somebody else how to do it
+98 | güven=hi | trust>=58 & alone & partnerGone & flag:church_told | No whole plan yet. One thing at a time is quite enough
+
+##### vp_1256.VQ_NOW_PLAN.d #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Where are you headed?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+99 | güven=any | Fuel first, then a road we can actually use
+
+##### vp_1256.VQ_NOW_PLAN.d2 #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Where are you headed?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+100 | güven=any | Any agreement needs Laurel's own answer
+
+##### vp_1256.VQ_NOW_PLAN.d3 #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Where are you headed?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+101 | güven=any | Don't offer to settle this for us.. NO
+
+##### vp_1256.VQ_NOW_TIRED #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Could you use a rest?"
+102 | güven=any | Last slept in the car before it ran dry.. not a full night
+103 | güven=any | Had a little sleep sitting against the door.. kept waking for every noise outside
+
+##### vp_1256.VQ_NOW_WANT #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "What do you need most?"
+104 | güven=lo | Gas, if any can be spared.. the car isn't going farther on an argument
+105 | güven=mid | Fuel and a chance to wash.. fuel is the reason I knocked
+106 | güven=hi | Tell me plainly if there's no gas.. can handle that better than hints
+
+##### vp_1256.VQ_NOW_WASH #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Would a chance to wash help?"
+107 | güven=any | Yes, please.. dirt in the cuffs has started feeling like part of the shirt
+108 | güven=any | Hands first.. won't empty your water supply trying to look ready for work
+
+##### vp_1256.VQ_OFFER_CLOTHES #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Offer something to wear"
+109 | güven=any | A clean shirt, if it's really spare.. mine can stand up for itself
+110 | güven=any | Yes.. something I can work in, not your best thing
+
+##### vp_1256.VQ_OFFER_FOOD #####
+# KONUŞAN: kadın 28 yaşında; (Schoolteacher); görünüş: a woman with chestnut hair tied back and a scrubbed work shirt; geldiği yer: the school kitchen side of Elizabethtown; eski işi: school cook who taught new kitchen workers and repaired old cars after shifts. DURUM: Oyuncunun sorusu: "Offer something to eat"
+111 | güven=any | Yes.. no need to pretend I've eaten because I know how kitchens work
+
+##### vp_1258.VQ_OFFER_DRINK #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Look for something to give them to drink"
+112 | güven=any | Water please.. would rather have that than coffee
+113 | güven=any | Yes.. need to stop forgetting I'm thirsty
+
+##### vp_1258.VQ_OFFER_FOOD #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Offer something to eat"
+114 | güven=any | A little would be welcome.. wasn't going to ask for much
+115 | güven=any | Thank you.. can put the tin aside before eating
+
+##### vp_1258.VQ_PAST_BOSS #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What was your boss like?"
+116 | güven=any | Dale Moss.. checked the seats before asking how the drive went
+117 | güven=any | Dale kept a rag in each pocket.. never saw him find the one he wanted
+
+##### vp_1258.VQ_PAST_DAYONE #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Where were you on the first day?"
+118 | güven=any | Driving a bus.. people heard the warnings before I could hear them clearly
+119 | güven=any | Had passengers when the news started.. trip ended with everybody choosing a different way
+
+##### vp_1258.VQ_PAST_FAMILY #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Is there anyone you're hoping to find?"
+120 | güven=any | Adele's my mother.. Nell my sister, Evan her boy
+121 | güven=any | Mother and sister in Brandenburg last I knew.. no present word of them
+
+##### vp_1258.VQ_PAST_FIRSTJOB #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What was your first job?"
+122 | güven=any | Cleaning buses before I drove them.. found more pennies than wages
+123 | güven=any | Bus washing.. wet shoes all day, dry ones for church if Adele had her way
+
+##### vp_1258.VQ_PAST_HOBBY #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "How did you pass the time?"
+124 | güven=any | Watched the horses.. don't need a bet to see a race
+125 | güven=any | Horse racing when I had time.. not putting money on a guess for you
+
+##### vp_1258.VQ_PAST_HOUSE #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What was your house like?"
+126 | güven=any | Trailer.. Grady could call me from his porch without getting up
+127 | güven=any | Small trailer outside Brandenburg.. dogs used to take up the bit of yard I had
+
+##### vp_1258.VQ_PAST_LASTNORMAL #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "When was the last normal day?"
+128 | güven=any | Ruth borrowed shoe polish.. returned the tin cleaner than she'd found it
+129 | güven=any | Grady sitting out with a broken chair leg across his knees.. wanted me to hold it still
+
+##### vp_1258.VQ_PAST_MONEY #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "How were you set for money?"
+130 | güven=any | Bus wages covered a trailer.. didn't make me good with money
+131 | güven=any | Pay came Fridays.. spent it faster than Dale could write the next check
+
+##### vp_1258.VQ_PAST_PETS #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Did you have a dog?"
+132 | güven=any | trust>=40 & alone & flag:nell_told | Raised coon dogs.. Pearl got out in eighty-nine because I left the gate unlatched.. let Nell blame Evan.. he was eight.. wasn't his gate to remember and wasn't his doing
+
+##### vp_1258.VQ_PAST_PETS.d #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Did you have a dog?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+133 | güven=any | Coon dogs.. sold the ones I still had in eighty-nine
+
+##### vp_1258.VQ_PAST_PETS.d2 #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Did you have a dog?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+134 | güven=any | Pearl was one.. don't want to turn the dogs into a long account yet
+
+##### vp_1258.VQ_PAST_PHOTO #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Who's in the picture?"
+135 | güven=any | trust>=25 & flag:grady_told | Nell and her boy Evan.. Ruth took it outside the trailers in ninety.. Nell asked me to stop calling in ninety-two.. hasn't replied since.. this is the picture I've got, not proof she's waiting for me
+
+##### vp_1258.VQ_PAST_PHOTO.d #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Who's in the picture?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+136 | güven=any | My sister and nephew.. want to keep their picture dry
+
+##### vp_1258.VQ_PAST_PHOTO.d2 #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Who's in the picture?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+137 | güven=any | Family.. please leave the edges alone
+
+##### vp_1258.VQ_PAST_PROUD #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What are you proud of?"
+138 | güven=any | Kept a bus full of people comfortable on a long drive once.. not a complaint all the way
+139 | güven=any | Raised good hounds for a while.. still have Pearl's old lead
+
+##### vp_1258.VQ_PAST_REGRET #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Anything you'd do over?"
+140 | güven=any | trust>=70 & alone & flag:fifty_told | Christmas ninety-one.. promised to fetch Adele.. borrowed Grady's six hundred for the trip, bet the lot on a horse.. never went.. mother ate alone.. that's why I don't want to talk horses
+141 | geri dönüş | Adele waited for me, not for a winning horse.. knew that before I placed the bet
+
+##### vp_1258.VQ_PAST_REGRET.d #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Anything you'd do over?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+142 | güven=any | Christmas ninety-one.. not in front of other people
+
+##### vp_1258.VQ_PAST_REGRET.d2 #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Anything you'd do over?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+143 | güven=any | A ride I promised mother.. don't want to tell it halfway
+
+##### vp_1258.VQ_PAST_SCHOOL #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Where did you go to school?"
+144 | güven=any | Brandenburg.. finished in seventy-eight
+145 | güven=any | Finished school then cleaned buses.. driving took another few years
+
+##### vp_1258.VQ_PAST_WORK #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What did you do for work?"
+146 | güven=lo | Charter bus driving.. not freight
+147 | güven=mid | Drove buses from eighty-one.. people instead of crates
+148 | güven=hi | Bus driver.. could remember a passenger's usual stop better than their name
+
+##### vp_1258.VQ_TALK_AGE #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Mind if I ask how old you are?"
+149 | güven=any | Thirty-three.. born in sixty
+150 | güven=any | Thirty-three.. started bus driving twelve years ago
+
+##### vp_1258.VQ_TALK_DISLIKES #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What can't you stand?"
+151 | güven=any | Somebody tapping a bus window like I haven't seen them
+152 | güven=any | A photograph bent to fit the wrong pocket
+
+##### vp_1258.VQ_TALK_FEAR #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What scares you most?"
+153 | güven=any | Basements.. don't like going below where I can see daylight
+154 | güven=any | Steps down into a dark cellar.. would rather carry things up here
+
+##### vp_1258.VQ_TALK_FOOD #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What's your favorite thing to eat?"
+155 | güven=any | Adele's fried chicken.. cold was fine too
+156 | güven=any | Hot potatoes and something with gravy.. bus stops rarely managed both
+
+##### vp_1258.VQ_TALK_FROM #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Where are you from?"
+157 | güven=any | Trailer outside Brandenburg.. near Grady's porch
+158 | güven=any | Brandenburg.. Ruth and Grady were the closest neighbors
+
+##### vp_1258.VQ_TALK_HABIT #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Got any little habits you never got rid of?"
+159 | güven=any | Keeping it flat side up.. edges curl if I stop watching
+160 | güven=any | Rubbing the tin.. Adele used to check whether I'd bothered with the shoes
+
+##### vp_1258.VQ_TALK_HOPE #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "What are you hoping for?"
+161 | güven=any | Adele still telling people to polish their shoes
+162 | güven=any | Hearing one neighbor's name from somebody who's really seen them
+
+##### vp_1258.VQ_TALK_HOWARE #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "How are you holding up?"
+163 | güven=lo | Picture's dry.. doing all right
+164 | güven=lo | Clint.. throat's dry, feet aren't too bad
+165 | güven=mid | Would like a flat dry spot for this
+166 | güven=mid | Tired of holding things so they won't bend
+167 | güven=mid | All right enough. No need to put a better sound on it
+168 | güven=mid | I'd like not knowing to be an answer once in a while
+169 | güven=mid | Better with company I don't have to drive anywhere
+170 | güven=hi | Not wanting to talk horses today
+171 | güven=hi | Could stay a little without being useful every minute
+
+##### vp_1258.VQ_TALK_JOKE #####
+# KONUŞAN: erkek 33 yaşında; (Long-haul trucker); görünüş: a broad-faced man with short dark hair and a carefully pressed shirt; geldiği yer: a trailer outside Brandenburg; eski işi: drove charter buses and kept coon dogs before selling the remaining dogs in 1989. DURUM: Oyuncunun sorusu: "Got a joke?"
+172 | güven=any | Grady called his porch furniture expensive.. paid for the chairs by falling off cheaper ones
+173 | güven=any | Ruth said my polished shoes made the shirt look worse.. couldn't decide which one needed fixing first
+
+##### vp_1296.VQ_WORLD_ANIMALS #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: Oyuncunun sorusu: "What happened to the animals?"
+174 | güven=any | Saw birds along our road.. didn't see livestock loose on that stretch
+175 | güven=any | Swallows were flying near a shed when we passed.. can't say what that means beyond swallows
+
+##### vp_1296.VQ_WORLD_HOPE #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: Oyuncunun sorusu: "Do you think it ends?"
+176 | güven=any | Hope it ends.. can't imagine everything returning exactly as it was
+177 | güven=any | Would like ordinary work again.. don't think the people doing it would be quite the same
+
+##### vp_1296.VQ_WORLD_NEWS #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: Oyuncunun sorusu: "What have you heard?"
+178 | güven=any | Nothing current.. farm warnings reached us through other people, not a clear broadcast
+179 | güven=any | Heard people say keep moving.. nobody named a place they had just checked
+
+##### vp_1296.leave.angry #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: kızgın ayrılırken söylüyor
+180 | güven=any | Leaving now.. don't want the last thing I say here to make it worse
+
+##### vp_1296.leave.grateful #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: minnetle ayrılırken söylüyor
+181 | güven=any | Gracias.. will keep this stop in mind without making you a promise for next time
+
+##### vp_1296.leave.need_met #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: ihtiyacı karşılandı, ayrılırken söylüyor
+182 | güven=any | This helped.. the road doesn't seem to be asking quite so much now
+
+##### vp_1296.leave.plain #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: evden ayrılırken söylüyor
+183 | güven=any | Have the borrowed binoculars.. Julia would ask about those before asking about me
+
+##### vp_1296.react.compliment #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona iltifat etti
+184 | güven=any | Thank you.. almost tried to make the praise larger, better leave it as it is
+
+##### vp_1296.react.gave_blanket #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona battaniye verdi
+185 | güven=any | Enough to keep the cold from choosing every thought.. thank you
+
+##### vp_1296.react.gave_book #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona kitap ödünç verdi
+186 | güven=any | Thank you.. will keep it dry beside the notebook
+
+##### vp_1296.react.gave_food #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona yiyecek verdi
+187 | güven=any | Gracias.. hungry enough that the first useful thing is to stop talking
+
+##### vp_1296.react.gave_water #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona su verdi
+188 | güven=any | That helps.. could hear the dryness in my own voice
+
+##### vp_1296.react.ignored #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu onu duymazdan geldi
+189 | güven=any | Here when you can answer.. waiting, not agreeing to anything
+
+##### vp_1296.react.insult #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona hakaret etti
+190 | güven=any | No.. don't need to accept that just because I'm tired
+
+##### vp_1296.react.offered_bed #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona yatacak yer teklif etti
+191 | güven=any | Yes.. will ask where rather than guess which place is mine
+
+##### vp_1296.react.refused #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu isteğini geri çevirdi
+192 | güven=any | Then I'll stop asking.. not going to turn your no into a quarrel
+
+##### vp_1296.react.sorry #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ondan özür diledi
+193 | güven=any | Alright.. can put the question down now
+
+##### vp_1296.react.thanks #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu ona teşekkür etti
+194 | güven=any | You're welcome.. good to have helped instead of only asking
+
+##### vp_1296.react.threat #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: oyuncu onu tehdit etti
+195 | güven=any | Will step away.. nothing in my hands, look before you decide
+
+##### vp_1296.return.arrive #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: daha sonra yine kapına geldiğinde söylüyor
+196 | güven=any | Raul again.. remembered this door without putting it in the bird notebook
+
+##### vp_1296.return.gave_food #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: tekrar geldi; geçen sefer ona yiyecek vermiştin
+197 | güven=any | gaveever:food | The food mattered last time.. came back remembering that, not expecting it
+
+##### vp_1296.return.refused_door #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: tekrar geldi; geçen sefer kapıyı açmamıştın
+198 | güven=any | You wouldn't let me in last time.. can ask again from here?
+
+##### vp_1296.return.threatened #####
+# KONUŞAN: erkek 21 yaşında; (Tobacco farmworker); görünüş: a young farmhand with close black hair and a clean work shirt collar; geldiği yer: a hollow outside Radcliff reached by the long school bus route; eski işi: farmhand on another family's tobacco ground, never its owner. DURUM: tekrar geldi; geçen sefer onu tehdit etmiştin
+199 | güven=any | Bag stays shut.. would rather use words this time, if you'll allow it
+
+##### vp_1297.VQ_HOUSE_BATH #####
+# KONUŞAN: kadın 28 yaşında; (Tobacco farmworker); görünüş: a woman with neat dark braids and a well-worn work shirt; geldiği yer: a rented room near the tobacco ground outside Radcliff; eski işi: cotton mill hand in 1983-86 then tobacco worker near Radcliff from 1988. DURUM: Oyuncunun sorusu: "Would you like a chance to wash?"
+200 | güven=any | Yes, please.. a small wash, not your whole supply of water
+201 | güven=any | Would welcome it.. show me what is clean and what is already used
+
+##### vp_1317.react.gave_food #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu ona yiyecek verdi
+202 | güven=any | gave:food | Thank you for food.. won't interrupt the thanks with a speech
+203 | güven=any | gave:food | Appreciate it.. not always good at saying so while I'm out of sorts
+
+##### vp_1317.react.gave_water #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu ona su verdi
+204 | güven=any | gave:water | Water's welcome.. thank you
+205 | güven=any | gave:water | Kind of you.. will keep my papers clear while I drink
+
+##### vp_1317.react.insult #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu ona hakaret etti
+206 | güven=any | Oh, shut UP.. didn't come for that
+207 | güven=any | Keep it.. don't need another nasty little opinion
+
+##### vp_1317.react.refused #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu isteğini geri çevirdi
+208 | güven=any | No then.. dislike the answer, heard it anyway
+209 | güven=any | All right.. not turning it into an argument
+
+##### vp_1317.react.sorry #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu ondan özür diledi
+210 | güven=any | All right.. can let it stop there
+211 | güven=any | Heard you.. don't need a longer apology
+
+##### vp_1317.react.thanks #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu ona teşekkür etti
+212 | güven=any | You're welcome.. not making more of it than that
+213 | güven=any | Glad I could do something
+
+##### vp_1317.react.threat #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: oyuncu onu tehdit etti
+214 | güven=any | Stop.. papers can stay closed, whatever this is about
+215 | güven=any | Don't hurt me.. can leave if that's what you want
+
+##### vp_1317.return.arrive #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: daha sonra yine kapına geldiğinde söylüyor
+216 | güven=any | visits>=1 | Deanna again.. Mercer with a c, if the name slipped
+217 | güven=any | visits>=1 | Back.. thought of coming here before I thought of giving another speech
+
+##### vp_1317.return.gave_food #####
+# KONUŞAN: kadın 52 yaşında; (Conspiracy talker); görünüş: a woman with an ash-brown bob and wire glasses above a soft cardigan; geldiği yer: a rented house in Paducah, where she moved in 1958; eski işi: sold a small newsletter and gave weekend talks about secret plans and suspicious coincidences. DURUM: tekrar geldi; geçen sefer ona yiyecek vermiştin
+218 | güven=any | visits>=1 & gaveever:food | Your sharing food stayed with me.. thank you, that's all I mean
+219 | güven=any | visits>=1 & gaveever:food | Haven't forgotten the food.. meant to say that before asking anything
+
+##### vp_1321.VE_NIGHT_WINDOW.prompt #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Ziyaretçinin kendiliğinden başlattığı bir olay; oyuncuya seçenek sunan soru/istek
+220 | güven=any | night & poi:window_view & (act:stand | act:sit) | Which way's the river past that window?.. can I watch from here a minute?
+
+##### vp_1321.VQ_HOUSE_BATH #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Would you like a chance to wash?"
+221 | güven=any | Could rinse the road off.. need a dry spot for the notebook
+222 | güven=any | Show me the tap you mean.. won't go opening doors to find it
+
+##### vp_1321.VQ_HOUSE_BED #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Would you like to rest if we can find a free spot?"
+223 | güven=any | Maybe.. what hour do you wake here?
+224 | güven=any | Need to agree a time before I let myself lie down
+
+##### vp_1321.VQ_HOUSE_CHAIR #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Would sitting for a while help?"
+225 | güven=any | I'll stop checking the joints if it's bothering you
+226 | güven=any | Seat's enough.. don't need the place of honor
+
+##### vp_1321.VQ_HOUSE_CHORES #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Anything you want to do around here?"
+227 | güven=any | Point out a door that needs attention.. don't want to invent work on yours
+228 | güven=any | Could check a fitting before calling anything broken
+
+##### vp_1321.VQ_HOUSE_WELCOME #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Anything I should know to make this easier?"
+229 | güven=any | Where do you want the hammer?.. not putting it on furniture unasked
+230 | güven=any | Point out anything I shouldn't lean the bag against
+
+##### vp_1321.VQ_HOUSE_WINDOW #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "What do you make of the view from here?"
+231 | güven=any | Which way's the river from here?.. trees don't give much away
+232 | güven=any | Could watch awhile.. no promise I know every movement's meaning
+
+##### vp_1321.VQ_NOW_CARRYING #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "What are you carrying?"
+233 | güven=any | Hammer.. notebook.. recorder that mostly holds measurements
+234 | güven=any | Domino tile too.. Harlan spilled the rest in paint
+
+##### vp_1321.VQ_NOW_DEST #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Is there somewhere you're trying to reach?"
+235 | güven=any | Across the river.. no address beyond it yet
+236 | güven=any | Somewhere different enough to stop comparing every road to Riverside
+
+##### vp_1321.VQ_NOW_DEST.a2 #####
+# 237–240 aynı varış noktası sorusuyla ilgili. 237'de ziyaretçi Harlan'ı geride bırakmayı düşündüğünü itiraf ediyor. 239 ve 240 konuyu kapattığı alternatif yanıtlar.
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: VQ NOW DEST.a2
+237 | güven=any | trust>=70 & alone & partnerGone & flag:hotspell_told | Thought about leaving before Harlan wakes.. cross without waiting for his pain to ease.. using his pain to excuse it.. haven't done it but I thought it
+238 | geri dönüş | Haven't left Harlan.. thinking it and doing it aren't the same.. still thought it
+
+##### vp_1321.VQ_NOW_DEST.a2.d #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: VQ NOW DEST.a2.d
+239 | güven=any | Far bank's still the plan.. don't need every part said now
+
+##### vp_1321.VQ_NOW_DEST.a2.d2 #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: VQ NOW DEST.a2.d2
+240 | güven=any | Harlan's not here to answer for himself.. leave that part
+
+##### vp_1321.VQ_NOW_HELP #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Can you help with anything?"
+241 | güven=any | Can assess a fitting.. ask before taking the wall apart
+242 | güven=any | Carpentry.. not the river crossing just because I own a hammer
+
+##### vp_1321.VQ_NOW_HUNGRY #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Are you hungry?"
+243 | güven=lo | Could eat.. pencil won't balance a skipped meal
+244 | güven=lo | No shame in asking for bread at this point
+245 | güven=mid | Used to forget lunch while fitting a door.. different kind of forgetting now
+246 | güven=hi | Yes.. plain answer before I make a job of refusing
+
+##### vp_1321.VQ_NOW_HURT #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Are you hurt?"
+247 | güven=any | Aches I can name.. anything else, we'd have to look
+248 | güven=any | Hammer work catches up with you walking.. aches worse when I stop
+
+##### vp_1321.VQ_NOW_PARTNER #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "How's your traveling companion?"
+249 | güven=any | Pain's bothering my companion.. ask him how much.. don't want my estimate replacing his answer
+250 | güven=any | Can't answer for him.. know his paint mixtures better than how he's feeling
+
+##### vp_1321.VQ_NOW_PLAN #####
+# KONUŞAN: erkek 39 yaşında; (Carpenter); görünüş: a lean carpenter with cropped brown hair and a pencil tucked behind his ear; geldiği yer: Riverside after several years in suburban Louisville; eski işi: hung doors and built kitchen fittings on renovation crews. DURUM: Oyuncunun sorusu: "Where are you headed?"
+251 | güven=any | Find a crossing.. not choosing one just because somebody drew it on paper
+252 | güven=any | Need the far bank.. need a way there that isn't a guess
+
+##### vp_1332.VQ_PAST_TRAVEL #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Been far from here?"
+253 | güven=any | Crossed the Ohio by ferry on a measuring job before this began
+254 | güven=any | Not much travel.. other bank of the river felt far enough
+
+##### vp_1332.VQ_PAST_TROUBLE #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Ever been in trouble?"
+255 | güven=any | trust>=60 & alone & flag:service_told | Seventy-nine.. Len paid me forty dollars to forge a timber receipt.. claimed insurance for boards never delivered.. wrote it myself, knowing what he'd use it for
+
+##### vp_1332.VQ_PAST_TROUBLE.d #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Ever been in trouble?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+256 | güven=any | There was trouble at Len's.. not ready to put it between us
+
+##### vp_1332.VQ_PAST_TROUBLE.d2 #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Ever been in trouble?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+257 | güven=any | Not with other people in earshot.. that's my condition
+
+##### vp_1332.VQ_PAST_WAR #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Did you ever serve?"
+258 | güven=any | trust>=45 & alone & flag:thimble_told | Never served.. the uniform was our local trumpet band.. let people take it for Army service and didn't stop them.. wasn't a soldier for a single day
+
+##### vp_1332.VQ_PAST_WAR.d #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Did you ever serve?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+259 | güven=any | People take me for a service man.. not untangling that now
+
+##### vp_1332.VQ_PAST_WAR.d2 #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Did you ever serve?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+260 | güven=any | Rather leave questions about uniforms alone
+
+##### vp_1332.VQ_PAST_WORK #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "What did you do for work?"
+261 | güven=any | Carpenter.. got cupboard doors square enough to shut clean, paid me for that
+262 | güven=any | Fitted kitchens for Len's firm.. river side first when a house had taken damp
+
+##### vp_1332.VQ_TALK_AGE #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "Mind if I ask how old you are?"
+263 | güven=any | Thirty-seven.. born in fifty-six
+264 | güven=any | Thirty-seven this year.. old enough to hate being hurried
+
+##### vp_1332.VQ_TALK_DISLIKES #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "What can't you stand?"
+265 | güven=any | A man moving my pencil while I'm measuring
+266 | güven=any | Being told to make something fit before anyone checks the opening
+
+##### vp_1332.VQ_TALK_FEAR #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "What scares you most?"
+267 | güven=any | Church bells.. no objection to church, just that noise
+268 | güven=any | A bell can put me back outside Leon's funeral.. he died in seventy-five
+
+##### vp_1332.VQ_TALK_FOOD #####
+# KONUŞAN: erkek 37 yaşında; (Carpenter); görünüş: a broad-shouldered carpenter with sandy hair and a faded denim jacket; geldiği yer: a rented half house in West Point near the river; eski işi: fitted doors and built kitchen cupboards for a small repair firm. DURUM: Oyuncunun sorusu: "What's your favorite thing to eat?"
+269 | güven=any | Fried catfish.. bone bowl beside it
+270 | güven=any | Mother's beans with onion.. no sugar in them
+
+##### vp_1349.VQ_NOW_HURT #####
+# KONUŞAN: kadın 38 yaşında; (Bar musician); görünüş: a poised pianist with long chestnut hair and a dark denim jacket; geldiği yer: a rented back room in Pikeville; eski işi: played piano for bar singers and took occasional solo sets. DURUM: Oyuncunun sorusu: "Are you hurt?"
+271 | güven=any | Need a look rather than a brave guess? Ask before you touch
+272 | güven=any | Hard to separate old aches from everything else.. can check what worries you
+
+##### vp_1349.VQ_NOW_PLAN #####
+# KONUŞAN: kadın 38 yaşında; (Bar musician); görünüş: a poised pianist with long chestnut hair and a dark denim jacket; geldiği yer: a rented back room in Pikeville; eski işi: played piano for bar singers and took occasional solo sets. DURUM: Oyuncunun sorusu: "Where are you headed?"
+273 | güven=any | Find somewhere that wants help.. try for news of Arlen after that
+274 | güven=any | No grand plan.. work for a place to stop and think
+
+##### vp_1381.VQ_PAST_MONEY.d #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "How were you set for money?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+275 | güven=any | Cleaning paid the rent if I kept enough houses on the round
+
+##### vp_1381.VQ_PAST_MONEY.d2 #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "How were you set for money?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+276 | güven=any | Managed my bills.. not discussing every amount in company
+
+##### vp_1381.VQ_PAST_PROUD #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What are you proud of?"
+277 | güven=any | Getting the pale blue car in eighty-five.. meant I could choose houses farther apart
+278 | güven=any | Kept myself housed with cleaning work.. proud of that much
+
+##### vp_1381.VQ_PAST_SCHOOL #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "Where did you go to school?"
+279 | güven=any | Riverside.. finished in sixty-six
+280 | güven=any | School till eighteen.. kept the arithmetic books longer than the others
+
+##### vp_1381.VQ_PAST_TRAVEL #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "Been far from here?"
+281 | güven=any | Louisville suburbs for eight years.. never much farther away
+282 | güven=any | Trips between Riverside and Louisville.. knew the places I stopped better than the route names
+
+##### vp_1381.VQ_PAST_WORK #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What did you do for work?"
+283 | güven=any | trust>=60 & alone & flag:car_told | Cleaned houses.. Mrs Wentz paid eighteen dollars for four hours in eighty-eight.. I'd only done two.. wrote four in the book and took the full money.. can't blame her for not checking my work when she was out
+
+##### vp_1381.VQ_PAST_WORK.d #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What did you do for work?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+284 | güven=any | House cleaning.. made my own round, kept a payment book
+
+##### vp_1381.VQ_PAST_WORK.d2 #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What did you do for work?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+285 | güven=any | Private houses.. don't want to open the book to everybody
+
+##### vp_1381.VQ_PAST_WORK.d3 #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What did you do for work?" — ziyaretçi cevap vermekten kaçınıyor (henüz yeterince güvenmiyor)
+286 | güven=any | I've given you my trade.. leave the old payments alone
+
+##### vp_1381.VQ_TALK_AGE #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "Mind if I ask how old you are?"
+287 | güven=any | Forty-five.. born in forty-eight
+288 | güven=any | Forty-five.. Alma's the older sister, despite what she'll tell you
+
+##### vp_1381.VQ_TALK_DISLIKES #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What can't you stand?"
+289 | güven=any | Alma checking a jar I've already checked
+290 | güven=any | Someone saying never mind when I ask what they want done
+
+##### vp_1381.VQ_TALK_FEAR #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What scares you most?"
+291 | güven=any | That bad smell.. when you can't tell where it's coming from
+292 | güven=any | A smell that won't wash out.. don't like thinking what made it
+
+##### vp_1381.VQ_TALK_FOOD #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What's your favorite thing to eat?"
+293 | güven=any | Green beans cooked till they're soft.. not fond of the crunchy fashion
+294 | güven=any | A hot supper with potatoes.. doesn't need a great deal beside them
+
+##### vp_1381.VQ_TALK_FROM #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "Where are you from?"
+295 | güven=any | Riverside.. Louisville for eight years before I went back
+296 | güven=any | Bungalow in Riverside.. hardly any room behind it, plenty in front
+
+##### vp_1381.VQ_TALK_HABIT #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "Got any little habits you never got rid of?"
+297 | güven=any | Hat comes off.. then I keep turning it instead of putting it down
+298 | güven=any | Straightening the hat band.. it's past straightening, I know
+
+##### vp_1381.VQ_TALK_HOPE #####
+# KONUŞAN: kadın 45 yaşında; (Homemaker); görünüş: a composed woman with a chestnut bun and a carefully fastened cardigan; geldiği yer: a rented bungalow in Riverside after eight years in suburban Louisville; eski işi: cleaned private houses, keeping her own hours and payment book. DURUM: Oyuncunun sorusu: "What are you hoping for?"
+299 | güven=any | Would like Renee to receive a letter in my own handwriting
+300 | güven=any | Getting back to Riverside without having to ask someone to carry everything for me
+
+##### vp_1399.VQ_TALK_NERVOUS #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Anything making you uneasy?"
+301 | güven=any | Yeah.. would be easier if people didn't stand too close
+302 | güven=any | Nervous.. voice gets ahead of what I want to say
+
+##### vp_1399.VQ_TALK_PRAYER #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Do you pray, these days?"
+303 | güven=any | Some.. don't like saying it where people can judge the words
+304 | güven=any | Pray now and then.. having a book doesn't mean I've got an answer for you
+
+##### vp_1399.VQ_TALK_QUIET #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Want a quiet minute?"
+305 | güven=any | Good.. easier without every pause becoming a question
+306 | güven=any | Could stay quiet.. don't need you testing whether I'm still listening
+307 | güven=any | Please. You don't have to watch me being quiet
+308 | güven=any | Stay if you want. Just don't keep checking whether I've got more to say
+
+##### vp_1399.VQ_TALK_SLEEP #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Sleeping okay?"
+309 | güven=any | Hard to settle when I don't know who might come in
+310 | güven=any | Sleep's been broken.. wouldn't mind a room without people watching me try
+
+##### vp_1399.VQ_TALK_STORY #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Tell me a story"
+311 | güven=mid | Pru had a radio tied up with wire.. everyone said it was finished.. moved it off the metal shelf and it started singing.. Pru made me carry it outside and back to prove I hadn't fixed it.. got music, not a raise
+312 | güven=hi | Ada wrote all her garden dates in blue.. remembered a frost by the ink she'd spilt that morning.. said she couldn't find the bottle again so it had better be her final frost.. she hated wasting a good colour
+
+##### vp_1399.VQ_TALK_WEATHER #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "What do you make of the weather?"
+313 | güven=any | Hope it stays dry.. book's had enough water in its life
+314 | güven=any | Never worked out rain by looking.. somebody on the job always claimed they could
+
+##### vp_1399.VQ_WORLD_HOPE #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Do you think it ends?"
+315 | güven=any | Think Kentucky can hold on.. don't want to go so far I can't find anybody I know
+316 | güven=any | Some hope.. hasn't gone just because I don't sound cheerful
+
+##### vp_1399.VQ_WORLD_HOSPITAL #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Is the hospital still open?"
+317 | güven=any | Don't know who's still taking people.. would like somebody to find out
+318 | güven=any | No recent hospital news.. remember one from eighty-six, not promising it works now
+
+##### vp_1399.VQ_WORLD_NEWS #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "What have you heard?"
+319 | güven=any | Warnings where I was staying.. haven't heard from anybody who's seen my family
+320 | güven=any | Heard jobs were stopping, then the other warnings.. didn't get a proper route out of any of it
+
+##### vp_1399.VQ_WORLD_ROAD #####
+# KONUŞAN: erkek 33 yaşında; (Drifter in withdrawal); görünüş: a lean man with cropped dark hair and a tidy beard above worn denim; geldiği yer: a rented room in Mount Washington, born in West Point; eski işi: carried materials on building jobs after serving a burglary sentence from 1982 to 1984. DURUM: Oyuncunun sorusu: "Are the roads open?"
+321 | güven=any | Got through walking.. kept away from groups of stopped cars
+322 | güven=any | Can say where I passed, not where a car would get.. walked round the jams
+
+##### vp_1435.VQ_WORLD_ROAD #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: Oyuncunun sorusu: "Are the roads open?"
+323 | güven=any | Walked from the Richmond side.. didn't find out what a car could get through
+324 | güven=any | Got here, that's the part I know.. wouldn't make a bet on the road now
+
+##### vp_1435.VQ_WORLD_WATER #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: Oyuncunun sorusu: "Is the water running?"
+325 | güven=any | Don't know which water is safe.. would ask someone who checks it, not someone who pours drinks
+326 | güven=any | No reliable source to point you to.. bar work doesn't tell me what the pipes are doing now
+
+##### vp_1435.leave.angry #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: kızgın ayrılırken söylüyor
+327 | güven=any | Rather go than keep at this
+328 | güven=any | Enough.. I'm leaving, you can like that or not
+
+##### vp_1435.leave.plain #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: evden ayrılırken söylüyor
+329 | güven=any | Got my things.. won't make you listen to another closing speech
+330 | güven=any | Dewayne Boggs.. hope next time there's less to worry about
+
+##### vp_1435.react.gave_blanket #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ona battaniye verdi
+331 | güven=any | gave:blanket | Blanket's welcome.. I'll manage the corners
+332 | güven=any | gave:blanket | Thank you.. can stop pretending a vest is proper outdoor wear
+
+##### vp_1435.react.gave_clothes #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ona giysi verdi
+333 | güven=any | gave:clothes | Thanks.. glad to have the clothes without having to charm them out of somebody
+334 | güven=any | gave:clothes | Appreciate that.. won't waste your patience complaining about style
+
+##### vp_1435.react.gave_food #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ona yiyecek verdi
+335 | güven=any | gave:food | Food's appreciated.. no, not going to rate it like a judge
+336 | güven=any | gave:food | Thanks.. Janice would approve of you remembering people need feeding
+
+##### vp_1435.react.gave_water #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ona su verdi
+337 | güven=any | gave:water | Thanks for the water.. good to be on this side of the giving
+338 | güven=any | gave:water | Appreciate it.. no little speech required from either of us
+
+##### vp_1435.react.insult #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ona hakaret etti
+339 | güven=any | That's enough of that SHIT
+340 | güven=any | Could save us both the bother and shut up
+
+##### vp_1435.react.refused #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu isteğini geri çevirdi
+341 | güven=any | Heard the no.. don't need a bigger one
+342 | güven=any | All right.. would have liked yes, still know what you said
+
+##### vp_1435.react.sorry #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ondan özür diledi
+343 | güven=any | All right.. apology accepted, let it stay accepted
+344 | güven=any | Heard you.. don't need to keep polishing the sorry
+
+##### vp_1435.react.thanks #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu ona teşekkür etti
+345 | güven=any | Welcome.. don't make me blush, ruins the face
+346 | güven=any | Glad to help.. had enough practice looking busy
+
+##### vp_1435.react.threat #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: oyuncu onu tehdit etti
+347 | güven=any | Wait.. don't want to find out how serious you are
+348 | güven=any | Can leave.. no need to make me afraid of you as well
+
+##### vp_1435.return.arrive #####
+# KONUŞAN: erkek 28 yaşında; (Bartender); görünüş: a tidy man with cropped dark hair and a carefully buttoned work shirt; geldiği yer: Richmond, where his failed shop and later bar work were; eski işi: bartender for Ruth Payne since 1990, after his small store went bankrupt. DURUM: daha sonra yine kapına geldiğinde söylüyor
+349 | güven=any | visits>=1 | Boggs again.. kept Corky's collar, couldn't leave that

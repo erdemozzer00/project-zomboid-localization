@@ -495,6 +495,68 @@ class L152Test(unittest.TestCase):
             assert(P.line("I have to go", {state = {}}) ~= "I have to go")
         """)
 
+    def test_raid_status_rows_keep_values_and_fallback(self):
+        from lua_cikar import h
+
+        code = next(MOD.rglob("ALifeStatusWindow.lua")).read_text(encoding="utf-8-sig")
+        if "function ALifeStatusWindow.raidRows" not in code:
+            self.skipTest("This A-Life version does not show raid status rows")
+        labels = {
+            "Raids: day {day} / first day {first}, {chance} per check, last refusal {reason}":
+                "Raid {day}/{first} {chance} {reason}",
+            "Outposts: most common refusal {reason}": "Outpost {reason}",
+            "World census: {alive} in the world, {living} living of {total} (the setting says {setting} and also resizes this world's pool when options are applied), killed {killed}, arrivals {arrivals}":
+                "Census {alive}/{living}/{total} now {setting}: {killed}/{arrivals}",
+        }
+        translations = {"IGUI_ALifeUI_" + h(en): tr for en, tr in labels.items()}
+        self.lua.globals().lookup = lambda key: translations.get(key) or self.lookup(key)
+        self.lua.execute("ProjectALife.StatusStore = {subscribe = function() end}")
+        self.lua.execute(code)
+        self.lua.execute("""
+            Events.OnGameBoot.fire()
+            local status = {raid = {day = 17, minDay = 14, chancePerCheckPct = 3, lastRefusal = 'cooldown'},
+                outpostTopRefusal = 'too_close'}
+            local rows = {{text = 'Raids: day existing'}}
+            ALifeStatusWindow.raidRows(status, rows)
+            assert(rows[1].text == 'Raids: day existing' and rows[2].heading == true)
+            assert(rows[3].text == 'Raid 17/14 %3 cooldown' and rows[4].text == 'Outpost too_close')
+            assert(status.raid.day == 17 and status.outpostTopRefusal == 'too_close')
+            local missing = {}
+            ALifeStatusWindow.raidRows(nil, missing)
+            assert(#missing == 0)
+            ProjectALife.Experiments = {enabled = function() return true end}
+            ProjectALife.SafehouseClient = {statusText = function() end}
+            local window = setmetatable({status = {runtimeStarted = true, censusAlive = 12, censusLiving = 11,
+                censusTotal = 360, censusSetting = 400, censusKilled = 4, censusArrivals = 2}},
+                {__index = ALifeStatusWindow})
+            local seen = {}
+            for _, row in ipairs(window:statusRows()) do seen[row.text] = true end
+            assert(seen['Census 12/11/360 now 400: 4/2'])
+            lang = 'EN'
+            local english = {}
+            ALifeStatusWindow.raidRows(status, english)
+            assert(english[2].text == 'Raids: day 17 / first day 14, 3% per check, last refusal cooldown')
+            assert(english[3].text == 'Outposts: most common refusal too_close')
+        """)
+        self.lua.globals().lookup = self.lookup
+        self.lua.execute("""
+            lang = 'TR'
+            ProjectALife.Text.flush()
+            local rows = {}
+            ALifeStatusWindow.raidRows({raid = {day = 17, minDay = 14, chancePerCheckPct = 3, lastRefusal = 'cooldown'},
+                outpostTopRefusal = 'too_close'}, rows)
+            assert(rows[2].text == 'Baskınlar: gün 17 / ilk gün 14, deneme başına %3, son ret cooldown')
+            assert(rows[3].text == 'Karakollar: en yaygın ret too_close')
+        """)
+        self.hidden.update(translations)
+        self.lua.execute("""
+            lang = 'TR'
+            ProjectALife.Text.flush()
+            local rows = {}
+            ALifeStatusWindow.raidRows({outpostTopRefusal = 'too_close'}, rows)
+            assert(rows[2].text == 'Outposts: most common refusal too_close')
+        """)
+
     def test_status_window_and_door_captions_use_the_exact_translation_paths(self):
         values = {
             "IGUI_ALifeUI_0c999e3722da3d6a": "Waiting TR",
@@ -687,6 +749,28 @@ class L152Test(unittest.TestCase):
             P.call = {tree = tree, node = tree.start, asked = {}, state = {lost = "Can", female = true}}
             assert(P.buildAsk().name == tree.caller)
             assert(P.line("I took it off {him}. {He} was one of those things") == "I took it off her. She was one of those things")
+        """)
+
+    def test_task_giver_report_log(self):
+        self.lua.execute("""
+            local M = ProjectALife.UI2Missions
+            local raw = "Report back to Ada %2"
+            local task = {tree = true, log = {raw}}
+            M.state = {missions = {dt_one = task}}
+            assert(M.text(raw) == "Haber ver: Ada %2")
+            assert(task.log[1] == raw)
+            assert(M.text("Report back to Dell") == "Report back to Dell")
+            task.tree = false
+            assert(M.text(raw) == raw)
+            task.tree = true
+            task.log = {"Report back to the one who asked"}
+            assert(M.text(task.log[1]) == "İşi verene haber ver")
+            assert(M.text("Expires in about 1 hour") == "Süresi yaklaşık 1 saat sonra doluyor")
+            assert(M.text("Expiring") == "Süresi doluyor")
+            task.log = {raw}
+            lang = "EN"
+            ProjectALife.Text.flush()
+            assert(M.text(raw) == raw)
         """)
 
     def test_mission_payload_presentation_and_network_speech(self):

@@ -1,0 +1,758 @@
+# PAKET AGAC155 · parça 1/1 · satır 1-47 (47 satır)
+# Çıktı dosyası AGAC155_1.txt.
+# Project A-Life 1.5.5 · 1993 Kentucky’si. Yalnız numaralı satırları aynı sırayla N | Türkçe biçiminde ver.
+# OYUNCU SORUSU ve OYUNCU SEÇENEĞİ oyuncunun konuşma düğmeleridir. NPC etiketi NPC’nin sözü. NPC alternatifleri varsa oyun birini seçer.
+# Ok işaretinden sonraki ad, seçimin açtığı düğümü gösterir. Bir NPC cevabını doğru düğümle birlikte oku. Numarasız söz ve seçenekler yalnızca çevrilecek satırların bağlamıdır.
+# (Charm) ikna seçeneğinin biçim etiketidir, yalnızca girdi etiketinde görünür. Satırın İngilizce içeriğinde olmayan bir öneki çıktıya ekleme.
+# Numaralı satırlarda yer tutucu veya literal %% / ters eğik çizgi-n yok. Uygun yerlerde mevcut fraksiyon, karakol, itibar, güvenli ev ve tim terimlerini kullan.
+# Ağaç başlığında law kolluk, military asker, crime suç grubu, survivor hayatta kalan, rescue kurtarma ve social sosyal konuşma ağacıdır. Tasks görevler, Trade takas, World dünya, Info bilgi sekmesi. Friendly dost, neutral tarafsız, careful temkinli, hostile düşman.
+# Girdi biçimi: N | etiket | İngilizce
+
+##### AĞAÇ law_task_medicine_d30 · law · sekme Tasks #####
+# KİM: blok law · gün 30-60 · tutum friendly/neutral
+· OYUNCU SORUSU | How's everyone holding up at your place?
+# düğüm start
+· NPC | Badly. We've got a fever going around. Real flu, not the other thing. We need medicine
+· OYUNCU SEÇENEĞİ → take | I'll bring some
+· OYUNCU SEÇENEĞİ → active | Still looking
+· OYUNCU SEÇENEĞİ → done | Here's what I found
+· OYUNCU SEÇENEĞİ → no | Wish I could help
+# düğüm take ← "I'll bring some"
+· NPC (konuşma biter) | Anything. Pills, antibiotics, even cough syrup. Thank you
+# düğüm active ← "Still looking"
+· NPC (konuşma biter) | Two more down since yesterday
+# düğüm done ← "Here's what I found"
+· NPC (ifade: smile) | This is.. this is a lot. Thank you
+1 | OYUNCU SEÇENEĞİ → pay | Least I could do
+· OYUNCU SEÇENEĞİ [Charm] → paybig/payless (ikna) | You know what medicine's worth right now
+# düğüm no ← "Wish I could help"
+· NPC (konuşma biter) | Yeah. Everyone wishes
+# düğüm pay ← "Least I could do"
+· NPC (konuşma biter, ruh hâli warm) | Food and shells. And you're welcome at our fire
+# düğüm paybig
+· NPC (konuşma biter, ruh hâli warm) | I do. The .45 and a box. And our fire's yours
+# düğüm payless
+· NPC (konuşma biter) | I do, and I can't pay it. Shells, food, sorry
+
+##### AĞAÇ military_d0_safe_place · military · sekme World #####
+# KİM: blok military · gün 0-7 · tutum friendly/neutral
+· OYUNCU SORUSU | Is there anywhere safe around here?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Safe? Nowhere's safe
+· NPC 2/2 (biri seçilir) | Define safe
+# düğüm s2
+· NPC | We've got a post at {outpost}. Fences, guys on watch. Tell them a checkpoint sent you
+· OYUNCU SEÇENEĞİ → mark | Mark it for me?
+· OYUNCU SEÇENEĞİ → letin | Will they let me in?
+· OYUNCU SEÇENEĞİ → alone | I'll take my chances alone
+# düğüm mark ← "Mark it for me?"
+· NPC (konuşma biter, ruh hâli warm) | There. Approach in daylight, hands up, shout before you're close
+# düğüm letin ← "Will they let me in?"
+· NPC | If you're clean and you don't run at them. Probably
+· OYUNCU SEÇENEĞİ → mark | Mark it then
+2 | OYUNCU SEÇENEĞİ → alone | Probably? I'll take my chances alone
+# düğüm alone ← "I'll take my chances alone"
+· NPC (konuşma biter) | Your call. Stay off the main roads
+
+##### AĞAÇ military_d14_why_leave · military · sekme World #####
+# KİM: grup alife_deserters · gün 14-60 · tutum friendly/neutral · itibar ≥ 5
+· OYUNCU SORUSU | Why'd you really leave?
+# düğüm start
+· NPC 1/2 (biri seçilir) | You want the real answer?
+· NPC 2/2 (biri seçilir) | *Stares at the fire*
+# düğüm s2
+· NPC (ifade: look_away) | Orders were shoot anybody at the wire. A grandpa came with a kid. I couldn't. So I walked
+3 | OYUNCU SEÇENEĞİ → human | That's not desertion. You couldn't shoot a kid, that's all
+· OYUNCU SEÇENEĞİ → them | What happened to them?
+· OYUNCU SEÇENEĞİ → squad | You left your squad
+# düğüm human ← "That's not desertion. You couldn't shoot a kid, that's all"
+· NPC (ifade: cry; konuşma biter, ruh hâli warm) | ..Nobody's said that. Thank you
+# düğüm them ← "What happened to them?"
+· NPC (konuşma biter) | I took them with me. Kid's with us. Grandpa didn't make the first week
+# düğüm squad ← "You left your squad"
+· NPC (konuşma biter, ruh hâli cold) | Half my squad left with me. The other half are probably dead at that fence
+
+##### AĞAÇ military_any_mos_test · military · sekme World #####
+# KİM: blok military · tutum careful/neutral
+· OYUNCU SORUSU | I'm ex-military, I can be trusted
+# düğüm start
+· NPC 1/2 (biri seçilir) | Yeah? What's the first thing you do when you take a new position?
+4 | NPC 2/2 (biri seçilir) | Quick question then. You stop somewhere new, what comes first? Gear or security?
+· OYUNCU SEÇENEĞİ → right | Security first. Then I check my gear
+· OYUNCU SEÇENEĞİ → wrong | Uh.. set up camp?
+· OYUNCU SEÇENEĞİ → quiz | I don't do quizzes
+# düğüm right ← "Security first. Then I check my gear"
+· NPC (konuşma biter, ruh hâli warm) | *Nods slowly* yeah. You're real. Good to meet you
+# düğüm wrong ← "Uh.. set up camp?"
+· NPC (ifade: laugh; konuşma biter) | *Laughs* set up camp. Okay, scout. Nice try
+# düğüm quiz ← "I don't do quizzes"
+· NPC (konuşma biter, ruh hâli cold) | Then I don't do trust
+
+##### AĞAÇ crime_d7_initiation · crime · sekme World #####
+# KİM: blok raider, gang, club, crime, prison · gün 7-14 · tutum careful/hostile
+· OYUNCU SORUSU | What happened to that guy's face
+# düğüm start
+· NPC 1/2 (biri seçilir) | Initiation. You get jumped in. Three minutes. Everybody gets a swing
+· NPC 2/2 (biri seçilir) | Ha! That's Danny. He wanted in. Now he's in
+· OYUNCU SEÇENEĞİ → brutal | That's brutal
+· OYUNCU SEÇENEĞİ → me | Would I have to do that
+· OYUNCU SEÇENEĞİ → pointless | Seems pointless
+# düğüm brutal ← "That's brutal"
+· NPC (ifade: laugh; konuşma biter) | Brutal's what's outside. This is love, man. Ugly love
+# düğüm me ← "Would I have to do that"
+· NPC | You? Nah. You'd have to do something worse
+# düğüm pointless ← "Seems pointless"
+5 | NPC (ifade: nod; konuşma biter) | Pointless? Every guy who swung on Danny picked him up after. Now he's got eight brothers. You got any?
+# düğüm me2
+· NPC (konuşma biter) | Bring us something we can't get ourselves. Then we skip the face part
+
+##### AĞAÇ crime_d30_fuel_shortage · crime · sekme Tasks #####
+# KİM: blok raider, gang, club, crime, prison · gün 30-60 · tutum careful/hostile/neutral
+· OYUNCU SORUSU | You look stressed
+# düğüm start
+· NPC (ifade: sigh) | Gas. We're running dry. No gas, no trucks. No trucks, no raids. No raids, no food
+· OYUNCU SEÇENEĞİ → find | I could find gas
+· OYUNCU SEÇENEĞİ → stop | Then stop raiding
+· OYUNCU SEÇENEĞİ → problem | Sounds like your problem
+· OYUNCU SEÇENEĞİ → done | Brought you gas
+# düğüm find ← "I could find gas"
+· NPC | Seriously? Bring me two cans of gas and I owe you, big
+# düğüm stop ← "Then stop raiding"
+· NPC (ifade: look_away; konuşma biter) | And do what, farm? ..huh. Actually
+# düğüm problem ← "Sounds like your problem"
+· NPC (ifade: shrug; konuşma biter, ruh hâli cold) | It's everybody's problem when we get hungry
+# düğüm done ← "Brought you gas"
+· NPC | Oh you beautiful bastard. Smell that
+· OYUNCU SEÇENEĞİ [Charm] → win/base (ikna) | I want a gun for it
+· OYUNCU SEÇENEĞİ → base | Pay me fair
+# düğüm find2
+· NPC | Deal?
+· OYUNCU SEÇENEĞİ → accept | Deal
+6 | OYUNCU SEÇENEĞİ → problem | Not yet. That's your problem
+# düğüm base ← "I want a gun for it"
+· NPC (konuşma biter) | Rounds. Food. Fair
+# düğüm win
+· NPC (konuşma biter, ruh hâli warm) | Ugh, fine. Forty-five, take it before I cry
+# düğüm accept ← "Deal"
+· NPC (ifade: smile; konuşma biter) | My hero. Don't tell the boss I said hero
+
+##### AĞAÇ surv_d0_what_happened · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 0-7 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | What happened to you?
+# düğüm start
+· NPC 1/3 (biri seçilir) | I was at work. Normal day, coffee, emails. Then Debbie from accounting bit Steve
+· NPC 2/3 (biri seçilir) | I came home and my husband was in the kitchen eating.. not food. Not food
+· NPC 3/3 (biri seçilir) | One minute I'm in traffic, next minute people are running between the cars. I just left it there, the car
+· OYUNCU SEÇENEĞİ → hurt | Are you hurt?
+· OYUNCU SEÇENEĞİ → bitten | Did anyone get bitten near you?
+· OYUNCU SEÇENEĞİ → sorry | I'm sorry. Really
+# düğüm hurt ← "Are you hurt?"
+· NPC 1/2 (biri seçilir) | No. No, I don't think so. I checked. I checked like five times
+· NPC 2/2 (biri seçilir) | A scratch from a fence. A FENCE. I swear it's a fence, don't look at me like that
+# düğüm bitten ← "Did anyone get bitten near you?"
+· NPC 1/2 (biri seçilir) (ifade: look_away) | Yeah. A guy. He went down in the parking lot and then he got up. Why do they get up?!
+· NPC 2/2 (biri seçilir) (ifade: look_away) | My boss. He was bitten on the hand and he was fine, totally fine, and then the next morning he- yeah
+# düğüm sorry ← "I'm sorry. Really"
+7 | NPC 1/2 (biri seçilir) (konuşma biter, ruh hâli warm) | It doesn't feel real yet. Like I'm gonna wake up on my couch
+· NPC 2/2 (biri seçilir) (konuşma biter, ruh hâli warm) | I keep thinking I should call someone. Then I remember the phones are dead
+# düğüm hurt2
+· NPC | Can we talk about something else? Anything else
+· OYUNCU SEÇENEĞİ → bye | Sure. Where are you headed?
+8 | OYUNCU SEÇENEĞİ → bye | Okay. Keep checking that scratch. Where you headed?
+# düğüm bye ← "Sure. Where are you headed?"
+· NPC 1/2 (biri seçilir) (konuşma biter) | Anywhere they aren't. That's the whole plan, anywhere they aren't
+· NPC 2/2 (biri seçilir) (konuşma biter) | Home. Or what's left of it. I just need my own bed one more time
+
+##### AĞAÇ surv_d7_water · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 7-14 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Do you have clean water?
+# düğüm start
+· NPC 1/2 (biri seçilir) | The tap's still running but it tastes like pennies. Is that bad? That's probably bad
+· NPC 2/2 (biri seçilir) | I've been drinking from the water heater. Learned that from a guy on day two. He's dead now
+· OYUNCU SEÇENEĞİ → boil | Boil it, every time
+· OYUNCU SEÇENEĞİ → fill | Fill everything you've got while it runs
+· OYUNCU SEÇENEĞİ → heater | The water heater trick is a good one
+# düğüm boil ← "Boil it, every time"
+· NPC (konuşma biter) | Boil it. Right. Takes forever but okay. Pennies plus fire. Delicious
+# düğüm fill ← "Fill everything you've got while it runs"
+· NPC (ifade: scared) | Everything? Like.. the bathtub? Pots? Oh. OH. Because it's gonna stop. Shit
+# düğüm heater ← "The water heater trick is a good one"
+9 | NPC (konuşma biter) | Yeah, a guy showed me on day two. I say a little prayer for him every time I fill a bottle. Weird, huh
+# düğüm fill2
+· NPC (konuşma biter, ruh hâli warm) | Okay. Going home to fill every bucket I own. Thanks, seriously
+
+##### AĞAÇ surv_d30_season · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 30-60 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | How are you getting ready for {season}?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Firewood. Lots of firewood. And canning everything that grows
+· NPC 2/2 (biri seçilir) | Getting ready? I'm just surviving the day, I can't think about {season}
+· OYUNCU SEÇENEĞİ → enough | Smart. Got enough?
+· OYUNCU SEÇENEĞİ → think | You need to think about it, trust me
+# düğüm enough ← "Smart. Got enough?"
+10 | NPC (konuşma biter, ruh hâli warm) | Never enough. Shed's full though, and I'm too stubborn to freeze
+# düğüm think ← "You need to think about it, trust me"
+· NPC (konuşma biter) | Yeah, yeah. Everyone's a survival expert now. ..You're right though. I hate that you're right
+
+##### AĞAÇ surv_d60_money · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 60-99999 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | What happened to your money?
+# düğüm start
+· NPC 1/2 (biri seçilir) | I used it to start a fire last week. A hundred bucks in twenties. Felt AMAZING
+· NPC 2/2 (biri seçilir) | Money? I've got a wallet full of it. Can't eat it, can't shoot it, can't wear it
+· OYUNCU SEÇENEĞİ → worth | What's worth anything now?
+· OYUNCU SEÇENEĞİ → dream | Burning cash, that's a dream
+# düğüm worth ← "What's worth anything now?"
+11 | NPC (konuşma biter) | Bullets, painkillers, batteries, seeds. Toilet paper. Don't laugh, I'm SERIOUS
+# düğüm dream ← "Burning cash, that's a dream"
+· NPC (ifade: laugh; konuşma biter, ruh hâli warm) | Right?! Every bill I ever paid, I thought about it. Gas bill, phone bill, rent. Whoosh
+
+##### AĞAÇ surv_nurse_trade · survivor · sekme Trade #####
+# KİM: blok survivor, civilian, family, worker; meslek medic, nurse, doctor · gün 7-99999 · tutum friendly/neutral
+· OYUNCU SORUSU | Do you trade medicine?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Depends what you've got. I'm not giving painkillers away for a smile
+· NPC 2/2 (biri seçilir) | Medicine's the last real currency. What are you offering?
+· OYUNCU SEÇENEĞİ → food | Food for painkillers?
+· OYUNCU SEÇENEĞİ → patch | Can you just patch me up?
+· OYUNCU SEÇENEĞİ → nurse | I'm a nurse too
+· OYUNCU SEÇENEĞİ → bye | Never mind
+# düğüm food ← "Food for painkillers?"
+· NPC | Two cans, one strip of pills. Fair's fair
+· OYUNCU SEÇENEĞİ → deal | Deal
+· OYUNCU SEÇENEĞİ → steep | That's steep
+# düğüm patch ← "Can you just patch me up?"
+· NPC (konuşma biter, ruh hâli warm) | Sit. Arm out. This'll sting, don't be a baby. *Works* There. Keep it clean, change it daily
+# düğüm nurse ← "I'm a nurse too"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | Oh thank God, someone who gets it. Here, a colleague discount. Don't tell anyone
+# düğüm bye ← "Never mind"
+12 | NPC (konuşma biter) | Okay. Don't bleed on my floor on the way out
+# düğüm deal ← "Deal"
+· NPC (konuşma biter, ruh hâli warm) | Pleasure. Take them with food. Not on an empty stomach, I mean it
+# düğüm steep ← "That's steep"
+· NPC (konuşma biter, ruh hâli cold) | So is dying of an infected cut. Come back when you change your mind
+
+##### AĞAÇ surv_cashier_d0 · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker; meslek cashier · gün 0-7 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Did you work around here?
+# düğüm start
+· NPC 1/2 (biri seçilir) | At the grocery store. Register four. Last Thursday people were fighting over toilet paper and I was still scanning stuff
+· NPC 2/2 (biri seçilir) | The mall. I folded sweaters. I was SO good at folding sweaters. Useless now
+· OYUNCU SEÇENEĞİ → stock | Bet you know where the stock room is
+· OYUNCU SEÇENEĞİ → useful | You'd be surprised what's useful
+# düğüm stock ← "Bet you know where the stock room is"
+· NPC (konuşma biter) | Back left, past the dairy. But.. the dairy guy didn't make it. He's still guarding the yogurt
+# düğüm useful ← "You'd be surprised what's useful"
+· NPC | Sweater folding? Name one apocalypse use for sweater folding
+· OYUNCU SEÇENEĞİ → pack | Packing a backpack
+13 | OYUNCU SEÇENEĞİ → pack | Fitting a week into one bag
+# düğüm pack ← "Packing a backpack"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | ..Huh. I CAN fit like four days of stuff in my bag. Okay. Okay I'll take it
+
+##### AĞAÇ surv_q_batteries · survivor · sekme Tasks #####
+# KİM: blok survivor, civilian, family, worker · gün 14-99999 · tutum friendly/neutral
+· OYUNCU SORUSU | What do you need?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Batteries. Any size. My radio and my flashlight are both dying and the dark is the worst part
+· NPC 2/2 (biri seçilir) | Batteries. I hear them at night and I can't see them. That's the nightmare
+· OYUNCU SEÇENEĞİ → yes | I'll find you some
+· OYUNCU SEÇENEĞİ → radio | Why the radio?
+· OYUNCU SEÇENEĞİ → already | Already looking
+# düğüm yes ← "I'll find you some"
+· NPC (konuşma biter, ruh hâli warm) | Four would be perfect. Four is a whole week of light. Thanks
+# düğüm radio ← "Why the radio?"
+14 | NPC | Sometimes there's music. Some guy plays records at night. Old country stuff. Keeps me from losing it
+· OYUNCU SEÇENEĞİ → yes | I'll get batteries
+· OYUNCU SEÇENEĞİ → no | Sorry, can't
+# düğüm already ← "Already looking"
+· NPC (konuşma biter) | Okay. I'm using it sparingly. Ten seconds at a time
+# düğüm no ← "Sorry, can't"
+· NPC (konuşma biter) | Okay. Darkness it is
+
+##### AĞAÇ surv_done_deliver · survivor · sekme Tasks #####
+# KİM: blok survivor, civilian, family, worker · tutum careful/friendly/neutral · görev teslimi
+· OYUNCU SORUSU | I delivered it
+# düğüm start
+· NPC 1/2 (biri seçilir) | You did? Did they say anything?
+· NPC 2/2 (biri seçilir) | Really? It got there?
+· OYUNCU SEÇENEĞİ → done | Delivered, safe and sound
+· OYUNCU SEÇENEĞİ → working | Still on my way
+· OYUNCU SEÇENEĞİ → bye | Not yet
+# düğüm done ← "Delivered, safe and sound"
+· NPC 1/2 (biri seçilir) | Good. That's good. I can breathe now. Thank you for doing that
+15 | NPC 2/2 (biri seçilir) | *Lets out a breath* Okay.. okay. Thank you. I've been sick over that for days
+· OYUNCU SEÇENEĞİ → base | No problem
+· OYUNCU SEÇENEĞİ [Charm] → win/lose (ikna) | Long walk. Got anything better?
+# düğüm working ← "Still on my way"
+· NPC (konuşma biter) | Okay. Don't lose it
+# düğüm bye ← "Not yet"
+· NPC (konuşma biter) | Oh, sure
+# düğüm base ← "No problem"
+· NPC (konuşma biter, ruh hâli warm) | Here, take some food. Not much but it's honest
+# düğüm haggle ← "Long walk. Got anything better?"
+· NPC | Better? Hmm.. you drive a hard bargain
+# düğüm win
+· NPC (konuşma biter, ruh hâli warm) | Ha. Okay, okay. Take my spare tools. I never use them anyway
+# düğüm lose
+· NPC (konuşma biter) | Nope. Food. You walked, I pay in food. That's the rate
+
+##### AĞAÇ surv_supplies_d0 · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 0-7 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Can you spare anything?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Spare? I don't even know what I HAVE. I grabbed random stuff. A lamp. Why did I take a lamp
+16 | NPC 2/2 (biri seçilir) | I have like two granola bars. Sure, take one. I'm not a MONSTER
+· OYUNCU SEÇENEĞİ → kind | Thanks, that's kind
+· OYUNCU SEÇENEĞİ → keep | No, keep it, you need it
+· OYUNCU SEÇENEĞİ → lamp | A lamp?
+# düğüm kind ← "Thanks, that's kind"
+· NPC (konuşma biter, ruh hâli warm) | Hey, this is still a society. Kinda. For a few more days at least
+# düğüm keep ← "No, keep it, you need it"
+· NPC (konuşma biter, ruh hâli warm) | You're sweet. Okay. Remember me if you find more
+# düğüm lamp ← "A lamp?"
+· NPC (ifade: laugh; konuşma biter, ruh hâli warm) | I panicked! It was right there! It's a nice lamp!
+
+##### AĞAÇ surv_info_groups · survivor · sekme Info #####
+# KİM: blok survivor, civilian, family, worker · gün 14-99999 · tutum friendly/neutral · itibar ≥ 1
+· OYUNCU SORUSU | What do you know about the other groups around here?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Some are good, some'll smile and take everything you have. The smile is the tell
+· NPC 2/2 (biri seçilir) | There's a lot of people with guns and opinions. Avoid the ones who wear matching stuff
+· OYUNCU SEÇENEĞİ → matching | Matching stuff?
+· OYUNCU SEÇENEĞİ → tell | How do I tell them apart?
+# düğüm matching ← "Matching stuff?"
+17 | NPC (konuşma biter) | Uniforms. Patches. Same color bandanas. People dressing alike means somebody's giving orders. Watch for that guy
+# düğüm tell ← "How do I tell them apart?"
+· NPC (konuşma biter) | The good ones ask your name. The bad ones ask what's in your bag
+
+##### AĞAÇ surv_joke_wifi · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 14-99999 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | What do you miss most?
+# düğüm start
+18 | NPC 1/2 (biri seçilir) | Cable. I know. I KNOW. Everyone dies and I miss cable. I'm a monster
+· NPC 2/2 (biri seçilir) | Ice. Ice cubes. Clinking in a glass. I'd kill a man. I'd kill a zombie, definitely
+19 | OYUNCU SEÇENEĞİ → wifi | Cable? Really?
+· OYUNCU SEÇENEĞİ → ice | Ice sounds amazing
+# düğüm wifi ← "Cable? Really?"
+20 | NPC (ifade: laugh; konuşma biter, ruh hâli warm) | I want the Weather Channel back SO bad. Just somebody calmly telling me it's Tuesday
+# düğüm ice ← "Ice sounds amazing"
+· NPC (konuşma biter, ruh hâli warm) | Right?! Cold drinks are a myth now. A legend. Grandkids won't believe us
+
+##### AĞAÇ surv_hope_sunrise · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 7-99999 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Why are you smiling?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Sunrise. Look at it. The world ended and the sun still came up. Rude, honestly. But pretty
+· NPC 2/2 (biri seçilir) | I saw birds this morning. A whole flock. They don't care about any of this
+· OYUNCU SEÇENEĞİ → beautiful | It is beautiful
+· OYUNCU SEÇENEĞİ → hard | Hard to smile these days
+# düğüm beautiful ← "It is beautiful"
+21 | NPC (konuşma biter, ruh hâli warm) | Every morning I stand right here and watch. Free show. Even the dead can't ruin it
+# düğüm hard ← "Hard to smile these days"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | It is. Practice. Smile at one thing a day. Today it's the sun. Tomorrow maybe you
+
+##### AĞAÇ surv_hope_baby_born · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 30-99999 · tutum friendly/neutral
+· OYUNCU SORUSU | Heard any good news lately?
+# düğüm start
+· NPC 1/2 (biri seçilir) | A baby was born. At one of the camps. A healthy little girl. In all this. A BABY
+· NPC 2/2 (biri seçilir) | Somebody's growing corn up the road. Rows and rows of it. Like it's a normal summer
+· OYUNCU SEÇENEĞİ → baby | A baby? Really?
+· OYUNCU SEÇENEĞİ → amazing | That's amazing
+# düğüm baby ← "A baby? Really?"
+· NPC (ifade: cry; konuşma biter, ruh hâli warm) | Really. She screamed the whole night and nobody even cared about the noise. Everyone just cried
+# düğüm amazing ← "That's amazing"
+22 | NPC (ifade: smile; konuşma biter, ruh hâli warm) | Right?! People out there still DOING stuff. Normal stuff. I cried like an idiot when I heard
+
+##### AĞAÇ surv_hope_rebuild · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 30-99999 · tutum friendly/neutral
+· OYUNCU SORUSU | Do you think things will get better?
+# düğüm start
+· NPC 1/2 (biri seçilir) | I think they ARE better. A little. Every week someone builds something
+· NPC 2/2 (biri seçilir) | Better? Different. Some days different feels like better
+· OYUNCU SEÇENEĞİ → hope | I hope you're right
+· OYUNCU SEÇENEĞİ → hard | It's hard to believe that
+# düğüm hope ← "I hope you're right"
+23 | NPC (konuşma biter, ruh hâli warm) | Me too. And if I'm wrong.. well, I won't be around to hear you say I told you so
+# düğüm hard ← "It's hard to believe that"
+24 | NPC (konuşma biter) | Don't, then. Just get up tomorrow anyway. That's all I'm doing
+
+##### AĞAÇ surv_hope_dog · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker · gün 14-99999 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Is that your dog?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Found him in a car. Windows cracked. He was so thirsty. Now he won't leave my side
+· NPC 2/2 (biri seçilir) | This is Buster. He barks at them and then hides behind me. Brave boy. Bravest coward I know
+· OYUNCU SEÇENEĞİ → lucky | He's lucky you found him
+· OYUNCU SEÇENEĞİ → bark | Doesn't the barking draw them?
+# düğüm lucky ← "He's lucky you found him"
+25 | NPC (ifade: smile; konuşma biter, ruh hâli warm) | Other way round, maybe. He's why I get up. Somebody has to feed the idiot
+# düğüm bark ← "Doesn't the barking draw them?"
+· NPC (konuşma biter) | He only barks once. Like a warning. Then he's quiet. Smarter than most people
+
+##### AĞAÇ surv_riverside_d14 · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker; grup alife_riverside · gün 14-60 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | How's your group doing?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Holding together. Barely. Votes on everything. We argued an hour about who washes the pots
+· NPC 2/2 (biri seçilir) | We lost two on a supply run. We don't talk about it. We just set the table for less
+· OYUNCU SEÇENEĞİ → vote | Voting? That's good
+· OYUNCU SEÇENEĞİ → sorry | I'm sorry about your people
+# düğüm vote ← "Voting? That's good"
+26 | NPC (konuşma biter, ruh hâli warm) | It's slow and annoying and I love it. Like a real town meeting. Somebody always storms out
+# düğüm sorry ← "I'm sorry about your people"
+· NPC (konuşma biter) | Thanks. Their names are on the wall. We read them every Sunday. It's what we've got
+
+##### AĞAÇ surv_commune · survivor · sekme World #####
+# KİM: blok survivor, civilian, family, worker; grup alife_survivor_commune · tutum friendly/neutral
+· OYUNCU SORUSU | What is this place?
+# düğüm start
+· NPC 1/2 (biri seçilir) | A commune. Don't laugh. We share everything and nobody's in charge. It works. Mostly
+· NPC 2/2 (biri seçilir) | Home for anyone who wants one. Pitch in, get fed. Fight, get out
+· OYUNCU SEÇENEĞİ → charge | Nobody's in charge?
+· OYUNCU SEÇENEĞİ → join | How do I join?
+# düğüm charge ← "Nobody's in charge?"
+27 | NPC (konuşma biter, ruh hâli warm) | We all are. Which means meetings. LONG meetings. Bring a snack
+# düğüm join ← "How do I join?"
+· NPC (konuşma biter) | Come back a few times. Help out. We'll know you. Then we'll talk
+
+##### AĞAÇ rescue_relief_clipboard_d0 · rescue · sekme World #####
+# KİM: grup alife_red_cross, alife_schoolhouse, alife_church_volunteers · gün 0-7 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Who's in charge here?
+# düğüm start
+· NPC 1/2 (biri seçilir) (ifade: smile) | Technically me. I have a clipboard, that's how you can tell
+· NPC 2/2 (biri seçilir) (ifade: smile) | *Flips pages* Me, I guess. Are you registering? Name, town, anyone missing?
+· OYUNCU SEÇENEĞİ → register | Register me
+· OYUNCU SEÇENEĞİ → why | What's the registering for?
+· OYUNCU SEÇENEĞİ → shelter | Where's the shelter?
+# düğüm register ← "Register me"
+· NPC | Okay.. {playerName}. Got it. Any injuries, any bites, any scratches you're not sure about?
+· OYUNCU SEÇENEĞİ → none | None
+· OYUNCU SEÇENEĞİ → scratch | A scratch, it's nothing
+# düğüm why ← "What's the registering for?"
+· NPC | So when the buses come, we know who's here. So families can find each other
+# düğüm shelter ← "Where's the shelter?"
+· NPC (konuşma biter, ruh hâli scared) | We were told the high school gym. When we got there it was.. not a shelter anymore. So, here, for now
+# düğüm none ← "None"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | Good. Cot forty-two, water's at the back, one cup each, I'm sorry it's only one
+# düğüm scratch ← "A scratch, it's nothing"
+· NPC (ifade: scared) | *Pen stops* Show me. Now please, not later
+# düğüm why2
+· NPC (ifade: look_away; konuşma biter) | *Quieter* The buses are coming. They said buses. I'm sure they're coming
+# düğüm scratch2
+28 | NPC (ifade: laugh; konuşma biter, ruh hâli warm) | ..Okay. Okay, it's a nail, not teeth. You're fine. You scared me half to death
+
+##### AĞAÇ rescue_relief_commonwealth_council_d60 · rescue · sekme Info #####
+# KİM: grup alife_commonwealth_knox · gün 120-3650 · tutum careful/friendly/neutral · itibar ≥ 1
+· OYUNCU SORUSU | How does the Commonwealth actually work?
+# düğüm start
+· NPC 1/2 (biri seçilir) | One vote per household. Farmers, former responders, a couple of teachers. We argue a lot
+· NPC 2/2 (biri seçilir) | A council, a watch rota and a ledger. The ledger is the most important. Who gave, who took, who owes
+· OYUNCU SEÇENEĞİ → ledger | What does the ledger say about me?
+· OYUNCU SEÇENEĞİ → watch | Who protects you?
+· OYUNCU SEÇENEĞİ → strangers | Do you take in strangers?
+# düğüm ledger ← "What does the ledger say about me?"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | That you've been fair so far. Keep being fair and the ledger stays kind
+# düğüm watch ← "Who protects you?"
+29 | NPC (ifade: laugh; konuşma biter) | Everybody. Every adult takes a watch shift, even the doctor. Especially the doctor, she's a good shot
+# düğüm strangers ← "Do you take in strangers?"
+· NPC (konuşma biter) | Slowly. A season on the outer farms first. Some leave, some stay. The ones who stay usually stay for good
+
+##### AĞAÇ rescue_med_apprentice_d60 · rescue · sekme Info #####
+# KİM: grup alife_clinic_circle, alife_ward_survivors, alife_dabney, alife_paramedics_offduty, alife_hospital, alife_lone_nurse · gün 60-3650 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Is that kid your assistant?
+# düğüm start
+30 | NPC 1/2 (biri seçilir) (ifade: smile) | Apprentice. She's eighteen and she's already better at sutures than me. Steadier hands
+· NPC 2/2 (biri seçilir) (ifade: smile) | *Proud* That's my student. Three months ago she fainted at a nosebleed. Now look at her
+· OYUNCU SEÇENEĞİ → training | You're training people?
+· OYUNCU SEÇENEĞİ → gone | What happens when you're gone?
+# düğüm training ← "You're training people?"
+· NPC (konuşma biter, ruh hâli warm) | Anyone who'll sit still. Boiling, splinting, how to tell a bad fever from a normal one. Someone has to carry it on
+# düğüm gone ← "What happens when you're gone?"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | Then they keep going without me. That's the whole point. That's the only thing I want to leave behind
+
+##### AĞAÇ rescue_where_clinic · rescue · sekme Info #####
+# KİM: blok rescue; grup alife_county_ems, alife_hospital, alife_prison_infirmary, alife_paramedics_offduty, alife_ward_survivors, alife_pharmacy_staff, alife_lone_nurse, alife_first_responders, alife_dabney, alife_army_medical, alife_vis_medical, alife_clinic_circle · tutum friendly/neutral
+· OYUNCU SORUSU | Where are you set up? In case I need a doctor
+# düğüm start
+· NPC 1/2 (biri seçilir) | *Studies you* ..You're asking where the medicine is. Everyone asks where the medicine is
+· NPC 2/2 (biri seçilir) | Depends who's asking. And why
+· OYUNCU SEÇENEĞİ → hurt | Just in case I get hurt
+· OYUNCU SEÇENEĞİ → bring | I might bring you supplies
+· OYUNCU SEÇENEĞİ → forget | Forget it, I get it
+# düğüm hurt ← "Just in case I get hurt"
+· NPC (konuşma biter, ruh hâli warm) | Hm. Fair. I'll tell you roughly. If you come, come in daylight, hands up, call out first
+# düğüm bring ← "I might bring you supplies"
+· NPC (konuşma biter, ruh hâli warm) | *Smiles a little* Now that's a better reason. Here, I'll show you. Don't share it around, okay?
+# düğüm forget ← "Forget it, I get it"
+31 | NPC (konuşma biter) | Thanks. It's not you, okay? It's everybody now
+
+##### AĞAÇ rescue_church_location · rescue · sekme Info #####
+# KİM: grup alife_prather, alife_church_volunteers, alife_vis_churchfolk, alife_mount_hope_fellowship · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Where's your church?
+# düğüm start
+· NPC 1/2 (biri seçilir) | Where it's always been. The doors are open in daylight to anyone who comes in peace
+· NPC 2/2 (biri seçilir) | Not far. You'll see the steeple. We ring the bell at noon so people know we're still here
+· OYUNCU SEÇENEĞİ → come | I'll come by
+· OYUNCU SEÇENEĞİ → risk | Isn't the bell a risk?
+# düğüm come ← "I'll come by"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | Please do. Supper's at six. You'll be asked to wash and to pray, you only have to do one
+# düğüm risk ← "Isn't the bell a risk?"
+32 | NPC (konuşma biter) | It is. The dead hear it too. We ring it anyway. If we stop, folks out there think we're gone
+
+##### AĞAÇ rescue_anti_kos_alone_truth · rescue · sekme World #####
+# KİM: blok rescue; grup alife_county_ems, alife_hospital, alife_prison_infirmary, alife_paramedics_offduty, alife_ward_survivors, alife_pharmacy_staff, alife_lone_nurse, alife_first_responders, alife_dabney, alife_army_medical, alife_vis_medical, alife_clinic_circle, alife_prather, alife_church_volunteers, alife_vis_churchfolk, alife_mount_hope_fellowship · tutum friendly · itibar ≥ 2
+· OYUNCU SORUSU | You out here alone?
+# düğüm start
+· NPC 1/2 (biri seçilir) (ifade: smile) | No. I've got four with me. Two of them are kids. I wouldn't tell just anyone that
+· NPC 2/2 (biri seçilir) (ifade: smile) | *Relaxes* No, there's a few of us. You're alright, I don't mind you knowing
+· OYUNCU SEÇENEĞİ → quiet | I'll keep it quiet
+· OYUNCU SEÇENEĞİ → kids | Need anything for the kids?
+# düğüm quiet ← "I'll keep it quiet"
+33 | NPC (konuşma biter, ruh hâli warm) | Thank you. People talk, and talk gets kids hurt
+# düğüm kids ← "Need anything for the kids?"
+· NPC (konuşma biter, ruh hâli warm) | Shoes. Their feet grow and the world stopped making shoes. If you see small ones, think of us
+
+##### AĞAÇ social_vis_want_news_d30 · social · sekme Info #####
+# KİM: blok social; rol visitor · gün 30-60 · tutum careful/friendly/neutral
+· OYUNCU SORUSU | Anything changed out there lately
+# düğüm start
+· NPC (ifade: sigh) | The dead are slower when it's cold, and the living are meaner
+· OYUNCU SEÇENEĞİ → meaner | Meaner how
+· OYUNCU SEÇENEĞİ → slower | Slower, that's something
+# düğüm meaner ← "Meaner how"
+· NPC | Food's running out, the easy stuff's gone, people fight over a can now
+# düğüm slower ← "Slower, that's something"
+· NPC (konuşma biter, ruh hâli warm) | Something, sure, still bite just as hard though
+# düğüm meaner2
+· NPC | I saw two guys kill each other over a box of cereal, cereal, man
+· OYUNCU SEÇENEĞİ → grim | That's grim
+· OYUNCU SEÇENEĞİ → head | That's why you keep your head down
+# düğüm grim ← "That's grim"
+34 | NPC (ifade: shrug; konuşma biter, ruh hâli warm) | Grim's every day now, you stop noticing
+# düğüm head ← "That's why you keep your head down"
+· NPC (ifade: nod; konuşma biter, ruh hâli warm) | Head down, mouth shut, yeah
+
+##### AĞAÇ social_vis_gift_back · social · sekme Trade #####
+# KİM: blok social; rol visitor · tutum friendly/neutral · itibar ≥ 5
+· OYUNCU SORUSU | You didn't have to come back
+# düğüm start
+· NPC | You fed me when you didn't have to, so.. here, I found this
+# düğüm start2
+· NPC | It's not much, but it's yours
+· OYUNCU SEÇENEĞİ → take | Thank you, really
+· OYUNCU SEÇENEĞİ → keep | Keep it, you need it more
+· OYUNCU SEÇENEĞİ → take | What is it
+# düğüm take ← "Thank you, really"
+35 | NPC (konuşma biter, ruh hâli warm) | *Smiles* Open it and see.. we look out for each other, or what's the point
+# düğüm keep ← "Keep it, you need it more"
+· NPC (ifade: laugh; konuşma biter, ruh hâli warm) | You sure? Okay.. you're a weird kind of person, the good kind
+
+##### AĞAÇ social_vis_meds_done · social · sekme Tasks #####
+# KİM: blok social; rol visitor · gün 7-999 · tutum careful/friendly/neutral · görev teslimi
+· OYUNCU SORUSU | I found you some medicine
+# düğüm start
+36 | NPC (ifade: scared) | You did? Seriously? Let me see
+37 | OYUNCU SEÇENEĞİ → thanks | Here, it's all yours
+· OYUNCU SEÇENEĞİ → later | Not yet
+# düğüm thanks ← "Here, it's all yours"
+38 | NPC (ifade: cry) | Oh thank god, oh thank god
+# düğüm later ← "Not yet"
+39 | NPC (ifade: sigh; konuşma biter) | Oh.. okay, I'll hang on a bit longer then
+# düğüm start2
+· NPC | I don't have much to give you back, but I've got something
+· OYUNCU SEÇENEĞİ → base | Whatever you can spare
+· OYUNCU SEÇENEĞİ [Charm] → win/lose (ikna) | [Charm] I went through hell for that, come on
+· OYUNCU SEÇENEĞİ → nothing | Nothing, just get better
+# düğüm base ← "Whatever you can spare"
+· NPC (konuşma biter, ruh hâli warm) | Here, it's yours, thank you
+# düğüm lose ← "[Charm] I went through hell for that, come on"
+· NPC (ifade: sigh; konuşma biter, ruh hâli warm) | This is all I can do, I'm sorry, I'm not hiding anything
+# düğüm win
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | Fine, you earned it, take my spare box, I trust you more than I need it
+# düğüm nothing ← "Nothing, just get better"
+40 | NPC (ifade: cry; konuşma biter, ruh hâli warm) | You're way too nice for how things are now, you know that
+
+##### AĞAÇ social_vis_find_person_done · social · sekme Tasks #####
+# KİM: blok social; rol visitor · gün 7-999 · tutum friendly/neutral · görev teslimi
+· OYUNCU SORUSU | I went to that spot you marked
+# düğüm start
+· NPC (ifade: scared) | And? Please, just tell me
+· OYUNCU SEÇENEĞİ → sad | I found this, I'm sorry
+· OYUNCU SEÇENEĞİ → note | Nobody was there, just this note
+# düğüm sad ← "I found this, I'm sorry"
+· NPC (ifade: cry) | *Holds it* That's his.. okay.. okay, at least I know now
+# düğüm note ← "Nobody was there, just this note"
+· NPC (ifade: smile) | He left? He's alive, he must be, oh my god
+# düğüm sad2
+· NPC | Thank you for going, nobody else would have, take this, please
+· OYUNCU SEÇENEĞİ → give | Thank you, I'm sorry
+· OYUNCU SEÇENEĞİ → keep | Keep it, you need it
+# düğüm note2
+41 | NPC | Here, take it, take anything, he's ALIVE
+· OYUNCU SEÇENEĞİ → give2 | Thanks
+# düğüm give ← "Thank you, I'm sorry"
+· NPC (konuşma biter, ruh hâli warm) | He'd want it to be used, not rusting in my bag
+# düğüm keep ← "Keep it, you need it"
+· NPC (konuşma biter, ruh hâli warm) | No.. no, I insist, but okay, thank you
+# düğüm give2 ← "Thanks"
+· NPC (konuşma biter, ruh hâli warm) | I'm gonna find him, I know it now
+
+##### AĞAÇ social_vis_house_who_lived · social · sekme World #####
+# KİM: blok social; rol visitor · tutum friendly/neutral
+· OYUNCU SORUSU | You keep staring at the photos
+# düğüm start
+· NPC | Who are they? The family who lived here, I mean
+# düğüm start2
+· NPC | Sorry, it's weird, sleeping in someone else's life
+· OYUNCU SEÇENEĞİ → gone | No idea, they were gone when I came
+· OYUNCU SEÇENEĞİ → think | I try not to think about it
+42 | OYUNCU SEÇENEĞİ → weird | Weird's all we've got now
+# düğüm gone ← "No idea, they were gone when I came"
+· NPC (ifade: sigh; konuşma biter, ruh hâli warm) | Gone where, right.. I hope somewhere good
+# düğüm think ← "I try not to think about it"
+· NPC (konuşma biter, ruh hâli warm) | Yeah, me too, I fail every night
+# düğüm weird ← "Weird's all we've got now"
+· NPC (ifade: laugh; konuşma biter, ruh hâli warm) | Ha.. yeah, everything's weird
+
+##### AĞAÇ social_any_contact_home · social · sekme World #####
+# KİM: blok social; rol any · tutum friendly · itibar ≥ 15
+· OYUNCU SORUSU | Where are you staying
+# düğüm start
+· NPC (ifade: look_away) | You want to know where I sleep? That's a lot of trust to ask for
+# düğüm start2
+· NPC | But you've been good to me.. okay, I'll show you, don't bring trouble
+· OYUNCU SEÇENEĞİ → show | I won't, promise
+· OYUNCU SEÇENEĞİ → secret | Never mind, keep it secret
+# düğüm show ← "I won't, promise"
+· NPC (konuşma biter, ruh hâli warm) | There, knock twice, and say your name loud
+# düğüm secret ← "Never mind, keep it secret"
+43 | NPC (ifade: smile; konuşma biter, ruh hâli warm) | Thanks.. most people push. I like you for that
+
+##### AĞAÇ social_any_name · social · sekme World #####
+# KİM: blok social; rol any · tutum careful/friendly/neutral
+· OYUNCU SORUSU | What's your name
+# düğüm start
+· NPC 1/2 (biri seçilir) (ifade: shrug) | {name}, and you?
+· NPC 2/2 (biri seçilir) (ifade: shrug) | Why do you want to know? Fine, {name}
+· OYUNCU SEÇENEĞİ → me | {playerName}
+· OYUNCU SEÇENEĞİ → matter | Doesn't matter
+# düğüm me ← "{playerName}"
+· NPC (ifade: smile; konuşma biter, ruh hâli warm) | {playerName}.. nice to meet you, I guess, weird times to meet people
+# düğüm matter ← "Doesn't matter"
+44 | NPC (konuşma biter, ruh hâli cold) | Sure it does, I'm not calling you 'hey you' all day
+
+##### HAVUZ social · give_thanks #####
+· NPC | Thank you, really
+· NPC | Oh my god, thank you
+· NPC | You didn't have to do that
+· NPC | I won't forget this
+· NPC | Thanks, I owe you
+· NPC | You're a good person, you know that
+· NPC | *Smiles* Thanks, that helps a lot
+· NPC | Holy shit, thanks
+· NPC | That's the nicest thing anyone's done in weeks
+· NPC | Bless you, honestly
+· NPC | I'll pay you back somehow
+· NPC | Thanks, I mean it
+· NPC | You just saved my day
+· NPC | You're alright, {playerName}
+· NPC | I was about to give up, thanks
+· NPC | Didn't think people still did that
+· NPC | That's.. wow, thanks
+45 | NPC | I needed that, you have NO idea
+
+##### SORU ZİNCİRİ faction #####
+# oyuncu sorar: "Who are you people?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | Just folks trying to last, same as you
+· NPC (sivil/işçi/kurtarıcı) | We keep to ourselves and stick together
+· NPC (sivil/işçi/kurtarıcı) | A group, that's all, a group
+· NPC (polis/kolluk) | What's left of the law around here
+· NPC (asker) | We're an organized unit, that's all you need
+· NPC (kanun dışı/yağmacı) | People you don't want to cross
+# oyuncu sorar: "How long have you been together?" (bu soru ve altındaki not arayüz paketinde)
+46 | NPC (sivil/işçi/kurtarıcı) | Since the first weeks, we just kinda ended up together
+· NPC (sivil/işçi/kurtarıcı) | Longer than I expected anyone to last
+· NPC (sivil/işçi/kurtarıcı) | Some of us go back, some are newer
+· NPC (polis/kolluk) | Since the first week
+· NPC (asker) | Since deployment, longer than planned
+· NPC (kanun dışı/yağmacı) | Long enough to know who to trust
+# oyuncu sorar: "What do you want out here?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | A roof, some food, and peace and quiet
+· NPC (sivil/işçi/kurtarıcı) | To last until this settles, if it does
+· NPC (sivil/işçi/kurtarıcı) | Enough supplies to stop running
+· NPC (polis/kolluk) | Order, as much as we can manage
+· NPC (asker) | Secure the area and hold
+· NPC (kanun dışı/yağmacı) | What everyone wants, more than we have
+# oyuncu sorar: "Who are your enemies?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | Anyone who takes what isn't theirs
+· NPC (sivil/işçi/kurtarıcı) | Anyone with a gun and no manners
+· NPC (sivil/işçi/kurtarıcı) | Mostly hunger, and then people
+· NPC (polis/kolluk) | Looters and anyone who preys on the weak
+· NPC (asker) | Hostiles, irregulars, and infected
+· NPC (kanun dışı/yağmacı) | Anyone who gets in our way
+# oyuncu sorar: "Could I ever run with you?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | Maybe, if you keep earning it
+· NPC (sivil/işçi/kurtarıcı) | We don't take strangers, but you're not one anymore
+· NPC (sivil/işçi/kurtarıcı) | Ask me again after you've proved yourself
+· NPC (polis/kolluk) | Possibly, prove yourself first
+· NPC (asker) | Probation first, then we talk
+· NPC (kanun dışı/yağmacı) | Earn it, then ask
+# oyuncu sorar: "What would I have to prove?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | That you don't run when it matters
+· NPC (sivil/işçi/kurtarıcı) | That you can be trusted with our backs
+· NPC (sivil/işçi/kurtarıcı) | That you share more than you take
+· NPC (polis/kolluk) | Reliability, discipline and discretion
+· NPC (asker) | Competence under fire, obedience
+· NPC (kanun dışı/yağmacı) | That you're loyal, and that you're not stupid
+# oyuncu sorar: "How do you keep watch?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | Shifts, and nobody sleeps through theirs
+· NPC (sivil/işçi/kurtarıcı) | Two eyes out, two ears open, always
+· NPC (sivil/işçi/kurtarıcı) | We take turns and trust each other
+· NPC (polis/kolluk) | Rotating watch, no exceptions
+· NPC (asker) | Posted sentries, set rotations
+· NPC (kanun dışı/yağmacı) | Whoever's awake, and God help him if he isn't
+
+##### SORU ZİNCİRİ threat #####
+# oyuncu sorar: "Seen anything dangerous lately?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | More than I'd like, and closer every day
+· NPC (sivil/işçi/kurtarıcı) | I've been watching a few things lately
+· NPC (sivil/işçi/kurtarıcı) | Some, yes, and I don't like it
+· NPC (polis/kolluk) | Reports of activity, treat everything as hostile
+· NPC (asker) | Multiple contacts reported
+· NPC (kanun dışı/yağmacı) | Always something, that's why I carry
+# oyuncu sorar: "How many were there?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | More than a few, I stopped counting
+· NPC (sivil/işçi/kurtarıcı) | A handful, but they keep coming
+· NPC (sivil/işçi/kurtarıcı) | Enough to make me move on
+· NPC (polis/kolluk) | Several, couldn't confirm the number
+· NPC (asker) | Estimated squad strength or larger
+· NPC (kanun dışı/yağmacı) | Enough that I left
+# oyuncu sorar: "Which way were they heading?" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | Toward the middle of town, last I saw
+· NPC (sivil/işçi/kurtarıcı) | Along the edge, slowly, like they're searching
+· NPC (sivil/işçi/kurtarıcı) | Away from here, thank God
+· NPC (polis/kolluk) | Toward the main route, watch it
+· NPC (asker) | Moving along the perimeter
+· NPC (kanun dışı/yağmacı) | Away from me, which suits me fine
+# oyuncu sorar: "I can deal with it" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | You look like you could, I'll give you that
+· NPC (sivil/işçi/kurtarıcı) | If you say so, but be careful
+· NPC (sivil/işçi/kurtarıcı) | Good, because I don't want to
+· NPC (polis/kolluk) | Confident, I'll note that
+· NPC (asker) | Your call, don't get killed
+· NPC (kanun dışı/yağmacı) | Big talk, show me
+# oyuncu sorar: "Then watch my back" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | I'll watch from here, don't be long
+· NPC (sivil/işçi/kurtarıcı) | Fine, but I'm not coming with you
+· NPC (sivil/işçi/kurtarıcı) | Go on, I'll shout if anything moves
+· NPC (polis/kolluk) | I'll cover the approach
+· NPC (asker) | I'll provide overwatch
+· NPC (kanun dışı/yağmacı) | Sure, but you're on your own
+# oyuncu sorar: "Thanks for the warning" (bu soru ve altındaki not arayüz paketinde)
+· NPC (sivil/işçi/kurtarıcı) | Stay sharp out there
+· NPC (sivil/işçi/kurtarıcı) | Watch yourself
+47 | NPC (sivil/işçi/kurtarıcı) | Don't thank me, just don't get bit
+· NPC (polis/kolluk) | Stay safe
+· NPC (asker) | Stay sharp
+· NPC (kanun dışı/yağmacı) | Yeah, whatever

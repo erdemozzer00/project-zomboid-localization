@@ -1,0 +1,573 @@
+# ESKI31RD_12.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31RD_12.txt. Yalnızca N | Türkçe yaz. 4071–4440 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# Sahne içinde K1, K2 konuşmacı numarasıdır; sözler sıralıdır. Aynı olayın ayrı NPC tepkileri alternatiflerdir. Oyuncu seçenekleri oyuncunun ağzından yazılır. reg = profil, role = rol, tmp = mizaç/deneyim, st = tutum, day = gün, mood = ruh hali.
+# 1. **Yer tutucular:** `{name}`, `{town}`, `{den}`, `{street}`, `{weapon}` gibi süslü parantezli parçalara dokunma, aynen bırak ve Türkçe ek gerekiyorsa cümleyi eke ihtiyaç bırakmayacak biçimde kur. `{g:man|lady}` gibi cinsiyetli parçada süslü parantezi, `g:` ve `|` işaretini koru, içini Türkçeleştir (`{g:abi|abla}`). **`{he}`, `{him}`, `{his}`, `{himself}`, `{sir}`, `{mister}` Türkçe satırda ASLA kalmamalı** (oyun bunları İngilizce `sir/ma'am/him/her` diye doldurur ve Türkçe cümlenin içinde İngilizce kelime görünür). Zamirleri `o/onu/ona/onun` ile ya da cümleyi zamirsiz kurarak ver (`Take {him}!` → `Alın onu!`); hitap olan `{sir}` yerine konuşana göre `{g:beyefendi|hanımefendi}` ya da cinsiyetsiz "komutanım" / "amirim"; `{mister}` yerine `{g:beyefendi|hanımefendi}`, `{g:abi|abla}` ya da `{g:birader|bacım}` ("bayım", "bayan" yazma). Yalnızca `{g:..|..}` biçimi kalabilir. **Rastgele değerli yer tutucular oyunda Türkçe dolar** (konuşma eki çevirir): `{town}`/`{street}` İngilizce yer adı, `{name}` kişi adı, `{den}` "Rosewood kuzey yakasındaki bir ev" gibi isim öbeği, `{time}` "sabah 9"/"gece yarısı", `{date}` "4 Temmuz", `{weekday}` "Pazartesi", `{day}` sayı, `{weapon}` silah adı ya da "o silah", `{faction}` grup adı ya da "bir tayfa". Yer tutucuya doğrudan ek getirme (`{town}'da` yok): `{town} tarafında`, `{den} tarafında`, `{time} gibi`, `{day}. gün`, `{weekday} günü` gibi eksiz kur; iki yer tutucuyu yan yana koyma. **DoLines eylem satırlarında** (`*{v:He} glances at your hands*`) yıldızları koru, `{v:...}` parçalarını Türkçeden tamamen çıkar: `*Ellerine bakıyor*`.
+# 2. **Değeri oyunda İngilizce kurulan yer tutucular (E2 ve sonrası; 1. madde bunların üstüne yazar):** eklenti bu değerleri aşağıdaki Türkçeyle değiştirir. Cümleyi, değer tam bu biçimde gelmiş gibi kur; yanına `tarafında`, `civarında`, `bölgesinde`, `tayfası`, `-de/-da/-nin` gibi ek ya da sözcük getirme, yer tutucuya ek bağlama.
+#    - `{at}`, `{badat}`, `{goodat}`, `{contactat}`, `{placeat}` = **ek almış tam yer ifadesi**: "Rosewood kuzeydoğu yakasında", "Muldraugh kenarında", "West Point merkezinde", "Louisville kuzey ucunda", "Riverside dışında, biraz ötede", "buranın biraz ötesinde". Yani `{badat} polisler var` doğru, `{badat} tarafında` yanlış. `{At}` ile başlayan EN satırda Türkçe `{at}` yaz (küçük harf).
+#    - `{bad}`, `{good}` = **çoğul yalın ad**: "polisler", "askerler", "haydutlar", "motorcular", "gangsterler", "baskıncılar", "çete üyeleri", "firari mahkûmlar", "bazı aileler", "bazı işçiler", "bazı sağlıkçılar", "SWAT ekibi", "bazı insanlar". Ek ya da "tayfası" getirme; `{badat} {bad} var` gibi kur ("Muldraugh kenarında polisler var").
+#    - `{home}`, `{outpost}` = **ek almış tam öbek**: "Rosewood bölgesinde bir ev", "Muldraugh bölgesinde bir kamp". `{kind}` = tek yalın ad: "kamp", "ev", "karakol", "tezgâh", "yer". `{place}` = "ev", "depo", "lokanta", "dükkân", "motel", "benzinlik", "kilise", "okul" (yalın ad; yanındaki `{placeat}` yer ifadesidir).
+#    - `{span}` = "bir günden az", "bir gün", "3 gün", "2 hafta", "5 ay" (eksiz): `{span} oldu`, `{span} önce`, `{span} boyunca` gibi kur.
+#    - `{season}` iki biçimde dolar. Cümle sonunda `{span}` ardından virgülle gelen `, {season}` bir **cümle parçasıdır** ("şu sıcak da cabası.. kahrediyor bizi", "üstüne hava şimdiden soğumaya başladı", "üstüne şu soğuk, Allah'ım, şu soğuk", "neyse ki hava ısınıyor", "her gün aynı artık"): önüne virgül koy, cümle ona bağlansın. Diğer her satırda **mevsim adıdır** ("kış", "yaz", "ilkbahar", "sonbahar"): "kış yaklaşıyor", "bu {season}" gibi yalın kullan.
+#    - `{event}` = **-mış'lı olay cümlesi**, küçük harfle başlar, noktasız biter: "Rosewood merkezinde bir süre önce polisler birilerine saldırmış", "dün Muldraugh kenarında silah sesleri duyulmuş, biri ölmüş". `Dolaşan söz şu: {event}` gibi iki noktayla ya da virgülle bağla. `{what}` = oyuncunun duyduğu başka bir tam cümle (noktalıdır): `Evet, {what}` gibi.
+#    - `{job}`, `{profession}` = mesleğin yalın adı ("tamirci", "şerif yardımcısı", "hemşire"). Ek bağlama; `{job} idim` değil `{job} olarak çalışıyordum`, `bir {job}` olur. `{who}` kişi adı, `{playerName}` oyuncunun adı, `{nearTown}` kasaba adı: aynen kalır, ek getirme (`{nearTown} civarında` olur, `{nearTown}'da` olmaz).
+#    - `{where}` her zaman "buraya yakın bir yer"dir (yalın ad öbeği): `{where} tarafında` yerine eksiz kur, `{at}, {where}` yan yana gelirse virgülle ayrı bırak.
+
+##### ASK_ROAD_SAFE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "is the road safe" / "is the highway clear" / "can i drive through"
+4071 | reg=military|tmp=seasoned,veteran|st=friendly,neutral | Passable to the bridge, Beyond that, you're at the line
+4072 | reg=elite | Route is compromised, avoid it
+4073 | reg=military|st=careful,hostile|world=road | This road is closed, turn back
+4074 | reg=outlaw,raider|st=friendly,neutral | Safe? Nah, we laid spikes out past the second curve, so, you know, drive slow
+4075 | reg=crime|st=friendly,neutral|world=road | Road's safe if you pay the toll, toll's reasonable, you carrying?
+4076 | reg=prison|st=friendly,neutral|world=road | Road's safe till somebody sees your truck and wants it, then it's real unsafe
+4077 | reg=gang|st=friendly,neutral|world=water,trees,road | Road's ours from the gas station to the river, pay up or walk through the woods
+4078 | reg=club|st=friendly,neutral|hour=4,11|world=vehicle,cars | Rode it this morning, couple wrecks, couple dead, one big crowd at the overpass, fine on a bike, bad in a car
+4079 | reg=outlaw,raider,gang,club,crime,prison|st=hostile|world=road | Road ain't safe, you made sure of that when you walked up here
+4080 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Go on and try it, we'll be right behind you
+4081 | reg=civilian|tmp=fresh|st=friendly,neutral|hour=4,11 | I don't know about safe, I walked it this morning and I'm stood here, so
+4082 | reg=family|st=neutral | Don't take 31W, everybody's on 31W, the living and the other kind
+4083 | reg=worker|tmp=seasoned|st=neutral|world=cars,building,road | Back roads are clear and slow, Highway's fast with a wall of cars sitting on it
+4084 | role=rescue_firefighter|st=neutral|world=cars | Watch the blind curves for wrecks, that's where they gather, around the wrecks
+4085 | role=soldier_nco|tmp=veteran|st=neutral|world=road | Assume every road is watched by somebody, then drive like you believe it
+4086 | role=elite_delta|tmp=veteran|st=neutral|world=road | Roads are for people in a hurry, hurry's what gets you stopped by strangers
+4087 | reg=club|st=neutral|world=vehicle | Two wheels gets through anything, a truck gets you three miles and a long walk
+4088 | role=crime_member|st=neutral|world=road | The road's fine, it's the folks parked alongside it you want to think about
+4089 | role=civilian_loner|st=careful|world=trees | Walk the tree line, not the shoulder, takes twice as long and you get there
+4090 | reg=raider,gang|tmp=predator|st=hostile|world=road | Road's safe, we only work it Tuesdays and Fridays, Ha, you know what day it is?
+4091 | reg=raider|st=neutral,careful | Nothing's safe, {g:pal|lady}, least of all roads, that's where everybody gets caught
+4092 | reg=gang|st=friendly | Take the back streets, {g:man|lady}, they're quieter
+4093 | reg=club|st=neutral,careful | Dangerous, {g:brother|sister}, there's a checkpoint every few miles, and they're jumpy
+4094 | reg=club|st=friendly | Stick to the side roads, {g:brother|sister}, less traffic, less trouble
+4095 | reg=law,swat|st=friendly,neutral | No, {sir}. 31W's blocked in a dozen places, don't drive it
+4096 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=road | I walked the old church road to {town} on Thursday, quiet the whole way, I prayed the whole way, too
+4097 | role=law_deputy|st=neutral | There's a wreck across two lanes on {street}, you'd have to go around through a yard
+
+##### ASK_SAFE_PLACE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4098 | reg=rescue|role=rescue_firefighter,rescue_medical|st=friendly,neutral|world=door | Fire stations are built tough, and the bay doors bar from inside, there's one in {town} might still be empty
+4099 | reg=law|st=friendly,neutral | The substation in {town} has a holding cell with a lock, not comfortable, but it'll hold
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4100 | NPC | somewhere far from me
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4101 | NPC | you won't regret it
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4102 | NPC | the doors were open
+4103 | NPC | the pews were hard, but it was quiet
+4104 | NPC | nobody thinks of the attic
+4105 | NPC | thick walls, one door
+4106 | NPC | and a bucket
+4107 | NPC | water draws trouble
+4108 | NPC | with the ladder pulled up and a pitchfork handy
+4109 | NPC | big, echoey, bad for sleeping, good for hearing
+4110 | NPC | two exits and a bad temper
+4111 | NPC | you can see them coming
+4112 | NPC | they can see you, too, so keep the lights off
+4113 | NPC | small, windowless, sturdy doors
+4114 | NPC | I've done it
+4115 | NPC | it works in a pinch
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=fear #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4116 | NPC | somewhere with no sound
+4117 | NPC | somewhere I can't be found
+4118 | NPC | a table, a bed, a pile of coats!!
+4119 | NPC | and then not breathing
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4120 | NPC | if you find one, send me a postcard
+4121 | NPC | nothing would dare go near it
+4122 | NPC | nobody's ever returned from it
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4123 | NPC | until it wasn't...
+4124 | NPC | I keep looking for it
+4125 | NPC | there's only the last place I was alive
+
+##### ASK_SAFE_PLACE · reg=civilian,family,worker,rescue|st=friendly|mood=warm #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4126 | NPC | that's the best I can offer
+
+##### ASK_SAFE_PLACE · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4127 | NPC | off the ground, off the trail
+4128 | NPC | one to enter, one to run
+4129 | NPC | and a rope to climb down
+4130 | NPC | nobody climbs those stairs but me
+4131 | NPC | don't laugh, I've slept in worse
+
+##### ASK_SAFE_PLACE · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4132 | NPC | cool, dark, with a good lock
+4133 | NPC | and enough jars to last a winter
+4134 | NPC | that old building has withstood three floods and a tornado
+4135 | NPC | nothing bad happens in a kitchen
+
+##### ASK_SAFE_PLACE · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4136 | NPC | that's my only criterion
+4137 | NPC | and the window nailed
+
+##### ASK_SAFE_PLACE · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4138 | NPC | I know, I know, I'm too old for that
+4139 | NPC | but it works
+4140 | NPC | and a flashlight, and a bag of chips
+4141 | NPC | except you now
+
+##### ASK_SAFE_PLACE · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4142 | NPC | and a ditch behind it
+4143 | NPC | any bunker
+4144 | NPC | old root cellars work
+
+##### ASK_SAFE_PLACE · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4145 | NPC | stone walls... heavy doors, a cellar
+4146 | NPC | it has held for a hundred years
+4147 | NPC | nobody visits the dead
+4148 | NPC | until they rise
+4149 | NPC | narrow stairs, easy to defend
+
+##### ASK_SAFE_PLACE · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4150 | NPC | concrete floors, big doors, a pole to slide down if you have to
+4151 | NPC | if you can climb it
+4152 | NPC | one's never enough
+
+##### ASK_SAFE_PLACE · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4153 | NPC | a pump house, a vault, a machine shop
+4154 | NPC | weld the doors, and you've got a fort
+
+##### ASK_SAFE_ZONE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4155 | reg=civilian,family|st=friendly,neutral|day=7,9999 | The gym shelter in {town} got overrun the first week, the cots are still in rows, nobody on them you'd want to meet
+
+##### ASK_SAFE_ZONE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4156 | NPC | only safer ones
+
+##### ASK_SAFE_ZONE · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4157 | NPC | some are overrun
+
+##### ASK_SAFE_ZONE · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=sad #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4158 | NPC | a house, a family, a table
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4159 | NPC | should I be?
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4160 | NPC | I mean that
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4161 | NPC | I've learned to walk with it, like a limp
+4162 | NPC | scared keeps me alive
+4163 | NPC | scared and a good pair of boots
+4164 | NPC | when the house settles
+4165 | NPC | and I think it's something else
+4166 | NPC | and I know you can see it, so, why pretend?
+4167 | NPC | the dead are loud, but the quiet is worse
+4168 | NPC | but I'm more scared of being alone than of them
+4169 | NPC | it's the moment you realize you're getting used to them
+4170 | NPC | it just comes and goes like a cough
+4171 | NPC | and scared a little for myself, which is new
+4172 | NPC | but I check the locks four times
+4173 | NPC | the trick is to keep walking while you're at it
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4174 | NPC | but they're still out there
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4175 | NPC | my stomach knots
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4176 | NPC | every sound is a footstep
+4177 | NPC | every shadow is a shape
+4178 | NPC | the dark makes everything bigger
+4179 | NPC | at the edge of the light
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4180 | NPC | the sun makes me brave, for a few hours
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=15,99999 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4181 | NPC | fear changes shape
+4182 | NPC | now it's mostly dread
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|day=4,14 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4183 | NPC | and that scares me
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|st=friendly,neutral|mood=funny #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4184 | NPC | ...okay, a little, okay, a lot
+
+##### ASK_SCARED · reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4185 | NPC | only an idiot isn't
+4186 | NPC | it keeps me sharp
+
+##### ASK_SCARED · role=biker_boss|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4187 | NPC | Seen people get hurt over that, wish he'd just stayed home
+
+##### ASK_SCARED · role=civilian_loner|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4188 | NPC | a man who's not scared is a fool or a liar
+4189 | NPC | this is a bigger storm
+4190 | NPC | fear and respect look alike from the outside
+
+##### ASK_SCARED · role=civilian_loner|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4191 | NPC | Not saying you're doing anything, just give me a little room
+
+##### ASK_SCARED · role=family_elder|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4192 | NPC | ...well, I'm scared, I'm just too tired to show it
+4193 | NPC | my knees say "who cares"
+4194 | NPC | my head says "pray"
+4195 | NPC | I'm scared all day long
+4196 | NPC | it's mostly for the people I love
+
+##### ASK_SCARED · role=family_man,family_woman #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4197 | NPC | I'm forty-three, that's me, I'm the fucking adult
+
+##### ASK_SCARED · role=family_man,family_woman|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4198 | NPC | I stopped being scared for myself a week ago
+
+##### ASK_SCARED · role=family_woman|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4199 | NPC | Then I stop, and... yeah
+
+##### ASK_SCARED · role=family_youth|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4200 | NPC | don't tell my friends
+4201 | NPC | it helps a little
+
+##### ASK_SCARED · role=law_officer|st=friendly,neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4202 | NPC | I'm trying not to let it make decisions for me, some days that's harder
+
+##### ASK_SCARED · role=militia|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4203 | NPC | I let it ride along, long as it doesn't drive
+4204 | NPC | you just move anyway, that's all
+
+##### ASK_SCARED · role=rescue_clergy|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4205 | NPC | a priest who isn't afraid is a priest who isn't paying attention
+
+##### ASK_SCARED · role=rescue_firefighter|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4206 | NPC | you learn to carry it
+4207 | NPC | scared keeps you alive in a burning building
+
+##### ASK_SCARED · role=worker|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4208 | NPC | a collapsing roof, a gas leak, a lost finger
+4209 | NPC | this is just another thing
+4210 | NPC | fear keeps your hands careful
+
+##### ASK_SCARED · st=friendly,neutral|day=31,3650 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4211 | NPC | That scared me worse than anything else yesterday
+
+##### ASK_SCARED · tmp=fresh|day=0,7 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4212 | NPC | I'd take the whole damn shift now, overtime, whatever, just let me go to work
+
+##### ASK_SCARED · tmp=fresh|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4213 | NPC | You don't have to, I just... I don't wanna be on my own right now
+
+##### ASK_SEASON #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "how do you like this season" / "how do you like this time of year" / "what do you think of the season"
+4214 | NPC | It's a season, they keep coming
+4215 | NPC | Can't complain, can't plan, either
+4216 | NPC | Time of year? Doesn't matter much anymore
+4217 | reg=civilian,family,worker,rescue|st=friendly,neutral | It's a good season for survival, if you ask me
+4218 | reg=civilian,family,worker,rescue|st=careful | It's a season
+
+##### ASK_SEASON · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4219 | NPC | warm, long days
+4220 | NPC | I wish I could enjoy it
+
+##### ASK_SING #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "sing a song" / "sing something" / "can you sing"
+4221 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sing? Me? No, no, I can't, I'm terrible, you'd run away
+4222 | reg=civilian,family,worker,rescue|st=friendly,neutral | Maybe a lullaby, a quiet one, I used to sing to the baby, before
+4223 | reg=civilian,family,worker,rescue|st=friendly,neutral | I sing in the shower, but there's no shower, so, no
+4224 | reg=civilian,family,worker,rescue|st=friendly,neutral | A little hum, a little tune, just for me, just for now
+4225 | reg=civilian,family,worker,rescue|st=friendly,neutral | Haha, you want me to sing? alright, but only one verse, and don't laugh...
+4226 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'd sing, but I'd attract them, and neither of us wants that
+4227 | reg=civilian,family,worker,rescue|st=friendly,neutral | My voice is gone, from screaming, from crying, from nothing
+4228 | reg=civilian,family,worker,rescue|st=friendly,neutral | "Amazing Grace," that's my only song, and I only know the first verse
+4229 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sing? Oh, I'm awful, I'm so off-key, but okay, la la, hm hm hmmm
+4230 | reg=civilian,family,worker,rescue|st=friendly,neutral | I haven't sung since... since before, hold on, let me clear my throat, ahem
+4231 | reg=civilian,family,worker,rescue|st=friendly,neutral | My mother used to sing this while she did dishes, la da da, I don't know the words
+4232 | reg=civilian,family,worker,rescue|st=friendly,neutral | I'll hum, I'll just hum, I can't sing out loud anymore, someone might hear
+4233 | reg=civilian,family,worker,rescue|st=friendly,neutral | Sure, if you do the chorus with me, ready? One, two, three
+4234 | reg=civilian,family,worker,rescue|st=careful | No singing, they'll hear you
+4235 | reg=civilian,family,worker,rescue|st=careful | Are you out of your mind? no
+4236 | reg=civilian,family,worker,rescue|st=careful | Sing? Do I look like a jukebox? Stay back
+4237 | role=rescue_clergy|st=friendly,neutral | I'll sing with you, softly, a hymn, for the dead, and for the living
+4238 | reg=raider|st=neutral,careful | Sing? You want me to sing? I'd rather eat a boot
+4239 | reg=raider|st=neutral,careful | I don't sing, I hum when I'm nervous, and right now I'm not nervous, ask me again later
+4240 | reg=raider|st=neutral,careful | Hell no, the only thing I sing is at funerals, and that's mostly screaming
+4241 | reg=raider|st=neutral,careful | You first, hero, you sing, I'll hold the gun and applaud
+4242 | reg=raider|st=hostile | Sing?! I'll sing you a lullaby with this bullet!
+4243 | reg=raider|st=friendly | Ha, I can't sing for shit, but my mama had the sweetest voice, I'd hum her old hymns, if you want
+4244 | reg=gang|st=neutral,careful | Sing? Nah, that's for church, and we don't go to church
+4245 | reg=gang|st=neutral,careful | I can't sing, but I can rap, you want to hear a rap?
+4246 | reg=gang|st=neutral,careful | Ask my little sister, she's the singer in the family, hope she's okay
+4247 | reg=gang|st=friendly | Alright, I'll hum you something, my grandmother's favorite
+4248 | reg=club|st=neutral,careful | I'll hum a few bars if you buy me a beer, but I'm out of beer so no deal
+4249 | reg=club|st=neutral,careful | We sing at rallies, around a fire, drunk off our asses, I miss that so much
+4250 | reg=crime|st=neutral,careful | I do not sing in front of strangers
+4251 | reg=crime|st=neutral,careful | I have a fine baritone, but this is not the occasion
+4252 | reg=crime|st=friendly | I used to sing in a church choir as a boy, perhaps a verse, softly
+4253 | reg=prison|st=neutral,careful | Sing? In here? In THIS place? I can't, someone will hear, someone always hears
+4254 | reg=prison|st=neutral,careful | I used to sing in the shower, then the shower got taken away
+4255 | reg=prison|st=hostile | Sing? Ask me again and see what happens!
+4256 | reg=prison|st=friendly | I'll hum, if it helps you relax, hum, hum, hmm... is that okay?
+4257 | reg=outlaw|st=neutral,careful | Out here, the only singing is the birds, and I let them do the work
+4258 | reg=outlaw|st=neutral,careful | I sing to my horse, when nobody's listening, it keeps her calm
+4259 | reg=outlaw|st=friendly | I know an old mountain song my granddad taught me, I'll hum the tune
+4260 | reg=law|st=neutral,careful | I'm on duty, I can't sing, it would be unprofessional
+4261 | reg=law|st=neutral,careful | I sing in the shower, and only the shower
+4262 | reg=law|st=friendly | Alright, one verse, if it helps,
+4263 | reg=military|st=neutral,careful | We sing cadence while running, but I'm not running, and this isn't a parade
+4264 | reg=military|st=neutral,careful | I don't sing, soldier, I count steps
+4265 | reg=military|st=friendly | Alright, civilian, a cadence, but you join in
+4266 | role=militia|st=neutral,careful | We sing hymns on Sundays, and I'm not about to belt one for a stranger
+4267 | role=militia|st=neutral,careful | My wife has the voice, I just mouth the words
+4268 | role=militia|st=friendly | Come to our service, friend, you'll hear singing that'd make angels weep
+4269 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Sing?! In front of you?! No no no no, I'd die of embarrassment, okay, maybe a verse
+4270 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Oh God, okay, but nobody laugh, nobody laugh at all
+4271 | reg=civilian,family,worker,rescue|st=careful,neutral | Sing? Are you insane? They'll hear us
+4272 | reg=civilian,family,worker,rescue|st=careful,neutral | Not a chance, quiet, you idiot
+4273 | reg=family|st=friendly,neutral | Dear, I do know a lullaby, come sit, hush, hush, hush
+4274 | reg=family|st=friendly,neutral | I'll hum an old hymn, it always calms the children, come closer
+4275 | reg=law,swat|st=friendly,neutral | I'm no singer, but I'll try the national anthem, no, wait, that's too loud
+4276 | reg=law,swat|st=friendly,neutral | Sing? Haha, no, but I'll whistle, how about that?
+4277 | reg=law,swat|st=friendly,neutral | Department Christmas party karaoke, 1991, I did one song, nobody's let me forget it, and I'm not doing it again
+4278 | reg=law,swat|st=friendly,neutral | Not out here, singing's noise, and noise brings company
+4279 | reg=military,elite|st=friendly,neutral | Negative on singing, noise discipline
+4280 | reg=military,elite|st=friendly,neutral | Cadence call, maybe, quietly, hup, two, three
+4281 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Sing? Hahaha, sure, I know a dirty one about a sailor
+4282 | reg=outlaw,raider,gang,club,crime,prison|st=friendly,neutral | Let me find my bottle first, then I'll croon
+4283 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | You want a song? Here's one: shut up
+4284 | tmp=veteran|st=friendly,neutral | Sing? Ha, no, not even in the shower
+4285 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Sing? Out here? They'd hear me clear up in Louisville, no, thank you
+4286 | reg=civilian,family|tmp=fresh|st=friendly,neutral | Mm-hmm-hmm, hmm-hmm, that's all you get, I sang in the choir at First Baptist, but that's all you get
+4287 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I can hum a little, hmm-hmm-hmmm, okay, stop looking at me, I'm embarrassed
+4288 | reg=civilian,family|role=family_man,family_woman,civilian_man,civilian_woman|tmp=fresh|st=friendly,neutral | My daughter made me sing her to sleep every night, I can't, I'm sorry, I can't do that one anymore
+4289 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | Only song I know by heart is the one they sing at funerals, and I'm done singing that one
+4290 | reg=civilian,family|tmp=seasoned|st=friendly,neutral | My singing would scare off the dead, might be worth a try, actually, no, no
+4291 | reg=civilian,family,worker,rescue|st=hostile | The only music out here's gonna be gunfire if you don't leave
+4292 | reg=rescue|role=rescue_clergy|st=friendly,neutral | Sang bass in a gospel quartet thirty years, you want the bass part alone? It's just, bum, bum, bum
+4293 | reg=rescue|role=rescue_firefighter,rescue_medical|st=friendly,neutral | Only thing I sing is the siren, Wooo-ooo, there, that's my whole range
+4294 | reg=worker|st=friendly,neutral | Guys at the shop sang along with the radio all day, terrible, every one of 'em, I miss it something awful
+4295 | reg=law,swat|st=careful,hostile | Not a chance, stay where you are
+4296 | reg=military|tmp=fresh|st=friendly,neutral | We sing cadence when we run, want me to, no, no, bad idea, they'd hear it, sorry
+4297 | reg=military,elite|tmp=seasoned,veteran|st=friendly,neutral | I don't sing, I hum when I clean my rifle, you're not getting that either
+4298 | reg=military,elite|st=careful,hostile | This is a checkpoint, not a talent show
+4299 | reg=outlaw,crime|st=friendly,neutral | Played guitar in a bar band in Brandenburg, pawned it for bail money, never did get it back out
+4300 | reg=outlaw,crime|st=friendly,neutral | Sing? Buy me a drink and wait till last call, oh, wait, last call was two weeks ago
+4301 | reg=raider,gang,club|st=friendly,neutral | You want me to sing? Hahaha, you dance for me first, go on, dance
+4302 | reg=prison|st=friendly,neutral|world=door | Only tune I know is the buzzer when the cell doors open, real catchy
+4303 | reg=outlaw,raider,gang,club,crime,prison|st=careful | Not singing for strangers, not talking much to 'em either
+4304 | reg=outlaw,raider,gang,club,crime,prison|st=hostile | Sing? How about I make you scream instead
+4305 | reg=civilian|tmp=fresh|st=friendly,neutral | Sing? Out here? You want everything in the county coming to the show?
+4306 | reg=family|st=friendly,neutral|world=building | I hum to the baby, that's all the singing getting done in this house
+4307 | reg=worker|tmp=seasoned|st=neutral|world=vehicle,window | I sing in the truck with the windows up, that's a private matter
+4308 | role=rescue_medical|st=neutral,friendly | Sang in a choir till I was twenty, can't get eight bars in now without stopping
+4309 | role=rescue_clergy|st=friendly|mood=sad | We quit singing, sound carries off that hill, that's the thing I miss the worst...
+4310 | role=rescue_firefighter|st=friendly|mood=funny | Fella at the station sings while he cooks, badly, we never once told him
+4311 | reg=civilian|tmp=seasoned|st=neutral,friendly | I know about four songs all the way through and three of 'em are church songs
+4312 | role=family_elder|st=friendly|mood=warm | I'll sing you the one my mother sang over the wash, come sit down, then
+4313 | role=law_deputy|st=neutral | Not on duty, ask me in eight years when this is done with
+4314 | role=soldier_nco|tmp=veteran|st=neutral|world=road | We had a cadence for road marches, it was filthy, I ain't doing it for you
+4315 | role=soldier_green|tmp=fresh|st=neutral | I can do the anthem, that's it, that's my whole songbook right there
+4316 | reg=elite|tmp=veteran|st=neutral | No, gotta keep quiet, ask me something else
+4317 | reg=club|st=neutral|mood=funny | I sing at about seventy mile an hour where nobody can hear it, perfect pitch up there
+4318 | role=crime_member|st=neutral | I'll sing for a can of peaches, two cans if you want it in tune
+4319 | reg=raider|tmp=predator|st=hostile | You want a song? Here's one: everything you're carrying is about to be mine
+4320 | reg=civilian,family|tmp=fresh|st=careful|mood=sad | No, I tried humming the other night and I couldn't stop crying, so, no...
+4321 | reg=club|st=neutral,careful | {g:Brother|Sister}, we don't sing, we roar, and right now I'm out of roar
+
+##### ASK_SING · reg=civilian,family,worker,rescue|st=friendly,neutral #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4322 | NPC | that's all I remember, sorry
+
+##### ASK_SING · reg=gang|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4323 | NPC | ...mm mm mm... that's all I remember, my voice cracks every time
+
+##### ASK_SING · reg=gang|st=neutral,careful #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4324 | NPC | ...no, no, I changed my mind, it's not very good
+
+##### ASK_SING · reg=law|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4325 | NPC | ...no, I can't, sorry, my voice is shot from shouting
+
+##### ASK_SING · reg=military|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4326 | NPC | ...sound off, one two, sound off, three four, that's all I've got
+
+##### ASK_SING · reg=outlaw|st=friendly #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4327 | NPC | ...it doesn't sound the same without his banjo
+
+##### ASK_SLEEP #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "do you sleep" / "how do you sleep" / "when do you rest"
+4328 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | Sleep? what's sleep? I close my eyes and see them, so I don't close my eyes much
+4329 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | An hour HERE, an hour there, I never really sleep, I just kind of fall over
+4330 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | In shifts, one sleeps while the other one stays up watching
+4331 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I sleep with my shoes on, and my coat on, and my hand on the bat
+4332 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | I haven't slept properly since Friday, I think my brain has started to hallucinate
+4333 | reg=civilian,family,worker,rescue|tmp=fresh|st=friendly,neutral | W-when I can, where I can, in a closet, in a car, in a cupboard, anywhere with a lock
+4334 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Light sleep, one ear open, one hand on my weapon, that's how I live now
+4335 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | I sleep in the afternoon... when it's quietest, and I stay up at night, when it's loudest
+4336 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Four hours a night if I'm lucky, and I jump at every noise
+4337 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Different spot every night, never in the open, I'm not sleeping in the same place twice
+4338 | reg=civilian,family,worker,rescue|tmp=seasoned|st=friendly,neutral | Dreams are the worst part... I don't want to talk about my dreams
+4339 | reg=civilian,family,worker,rescue|st=friendly | If you want to rest, rest, I'm a light sleeper anyway
+4340 | reg=civilian,family,worker,rescue|st=careful | Why? you want to know when I'm vulnerable?
+4341 | reg=civilian,family,worker,rescue|st=careful | Where I sleep is my own damn business
+4342 | reg=civilian,family,worker,rescue|st=careful | Where I sleep isn't something I'll tell you, keep walking
+4343 | reg=civilian,family,worker,rescue|st=careful | Not anywhere near strangers, that's for sure
+4344 | role=rescue_medical | Sleep, it's the best medicine and the cheapest, I prescribe it to everyone, then ignore it myself
+4345 | role=rescue_clergy | I pray myself to sleep, and sometimes it works
+4346 | role=rescue_firefighter | Firehouse habits die hard, I sleep in four-hour blocks, with boots by the bed
+4347 | role=militia | Cat naps, fifteen minutes, twenty, whenever the watch allows
+4348 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | I should be sleeping, but I can't
+4349 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | Right now? I'm on watch
+4350 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 | Sleep? In THIS?
+4351 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 | I finally nodded off an hour ago
+4352 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 | I sleep in the morning... after the watch
+4353 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 | I nap in the afternoon, the quiet hours
+4354 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 | Midday's my sleeping time
+4355 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 | Soon... as soon as it's dark, I'll try
+4356 | reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 | I'm getting ready for bed already
+4357 | reg=raider|st=neutral,careful | Sleep? What's that? I catch an hour here, an hour there, with one eye open
+4358 | reg=raider|st=neutral,careful | I sleep with my boots on and my gun in my hand, and I still wake up screaming
+4359 | reg=raider|st=neutral,careful | Sleep is for people who don't have enemies, which isn't me
+4360 | reg=raider|st=neutral,careful | Maybe three hours a night, tops, I dream about it, the sleep, I mean
+4361 | reg=raider|st=hostile | Sleep? I'll put you to sleep permanently!
+4362 | reg=raider|st=friendly | Honestly? I haven't slept right in days, I'd kill for a full night's rest
+4363 | reg=raider|st=friendly | Every time I close my eyes I see them, so I try not to close them
+4364 | reg=gang|st=neutral,careful | Sleep? In shifts, one up, the rest down
+4365 | reg=gang|st=neutral,careful | I crash when I can, wherever I can, don't matter
+4366 | reg=gang|st=neutral,careful | Haven't had a real bed since the block party, I miss my mattress
+4367 | reg=gang|st=friendly | I sleep with my sister's rosary around my wrist, it helps, a little
+4368 | reg=club|st=neutral,careful | Sleep? A couple of hours on the ground, a rolled-up jacket for a pillow
+4369 | reg=club|st=neutral,careful | We rotate watches, I take the third one, nobody likes the third one
+4370 | reg=club|st=friendly | I dream about the open road, those are the good nights
+4371 | reg=crime|st=neutral,careful | I sleep lightly, always have, a habit of my profession
+4372 | reg=crime|st=neutral,careful | Lousy, same as always
+4373 | reg=crime|st=friendly | I take a sip of brandy, it helps, a little
+4374 | reg=prison|st=neutral,careful | I don't sleep, I can't, if I close my eyes they might come
+4375 | reg=prison|st=neutral,careful | In the cell, I slept like a baby, now I can't, funny, huh?
+4376 | reg=prison|st=hostile | Don't ask me about sleep, I can't sleep!
+4377 | reg=prison|st=friendly | Hardly at all, but when I do, I dream about my mother's kitchen
+4378 | reg=outlaw|st=neutral,careful | I sleep in the trees, off the ground, one ear open
+4379 | reg=outlaw|st=neutral,careful | A few hours at dawn, when it's quietest
+4380 | reg=outlaw|st=friendly | With my dog beside me, when I had one, it was the best sleep
+4381 | reg=law|st=neutral,careful | I sleep in my uniform, ready to jump up at a moment's notice
+4382 | reg=law|st=neutral,careful | A few hours a night, if I'm lucky, it's not enough
+4383 | reg=law|st=friendly | I keep a photo of my family under my pillow, helps me drift off
+4384 | reg=military|st=neutral,careful | We sleep in shifts, always one on watch
+4385 | reg=military|st=neutral,careful | Four hours, in uniform, rifle at my side
+4386 | reg=military|st=friendly | I think of home before I sleep, it helps
+4387 | role=soldier_green|st=neutral,careful | I don't sleep, I can't, I just lie there, listening, terrified
+4388 | role=militia|st=neutral,careful | We rotate watches, I get four hours, my wife gets four, the kids sleep in the middle
+4389 | role=militia|st=neutral,careful | Sleep is hard-won, but we manage
+4390 | role=militia|st=friendly | With a prayer, friend, and a rifle by the bed
+4391 | reg=family|tmp=fresh|st=friendly,neutral|sex=f | I don't, really, maybe two hours, my husband used to snore and I hated it, it's so quiet now
+4392 | reg=family|tmp=fresh|st=friendly,neutral|world=vehicle,door | We sleep in the car with the doors locked, the kids think it's fun, I don't sleep at all
+4393 | reg=civilian,family|tmp=fresh|st=friendly,neutral|world=building | In the closet, with the vacuum cleaner, isn't that silly? It's the only door that locks from the inside
+4394 | reg=civilian,family|tmp=fresh|st=friendly,neutral | I take turns with my sister, she watches, I sleep, she's twelve, she's very brave
+4395 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | In shifts, two on, four off, whoever sleeps on watch doesn't eat the next morning
+4396 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Light, you stop sleeping deep the first week, your body figures it out for you
+4397 | reg=civilian,family|tmp=seasoned,veteran|st=friendly,neutral | Afternoons, when the heat's worst and they're sluggish, nights I'm up, reading by a candle behind a blanket
+4398 | reg=civilian,family,worker|tmp=seasoned,veteran|st=friendly,neutral|world=building | Upstairs, boots on, weapon by the pillow, you get used to the boots
+4399 | reg=civilian,family,worker,rescue|st=hostile | Not while you're around, go
+4400 | reg=worker|st=friendly,neutral | Worked graveyard shift for years, sleeping days comes easy, nights, I'm up
+4401 | reg=rescue|role=rescue_medical|st=friendly,neutral | Twenty minutes at a time, ER habit, you'd be amazed how long a person runs on twenty minutes
+4402 | reg=rescue|role=rescue_firefighter|st=friendly,neutral|world=door | Station bunks, alarm's a cowbell on a string across the door now, it works fine
+4403 | reg=rescue|role=rescue_clergy|st=friendly,neutral|world=door | In the pew by the door, if somebody knocks, I want to be the first one to hear it
+4404 | reg=law|st=friendly,neutral|world=vehicle,door | In the cruiser, doors locked, seat back, radio on low in case somebody calls a unit that's still around
+4405 | reg=law,swat|st=careful,hostile | I'm not discussing my security with you
+4406 | reg=military|st=friendly,neutral | In shifts, four hours if we're lucky, nobody's lucky
+4407 | reg=military|role=soldier,soldier_green|st=friendly,neutral|world=vehicle | We sleep in the truck bed under a tarp, Sergeant sleeps with his eyes open, I swear he does
+4408 | reg=elite | When the tasking allows, not long
+4409 | reg=military|st=careful,hostile | None of your concern, move along
+4410 | reg=outlaw,raider,crime|st=friendly,neutral | Sleep like a baby, nothing to feel guilty about, heh
+4411 | reg=prison|st=friendly,neutral | Six years on a steel bunk with two hundred men yelling, a barn's a hotel
+4412 | reg=gang|st=friendly,neutral | We take turns, somebody's always up with a gun in his lap, rule one
+4413 | reg=club|st=friendly,neutral | On the pool table at the clubhouse, best bed I ever had, honest
+4414 | reg=outlaw,raider,gang,club,crime,prison|st=hostile|hour=16,5 | Real sound, better than you're gonna sleep tonight
+4415 | reg=outlaw,raider,gang,club,crime,prison|st=careful,hostile | Why, you planning on visiting while I'm out? Try it
+4416 | reg=civilian|tmp=fresh|st=friendly,neutral | Two hours, maybe, I wake up when the house settles, every time it settles
+4417 | reg=family|st=neutral,friendly | We take turns, my wife sleeps first, 'cause she's the one thinking straight
+4418 | reg=worker|tmp=seasoned|st=neutral|world=vehicle | I sleep in the truck with the seat back, been doing it on job sites since '86
+4419 | role=rescue_medical|st=neutral|mood=funny | Twenty minutes at a time, that ain't sleep, that's fainting on a schedule
+4420 | role=rescue_clergy|st=neutral|mood=grim | I sleep fine, that bothers me a good deal more than not sleeping would
+4421 | reg=civilian|tmp=seasoned|st=neutral|world=building | Four hours, boots on, back to a wall, you'll get used to it and you'll hate that
+4422 | role=law_deputy|st=neutral|world=vehicle,door,window | In the car, doors locked, window cracked an inch so I can hear
+4423 | role=soldier_nco|tmp=veteran|st=neutral | Four on, eight off, if there's enough of you, there's never enough of you
+4424 | role=elite_delta|tmp=veteran|st=neutral | I sleep where I can see the way I came in, never where I ate, never twice
+4425 | reg=club|st=neutral|mood=funny | I sleep like a rock and they all say I snore, which is a real problem now
+4426 | role=crime_member|st=neutral | I sleep in the daytime, everybody's busy being scared in the daytime
+4427 | reg=family,civilian|tmp=fresh|st=careful|mood=sad | I don't, not really... I lay there and I count who's breathing
+4428 | reg=raider,prison|tmp=predator|st=hostile | I sleep great, best I ever slept, matter of fact, ain't that a hell of a thing
+4429 | reg=club|st=neutral,careful | Sleep is a luxury, {g:brother|sister}, I'll sleep when this is over
+4430 | reg=law,swat|tmp=seasoned,veteran|st=friendly,neutral|world=building | Rarely, {sir}, when I do, it's with my back to a wall
+
+##### ASK_SLEEP · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=11,18 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4431 | NPC | before the evening starts
+4432 | NPC | it's the safest
+
+##### ASK_SLEEP · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=19,21 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4433 | NPC | not that it works
+4434 | NPC | pillow, blanket, bat
+
+##### ASK_SLEEP · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=22,4 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4435 | NPC | I lie there, listening
+4436 | NPC | someone has to be
+4437 | NPC | I close one eye at a time
+
+##### ASK_SLEEP · reg=civilian,family,worker,rescue|st=friendly,neutral|day=0,99999|hour=5,10 #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncu bu konuda soru sormuş, NPC cevap verip 'daha bilmek ister misin / dinler misin' gibi bir şey sormuştu.
+4438 | NPC | and then the birds started
+4439 | NPC | the light helps
+
+##### ASK_SMOKE #####
+# Konuşma penceresinde. Oyuncu NPC'nin yanına gidip konuşmayı açtı ve listeden bu konuyu seçti; bu, NPC'nin oyuncuya yüz yüze cevabı, 'sen'. Oyuncu satırı rahatça okur, sonra başka bir konu seçer. Oyuncunun sorusu, örnekler: "got a smoke" / "got a cigarette" / "got a light"
+4440 | reg=civilian,family,worker,rescue|st=friendly,neutral | I quit, three weeks ago, worst timing ever, I'm so sorry

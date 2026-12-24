@@ -1,8 +1,7 @@
 -- Project A-Life Türkçe Çeviri: NPC konuşmaları (K28).
 --
--- Mod, NPC repliklerini ekrana basmadan önce her zaman AudioPolicy.caption(text)'ten geçirir
--- (baş üstü yazı, konuşma kutusu, konuşma penceresi). Bu ek yalnızca o fonksiyonun döndürdüğü
--- metni, modun kendi diyalog anahtarıyla (RD_ALifeLine_ + hash, Text.lineKey) çeviri dosyasına sorar.
+-- Normal NPC konuşmalarında AudioPolicy.caption(text) çıktısı modun diyalog anahtarıyla
+-- (RD_ALifeLine_ + hash, Text.lineKey) aranır. Ayrı gösterim yolları aşağıda bağlanır.
 -- Modun hazırlayıp bağlamadığı Text.spoken yolunun aynısı; Vice bağlarsa bu ek silinir.
 --
 -- K46 ekleri: rastgele yer tutuculu şablonlar (aşağıda SABLONLAR), kapı/ziyaretçi eylem satırları (DoLines)
@@ -485,6 +484,17 @@ local function kurDuyulan()
     end
 end
 
+-- Standoff.say ham repliği saklar. Uzak oyuncuya iletilen kopyayı yerel gösterimde çevir.
+local function kurUzakKarsilasma()
+    local karsilasma = ProjectALife and ProjectALife.Standoff
+    if type(karsilasma) ~= "table" or type(karsilasma.relay) ~= "function" or karsilasma.ALifeTurkceRelay then return end
+    local asil = karsilasma.relay
+    karsilasma.relay = function(durum, metin, ...)
+        return asil(durum, guvenliCevir(metin), ...)
+    end
+    karsilasma.ALifeTurkceRelay = true
+end
+
 -- Ziyaretçi paneli (K46): soru düğmeleri, olay sorusu/seçenekleri ve kişi tarifi sunucudan İngilizce gelir ve
 -- Panel.clean'den geçip çeviri yolu olmadan çizilir; "bildiklerin" notları Panel.notes'tan.
 -- Metin konuşma anahtarıyla (RD_ALifeLine_ + hash) çevrilir. Türkçe, modun bayt sınırını aşarsa İngilizce kalır
@@ -859,6 +869,7 @@ local function kurPilot()
 end
 
 local function kur()
+    kurUzakKarsilasma()
     pcall(kurAgac)  -- istemci modülü; sunucuda ve erken yüklemede yoktur, OnGameStart'ta yeniden denenir
     pcall(kurIpucu)
     pcall(kurSoru)
@@ -890,6 +901,7 @@ end
 -- Ek, modun dosyalarından sonra yüklenir; yine de tablo hazır değilse oyun başlarken bir kez daha dener
 if type(Events) == "table" and Events.OnGameStart then
     Events.OnGameStart.Add(function()
+        kurUzakKarsilasma()
         local ok2, hata = pcall(kurDuyulan)
         if not ok2 then kapat(hata) end
         ok2, hata = pcall(kurAgac)

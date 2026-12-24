@@ -1,0 +1,88 @@
+# Project A-Life 1.5.4 · Oluşturucu
+# Oyuncu burada NPC ve fraksiyon şablonlarını inceler ve düzenler. Bu paket, ekranda İngilizce kalan yeni arayüz kalıpları ve yerleşik hazır şablon adları içindir. Çıktı dosyası OLUSTKACAK_1.txt. Yalnız numaralı satırları aynı sırayla N | Türkçe biçiminde ver.
+# Terimler: Creator = Oluşturucu, faction = fraksiyon, preset = şablon, squad = tim (askerî rütbelerde manga olabilir), spawn = ortaya çıkma, hostile = Düşman, roaming = gezgin. Iron Choir = Demir Koro. Üye tablosundaki mevcut etiketler Menzilli, Yakın Dövüş ve Sorunlar. Ui'de CROWBAR gibi eşya kodlarını çevirme görevi bu pakette yok; oyun eşyalarının hazır Türkçe adları kullanılacak.
+# DAR etiketi tek satırlık sayaç, kısa davranış etiketi veya sütun başlığıdır. Kısa, doğal ve ilk bakışta anlaşılır yaz. 1–11 için gereksiz sözcük ekleme. Başlık, etiket ve hazır ad sonuna nokta koyma. İPUCU kısa, doğrudan ve tekil hitaplı. DURUM görünür açıklama veya ilerleme metnidir. AD kişi adı gibi kullanılabilen kısa hazır üye rolü veya fraksiyon adıdır; ekran genişliği için uzatma. Özgün dünya adları ve lakaplar birbirine karışmasın.
+# Süslü parantezli alanları aynen ve her birini tam bir kez kullan. Türkçe sözdizimi için alanların yerini değiştirebilirsin. Alanlar çalışma anında doldurulacak. Bu pakette çevrilecek literal %% veya \n dizisi yok.
+# Aşağıdaki numarasız Türkçe karşılıklar yamada mevcut ve bu çıktıda yeniden yazılmayacak: + YENİ ÜYE, + YENİ FRAKSİYON, Klasörsüz, KAYDEDİLDİ, SINIRSIZ, {n} ŞARJÖR, her biri {n}, Levye, M16 Saldırı Tüfeği, Av Bıçağı, Kettle Works Sökücüsü, Demir Koro. Silme ve sıfırlama soruları, eksik mod/eşya raporu, sayı doğrulaması ve kıyafet çakışma uyarısı da önceki yamada mevcut.
+
+##### SOL FRAKSİYON KARTI VE ÜYE KADROSU #####
+# 1: {members} toplam NPC şablonu, {ranged} menzilli silahı olan üye, {melee} yakın dövüş silahı olan üye. Bir NPC iki silah grubunda da sayılabilir. 2: {count} teçhizat sorunu işaretlenen NPC sayısı. 3: {count} geçerli filtreye uyan üye sayısı.
+# 4 ve 5: {first}/{last} doğal ortaya çıkmanın ilk/son oyun günü. 5'te son gün sınırı yok. 6: {weight} ortaya çıkma ağırlığı; yüzde değil. 7: Üye tablosunda ortaya çıkma ağırlığı sütunu. Kartta kapalı durumu için mevcut KAPALI kullanılacak.
+1 | DAR | {members} NPC · {ranged} ranged · {melee} melee
+2 | DAR | {count} issues
+3 | DAR | {count} shown
+4 | DAR | d{first}–{last}
+5 | DAR | d{first}+
+6 | DAR | wt {weight}
+7 | DAR | WT
+# 8–9: NPC boşta dolaşır, tehdit bulunca yakın düşmanı takip eder. Parantezli biçim davranış profili açılır menüsünde. 10: Silah var fakat kayıtlı şarjör yok. 11: Silah alt satırında kısa mermi özeti. {mags} şarjör adedi, {capacity} her şarjörün kapasitesi. Eski satırda örnek 2 mags 15 each.
+8 | DAR | Roaming hostile
+9 | ETİKET | Roaming hostile (Scout)
+10 | DAR | dry
+11 | DAR | {mags} mags {capacity} each
+
+##### KAYIT ŞERİDİ VE ARAÇ İPUÇLARI #####
+# 12–13: Son başarılı kayıttan beri geçen tam saniye veya dakika. {count} pozitif tam sayı. Kayıt durumunun ilk sözcüğü için onaylı KAYDEDİLDİ sözcüğünü kullan.
+# 14–15: Fraksiyon kartına gelince gösterilir. {faction} görünen fraksiyon adı, {category} oyun içi kategorisi. Kategorisiz kart ayrı kalıp kullanır. 16: Üye kartının ipucunda görünen {profile}, davranış profilinin görünen adı. Ardına silah ve durum bilgisi oyun tarafından ayrıca konur. 17: Aynı ipucunun sonundaki iki eylem.
+12 | DAR | SAVED {count} s ago
+13 | DAR | SAVED {count} min ago
+14 | İPUCU | {faction} - {category}. Click to select. Drag onto a folder to file it.
+15 | İPUCU | {faction}. Click to select. Drag onto a folder to file it.
+16 | ETİKET | behavior {profile}
+17 | İPUCU | Click to edit. Right-click to delete.
+
+##### FRAKSİYON AYARLARI #####
+# 18: Açılır listede daha önce kaydedilmiş ortaya çıkma saati. İki alan da 00:00 gibi hazır saat yazısı. 19: {vehicle} aracın görünen adı, {paint} seçili boya adı, {limit} iki aracın toplam koltuk sayısı; bu sayıyı aşan ekip için varsayılan araç kullanılır. 20: {index} destek çağrısı sırası (1, 2 veya 3). Bu satırda her çağrıyı hangi fraksiyonun yanıtlayacağı ayarlanır.
+18 | ETİKET | {start} - {end} (saved schedule)
+19 | DURUM | Saved: {vehicle}, {paint}. Crews over {limit} (two cars) use the default car.
+20 | ETİKET | Call {index}
+
+##### TOPLU MEVSİMLİK KIYAFET ÖNİZLEMESİ #####
+# 21: {done} işlenen, {total} toplam planlama adımı. 22: {name} NPC şablonu adı; elle hazırlanmış kıyafeti korunurken {count} mevsim atlandı. 23: {name} oyunla gelen ve katalogda eksik olan hazır NPC adı; önizleme bu şablonun ekleneceğini bildirir.
+21 | DURUM | Planning {done} of {total}
+22 | DURUM | NPC {name}: authored, skipped {count} seasons
+23 | DURUM | Add missing shipped NPC {name}
+
+##### ENDGAME TOWER · KLASÖR VE FRAKSİYONLAR #####
+# Louisville'deki helikopter pistli kuleyi merkez alan oyun sonu karşılaşması. Klasör adı ile kategori aynı İngilizce etiketi kullanıyor. Fraksiyon adları hazır dünya verisi. Demir Koro daha önce onaylı; tekrar çevirme. Kelime seçimlerini hemen sonraki üye şablonlarında da tutarlı kullan.
+24 | ETİKET | ENDGAME TOWER
+25 | AD | Red Vulture Cartel
+26 | AD | Glass Kings
+27 | AD | Remnant Battalion
+28 | AD | Blue Line Holdouts
+29 | AD | Black Ledger Contractors
+30 | AD | Dockside Mob
+31 | AD | Ninth Ward Militia
+
+##### ENDGAME TOWER · YERLEŞİK ÜYE ŞABLONLARI #####
+# Aşağıdakiler diyalog veya silah adı değil, hazır üye şablonu adlarıdır. Rifle tüfekli üye, Gun burada hafif makineli silahlı üye, Breacher av tüfeği taşıyan giriş/gedik açma rolü, Lead lider, Marksman nişancı. Hog ve Hammer ağır silahlı üye lakapları; Cantor Demir Koro'nun müzikal/dinî unvanı. Remnant Gun Team tek NPC şablonudur, bir grup oluşturmaz. Contractor Heavy ağır silahlıdır. Ward Hunter keskin nişancı, Ward Boss ağır silahlı lider lakabıdır. Fraksiyon kökleri ilgili adla uyumlu olsun.
+32 | AD | Vulture Hog
+33 | AD | Vulture Gun
+34 | AD | Vulture Breacher
+35 | AD | Vulture Lead
+36 | AD | Vulture Rifle
+37 | AD | Choir Rifle
+38 | AD | Choir Hammer
+39 | AD | Choir Cantor
+40 | AD | Choir Breacher
+41 | AD | Choir Gun
+42 | AD | Remnant Sergeant
+43 | AD | Remnant Rifle
+44 | AD | Remnant Gun Team
+45 | AD | Remnant Marksman
+46 | AD | Remnant Breacher
+47 | AD | Holdout Breacher
+48 | AD | Holdout Rifle
+49 | AD | Holdout Gun
+50 | AD | Holdout Sergeant
+51 | AD | Holdout Marksman
+52 | AD | Contractor Marksman
+53 | AD | Contractor Gun
+54 | AD | Contractor Rifle
+55 | AD | Contractor Heavy
+56 | AD | Contractor Lead
+57 | AD | Ward Hunter
+58 | AD | Ward Shotgun
+59 | AD | Ward Rifle
+60 | AD | Ward Gun
+61 | AD | Ward Boss

@@ -1,0 +1,381 @@
+# ESKI31IG_3.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31IG_3.txt. Yalnızca N | Türkçe yaz. 741–1110 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### IG_UI #####
+# Oyun içi arayüz metni.
+741 | IGUI_ALifeUI_49fafd625e4ce5b7 | Argent Isolation Corps - Medic
+742 | IGUI_ALifeUI_20c197361371312d | Argent Isolation Corps - Rifleman
+743 | IGUI_ALifeUI_5fc4cdc82286bf4b | Blackglass Detachment - Leader
+744 | IGUI_ALifeUI_5543d62a538d33cd | Blackglass Detachment - Gunner
+745 | IGUI_ALifeUI_77562c1f46956616 | Blackglass Detachment - Medic
+746 | IGUI_ALifeUI_2dddda911218ba65 | Blackglass Detachment - Rifleman
+747 | IGUI_ALifeUI_18ee87d371a64867 | Picked-over building: level {level}, {applied}
+748 | IGUI_ALifeUI_02c3f63d39074050 | Picked-over: {reason}
+749 | IGUI_ALifeUI_528257040496174f | Opening the folder. If nothing opens, use Copy path.
+750 | IGUI_ALifeUI_3883fbd555045ba8 | Could not open the folder. Use Copy path.
+751 | IGUI_ALifeUI_309f9dc46662c331 | Path copied.
+752 | IGUI_ALifeUI_13a0ab4649e513e5 | Could not copy the path.
+753 | IGUI_ALifeUI_541b3b953ef265b7 | you pressed it twice in a row, try again in a moment
+754 | IGUI_ALifeUI_13bd4e1d6914680f | the game could not send the request
+755 | IGUI_ALifeUI_47d3a7a6424b0a35 | there is no player in the game yet
+756 | IGUI_ALifeUI_135e8d5f688cca3f | the game gave an error ({code})
+757 | IGUI_ALifeUI_353e31ab7313ab12 | Look in the Lua folder inside your Zomboid folder.
+758 | IGUI_ALifeUI_79608e38238fb290 | Look in your Zomboid folder.
+759 | IGUI_ALifeUI_435136056f84c8b5 | In this folder: {path}
+760 | IGUI_ALifeUI_49422a7c164edbc4 | Report files: {files}
+761 | IGUI_ALifeUI_79991a100b9b0bc5 | Game log: {files}
+762 | IGUI_ALifeUI_40963b534ecd5653 | Server files: {files}
+763 | IGUI_ALifeUI_33b691f81dcf665a | Your own lines went to console.txt. Attach it too.
+764 | IGUI_ALifeUI_7b30c37d7cc2176f | Your own lines went to console.txt. Attach it to your bug report.
+765 | IGUI_ALifeUI_496c5f2f0e97e508 | Ask a server admin to save the server files.
+766 | IGUI_ALifeUI_743db21571a4ffa8 | Attach {files} to your bug report anyway.
+767 | IGUI_ALifeUI_577d1b9652077c5f | Saving the report...
+768 | IGUI_ALifeUI_29cb759212aa019a | Saved. Attach these files when you report a bug.
+769 | IGUI_ALifeUI_0618c90f4d073c4e | Saved on the server. Ask the server admin for these files.
+770 | IGUI_ALifeUI_07a0a64b5710392e | Only part of it was saved: {reason}
+771 | IGUI_ALifeUI_30969f5e71fe273d | The game says it saved the report, but this file is missing or old: {files}
+772 | IGUI_ALifeUI_541294ba7f81e3c5 | Nothing was saved on the server: {reason}
+773 | IGUI_ALifeUI_41987b4d35232f4d | Not saved: {reason}
+774 | IGUI_ALifeUI_7f595e94155b58f5 | Opening folders is not available here. Use the path above.
+775 | IGUI_ALifeUI_0d2b2c513b4e18d2 | Copying is not available here.
+776 | IGUI_ALifeUI_454acdb97ff2007c | Open report folder
+777 | IGUI_ALifeUI_68d2ba4e7cab396a | Open console folder
+778 | IGUI_ALifeUI_3065919a4bd40e20 | Copy path
+779 | IGUI_ALifeUI_301b52854a0d2a66 | A-Life bug report
+780 | IGUI_ALifeUI_1d3eed135002f474 | Join the A-Life Discord
+781 | IGUI_ALifeUI_0c932ecc2cc6ab3b | If nothing opened, select the link and copy it with Ctrl+C.
+782 | IGUI_ALifeUI_3e2a1dec4823afcf | COPY LINK
+783 | IGUI_ALifeUI_0ce6721d083851c4 | CLOSE
+784 | IGUI_ALifeUI_3124bfab5ab48840 | Day {n}, {time}
+785 | IGUI_ALifeUI_398541b57e5b267b | Get closer first.
+786 | IGUI_ALifeUI_03dcd6bf5015540e | You need a bandage or medical supplies.
+787 | IGUI_ALifeUI_50db549646d25bb9 | They are not in a state to be helped.
+788 | IGUI_ALifeUI_3f6332a941cb4d69 | The injury option is off.
+789 | IGUI_ALifeUI_4f8dc7a02431201a | Give them a moment.
+790 | IGUI_ALifeUI_10cf6bf11dc08800 | Injury test is single player only.
+791 | IGUI_ALifeUI_66c88a7d179c4ac9 | No NPC body found.
+792 | IGUI_ALifeUI_261356f102a0ca8c | They can't answer that.
+793 | IGUI_ALifeUI_0203cc5f50447fa6 | Something went wrong.
+794 | IGUI_ALifeUI_4c4097b557844433 | They can't be reached now.
+795 | IGUI_ALifeUI_4225841c391916bd | Who are you?
+796 | IGUI_ALifeUI_0cfa6a264e1e169c | Where is your group?
+797 | IGUI_ALifeUI_127c24645c2fadc8 | Where do you come from?
+798 | IGUI_ALifeUI_214e92bf02aee587 | Who did this to you?
+799 | IGUI_ALifeUI_76e2b6c66f2fae63 | Injury: healed
+800 | IGUI_ALifeUI_2b5814d636743d43 | Injury: rescue started
+801 | IGUI_ALifeUI_6ef955c6052bf3d4 | Injury: made injured
+802 | IGUI_ALifeUI_0bcc988a0b289f03 | Injury debug: {reason}
+803 | IGUI_ALifeUI_1c9f8dbb3811ce17 | Looks like they bled out...
+804 | IGUI_ALifeUI_5ef31cec2ea4f7d4 | They will make it.
+805 | IGUI_ALifeUI_0b459ca225801ef8 | Injury: make injured
+806 | IGUI_ALifeUI_219b98407c8220d4 | Injury: heal
+807 | IGUI_ALifeUI_28c0b6a56f6d80ec | Injury: force rescue now
+808 | IGUI_ALifeUI_16f484f547af4f3c | Injured survivor
+809 | IGUI_ALifeUI_7c9ab3c61d17f811 | Talk (they can barely speak)
+810 | IGUI_ALifeUI_1c4f62541fc6f78b | Interrogate...
+811 | IGUI_ALifeUI_1643d6b0142bfa0c | Give bandage / medical
+812 | IGUI_ALifeUI_65bfcf923075532c | Peek through the window
+813 | IGUI_ALifeUI_7095a5c154abfec6 | You cannot peek through that
+814 | IGUI_ALifeUI_5c8a07f8059624fb | Something blocks the way to the door
+815 | IGUI_ALifeUI_1f1d8c5e457f71ad | Peeking through doors is switched off
+816 | IGUI_ALifeUI_0088e334329d17bf | No door close enough to peek through
+817 | IGUI_ALifeUI_631e9dd429478d2a | Esc: back away
+818 | IGUI_ALifeUI_781b7d9603733e57 | Open the door
+819 | IGUI_ALifeUI_59a4a4841df99cbe | Who is it?
+820 | IGUI_ALifeUI_46ea4b88083e4c68 | Back away
+821 | IGUI_ALifeUI_7c8e704a5da27970 | Wary
+822 | IGUI_ALifeUI_27805a1c161e34db | Animal
+823 | IGUI_ALifeUI_52ffeac03a6d1133 | Vehicle
+824 | IGUI_ALifeUI_6a67bdc5065417ed | Weapon raised: {item}
+825 | IGUI_ALifeUI_136a104712bc59ad | Weapon raised
+826 | IGUI_ALifeUI_5168ee46432607d5 | Bleeding
+827 | IGUI_ALifeUI_7cb05148062429fe | 1 tile
+828 | IGUI_ALifeUI_2536051354885007 | Nobody there
+829 | IGUI_ALifeUI_709a112e78af0098 | A-Life Radio
+830 | IGUI_ALifeUI_78a7e5092cbec333 | on a scale from -100 to +100
+831 | IGUI_ALifeUI_11315f172c0b27bd | Triggers need a base: stand inside a house and create a test base
+832 | IGUI_ALifeUI_7a30fa4b5f09e5cc | Triggers need a base: this house becomes the test base
+833 | IGUI_ALifeUI_0a05479408f5419a | Triggers need a base: right-click a house, or stand inside one
+834 | IGUI_ALifeUI_0d3bd64d114697d7 | Safehouse interactions (debug)
+835 | IGUI_ALifeUI_61f035c404309dfc | Create test base here
+836 | IGUI_ALifeUI_27b712244643aaf0 | Show safehouse state
+837 | IGUI_ALifeUI_760b1ffb3bd75895 | Dump safehouse diagnostics
+838 | IGUI_ALifeUI_3d46fe890564c956 | Run placement self-test (all rows, no spawning)
+839 | IGUI_ALifeUI_3793115a4e8291fa | Visitors: show spawn points
+840 | IGUI_ALifeUI_3d97d05401f3e94b | Clear test base
+841 | IGUI_ALifeUI_40e4f3475a94b282 | Wash any mark off the wall
+842 | IGUI_ALifeUI_58eb86424ae8e819 | Reputation text...
+843 | IGUI_ALifeUI_6efa703f22477669 | Show a loss message
+844 | IGUI_ALifeUI_38b081bc149a741e | Show a gain message
+845 | IGUI_ALifeUI_42742b4d1d3c6b88 | Force next director tick
+846 | IGUI_ALifeUI_708e889d6a5a2ba3 | diagnostics are off
+847 | IGUI_ALifeUI_36ad38a93a3133b2 | too fast, try again in a second
+848 | IGUI_ALifeUI_1f58e60f7d937d40 | the safehouse director is not running
+849 | IGUI_ALifeUI_5a7e91f30b4444fb | the safehouse director failed; see the server log
+850 | IGUI_ALifeUI_5aa9a02204b9b59c | A-Life safehouse refused: {reason}
+851 | IGUI_ALifeUI_103d4c0f62aa2692 | Someone is at your safehouse door.
+852 | IGUI_ALifeUI_5a29018c41480316 | Someone is at your window.
+853 | IGUI_ALifeUI_7b7b8fab60e1ea29 | Last safehouse knock: someone arrived.
+854 | IGUI_ALifeUI_5d1be39069998f14 | Visitor
+855 | IGUI_ALifeUI_0ec96e3f000ae15d | Put your weapons down
+856 | IGUI_ALifeUI_39f23859678acf14 | Tell them to leave
+857 | IGUI_ALifeUI_5341bb4759a55ab0 | Search them
+858 | IGUI_ALifeUI_17fd612d2d1c1fbb | Give food
+859 | IGUI_ALifeUI_09186c9f10d83dfe | {name} marked on your map
+860 | IGUI_ALifeUI_1e3aa1d23a3c4371 | Squad key
+861 | IGUI_ALifeUI_7eb0830d17dda299 | Civilian
+862 | IGUI_ALifeUI_1deb648a19e893ad | Medical
+863 | IGUI_ALifeUI_0cfbba970d56b31e | Crime
+864 | IGUI_ALifeUI_0d1ca23a2fa451b3 | Elite
+865 | IGUI_ALifeUI_1b3d579012b84ad8 | Unknown
+866 | IGUI_ALifeUI_7c888a975c2b3e07 | Live
+867 | IGUI_ALifeUI_3a5af7ff225763ca | Offline
+868 | IGUI_ALifeUI_0de38b8c70b90646 | Place
+869 | IGUI_ALifeUI_5e57fc3a5562a752 | Outpost
+870 | IGUI_ALifeUI_609af1e05ee75d71 | Save bug report
+871 | IGUI_ALifeUI_6934177c48ceef43 | Check wounds
+872 | IGUI_ALifeUI_027ba69306985b81 | Wound check - {name}
+873 | IGUI_ALifeUI_2ac0b0a65a2977b1 | They died.
+874 | IGUI_ALifeUI_3b42380d49341cbe | They are too far away. Wound check closed.
+875 | IGUI_ALifeUI_19d3f62e252d8009 | They are no longer here. Wound check closed.
+876 | IGUI_ALifeUI_10b8da037f1aecb0 | Splinted.
+877 | IGUI_ALifeUI_78cf82ef66997cfd | Dressed.
+878 | IGUI_ALifeUI_27e5458900665ca7 | Move closer to treat them.
+879 | IGUI_ALifeUI_0feb71ec61e25041 | Checking their wounds...
+880 | IGUI_ALifeUI_2304f11020953964 | Nothing was recorded about their wounds.
+881 | IGUI_ALifeUI_700427420b57e996 | No wounds you can see.
+882 | IGUI_ALifeUI_4e22b0ed5926273e | They are beyond help.
+883 | IGUI_ALifeUI_744b0c08204302ba | Get closer to check their wounds.
+884 | IGUI_ALifeUI_60f1281c6fa495d1 | They won't let you near their wounds.
+885 | IGUI_ALifeUI_663823ef042771af | Nothing there needs a dressing.
+886 | IGUI_ALifeUI_15f6c8f6664c7f2c | You need a bandage or ripped sheets.
+887 | IGUI_ALifeUI_33f110e133e22ecc | You need a splint.
+888 | IGUI_ALifeUI_58da189d57ef8edd | There is no fracture to splint.
+889 | IGUI_ALifeUI_4d6472296b9b4905 | Survivors' wounds only need a bandage.
+890 | IGUI_ALifeUI_3180e979631d556f | They can't be treated now.
+891 | IGUI_ALifeUI_1ff65aa3277fc307 | Bullet wound
+892 | IGUI_ALifeUI_2a246a945973fb37 | Bruise
+893 | IGUI_ALifeUI_7c8413d55b17ba4b | Dead
+894 | IGUI_ALifeUI_1d41977571485ffb | Bleeding out
+895 | IGUI_ALifeUI_64522ab253f6896f | Down - needs help
+896 | IGUI_ALifeUI_0d2af327147df01f | Conscious
+897 | IGUI_ALifeUI_153d8f174b6d3b54 | Painkillers
+898 | IGUI_ALifeUI_52e546f06441ce31 | (+{n} more)
+899 | IGUI_ALifeUI_4574864a78092628 | Bleeding out.
+900 | IGUI_ALifeUI_34c54658629ff368 | You need a weapon
+901 | IGUI_ALifeUI_4a77f53c134dd821 | Get closer
+902 | IGUI_ALifeUI_1e299681648ad28a | Nothing to put down here
+903 | IGUI_ALifeUI_0836d8305d500d61 | You can't do that now
+904 | IGUI_ALifeUI_0feb97d92b776cea | Put down
+905 | IGUI_ALifeUI_659faf5e08d229f9 | It won't get up now
+906 | IGUI_ALifeUI_4baf231d010e0bb8 | Dress their wounds
+907 | IGUI_ALifeUI_53bba7a24838b817 | Splint their fracture
+908 | IGUI_ALifeUI_0ca50ac32a279be1 | Outfit season now: {season} (no temperature reading here, the date decides)
+909 | IGUI_ALifeUI_28c1e0f358d7536f | Outfit season now: {season} ({temp} C, {band} band)
+910 | IGUI_ALifeUI_05a67f586cb0e8ef | {n} NPC preset(s) hidden: faction missing ({name})
+911 | IGUI_ALifeUI_1021a6d04307069b | VISITOR
+912 | IGUI_ALifeUI_05eab71c619a9b3f | FACTION CHANGE FAILED - COULD NOT SAVE
+913 | IGUI_ALifeUI_50687e491bcbe6ac | Make this faction visitor-only? It will stop spawning in the open world.
+914 | IGUI_ALifeUI_088925c10a7ce4f3 | Return this faction to the open world?
+915 | IGUI_ALifeUI_6c54fcf45b60599d | BY FOLDER
+916 | IGUI_ALifeUI_3c9ecf3234521c27 | BY PROFESSION
+917 | IGUI_ALifeUI_55b25d37653c2aed | BY FACTION
+918 | IGUI_ALifeUI_3d97d1b339e293e6 | One stance toward every faction in a folder. It overrides their rows until you change one.
+919 | IGUI_ALifeUI_5da644236474158c | Toward players by profession. Encounters still roll on the player disposition.
+920 | IGUI_ALifeUI_21ae7f0337be0717 | Toward each faction. A folder override shows its folder; change the row to make an exception.
+921 | IGUI_ALifeUI_03ebfefe0d486c0a | Search folder...
+922 | IGUI_ALifeUI_59dad67017a2f9a1 | Search profession...
+923 | IGUI_ALifeUI_0a880ef719287503 | Search faction name...
+924 | IGUI_ALifeUI_530cde723fd9bfb4 | bloc {bloc}
+925 | IGUI_ALifeUI_5d203c722b24ed21 | unknown factions
+926 | IGUI_ALifeUI_321ca328743b1886 | spawn flag
+927 | IGUI_ALifeUI_5eb43c9623a6cdd0 | player disposition
+928 | IGUI_ALifeUI_64d411554523ee1b | {bloc} +{shift}
+929 | IGUI_ALifeUI_5707a8035c70d956 | {bloc} {shift}
+930 | IGUI_ALifeUI_2c593c4f64e5d297 | Default ({word} - {why})
+931 | IGUI_ALifeUI_4f169afa6f54db75 | Default ({word})
+932 | IGUI_ALifeUI_6ea93e4a69ef8422 | RELATIONS
+933 | IGUI_ALifeUI_63ad0e7a6d1ad524 | PLAYER  -
+934 | IGUI_ALifeUI_3687a3860e1481d8 | REFRESH LIVE
+935 | IGUI_ALifeUI_7077ce742bb7ceda | FOLDER  {name}
+936 | IGUI_ALifeUI_5e9ab0456a189ffc | FOLDER OVERRIDE
+937 | IGUI_ALifeUI_1b108c163cc1affd | SET HERE
+938 | IGUI_ALifeUI_7f5ff8ad130f2a41 | Mixed ({set} of {count})
+939 | IGUI_ALifeUI_34b30fde7e23ac77 | {count} factions
+940 | IGUI_ALifeUI_295935ae02073782 | {count} factions  -  override on {set}
+941 | IGUI_ALifeUI_3da7b59e343a9705 | No override
+942 | IGUI_ALifeUI_7c87fe375c22cc67 | LIVE
+943 | IGUI_ALifeUI_3818e4aa1159f867 | YOUR PROFESSION ({name})
+944 | IGUI_ALifeUI_1c4520fa3b1628a1 | DEFAULT
+945 | IGUI_ALifeUI_5b75f4d117daebf4 | OFFLINE DEFAULT
+946 | IGUI_ALifeUI_7766b90f09aa554e | PLAYER  {value}  /  {source}
+947 | IGUI_ALifeUI_6ed6119671ff798b | What the Creator is
+948 | IGUI_ALifeUI_09fce87956c45631 | The Creator is the editor for everything the A-Life NPCs are made of. You build factions (groups) and member presets (the individual NPCs of a group): their names, looks, weapons, behaviour, relations and how often they appear.
+949 | IGUI_ALifeUI_48a101052aacee00 | The NPC SETTINGS tab is the workbench. On the left is the faction list, in the middle the member presets of the selected faction, and on the right the editor with a live character preview. The FACTION SETTINGS tab holds the rules of the selected faction. On a small screen the three columns become three tabs: FACTIONS, MEMBERS and EDITOR + MODEL.
+950 | IGUI_ALifeUI_060e91a8040336de | Open the Creator from the A-Life card on the main menu, from the A-Life Creator button in the pause menu, or with the key set in Options, Key Bindings (Insert by default). On a multiplayer server only an admin can use it.
+951 | IGUI_ALifeUI_1b30eef45ece4fdc | Everything saves by itself a moment after you change it. Hover a setting for a plain-language tip. Escape closes this guide, and then the Creator. The HELP button at the top left opens this guide again at any time.
+952 | IGUI_ALifeUI_1ba9979620d14ce9 | Making a faction
+953 | IGUI_ALifeUI_3ed4cfb659d8f3e6 | 1. On the FACTION LIST press + NEW (or + NEW FACTION). A faction called New Faction is created and its settings open.
+954 | IGUI_ALifeUI_7566b5ef5ff77219 | 2. On the IDENTITY tab give it a name, a category and a description. Unknown faction disposition is the stance toward factions you have not set a relation for; it starts as Hostile.
+955 | IGUI_ALifeUI_6173582113e310c5 | 3. Open RELATIONS to say how it treats the player, other factions and whole folders (see Relations and stances).
+956 | IGUI_ALifeUI_132545726bbe6df1 | 4. Open SPAWNING to choose whether it appears on its own, how often, when and where (see Spawning rules). SUPPORT sets whether and how its squads call for backup.
+957 | IGUI_ALifeUI_22019c7b2f1f3edb | 5. Return to the workbench with the ROSTER button and add members. A faction with no members has nobody to spawn.
+958 | IGUI_ALifeUI_613538e43b8e972d | On the faction list, DUPLICATE FACTION copies a faction with all its NPCs and DELETE removes the selected one after asking. COPY CODE turns a faction into a share code you can paste to a friend or on Discord, and LOAD CODE adds a faction from a code in your clipboard. RESET FACTIONS TO DEFAULT puts the built-in factions back as shipped and keeps the ones you made.
+959 | IGUI_ALifeUI_5749b9785559b601 | Making a member
+960 | IGUI_ALifeUI_2eadefaf4c99a38e | Pick a faction, then press + NEW MEMBER in the MEMBER PRESETS column. The new preset is selected and ready to edit. DUPLICATE NPC is the quickest way to make a variation of a member you already like. The arrow buttons above the editor step through the members and save first. The search box and the ALL, RANGED, MELEE and ISSUES buttons help with long rosters.
+961 | IGUI_ALifeUI_717114bb30689778 | The editor has seven tabs: IDENTITY, APPEARANCE, FACES, LOADOUT, COMBAT, BEHAVIOR and MODULES.
+962 | IGUI_ALifeUI_473c4c4608b4af70 | IDENTITY is the person. Display name and Gender come first. NPC name chooses where the name comes from: a random name that matches the gender (the default), a random male name, a random female name, or Set name, which gives every NPC of this preset the name you type. With the random choices each spawned NPC gets its own name, never repeated in the world. An empty Set name falls back to a random name.
+963 | IGUI_ALifeUI_0bf215f245f91d29 | Tag describes the member's job. Class sets how the member acts under threat: Civilian is the most easily frightened, Worker and Rescue less easily, and Police, Military and Criminal stay steady. Same as faction follows the faction's class.
+964 | IGUI_ALifeUI_1dc7eab00ff1b0a3 | Spawn Weight In Group (Common, Uncommon, Rare, Very Rare, Unseen) sets how often this preset is picked inside its faction. Rare and Very Rare keep specialists from taking over a squad. Filter tags and Notes are for your own organisation.
+965 | IGUI_ALifeUI_124f26da2b218f1a | Outfits and weapons
+966 | IGUI_ALifeUI_084ac3af41e772e9 | APPEARANCE: choose skin tone, hair and beard, then build up to six outfit sets, A to F. Tick Enable this set for spawning on every set you want used; only ticked sets are picked. A set can be limited to a season (Any season, Spring only, Summer only, Autumn only or Winter only). In its season a seasonal set replaces the any-season sets. The season follows the outdoor temperature when the NPC is dressed and again while it lives (the date only picks spring or autumn between 4 and 22 C).
+967 | IGUI_ALifeUI_5d45c79d69174599 | Under BODY SLOTS click a slot to open the icon catalog, click an item to preview it and press APPLY to keep it. Switch on Enable multiple options to keep up to four random choices for the slot. Keep an item's own colour (NATIVE ITEM COLOR) or pick a CUSTOM COLOR. PREVIEW VARIATION cycles through the enabled sets.
+968 | IGUI_ALifeUI_51e92452795e4a59 | FACES offers face overlays from other mods. It has choices only when the mod that supplies them is enabled.
+969 | IGUI_ALifeUI_2bd66d18593d26c4 | LOADOUT: pick a PRIMARY firearm, a SIDEARM and a MELEE / BELT weapon the same way, with up to four random choices each. AMMUNITION is counted in whole magazines, not loose rounds. Infinite ammunition removes the reload limit, and Drop magazines on death with its chance controls what can be looted. FIREARM ATTACHMENTS sets scopes, sights and other parts.
+970 | IGUI_ALifeUI_388da8c21b1ee1c1 | COMBAT holds Health, Strength, Endurance and Awareness, aiming accuracy against players and zombies, damage dealt and damage blocked, and what drops after death (weapon and armor drop chance and condition).
+971 | IGUI_ALifeUI_0a6de3715fd4b1e8 | Behaviour, class and modules
+972 | IGUI_ALifeUI_3c353126289d06dc | BEHAVIOR tab: Behavior profile is the complete baseline package of priorities, engagement style and allowed abilities, and the summary under it spells out what it does. Primary doctrine adds one specialist role: None, Leader, Gunner, Medic, Sniper, Stealth or Ambusher. Combat ready decides whether the NPC starts out armed and prepared (Default, Yes, No or Mixed).
+973 | IGUI_ALifeUI_5dca6f2c18422126 | The voice profile picks the voice pack used for warnings, combat reactions and death sounds. PLAYTEST VOICE plays the chosen reaction so you can hear it; it does not change behaviour.
+974 | IGUI_ALifeUI_3c8878222267fffa | Class (IDENTITY tab) decides who the Fear of the dead ability affects: Civilian members, and less easily Rescue and Worker members, leave distant zombies alone and run as a group when too many close in, while Police, Military and Criminal members stay steady. The world Fear switch also applies.
+975 | IGUI_ALifeUI_5ca26f6171dfa616 | MODULES tab (NPC ABILITIES): every ability can be Inherit, On or Off. Inherit uses the faction setting; On and Off apply to this NPC only. The abilities are grouped as ORDERS, DANGER RESPONSE, COMBAT MOVEMENT, SURVIVAL & ROUTINE and OUTLAW CONDUCT. RESET ALL TO INHERIT clears this NPC's overrides, and APPLY ABILITIES TO FACTION applies this NPC's ability choices to the whole faction.
+976 | IGUI_ALifeUI_07af5c8f77dd9f95 | To set defaults for everyone at once use FACTION SETTINGS, BEHAVIOR DEFAULTS. An NPC's own override wins over the faction default, and the world (sandbox) switches still apply on top. For example a member cannot flee while the world Flee switch is off.
+977 | IGUI_ALifeUI_5cef0e1109d52f46 | Relations and stances
+978 | IGUI_ALifeUI_03cc67077500de06 | FACTION SETTINGS, RELATIONS decides how this faction treats others. The stances are Allied, Friendly, Neutral, Careful and Hostile.
+979 | IGUI_ALifeUI_624fae1f0f5bd3e1 | There are three views. BY FACTION has a row for every other faction: leave a row on Default to use the inherited stance, or set it yourself. BY FOLDER sets one stance toward every faction in a folder (see Folders). BY PROFESSION sets the stance toward the player depending on the player's profession.
+980 | IGUI_ALifeUI_13a0f1536418145f | The PLAYER line at the top shows the stance toward you right now, and REFRESH LIVE asks the running world for the current value.
+981 | IGUI_ALifeUI_1faddd9d029f10b6 | Player disposition on the SPAWNING tab is the stance used when the faction meets you. Friendly and neutral factions can appear naturally. Scouts, ambushes and raids need a hostile faction.
+982 | IGUI_ALifeUI_49182fd62ba7b7e6 | Unknown faction disposition (IDENTITY tab) is the fallback for factions you have not mentioned anywhere else.
+983 | IGUI_ALifeUI_0cf46b2416143217 | Spawning rules
+984 | IGUI_ALifeUI_4bdf3e311c250e8b | SPAWNING tab, SPAWN POLICY: tick Enable natural spawning if the faction should appear by itself in the world. Spawn weight is relative to the other factions - it is not a percentage - and zero turns natural spawning off. The sandbox settings control how often encounters happen overall.
+985 | IGUI_ALifeUI_206a2da135fc1761 | Game day sets the first and last day the faction can appear (day 0 is the first; leave one end blank to keep it open). Active hours decide when new encounters may begin. Squads that are already out finish what they are doing.
+986 | IGUI_ALifeUI_58f98cd03b769102 | PARTY SIZE lets you choose lone survivors, groups or both, with their size ranges and weights.
+987 | IGUI_ALifeUI_22dcf4b10e07e73c | ALLOWED ENCOUNTERS and the place choice (Anywhere, Selected towns, Wilderness only, Roads & highways or Specific building types) limit what kind of events can use the faction and where. If no encounter is selected the faction has no natural encounters.
+988 | IGUI_ALifeUI_6e58ca210f466457 | Spawn Weight In Group on a member preset is a separate setting: it only chooses between the members of one faction.
+989 | IGUI_ALifeUI_206268a2296c3a8f | Folders and the folder override
+990 | IGUI_ALifeUI_48a524481a39fb53 | Folders keep a long faction list tidy. Press NEW FOLDER, type a name and press CREATE.
+991 | IGUI_ALifeUI_4c173d700f00a36f | Drag a faction card onto a folder to file it there. While you drag, a label shows where it will land (a folder name or MOVE TO UNFILED). Click a folder header to fold it open or shut. The up and down buttons on the header move the folder, and the ... button opens FOLDER ACTIONS: rename, COPY NPC FOLDER, SHARE CODE and DELETE FOLDER.
+992 | IGUI_ALifeUI_07c52c2a47b82cfb | DELETE FOLDER also deletes every faction inside the folder and all their NPCs, after a confirmation. Use it with care.
+993 | IGUI_ALifeUI_2e10d23c3611aa1c | The folder override: in RELATIONS, BY FOLDER, choose a stance for a whole folder and every faction inside gets it at once. In BY FACTION those rows carry a FOLDER badge with the folder name. To make an exception, change that single row.
+994 | IGUI_ALifeUI_5099087262f64404 | Saving
+995 | IGUI_ALifeUI_3cf442f309026642 | Saving is automatic. The status text at the bottom of the editor shows where things stand: SAVED, UNSAVED - AUTOSAVING, SAVING, or a red error message.
+996 | IGUI_ALifeUI_1c8e47934af8ece8 | SAVE NOW (or Ctrl+S) saves immediately. Closing the Creator and stepping to another member also save first.
+997 | IGUI_ALifeUI_5a2f708d0e1ea818 | Closing the Creator or switching member never waits for a save: the NPC keeps being written in the background and the main menu says Saving NPC... until it is done. SAVING - RETRY WHEN SAVED means something that needs the finished file (SAVE NOW, new, copy, delete, export or sync) was held back to protect your edits. Nothing is lost. Wait for the label to change to SAVED and then do it again.
+998 | IGUI_ALifeUI_36114993178ee2b0 | A red message such as Could not save NPC. Your edits are still open. means the save failed. Your changes stay on screen, so press SAVE NOW again. A faction field that is not valid shows its message in the same place until you fix it.
+999 | IGUI_ALifeUI_75538ef555b86e7b | When the Creator is opened inside a running game, SYNC TO SERVER sends your catalog to the server. The label at the bottom left says SERVER SYNC COMPLETE, or why it failed.
+1000 | IGUI_ALifeUI_4c8e403f3ee964da | Testing in the game
+1001 | IGUI_ALifeUI_0b762ed42f318d3d | Spawn a fresh NPC to check a change. NPCs that already exist keep what they were made with.
+1002 | IGUI_ALifeUI_5d01f74404b544c3 | Turn on Diagnostics in Options, Project A-Life. Then load a game (single player, or a server where you are an admin), right-click the ground and open [A-LIFE] Project A-Life.
+1003 | IGUI_ALifeUI_01a1058066219be9 | Open spawn panel lets you choose and spawn NPCs. Spawn faction squad here lists the factions that have members. Spawn encounter here places a ready-made encounter, and Remove NPCs clears them around you.
+1004 | IGUI_ALifeUI_76b532d538faa5be | The same menu has Open faction & NPC Creator, so you can edit, spawn and look again without leaving the game. In multiplayer press SYNC TO SERVER after editing so the server gets your catalog.
+1005 | IGUI_ALifeUI_120ce05f1b598f15 | The character preview in the editor and PLAYTEST VOICE need no game at all.
+1006 | IGUI_ALifeUI_7c8cece75d3da7db | Tips
+1007 | IGUI_ALifeUI_1e5f49441360fd1a | Names: give factions short, clear names and use the category and description to say what they are. Give members a clear Display name and Filter tags such as medic, rifle or trader so you can find them later.
+1008 | IGUI_ALifeUI_4424a55b0313f355 | Weights: start with Common everywhere, then use Uncommon and Rare for specialists. Weights are relative, so one Rare member next to three Common ones is picked roughly one time in sixteen.
+1009 | IGUI_ALifeUI_69fdb55a7bf3fd56 | Build one good member first, then use DUPLICATE NPC and change only what differs.
+1010 | IGUI_ALifeUI_5a87b8e732f0533c | Change one thing at a time and spawn a fresh NPC to see it.
+1011 | IGUI_ALifeUI_24272cc505beaef2 | Share your work: COPY CODE on a faction produces a code anyone can load with LOAD CODE. Folders have a SHARE CODE button too.
+1012 | IGUI_ALifeUI_69f61a1a0361c475 | Where to get help
+1013 | IGUI_ALifeUI_718dba8e708d8d90 | The A-Life Discord is the place for questions, bug reports and sharing factions. Press JOIN THE A-LIFE DISCORD at the top of the Creator or at the bottom of this window. The link is discord.gg/alife (https://discord.gg/alife).
+1014 | IGUI_ALifeUI_666b0673394d0d0f | If a browser or the Steam overlay cannot be opened, a small box with the link appears so you can copy it. COPY LINK at the bottom of this window copies it to your clipboard.
+1015 | IGUI_ALifeUI_2ba4153a17964c64 | When you report a problem, say what you were editing, and paste the share code if it is about a faction.
+1016 | IGUI_ALifeUI_54a1e76b37f4a71a | This guide opened by itself only the first time. Open it again whenever you like with the HELP button at the top left.
+1017 | IGUI_ALifeUI_1d3fcc124171888c | ? HELP
+1018 | IGUI_ALifeUI_3cb223c607a15c2d | A short guide to every part of the Creator.
+1019 | IGUI_ALifeUI_50ffa6f4233e5af6 | JOIN THE A-LIFE DISCORD
+1020 | IGUI_ALifeUI_268601fd0d9caa0a | DISCORD
+1021 | IGUI_ALifeUI_046468ad637bdfb7 | Link copied to the clipboard.
+1022 | IGUI_ALifeUI_7f8b27bc3d88d2bd | Copy the link by hand: discord.gg/alife
+1023 | IGUI_ALifeUI_394f6a4601a5b20c | This guide opens by itself only the first time.
+1024 | IGUI_ALifeUI_5769839c30ef7847 | HOW TO USE THE CREATOR
+1025 | IGUI_ALifeUI_1fd4a42f79e7f7b9 | PREVIOUS
+1026 | IGUI_ALifeUI_7c8906465c665c8e | NEXT
+1027 | IGUI_ALifeUI_79e0dee4545ea49e | Name for every NPC of this preset
+1028 | IGUI_ALifeUI_1e69a1127d5e58ed | Loading profiles {n} of {m}
+1029 | IGUI_ALifeUI_351a7f41479b3aa3 | Loading profiles
+1030 | IGUI_ALifeUI_32128e4d556165d8 | They can refuse. It depends on how armed you look, how scared they are and who stands with them.
+1031 | IGUI_ALifeUI_6e5d23f14b37b28a | Chance they comply: {n}%%
+1032 | IGUI_ALifeUI_7ab75f106bfa19c2 | Shown because of what you did for a living before all this.
+1033 | IGUI_ALifeUI_603bc87e55112454 | Needs them to be friendly toward you.
+1034 | IGUI_ALifeUI_07f45412185a846f | Your answer to what they just asked.
+1035 | IGUI_ALifeUI_669ddd595b9a10f1 | Ask for help. They decide what to share.
+1036 | IGUI_ALifeUI_1ff4586a181a0d35 | Say it out loud. They may remember how you talk to them.
+1037 | IGUI_ALifeUI_51e5f0b82a702259 | Opinion
+1038 | IGUI_ALifeUI_2df30a2c70da70f7 | 1-9 answer    Tab topic    Space skip    Esc leave
+1039 | IGUI_ALifeUI_69b3d5f529052ce6 | A choose    B leave    LB / RB topic    Y more
+1040 | IGUI_ALifeUI_5684cb7b1b2ccab9 | Space: skip
+1041 | IGUI_ALifeUI_2cd3195527f4d705 | Nothing yet.
+1042 | IGUI_ALifeUI_35edb1d476bd1153 | Read from how they act toward you right now.
+1043 | IGUI_ALifeUI_4bf25b861ac47620 | Say something to people nearby. Start with ! to shout.
+1044 | IGUI_ALifeUI_439f0dd7546d5cbd | Answer {name}
+1045 | IGUI_ALifeUI_260cc929167a21aa | Talk to {name} at the door
+1046 | IGUI_ALifeUI_0848707102753ab6 | Talk to {name} at the window
+1047 | IGUI_ALifeUI_78c6b4251fd7a838 | Talk to {name}
+1048 | IGUI_ALifeUI_6b30b28840727457 | Click to answer. Right-clicking them works too.
+1049 | IGUI_ALifeUI_1f35ab110183584e | Click to start the conversation. Right-clicking works too.
+1050 | IGUI_ALifeUI_7c84403b5b1a5fdd | Door
+1051 | IGUI_ALifeUI_3ce786be4698d2d2 | Oh no- the light is on me!!
+1052 | IGUI_ALifeUI_22d829f81d3f1574 | A-Life
+1053 | IGUI_ALifeUI_5a7cd3f019bee764 | Spawn squad here
+1054 | IGUI_ALifeUI_70250dd07cf8dd8e | Edit this NPC
+1055 | IGUI_ALifeUI_2e67d79b46696fa0 | Remove NPCs
+1056 | IGUI_ALifeUI_738750cb35ec51a9 | Display
+1057 | IGUI_ALifeUI_2fecaabb21b94bfa | Encounter Arrows
+1058 | IGUI_ALifeUI_3e2728e17be0fde2 | Squads on Map
+1059 | IGUI_ALifeUI_14992c1f7f2623a7 | Save Bug Report
+1060 | IGUI_ALifeUI_0191c9fd1195817e | World Status
+1061 | IGUI_ALifeUI_0c8d93891a392030 | NPC Creator
+1062 | IGUI_ALifeUI_4f833b853d899600 | Admin Tool
+1063 | IGUI_ALifeUI_489c3c63013ce7fc | Admin Console
+1064 | IGUI_ALifeUI_6c3ea88c410a4d96 | Dev Tools
+1065 | IGUI_ALifeUI_01ad26a34f03a216 | Turn on Diagnostics in Options, Project A-Life. Then load a game (single player, or a server where you are an admin), right-click the ground and open A-Life.
+1066 | IGUI_ALifeUI_54c676df0cf65f80 | Spawn squad here opens the classic spawn panel to choose NPCs and encounters. Remove NPCs clears nearby NPCs or deletes the nearest outpost. Admin Tool contains the other world tools.
+1067 | IGUI_ALifeUI_78dfe2c74e5b7e69 | The same menu has NPC Creator, so you can edit, spawn and look again without leaving the game. In multiplayer press SYNC TO SERVER after editing so the server gets your catalog.
+1068 | IGUI_ALifeUI_469910fb64c8de11 | Shows the A-Life right-click menu. Off by default. In multiplayer, non-admin players see World Status only. Server admins and single-player users can also save bug reports and open the Creator. Testing tools need Diagnostics. NPC talk is always available. World Status is also available with Home and from the pause menu.
+1069 | IGUI_ALifeUI_6edc8f7326914557 | NPC activity
+1070 | IGUI_ALifeUI_6abbcabf4661c01d | Squads and encounters
+1071 | IGUI_ALifeUI_7a6fd46d48c1cb33 | Simulation
+1072 | IGUI_ALifeUI_66d1722d48482214 | World population
+1073 | IGUI_ALifeUI_7618fb4e253c5d69 | Health and performance
+1074 | IGUI_ALifeUI_2ec492f667f5a4a4 | Reputation (last known)
+1075 | IGUI_ALifeUI_27c447dc1742fbd0 | No faction overrides
+1076 | IGUI_ALifeUI_0e59d7d56f1af6cb | Save to console.txt
+1077 | IGUI_ALifeUI_67edfc250e623e7d | Copy server report
+1078 | IGUI_ALifeUI_629fdfbc2351b0c5 | Copy individual report
+1079 | IGUI_ALifeUI_4f587fd91aacc4a3 | Server-wide reports are admin-only in multiplayer. Use the individual report below.
+1080 | IGUI_ALifeUI_631e33c8573b1f00 | Copies only your local game details. No files are written and nothing is sent to the server.
+1081 | IGUI_ALifeUI_74dcde0e017a8320 | Save the server-wide report first, then wait for it to finish before copying.
+1082 | IGUI_ALifeUI_6455c111437815c2 | Writes the server-wide diagnostics to the game log and A-Life report files. Hosted multiplayer also uses coop-console.txt.
+1083 | IGUI_ALifeUI_648533692d83b059 | Use this when reporting a bug to the A-Life team.
+1084 | IGUI_ALifeUI_5b328c1d48fab741 | Save server-wide bug report
+1085 | IGUI_ALifeUI_0a2b45c43deb4ba2 | Saves the full A-Life diagnostics to console.txt and report files. In multiplayer, server output is saved in the server log (coop-console.txt when hosting).
+1086 | IGUI_ALifeUI_6bd8559b68929e16 | Admin-only in multiplayer. You can still copy your individual report below.
+1087 | IGUI_ALifeUI_6346e82749927c3a | Save individual bug report
+1088 | IGUI_ALifeUI_6392d7cc494cd2e1 | Copies your game version, enabled mods, player details and nearby NPC diagnostics. Paste it into your bug report. No files are saved on your computer or the server.
+1089 | IGUI_ALifeUI_1408d4e85acde0df | Shows the A-Life right-click menu. Off by default. In multiplayer, all players can see World Status and copy an individual bug report. Server-wide reports and A-Life Creator require admin access. Testing tools need Diagnostics. NPC talk is always available. World Status is also available with Home and from the pause menu.
+1090 | IGUI_ALifeUI_6d3636981e3aa808 | The same menu has A-Life Creator below Remove NPCs, so you can edit, spawn and look again without leaving the game. In multiplayer press SYNC TO SERVER after editing so the server gets your catalog.
+1091 | IGUI_ALifeUI_4fa584e801e0cf2d | Individual report copied. Paste it into your bug report and fill in what happened. Nothing was saved on the server.
+1092 | IGUI_ALifeUI_632b4457783bc3fa | Could not copy the individual report.
+1093 | IGUI_ALifeUI_711ba4d54705e471 | Server-wide report copied.
+1094 | IGUI_ALifeUI_39020d9e74248f4d | Could not copy the server-wide report.
+1095 | IGUI_ALifeUI_7bd8fc292ee99edd | A car that comes down the road once with the windows down, the passengers shooting, and does not stop.
+1096 | IGUI_ALifeUI_082c38b2773d1246 | Car pull-up
+1097 | IGUI_ALifeUI_7504bf754effd769 | A car that brakes short of you, the crew out on the far side using it as cover, and then words, a hold-up or a fight.
+1098 | IGUI_ALifeUI_1e5524a8724f6820 | Not happening
+1099 | IGUI_ALifeUI_2126a8f015f50bc8 | Hands up
+1100 | IGUI_ALifeUI_2d142efb186af178 | Helicopter crew: circle
+1101 | IGUI_ALifeUI_64ae0e9c0b81b4c4 | A helicopter with a crew aboard that circles high over you, watching. It does not shoot yet.
+1102 | IGUI_ALifeUI_7a29f2c8275ce342 | Helicopter crew: fly past
+1103 | IGUI_ALifeUI_336e05d2531c55fc | A helicopter with a crew aboard that flies slowly past you and leaves.
+1104 | IGUI_ALifeUI_7c8cdcec5d3c9fd0 | Text
+1105 | IGUI_ALifeUI_0e40cf6e0e7aa2d0 | Text size
+1106 | IGUI_ALifeUI_0506cbd0010d8b06 | Makes A-Life windows and NPC talk bigger. Applies as soon as you accept.
+1107 | IGUI_ALifeUI_1f87c40e32f4058a | On: named speech boxes. Off: the game's plain floating text above NPC heads. Applies at once on this computer only, including multiplayer.
+1108 | IGUI_ALifeUI_1b2618201299a741 | Right-click menu
+1109 | IGUI_ALifeUI_0699ef0e7e6a165e | Adds World Status, Report a bug and the Discord link to the right-click menu. The admin tools in it need Diagnostics. NPC talk is always available.
+1110 | IGUI_ALifeUI_5079fdd4722aa54b | Diagnostics

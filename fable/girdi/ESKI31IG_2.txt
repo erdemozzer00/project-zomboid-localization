@@ -1,0 +1,381 @@
+# ESKI31IG_2.txt · Project A-Life 1.5.4 · Salgın sonrası Kentucky, 1993.
+# Çıktı adı ESKI31IG_2.txt. Yalnızca N | Türkçe yaz. 371–740 numaralarını sırayla birer kez kullan. Numarasız notlar bağlamdır.
+# outpost = karakol, base = üs, safehouse = güvenli ev, squad = tim, faction = fraksiyon, visitor = ziyaretçi, reputation = itibar, tile = kare. Özel adları koru.
+# ARAYÜZ DOSYASI: Bu satırlar konuşma değil, EKRAN METNİ: düğme, ayar, ipucu, bildirim, etiket. Sahne ya da karakter canlandırma yok; kısa, net ve tutarlı yaz.
+# BİÇİM: Etiketlerde emir ya da isim biçimi kullan ('Kaydet', 'Teçhizat'). 'siz' hitabı yok, '-dır' yok; ipucu ve açıklamada gerekirse 'sen'. Sonda nokta İngilizcedeki gibi: İngilizcede yoksa yazma, varsa koru.
+# KORUNACAKLAR: {yer_tutucu}, %%, %1, \n ve <...> etiketleri ile renk kodları aynen kalır. Kısaltmalar (HP, NPC, GM, MHz…) ve özel adlar (kişi, grup, yer, silah adı) çevrilmez. Sayıları ve birimleri koru.
+# UZUNLUK: Türkçe İngilizceden belirgin uzun olmasın; düğmelerde ve sekme adlarında en fazla yaklaşık 1,3 katı. Sığmıyorsa kısalt, anlamı koru.
+# BÜYÜK HARF: İngilizcede BÜYÜK HARFLİ yazılmış etiket Türkçede de büyük harfli olur (İ/ı kurallarıyla).
+
+##### IG_UI #####
+# Oyun içi arayüz metni.
+371 | IGUI_ALifeUI_09a1f02d61540153 | You can borrow a tool [lend one]
+372 | IGUI_ALifeUI_61ee1ec147492791 | Take them [hand over held weapons]
+373 | IGUI_ALifeUI_3664203f0ad7fa2b | Have a look at me [pay two supplies]
+374 | IGUI_ALifeUI_3b42f2e6648e0f33 | What's your callsign?
+375 | IGUI_ALifeUI_302b42b856049913 | Take it and leave us alone [pay three supplies]
+376 | IGUI_ALifeUI_2a18fe824b5d43ee | We're armed and there are more of us. Walk away.
+377 | IGUI_ALifeUI_2ed1aac8620e875b | It's time for you to leave
+378 | IGUI_ALifeUI_00a0347652b84a9a | I can't help you, please leave
+379 | IGUI_ALifeUI_51042e255984644f | Get the hell away from my home!
+380 | IGUI_ALifeUI_29ba4a4b43d5f806 | Good to see another person.
+381 | IGUI_ALifeUI_11707295469c6352 | Hey. Good to see somebody alive.
+382 | IGUI_ALifeUI_6d3e385d2f64840b | Didn't expect company out here.
+383 | IGUI_ALifeUI_71dd30d424bc5116 | Mind if we talk a minute?
+384 | IGUI_ALifeUI_7bfd5c74608fd2c1 | How are you holding up?
+385 | IGUI_ALifeUI_1083ea6c466b98e1 | You doing alright?
+386 | IGUI_ALifeUI_7f4c710e4ba80c18 | How's it going out here?
+387 | IGUI_ALifeUI_0bcfe4b42ff8f908 | Are you hurt? You don't look right
+388 | IGUI_ALifeUI_5584e49b77eb1025 | Hey, you okay? Anything broken?
+389 | IGUI_ALifeUI_2378220d74b171ee | Easy. You hurt?
+390 | IGUI_ALifeUI_6f80dca459e1c5e8 | Need a hand with that?
+391 | IGUI_ALifeUI_2e97e6073e5ecd93 | Let me help you, sit down a second
+392 | IGUI_ALifeUI_547616dd4728f0f9 | Can I do anything for you?
+393 | IGUI_ALifeUI_0257b25c41fd058c | Hang in there, you're still standing
+394 | IGUI_ALifeUI_0fcd8f2774a9e541 | Breathe. It's over for now
+395 | IGUI_ALifeUI_6df2b59b7f1d0251 | You're alright, I've got you
+396 | IGUI_ALifeUI_4da2d7be44433a7b | Thanks, I mean it
+397 | IGUI_ALifeUI_70ed52144daf4408 | I appreciate that
+398 | IGUI_ALifeUI_48c82c2a6c3fef2d | Thanks for that
+399 | IGUI_ALifeUI_04231445440ca8a0 | Sorry, that came out wrong
+400 | IGUI_ALifeUI_3e354d5e0a5e9a64 | My bad, I'll back off
+401 | IGUI_ALifeUI_53ca724d147711cb | Didn't mean to push
+402 | IGUI_ALifeUI_30f6cd4548ee698a | Take care. See you around
+403 | IGUI_ALifeUI_045e76dc7f9106aa | I'll let you get back to it
+404 | IGUI_ALifeUI_0be57ebb40992911 | Later, stay alive
+405 | IGUI_ALifeUI_24169bfb432e6449 | What did you do before all this?
+406 | IGUI_ALifeUI_0aea48b767c3a2b8 | You got a story? I could use a distraction.
+407 | IGUI_ALifeUI_7256fc68002d0279 | You got family out there?
+408 | IGUI_ALifeUI_25c1869708d8fc63 | What do you miss most?
+409 | IGUI_ALifeUI_2350eefb62900977 | Who are you running with?
+410 | IGUI_ALifeUI_46516a365b1bea37 | What have you heard about me?
+411 | IGUI_ALifeUI_3ba8f9d52270382a | Where do you live?
+412 | IGUI_ALifeUI_36bca8782b705f0b | Walk with me for a while?
+413 | IGUI_ALifeUI_08ef37405afd0597 | Thanks, that's far enough.
+414 | IGUI_ALifeUI_7abc32d917a13f44 | Where are you headed?
+415 | IGUI_ALifeUI_06012a9255a9d734 | Maybe we can work together?
+416 | IGUI_ALifeUI_72fbed6418a87260 | Heard anything around here?
+417 | IGUI_ALifeUI_7461b41279c82e40 | Anything I should watch out for here?
+418 | IGUI_ALifeUI_7f4540d24386b142 | Anywhere worth checking for supplies?
+419 | IGUI_ALifeUI_1c1d203b424d617f | Got any advice?
+420 | IGUI_ALifeUI_05df3c0c4960e0b1 | How did it get this bad?
+421 | IGUI_ALifeUI_136ca51944354224 | What happened to the army?
+422 | IGUI_ALifeUI_08a178007fa38a22 | Any word from the National Guard?
+423 | IGUI_ALifeUI_0d04c4814d795d5d | Think the army's still out there?
+424 | IGUI_ALifeUI_53ba75806a50875c | You heard anything about the soldiers?
+425 | IGUI_ALifeUI_416ee55c51fe1627 | You heard anything about Fort Knox?
+426 | IGUI_ALifeUI_5585c0000e3633d7 | Anything useful on the radio?
+427 | IGUI_ALifeUI_431c09265db99b86 | Got any food to spare?
+428 | IGUI_ALifeUI_53d78c685f3b6c5d | Know where I can find drinking water?
+429 | IGUI_ALifeUI_603eeb224063dbd1 | Can you spare any medical supplies?
+430 | IGUI_ALifeUI_04ffd57810402dc2 | Yeah, alright.
+431 | IGUI_ALifeUI_45d4e40d4c0ced40 | No, not right now.
+432 | IGUI_ALifeUI_750fd5b0364d2fbf | Nobody. Just passing through.
+433 | IGUI_ALifeUI_693e62591db9b8f6 | It's just me.
+434 | IGUI_ALifeUI_5798a9172058e8de | There's more of us, close by.
+435 | IGUI_ALifeUI_21a24b4976b2a197 | Not much. Some food, a little water.
+436 | IGUI_ALifeUI_7364636563ec5bca | Alright. Weapon's down.
+437 | IGUI_ALifeUI_2111bc8c33020952 | Take what you need. No trouble.
+438 | IGUI_ALifeUI_1683f696753d591f | I'm going. We don't have a problem.
+439 | IGUI_ALifeUI_7cc42e88473426c0 | No. Not happening.
+440 | IGUI_ALifeUI_6f2f76931e2d6e81 | Tell your friend to stay where I can see him.
+441 | IGUI_ALifeUI_5a8268e512235f81 | You could use another pair of hands.
+442 | IGUI_ALifeUI_23deafd910e99a9b | Heard anything I ought to know?
+443 | IGUI_ALifeUI_5fecdfe52eb16e92 | What's the word around here?
+444 | IGUI_ALifeUI_0065e2dc4c896bce | Any news from outside town?
+445 | IGUI_ALifeUI_6e4787114b408dcc | Where are you headed next?
+446 | IGUI_ALifeUI_6beebf3d070e1323 | You staying around here?
+447 | IGUI_ALifeUI_5c12d11e0617d624 | What's your next stop?
+448 | IGUI_ALifeUI_1fab2e80323d1093 | What have you figured out so far?
+449 | IGUI_ALifeUI_39b8662123403f38 | Any advice for staying alive?
+450 | IGUI_ALifeUI_3caa556358a13a9d | Anything you wish you'd known sooner?
+451 | IGUI_ALifeUI_598fedfd0c138ae4 | You have any food you can spare?
+452 | IGUI_ALifeUI_52b7d49405974541 | Got anything to eat? I'm running low.
+453 | IGUI_ALifeUI_347fe89c4ce1d30a | Could you spare a bite?
+454 | IGUI_ALifeUI_1e37ae7775acd1d8 | What was your work, before this?
+455 | IGUI_ALifeUI_7645244351031c0a | What did a normal day look like for you?
+456 | IGUI_ALifeUI_513bf4e25d5175ee | You from around here? What did you do?
+457 | IGUI_ALifeUI_0d5cf8a4560517b2 | I'm holding up, thanks for asking
+458 | IGUI_ALifeUI_28c25d4e2c067125 | Not great, to be honest
+459 | IGUI_ALifeUI_3f8236864befc3e5 | I'd rather not get into it
+460 | IGUI_ALifeUI_0311bfdb603912a0 | Back to where I'm staying
+461 | IGUI_ALifeUI_75bd19304cc1a4f3 | Looking for supplies
+462 | IGUI_ALifeUI_5cf31df3239f2b7e | I'd rather keep that to myself
+463 | IGUI_ALifeUI_1d63680c230fdafa | Nothing worth mentioning where I've been
+464 | IGUI_ALifeUI_765763316b408ccf | I've seen dead people on the road, be careful
+465 | IGUI_ALifeUI_6872dd3c71bdd192 | I haven't been far, I can't tell you much
+466 | IGUI_ALifeUI_24f0dcf4622eb1eb | How long since you ate?
+467 | IGUI_ALifeUI_54356b3256505924 | Where are you coming from?
+468 | IGUI_ALifeUI_53d961b018c588ca | Can you work for it?
+469 | IGUI_ALifeUI_2d4582d310c8baf9 | What do you usually trade?
+470 | IGUI_ALifeUI_4340af837c35e967 | Where do you get the goods?
+471 | IGUI_ALifeUI_5af50333564b88f6 | Is there anything you won't take?
+472 | IGUI_ALifeUI_6262cbf74ba70346 | Why stay inside? What's out there?
+473 | IGUI_ALifeUI_21ed47bb597d1403 | Who gave the order?
+474 | IGUI_ALifeUI_188d53011a199785 | Can I see your ID?
+475 | IGUI_ALifeUI_167dea08670ac0da | What is the count for?
+476 | IGUI_ALifeUI_7502b2912e95b285 | What happens to the list?
+477 | IGUI_ALifeUI_7b5401863f5e17f4 | Is any help coming?
+478 | IGUI_ALifeUI_01c419e02e294edb | Why do you want the guns?
+479 | IGUI_ALifeUI_770df055424c9faa | Do I get them back?
+480 | IGUI_ALifeUI_5a5c44ac68d7d40a | Which station are you from?
+481 | IGUI_ALifeUI_3e1888d351c2ec5b | Who is your sergeant?
+482 | IGUI_ALifeUI_1d41ccf44deba9f4 | What is the warrant for?
+483 | IGUI_ALifeUI_7b62d60c7cfbeb84 | Where did you sleep last night?
+484 | IGUI_ALifeUI_694035706eaeea70 | Are you running from anything?
+485 | IGUI_ALifeUI_188d04ec36676525 | What can you do around here?
+486 | IGUI_ALifeUI_6fe5edce22027441 | What is chasing you?
+487 | IGUI_ALifeUI_27945c251202d632 | How many are there?
+488 | IGUI_ALifeUI_2e60781a48d078a0 | Did they see where you went?
+489 | IGUI_ALifeUI_7c8efb07022150a6 | How did it happen?
+490 | IGUI_ALifeUI_0a94d5be0b86c141 | Is it infected?
+491 | IGUI_ALifeUI_5df9375d25c78ae2 | Do you have any medicine?
+492 | IGUI_ALifeUI_4d1214f06bf2848a | Who are you with?
+493 | IGUI_ALifeUI_65217a13521815e8 | What happens if I say no?
+494 | IGUI_ALifeUI_71aeec312d946103 | Who else do you collect from?
+495 | IGUI_ALifeUI_331fddc5627b125c | Two supplies, not three
+496 | IGUI_ALifeUI_153fa83a7887883c | What kind of people?
+497 | IGUI_ALifeUI_7340852d7bad2124 | Which way were they heading?
+498 | IGUI_ALifeUI_6fd6d79632500f69 | Where did you find it?
+499 | IGUI_ALifeUI_3150a9ad47624404 | Did you see anyone near it?
+500 | IGUI_ALifeUI_699ccc720a077c24 | Thank you, really
+501 | IGUI_ALifeUI_275517d44ae5ec40 | What do you want?
+502 | IGUI_ALifeUI_2db2393b1f2318bb | How much have you had?
+503 | IGUI_ALifeUI_654e4cc83ac8aca2 | Where is your home?
+504 | IGUI_ALifeUI_5d2936ae2c0a6fe9 | Go home and sleep it off
+505 | IGUI_ALifeUI_420a0a9937d06407 | What kind of service is it?
+506 | IGUI_ALifeUI_09089f2b058cd623 | Where do you hold it?
+507 | IGUI_ALifeUI_2602df266b5cc13a | Do you take donations?
+508 | IGUI_ALifeUI_4574f2916d15f19b | Thank you, but no
+509 | IGUI_ALifeUI_4b73f01f5f37e8d7 | Not today, thank you
+510 | IGUI_ALifeUI_0c26ffe40a4a86e3 | What do you treat?
+511 | IGUI_ALifeUI_6074ac996bc17b9b | What does it cost?
+512 | IGUI_ALifeUI_7f7cdefb02a95c58 | Where were you trained?
+513 | IGUI_ALifeUI_2dd445ac614381a4 | Do you have a license?
+514 | IGUI_ALifeUI_21fbf2312b43632c | Who is the note from?
+515 | IGUI_ALifeUI_0d8492ef634ed33b | What is in it?
+516 | IGUI_ALifeUI_4f31654f1908ac00 | Why not deliver it yourself?
+517 | IGUI_ALifeUI_0f5738d65b24a53e | Thanks for the trouble
+518 | IGUI_ALifeUI_54c49c5b656f16a0 | How long did you say?
+519 | IGUI_ALifeUI_03e8f238033d1400 | What happened to yours?
+520 | IGUI_ALifeUI_108fdb1829ad04a4 | Who are you, exactly?
+521 | IGUI_ALifeUI_31260ce45e8fc407 | Glad to help a neighbour
+522 | IGUI_ALifeUI_6ac64eec44bb6d31 | What happened to your friend?
+523 | IGUI_ALifeUI_448f3d674f4800c8 | Is it dangerous there?
+524 | IGUI_ALifeUI_0ebda0bd05cafa88 | How many are with them?
+525 | IGUI_ALifeUI_3147e2b802223fdb | Do you have kids with you?
+526 | IGUI_ALifeUI_1890572e51c547d5 | What happened to your home?
+527 | IGUI_ALifeUI_31f26fb478b76a55 | How have you been?
+528 | IGUI_ALifeUI_751d77dd6729290e | Where have you been staying?
+529 | IGUI_ALifeUI_7b6d65282472eba2 | Has anyone given you trouble?
+530 | IGUI_ALifeUI_785b337e02d12126 | Glad you came back
+531 | IGUI_ALifeUI_589091a84debf386 | What can you do to help?
+532 | IGUI_ALifeUI_5e59ee037ceb689b | Why did you leave your last place?
+533 | IGUI_ALifeUI_0e0ef97012b7c6f2 | How long are we talking about?
+534 | IGUI_ALifeUI_21369f4a3f973777 | Did anyone see you come here?
+535 | IGUI_ALifeUI_3b5fb7df1a0d70d2 | Do you need anything dry?
+536 | IGUI_ALifeUI_4928dff3560b4608 | How long will it last?
+537 | IGUI_ALifeUI_615fbaa01479f599 | How long has it been like this?
+538 | IGUI_ALifeUI_18b666f4514b8a33 | Where does it hurt?
+539 | IGUI_ALifeUI_5b5780933da8f69e | Have you taken anything for it?
+540 | IGUI_ALifeUI_050ded612ec97d0d | Glad you came to me
+541 | IGUI_ALifeUI_15c185c8462b432b | What did they say about me?
+542 | IGUI_ALifeUI_697e0dea5021fa15 | Which station was it?
+543 | IGUI_ALifeUI_22f55c841dca1d3f | Who else heard it?
+544 | IGUI_ALifeUI_6c86703f068faa68 | Thanks for telling me
+545 | IGUI_ALifeUI_454fd66353fb8766 | Safehouse visitor
+546 | IGUI_ALifeUI_319d9efb68e43c17 | An uninvited visitor waiting outside a resident's door.
+547 | IGUI_ALifeUI_49989c3c70271e4c | Patrol
+548 | IGUI_ALifeUI_4be14b537c4559d4 | A small armed group walking a real circuit, abreast, pausing at the corners. Warns before it shoots.
+549 | IGUI_ALifeUI_70a84cbd1a123904 | Hostile Scouts
+550 | IGUI_ALifeUI_3f14059b0752429e | An attacking group that pushes at the nearest players.
+551 | IGUI_ALifeUI_02d5402a7de4403c | Full-scale raid
+552 | IGUI_ALifeUI_5a55756b71df3b78 | A big, sustained, coordinated push. Rare and loud.
+553 | IGUI_ALifeUI_507686d310cd323a | Road crash
+554 | IGUI_ALifeUI_6dd76b7a74cfcf1c | A wreck on the road and the survivors of it -- any faction's people.
+555 | IGUI_ALifeUI_05797ef6334b52f8 | Assassination squad
+556 | IGUI_ALifeUI_7f2c4ed135bf3138 | A tracker and a rifle: quiet approach, one loud second.
+557 | IGUI_ALifeUI_689c06e174239ccf | Blockade
+558 | IGUI_ALifeUI_7170a6a25e056950 | Cars across the road and a line of guns behind them, holding the crossing. They do not chase far.
+559 | IGUI_ALifeUI_2f4d009c11404460 | Highway ambush
+560 | IGUI_ALifeUI_0c6437e309253a7a | Hidden guns on both shoulders of a road, holding fire until something drives into the middle.
+561 | IGUI_ALifeUI_699afe1769152b84 | Rooftop shooters
+562 | IGUI_ALifeUI_48325d11182ad5fb | A pair of rifles on an upper floor, working the street below and refusing to come down.
+563 | IGUI_ALifeUI_1e66e90d0354362b | Station garrison
+564 | IGUI_ALifeUI_7397ab1c78ab329a | A crew that has taken somewhere worth taking -- a station, a warehouse -- and means to keep it.
+565 | IGUI_ALifeUI_517977cb24dc20cc | Broken-down car
+566 | IGUI_ALifeUI_7f3914626eaf2973 | A dead engine, an empty tank, one pair of hands under the bonnet and the rest of them watching the road.
+567 | IGUI_ALifeUI_65b6c56b2c4b28a6 | Town patrol route
+568 | IGUI_ALifeUI_478831f16d405daf | A circuit of the same four corners, walked all day. Predictable on purpose: it can be learned.
+569 | IGUI_ALifeUI_71a5bf682d1879e1 | Scavenger crew
+570 | IGUI_ALifeUI_40c59ec56819a75a | A crew out for one thing -- medicine, food, ammunition or tools -- working a street house by house behind its leader, in through doors only.
+571 | IGUI_ALifeUI_25b9db4653455b77 | Fishing party
+572 | IGUI_ALifeUI_14e592ba37b4aede | A few people with rods at the water's edge, working the bank for a meal. They pack up when the day's catch is in.
+573 | IGUI_ALifeUI_12c8baed542e5dbf | Hunting party
+574 | IGUI_ALifeUI_7320e5d44ef18ea3 | Two or three hunters working the tree line for game, quiet and spread out. They head back once there is meat.
+575 | IGUI_ALifeUI_3ddb479e7859469f | Foraging party
+576 | IGUI_ALifeUI_113f045c2aafdaa7 | People bent low in a clearing, picking over the ground for anything edible or useful.
+577 | IGUI_ALifeUI_600b924701471db4 | Firewood camp
+578 | IGUI_ALifeUI_3574fefb1799aee3 | A working camp: one swings the axe, another saws the logs into planks, and the stack grows while you watch.
+579 | IGUI_ALifeUI_2eef49124a40b9a4 | Camp builders
+580 | IGUI_ALifeUI_612406bc22c4ab1f | A crew nailing a storage crate together out of planks and a borrowed hammer.
+581 | IGUI_ALifeUI_445f36e849984ce8 | Scavenging trip
+582 | IGUI_ALifeUI_308d790e1ece6569 | A crew sent out from its base for a shopping list. They work the street and carry what they find home.
+583 | IGUI_ALifeUI_6966fd6008a265c6 | Water run
+584 | IGUI_ALifeUI_030dc5c77c528e2c | Two people with empty bottles walking to the nearest water and back.
+585 | IGUI_ALifeUI_131852e571e9cb1f | Building residents (NPCs only)
+586 | IGUI_ALifeUI_22e4b28f486456c0 | People who live here. They hold the inside of the building, they do not breach out, and they do not leave.
+587 | IGUI_ALifeUI_6d6f91e93f16de52 | Fortified station
+588 | IGUI_ALifeUI_425a5caa7697efe8 | Held house
+589 | IGUI_ALifeUI_7d1cb8146f620487 | Fortified field base
+590 | IGUI_ALifeUI_5df0260b37a8ec47 | Forest camp
+591 | IGUI_ALifeUI_5117d41d67f59d33 | Field aid station
+592 | IGUI_ALifeUI_4f68ab055f3f990c | Supply depot
+593 | IGUI_ALifeUI_34ea06d771587c26 | Holdout
+594 | IGUI_ALifeUI_6fddbd9129adea20 | Walled compound
+595 | IGUI_ALifeUI_11d112d937821bb5 | Cordon bridge checkpoint
+596 | IGUI_ALifeUI_33d4c59b50ecb321 | Kettle Works Crew
+597 | IGUI_ALifeUI_70ae2d8168d8823e | Knox County Deputies
+598 | IGUI_ALifeUI_5d07593a248f3abb | Station 14 Crew
+599 | IGUI_ALifeUI_4986a0713112d5d3 | Riverside Survivors
+600 | IGUI_ALifeUI_23c4014e051998c5 | Post 4 Troopers
+601 | IGUI_ALifeUI_2653d224391266eb | County Sheriff
+602 | IGUI_ALifeUI_214357cf1e950acc | Muldraugh Police
+603 | IGUI_ALifeUI_383353687bb40eb4 | Jail Detail
+604 | IGUI_ALifeUI_13321b770c09bf51 | Conservation Officers
+605 | IGUI_ALifeUI_29b91803546ef549 | Courthouse Holdouts
+606 | IGUI_ALifeUI_0b7d4b3c47002e95 | Work Crew Runaways
+607 | IGUI_ALifeUI_4ddbc17b734b43c6 | United States Mint Police - Vault Detail
+608 | IGUI_ALifeUI_09baad1a3d97a5b9 | The Left-Behind
+609 | IGUI_ALifeUI_199c3da66369de64 | Volunteer Fire
+610 | IGUI_ALifeUI_501013037d2d3dd9 | County EMS
+611 | IGUI_ALifeUI_301a08fd26016f69 | Hospital Staff
+612 | IGUI_ALifeUI_10d2d844100f4791 | American Red Cross - Relief Column
+613 | IGUI_ALifeUI_5a97f4ae2f5893eb | The Station
+614 | IGUI_ALifeUI_7686973864d88d3a | Line Crew
+615 | IGUI_ALifeUI_1e96f4377a4214d4 | Vittitoe Barns
+616 | IGUI_ALifeUI_38012b05586e9ad6 | Renfro Road
+617 | IGUI_ALifeUI_70f25d21644d3acc | Tackett Hollow
+618 | IGUI_ALifeUI_26d9b3a4313bb744 | Bledsoe Landing
+619 | IGUI_ALifeUI_701921802af4833b | Prather Congregation
+620 | IGUI_ALifeUI_3df5d5dc2234438a | Coyle Pawn
+621 | IGUI_ALifeUI_1ec1c07b49c4cc2b | Ledford Camp
+622 | IGUI_ALifeUI_59a11b2434faf87a | Kessinger Dairy
+623 | IGUI_ALifeUI_6542a74a2cdc8855 | Slaughter Fire Hall
+624 | IGUI_ALifeUI_5c11748016498fb1 | Napier Row
+625 | IGUI_ALifeUI_3457b5d35a6a0c8d | Whitaker Elevator
+626 | IGUI_ALifeUI_465ee8fe1345588f | Dabney Practice
+627 | IGUI_ALifeUI_2358948b449ed87a | Crume Scrap
+628 | IGUI_ALifeUI_687f582212c5fafb | Hobbs Brothers
+629 | IGUI_ALifeUI_0ece3aca2ab7751b | The Cornfield Men
+630 | IGUI_ALifeUI_69e1766c7106d384 | County Line Runners
+631 | IGUI_ALifeUI_08ac571f4e94456d | Dixie Road Crew
+632 | IGUI_ALifeUI_467053ae1d2f679d | Iron Horse Club
+633 | IGUI_ALifeUI_15b05b6211c5f46b | Derby Street Set
+634 | IGUI_ALifeUI_11877ac75a225066 | Barn Cutters
+635 | IGUI_ALifeUI_3fac48cd051d2338 | The Pit
+636 | IGUI_ALifeUI_3537aceb1e73cafd | The Toll
+637 | IGUI_ALifeUI_41006a363f6cf6b5 | Truck Stop Commune
+638 | IGUI_ALifeUI_558b0ad077bc4743 | County Gun Club
+639 | IGUI_ALifeUI_57e47b9910786d50 | The Prepared
+640 | IGUI_ALifeUI_5ff1754b40c336f7 | Schoolhouse
+641 | IGUI_ALifeUI_041647646d3481c6 | Stockyard Co-op
+642 | IGUI_ALifeUI_5646f73056a89eeb | Rivermen
+643 | IGUI_ALifeUI_08fded904bb97593 | Outlaws MC
+644 | IGUI_ALifeUI_0b082e5206f0d17a | Grim Reapers MC
+645 | IGUI_ALifeUI_14493bbf62e3b054 | Undertakers MC
+646 | IGUI_ALifeUI_2e5c24ee2ee75b52 | Dixie Mafia - County Contacts
+647 | IGUI_ALifeUI_6101189d4e3a2980 | Cornbread Mafia - Remaining Contacts
+648 | IGUI_ALifeUI_589eb14c54aae1c6 | Chicago Outfit - Stranded Contacts
+649 | IGUI_ALifeUI_3411b1fa53e2da9b | Vice Lords - Stranded Crew
+650 | IGUI_ALifeUI_34b073c3294dcee1 | Gangster Disciples - Stranded Crew
+651 | IGUI_ALifeUI_5079af283fd67c78 | Bloods - Victory Park Crew
+652 | IGUI_ALifeUI_6bd54e7361ad2db9 | Crips - Victory Park Crew
+653 | IGUI_ALifeUI_71f090b2330b163f | First Family - Stranded Contacts
+654 | IGUI_ALifeUI_5c71efb424544d96 | Rosewood Police
+655 | IGUI_ALifeUI_182267eb45debaea | Riverside Police
+656 | IGUI_ALifeUI_1a34ca5a7ca69b7f | West Point Police
+657 | IGUI_ALifeUI_44fdfae81283ad2c | Louisville Division of Police
+658 | IGUI_ALifeUI_0b131c8924604fe8 | Jefferson County Police
+659 | IGUI_ALifeUI_1932515f7354c28c | KSP Special Response Team
+660 | IGUI_ALifeUI_52406ae634dc7e79 | Rosewood Corrections
+661 | IGUI_ALifeUI_2b28217816d51833 | Prison Infirmary Staff
+662 | IGUI_ALifeUI_41552084465f861c | Prison Shelter Group
+663 | IGUI_ALifeUI_315d0bc72ecb4d71 | Prison Yard Predators
+664 | IGUI_ALifeUI_398bf2ce149be8de | Prison Escape Pair
+665 | IGUI_ALifeUI_06afc4c02dbbffe9 | Corrections Remnants
+666 | IGUI_ALifeUI_7721c2147a73e6e0 | Trooper Remnants
+667 | IGUI_ALifeUI_463983ee67277482 | County Law Remnants
+668 | IGUI_ALifeUI_1bab024976b44359 | Conservation Remnants
+669 | IGUI_ALifeUI_509071b12a05febc | Off-Duty Paramedics
+670 | IGUI_ALifeUI_3b87b93533aa0116 | Ward Survivors
+671 | IGUI_ALifeUI_461be2ed78164d01 | Utility Survivors
+672 | IGUI_ALifeUI_4bac281803580821 | Highway Maintenance Crew
+673 | IGUI_ALifeUI_57ed158e49dd285e | Telephone Crew
+674 | IGUI_ALifeUI_7b88886e1a71a3c7 | Waterworks Staff
+675 | IGUI_ALifeUI_1598db28594e5175 | Sanitation Crew
+676 | IGUI_ALifeUI_1a1a78b623c7f8b1 | Rail Maintenance Survivors
+677 | IGUI_ALifeUI_0cc5d1127b516908 | Rickhouse Hands
+678 | IGUI_ALifeUI_75a162b55e3d4899 | Warehouse Night Shift
+679 | IGUI_ALifeUI_14afe6f2386e5bf1 | Pharmacy Survivors
+680 | IGUI_ALifeUI_63a8199c5b23e1e1 | Postal Holdouts
+681 | IGUI_ALifeUI_568e724849e6f54e | Bell Household
+682 | IGUI_ALifeUI_7e538c8c6409bef6 | Freeman Porch
+683 | IGUI_ALifeUI_5d959e796224ea3c | Hensley Orchard
+684 | IGUI_ALifeUI_4868b421231ba1f2 | Mercer Auto
+685 | IGUI_ALifeUI_5ebdb71b18e00dba | Ortiz Kitchen
+686 | IGUI_ALifeUI_239978f13a48647a | Nguyen Tailors
+687 | IGUI_ALifeUI_5ecd80cd49cab175 | Bauer Dairy
+688 | IGUI_ALifeUI_2b8846102bc60665 | Walker Duplex
+689 | IGUI_ALifeUI_6c5cf0845ec64d6d | Price Motor Court
+690 | IGUI_ALifeUI_4aeb2ccf7db8a422 | Sutter Hardware
+691 | IGUI_ALifeUI_3d5d63fb4f40fdf0 | Lawson Cousins
+692 | IGUI_ALifeUI_616b23ae4d9d49fa | Turner Homestead
+693 | IGUI_ALifeUI_7a2a7d5f284c7a83 | Stranded Commuter
+694 | IGUI_ALifeUI_228c8e9807736881 | Lost Hiker
+695 | IGUI_ALifeUI_6dde43010c07f80a | Night-Shift Nurse
+696 | IGUI_ALifeUI_6f87b85c0c8089e0 | Retired Neighbour
+697 | IGUI_ALifeUI_272fbd635e7e328e | Stranded Courier
+698 | IGUI_ALifeUI_2af55db97f9b7299 | Roadside Mechanic
+699 | IGUI_ALifeUI_340a80795675059d | Married Survivors
+700 | IGUI_ALifeUI_712fe5ca6cc7282c | Adult Siblings
+701 | IGUI_ALifeUI_6711ef8538efd79a | Co-Workers
+702 | IGUI_ALifeUI_67179ce975b45658 | Fishing Partners
+703 | IGUI_ALifeUI_583e3d8c62ba3019 | Motel Travellers
+704 | IGUI_ALifeUI_1376e5a41c7d7ba4 | Apartment Watch
+705 | IGUI_ALifeUI_50aa3c89724166d6 | Trailer Neighbours
+706 | IGUI_ALifeUI_66c7429c21c850d7 | Diner Survivors
+707 | IGUI_ALifeUI_2002982c091c9f87 | Church Volunteers
+708 | IGUI_ALifeUI_07241e4030334743 | Refugee Walkers
+709 | IGUI_ALifeUI_206f2aec51224664 | Napier Collectors
+710 | IGUI_ALifeUI_4593f3440f8c75db | Knob Stalkers
+711 | IGUI_ALifeUI_07d8a83132102213 | Bone Raiders
+712 | IGUI_ALifeUI_3cd9735614d7c31d | Cinder Crew
+713 | IGUI_ALifeUI_2bac922673f7881a | Scrapyard Reavers
+714 | IGUI_ALifeUI_5097016e7f54a8fe | False Checkpoint Crew
+715 | IGUI_ALifeUI_725c0bbc01da67e0 | County Road Militia
+716 | IGUI_ALifeUI_538af2e36b719bc0 | Convoy Predators
+717 | IGUI_ALifeUI_446043a039895f2b | Delta Force - Isolated Team
+718 | IGUI_ALifeUI_76d94910281fcc9e | Office Workers
+719 | IGUI_ALifeUI_2260618c062ef4ab | Lost Tourist
+720 | IGUI_ALifeUI_76b7527a61e85ce9 | Teen Looking for Parents
+721 | IGUI_ALifeUI_1dd3429b159a2ba2 | Stuck Trucker
+722 | IGUI_ALifeUI_51508c87577b4d54 | Hitchhiker
+723 | IGUI_ALifeUI_044393656f088a01 | Hired Hand
+724 | IGUI_ALifeUI_2e5fd2df5b653ed4 | College Student
+725 | IGUI_ALifeUI_208234a156d47766 | Old Veteran
+726 | IGUI_ALifeUI_65465c705aa400cf | Otter Creek Trappers
+727 | IGUI_ALifeUI_701d1b7a4fa5273f | Mattingly House
+728 | IGUI_ALifeUI_1227527a349a0f0c | Skaggs Farm
+729 | IGUI_ALifeUI_3c277ba06b173e4e | Hornback House
+730 | IGUI_ALifeUI_6b7f80fe5c032a25 | Pruitt Family
+731 | IGUI_ALifeUI_27dfe3c619460e7c | Roadside Pickers
+732 | IGUI_ALifeUI_1b71acdd31f55a6f | Iron Orchard Raiders
+733 | IGUI_ALifeUI_2bc0ef242979b021 | Argent Isolation Corps
+734 | IGUI_ALifeUI_0f1328ba1d29234b | Blackglass Detachment
+735 | IGUI_ALifeUI_4858c976360273a3 | Firefighter
+736 | IGUI_ALifeUI_71c8e5c13c77fc36 | Iron Orchard Raiders - Leader
+737 | IGUI_ALifeUI_5147d5631e8661ca | Iron Orchard Raiders - Rifleman
+738 | IGUI_ALifeUI_3db3632724954942 | Iron Orchard Raiders - Medic
+739 | IGUI_ALifeUI_0703c760456d1076 | Argent Isolation Corps - Leader
+740 | IGUI_ALifeUI_7c82cfc1767384f8 | Argent Isolation Corps - Gunner
