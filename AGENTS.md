@@ -8,6 +8,13 @@ Her oturumun başında [İlerleme](notlar/ILERLEME.md), [Kararlar](notlar/KARARL
 
 **Çeviri oturumu bunun istisnasıdır.** İş bir girdiyi çevirmekse yalnız `fable/oyun-yerellestirme-tr/SKILL.md` ve verilen girdi okunur. İlerleme, kararlar, rehber, sözlük, eski paketler ve onaylı Türkçe açılmaz; ses skill'den, bağlam girdiden gelir. Her girdi temiz bir oturumda ya da kendi alt ajanında çevrilir, çıktı aynı adla `fable/cikti/` içine yazılır. Satırlar tek tek yazılır, betikle doldurulmaz.
 
+## Erdem ile çalışırken
+
+- Erdem'in söylediğinden daha iyi bir yol görürsen başlamadan önce söyle.
+- Dosya silmeden, GitHub'a göndermeden, yayına almadan, mesaj göndermeden ve 20 krediden fazla harcamadan önce Erdem'e sor. Diğer işlerde makul olanı seç, devam et, sonda ne seçtiğini söyle. Aşağıdaki onay, kaynak ve Steam kuralları bundan önce gelir.
+- Bir düzeltmeyi yalnız o işe uygula. Erdem aynısını ikinci kez söylerse kalıcı kural yapmayı öner.
+- Kendi çıkarımını Erdem'in kararı gibi yazma.
+
 ## Girdiyi hazırla
 
 1. Oyuncuya görünen metni, oyun içindeki yerini ve anlamını doğrula. Resmî EN sürüm tabanı `kaynak/en/` dizinidir. Yalnızca doğrulanmış resmî EN kaynağından güncellenir. Kurulu modun özgün dosyaları, `yeni jsonlar/` ve eski `*-updated*.json` karşılaştırma dosyaları salt okunur kullanılır.
