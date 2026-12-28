@@ -1,5 +1,9 @@
 # İlerleme
 
+## 28 Aralık 2026 · Eski satırlardan 4.000'lik parti
+
+Fable öncesinden kalan 3.998 satır daha yeni skill ile Claude'a çevirtildi: 3.785'i değişti, 213'ü aynı kaldı. Paketler: `paketler/J1SIGINAK` (1.346, sığınak sohbetlerinin kalanı), `J2KARSI` (1.235, yolda karşılaşma sahneleri), `J3PLAN` (1.417, plan sohbetlerinin ilk bölümü). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi, `test_*.py` bu ortamda çalıştırılmadı. Fable öncesinden geriye yaklaşık 14.650 satır kaldı.
+
 ## 28 Aralık 2026 · Eski satırlardan 2.000'lik parti
 
 Fable öncesinden kalan satırların 2.000'i yeni skill ile Claude'a yeniden çevirtildi: 1.868'i değişti, 132'si aynı kaldı. Paketler: `paketler/H1HIKAYE` (409, "Bana bir hikaye anlat" cevapları), `H2SORU` (866, sorulan soruların kalan cevapları), `H3SIGINAK` (725, sığınakta 180 sohbet). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi. Fable öncesinden geriye yaklaşık 18.650 satır kaldı.
