@@ -46,7 +46,7 @@ Taramayı yenilemek için: `python araclar/terim_tara.py "<regex>"`
 | **base** (oyuncunun) | **üs** | Outpost karakol olunca çakışma kalkar. |
 | **safehouse** | **güvenli ev** | PZ oyuncuları çok oyunculu "Safehouse" özelliğini vanilla Türkçede "Güvenli Ev" olarak görüyor; mod da aynı özelliğe bağlanıyor. "Sığınak" → **shelter** için kalır. |
 | **squad** | **tim** · askerî unvanda **manga** ("Squad Leader" → "Manga Komutanı", katalogda yalnızca askerî fraksiyonlarda) | Tim polis, asker ve çeteye birlikte uyuyor. |
-| **crew** | Genel kullanımda **ekip** · haydut/çete adlarında **tayfa** serbest ("Kül Tayfası") | "Melee crew" (ayar adı) → "yakın dövüş ekibi". |
+| **crew** | Genel kullanımda **ekip** · haydut/çete adlarında **tayfa** serbest ("Vice Lords - Mahsur Tayfa") | "Melee crew" (ayar adı) → "yakın dövüş ekibi". |
 | **group** | **grup** | Squad ve crew'dan ayrı tutulur. |
 | **faction** | **fraksiyon** | Modda "group" ayrı bir kavram; faction = grup olursa ikisi karışır. |
 | **hostile** | Tutum etiketi **Düşman** · sıfat **düşman** | Dost / Tarafsız / Düşman. |

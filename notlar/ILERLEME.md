@@ -1,5 +1,9 @@
 # İlerleme
 
+## 28 Aralık 2026 · Grup adları ve kod eki
+
+130 grup adı Erdem'in onayıyla yenilendi, 82 ad aynı kaldı. Eski adları anan 57 onaylı satır da yeni adlara uyduruldu. Paketler: `paketler/GRUPAD*`. [Son kontrol](../rapor/son_kontrol.md) temiz.
+
 ## 24 Aralık 2026 · Durum
 
 4 Aralık'tan bu yana uzak karşılaşma altyazıları (6 Aralık), Oluşturucu aktarımı (7 Aralık), A-Life 1.5.5 ile ESKI31RD 46 ve 63–73 aktarımları (13 Aralık) ve 1.5.6 aktarımı (17 Aralık) yapıldı. Ayrıntılar aşağıda. Kurulu ana mod ve resmî EN tabanı 1.5.6.

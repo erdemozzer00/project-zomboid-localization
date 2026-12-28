@@ -8,7 +8,7 @@ Sonuç: temiz
 - Biçim (sıra, BOM yok, LF): tamam
 - Sorun: 0
 - Çıkarılan anahtarlar: yok
-- EN ile aynı kalanlar (49, özel ad/kısaltma olmalı):
+- EN ile aynı kalanlar (47, özel ad/kısaltma olmalı):
   - IGUI_ALifeUI_33e717824e1e5277: [A-LIFE] Project A-Life
   - IGUI_ALifeUI_030adc053ed64d3e: Project A-Life
   - IGUI_ALifeUI_70f25d21644d3acc: Tackett Hollow
@@ -23,8 +23,6 @@ Sonuç: temiz
   - IGUI_ALifeUI_22d829f81d3f1574: A-Life
   - IGUI_ALifeUI_45ea72336e988bc1: Normal
   - IGUI_ALifeUI_63614c2000a66fae: Project A-Life {version}
-  - IGUI_ALifeUI_5e1f839609680798: Tolliver Freight
-  - IGUI_ALifeUI_408b3f23055691b9: Six Mile Boys
   - IGUI_ALifeUI_20d9e3923dee0673: Arianne
   - IGUI_ALifeUI_7c8646c95ba0f65d: Heli
   - IGUI_ALifeUI_0d8cae93309a35c0: Fitness
