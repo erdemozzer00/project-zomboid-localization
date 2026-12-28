@@ -100,6 +100,7 @@ def lua_ek():
         ("ALifeTR_Bilgi.lua", "Bilgi_UI.json"),
         ("ALifeTR_L152.lua", "IG_UI_lua.json"),
         ("ALifeTR_AD1.lua", "IG_UI_lua.json"),
+        ("ALifeTR_Kalan.lua", "IG_UI_lua.json"),
     )
     for ad, onay in ekler:
         if not (KOK / "onayli" / onay).exists():
@@ -194,12 +195,23 @@ def ek_metni(ad):
         metin = metin.replace("__ONEKLER__", lua_dizi)
     if "__KALIPLAR__" in metin:
         kaliplar = json.loads((KOK / "kaynak" / "Creator_kalip.json").read_text(encoding="utf-8"))
+        # Sonradan bulunan kalıplar: çevirisi gelmeden eklenirse ayraçla bölme yolunu kapatır, o yüzden süzülür
+        from lua_cikar import h
+        ceviriler = json.loads((KOK / "teslim" / "IG_UI.json").read_text(encoding="utf-8"))
+        kalan = json.loads((KOK / "kaynak" / "Creator_kalip_kalan.json").read_text(encoding="utf-8"))
+        kaliplar += [en for en in kalan if en not in kaliplar and ceviriler.get("IGUI_ALifeUI_" + h(en))]
         metin = metin.replace("__KALIPLAR__", lua_kaliplar(kaliplar))
+    if "__KALAN_KALIPLARI__" in metin:  # kodda parçalardan kurulan cümleler
+        gruplar = json.loads((KOK / "kaynak" / "Kalan_kalip.json").read_text(encoding="utf-8"))
+        metin = metin.replace("__KALAN_KALIPLARI__", "{\n" + "".join(
+            f"    {grup} = {{\n" + "".join(f"        {json.dumps(en)},\n" for en in satirlar) + "    },\n"
+            for grup, satirlar in gruplar.items() if not grup.startswith("_")) + "}")
     if "__SABLONLAR__" in metin:  # K46: rastgele yer tutuculu, çevirisi onaylı şablonlar
         from sablon_varyant import rastgele_sablonlar, lua_sablonlar
         kaynak = json.loads((KOK / "kaynak" / "RadioData_lua.json").read_text(encoding="utf-8"))
         onayli = json.loads((KOK / "onayli" / "RadioData_lua.json").read_text(encoding="utf-8"))
         metin = metin.replace("__SABLONLAR__", lua_sablonlar(rastgele_sablonlar(kaynak, onayli)))
+        metin = metin.replace("__UC_SABLONLAR__", lua_sablonlar(rastgele_sablonlar(kaynak, onayli, uc=True)))
     metin = metin.translate(ASCII)
     metin.encode("ascii")  # ASCII dışı karakter kalmasın
     return metin

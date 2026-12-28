@@ -125,12 +125,13 @@ TURLU = {"time", "weekday", "date", "day", "name", "street", "town", "destinatio
 KAPI_SABLONLARI = {"RD_ALifeLine_5359b13d505dae1c", "RD_ALifeLine_4697c88d71172cab"}
 
 
-def rastgele_sablonlar(kaynak, onayli):
+def rastgele_sablonlar(kaynak, onayli, uc=False):
     """Rastgele dolan yer tutuculu, çevirisi onaylı şablonlar → konuşma ekinin SABLONLAR listesi (K46).
 
     Her cinsiyet hâli için Speech.render'ın üreteceği metnin Lua deseni: yer tutucu "(.-)" ({day} "(%d+)"),
     sabit kısım kaçışlı, iki uçtan sabitli. Metin bir yer tutucuyla başlıyorsa ilk harfi oyunda değer alır,
-    desen büyütülmez. Yan yana iki yer tutucu (arada sabit yazı yok) belirsiz olduğundan atlanır.
+    desen büyütülmez. uc=True: yalnızca aşağıdaki serbest yer tutucu kuralına takılıp bu listeye giremeyen şablonlar;
+    ek bunları en son ve her değerin biçimini denetleyerek dener (UC_SABLONLAR). Yan yana iki yer tutucu (arada sabit yazı yok) belirsiz olduğundan atlanır.
     Döner: [{"d": desen, "k": anahtar, "s": "m"/"f"/None, "a": [adlar], "b": kova}], sabit kısmı uzun olan önce."""
     cikti = []
     for k, tr in onayli.items():
@@ -159,8 +160,9 @@ def rastgele_sablonlar(kaynak, onayli):
         # Türü denetlenemeyen yer tutucu ({weapon}, {faction}…) alakasız cümleyi yakalamasın: sabit yazı kısa olmamalı
         # ve yer tutucu cümlenin başında ya da sonunda durmamalı (iki yanı sabit yazıyla sınırlı olmalı)
         serbest = set(YT.findall(hal[0])) - TURLU
-        if serbest and (len(re.sub(r"[^A-Za-z]", "", YT.sub("", hal[0]))) < 12
-                        or any(hal[0].startswith("{" + a + "}") or hal[0].endswith("{" + a + "}") for a in serbest)):
+        takildi = bool(serbest) and (len(re.sub(r"[^A-Za-z]", "", YT.sub("", hal[0]))) < 12
+                        or any(hal[0].startswith("{" + a + "}") or hal[0].endswith("{" + a + "}") for a in serbest))
+        if takildi != uc:
             continue
         cinsler = [(hal[0], None)] if hal[0] == hal[1] else [(hal[0], "m"), (hal[1], "f")]
         for e, s in cinsler:

@@ -164,6 +164,17 @@ local function bul(s, derinlik)
             break
         end
     end
+    -- Kıyafet ipucu gibi çok satırlı yazılar satır satır çevrilir
+    if string.find(s, "\n", 1, true) then
+        local satirlar, bas = {}, 1
+        while true do
+            local i = string.find(s, "\n", bas, true)
+            satirlar[#satirlar + 1] = cevir(string.sub(s, bas, (i or 0) - 1), derinlik + 1)
+            if i == nil then break end
+            bas = i + 1
+        end
+        return table.concat(satirlar, "\n")
+    end
     return bol(s, derinlik)
 end
 

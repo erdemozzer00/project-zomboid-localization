@@ -39,6 +39,10 @@ end
 -- Kaynak: araclar/sablon_varyant.py rastgele_sablonlar (workshop_kur.py doldurur).
 local SABLONLAR = __SABLONLAR__
 
+-- Değeri cümlenin başında ya da sonunda duran, çevirisi onaylı şablonlar ("{faction} is coming, ...", "Later, {playerName}").
+-- Alakasız cümleyi yakalamasınlar diye en son denenir ve her değerin biçimi denetlenir (ucGecerli).
+local UC_SABLONLAR = __UC_SABLONLAR__
+
 -- Bilinen İngilizce dolgu değerlerinin Türkçesi de RadioData'da (RD_ALifeTR_Deger_ + hash(küçük harf));
 -- sığınak tarifi, saat ve tarih RD_ALifeTR_Kalip_ biçimleriyle kurulur. Bilinmeyen değer (kasaba, kişi adı) aynen kalır.
 local KOVA = nil
@@ -79,6 +83,10 @@ local ekDeger  -- aşağıda tanımlı (deger ile karşılıklı çağrılır)
 local cevirIleri  -- cevir; "what"/"event" gibi başka bir konuşma satırı olan değerler için
 
 local function deger(text, ad, v)
+    if (ad == "faction" or ad == "group") and ALifeTurkce_Kalan ~= nil then  -- grup adı: tek kaynak arayüz sözlüğü
+        local grup = ALifeTurkce_Kalan.grup(v)
+        if grup ~= nil then return grup end
+    end
     local d = degerBak(text, v)
     if d ~= nil then return d end
     if ad == "den" then
@@ -181,7 +189,8 @@ ekDeger = function(text, ad, v0)
         local c = cevirIleri(v0)
         if c ~= nil and c ~= v0 then return c end
     end
-    return v0
+    local kalan = ALifeTurkce_Kalan  -- {where}, {faction}, {place}: kodda kurulan kalan değerler
+    return kalan ~= nil and kalan.deger(ad, v0) or v0
 end
 
 -- Yakalanan değer gerçekten o türden mi? Yalnızca "{time}" ya da "{weekday}, {date}" gibi neredeyse tamamı yer
@@ -294,8 +303,70 @@ local function yenidenBol(ad, birlesik)
     return string.sub(birlesik, 1, enUzun), string.sub(birlesik, enUzun + 2)
 end
 
-local function sablonCevir(text, s)
-    local liste = kovalar()
+-- Konuşulan oyuncunun adı (ALifeTreeServer.vars playerName: karakterin adı)
+local function oyuncuAdi(v)
+    local function ayni(oyuncu)
+        if oyuncu == nil or type(oyuncu.getDescriptor) ~= "function" then return false end
+        local kimlik = oyuncu:getDescriptor()
+        return kimlik ~= nil and type(kimlik.getForename) == "function" and kimlik:getForename() == v
+    end
+    if type(getSpecificPlayer) == "function" then
+        for i = 0, 3 do
+            if ayni(getSpecificPlayer(i)) then return true end
+        end
+    end
+    local bulundu = false
+    pcall(function()  -- tek oyunculuda liste olmayabilir
+        local cevrimici = getOnlinePlayers()
+        for i = 0, cevrimici:size() - 1 do
+            if ayni(cevrimici:get(i)) then bulundu = true end
+        end
+    end)
+    return bulundu
+end
+
+-- UC_SABLONLAR'da türü gecerli() ile denetlenemeyen değerler: ya biçimi kesin ya da Türkçesi bulunuyor olmalı
+local function ucGecerli(text, ad, v)
+    ad = string.lower(ad)
+    local k = string.lower(v)
+    if #v > 160 then return false end
+    if ad == "faction" or ad == "group" then
+        local kalan = ALifeTurkce_Kalan
+        return EKIP[k] == true or k == "some crew" or (kalan ~= nil and kalan.grupMu(v))
+    elseif ad == "playername" then
+        return oyuncuAdi(v)
+    elseif ad == "who" or ad == "contact" or ad == "name" then
+        return string.match(v, "^%u[%a'%-%.]* %u[%a'%-%. ]*$") ~= nil and #v <= 40
+            or (type((ProjectALife.Speech or {}).names) == "table" and listede(ProjectALife.Speech.names, v))
+    elseif ad == "callsign" or ad == "unit" then
+        return string.match(v, "^%d%-%u%a+%-%d+$") ~= nil or string.match(v, "^%u%a+ %u%a+%-%u%a+$") ~= nil
+    elseif ad == "count" then
+        return string.match(v, "^%d+$") ~= nil or (k == "a few" and degerBak(text, v) ~= nil)
+    elseif ad == "weapon" then
+        return #v <= 40 and string.find(v, "[,%.!%?]") == nil
+    elseif ad == "where" and yerBicimi(string.lower(string.sub(v, 1, 1)) .. string.sub(v, 2)) then
+        return true
+    elseif ad == "where" or ad == "what" or ad == "event" or ad == "job" or ad == "profession" then
+        return deger(text, ad == "where" and "den" or ad, v) ~= v or deger(text, ad, v) ~= v
+    end
+    return gecerli(ad, v)
+end
+
+local ucKova = nil
+local function ucKovalar()
+    if ucKova == nil then
+        ucKova = {}
+        for _, e in ipairs(UC_SABLONLAR) do
+            local b = e.b or ""
+            ucKova[b] = ucKova[b] or {}
+            table.insert(ucKova[b], e)
+        end
+    end
+    return ucKova
+end
+
+local function sablonCevir(text, s, uc)
+    local liste = uc and ucKovalar() or kovalar()
     for _, b in ipairs({ kovaAnahtari(s), "" }) do
         local aday = liste[b]
         if aday ~= nil then
@@ -311,7 +382,7 @@ local function sablonCevir(text, s)
                     end
                 end
                 for j = 1, #yakalanan do
-                    if uygun and not gecerli(e.a[j], yakalanan[j]) then uygun = false end
+                    if uygun and not (uc and ucGecerli(text, e.a[j], yakalanan[j]) or not uc and gecerli(e.a[j], yakalanan[j])) then uygun = false end
                 end
                 if uygun then
                     local tr = bak(text, e.k)
@@ -354,6 +425,16 @@ local function cevir(s)
     end
     if type(text.hash) == "function" and #SABLONLAR > 0 then
         t = sablonCevir(text, s)
+        if t ~= nil then return t end
+    end
+    local kalan = ALifeTurkce_Kalan  -- parçalardan kurulan cümleler (ALifeTR_Kalan.lua)
+    if kalan ~= nil then
+        kalan.cevir = cevirIleri
+        t = kalan.cumle(s)
+        if t ~= nil then return t end
+    end
+    if type(text.hash) == "function" and #UC_SABLONLAR > 0 then
+        t = sablonCevir(text, s, true)
         if t ~= nil then return t end
     end
     return s
@@ -711,6 +792,7 @@ local function dugmeCevir(s, agac)
                 if tr ~= nil then return tr end
             end
         end
+        return ALifeTurkce_Kalan ~= nil and ALifeTurkce_Kalan.cumle(govde) or nil
     end)
     if not ok then kapat(t) return s end
     if type(t) ~= "string" or t == "" then return s end

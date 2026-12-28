@@ -4,6 +4,8 @@
 
 130 grup adı Erdem'in onayıyla yenilendi, 82 ad aynı kaldı. Eski adları anan 57 onaylı satır da yeni adlara uyduruldu. Paketler: `paketler/GRUPAD*`. [Son kontrol](../rapor/son_kontrol.md) temiz.
 
+Yeni kod eki [ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua), modun kodda parçalardan kurduğu yazıları çeviri yoluna bağlıyor. Grup adları baskın kartı, itibar listesi ve kapı mektubunda da sözlükteki Türkçesiyle çıkıyor. Oyunda İngilizce kalan 127 onaylı konuşma satırı da bağlandı. Ek, modun Lua dosyaları oyun açılmadan çalıştırılarak denendi; oyun ekranında henüz görülmedi. Steam yüklemesinden önce kapıya gelen mektuba, haritadaki bir işarete ve kapıda alet isteyen ziyaretçiye bakılmalı.
+
 ## 24 Aralık 2026 · Durum
 
 4 Aralık'tan bu yana uzak karşılaşma altyazıları (6 Aralık), Oluşturucu aktarımı (7 Aralık), A-Life 1.5.5 ile ESKI31RD 46 ve 63–73 aktarımları (13 Aralık) ve 1.5.6 aktarımı (17 Aralık) yapıldı. Ayrıntılar aşağıda. Kurulu ana mod ve resmî EN tabanı 1.5.6.
