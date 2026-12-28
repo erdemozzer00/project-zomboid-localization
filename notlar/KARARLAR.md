@@ -6,6 +6,7 @@
 - **Kısa skill · 24 Aralık 2026.** Skill kısaltıldı. Ölçü: oyuncu satırı bir Türk söylemiş sansın. Rehber ile skill çelişirse skill geçerli.
 - **Canlı skill · 28 Aralık 2026.** Erdem yeni skill'i onayladı. On satırın üç dördünde deyim, benzetme ya da şaka olur. İngilizcesi düz satıra da konuşana yakışıyorsa şaka girer; yas, yaralı, korku ve ciddi uyarı sahnesinde girmez. Dil Türk, mekan Kentucky kalır. [Önceki sürüm](arsiv/2026-12-28/eski-skill/SKILL.md) arşivde.
 - **Grup adları · 28 Aralık 2026.** Erdem yeni Türkçe grup adlarını onayladı. Uydurma adlar kelimesi kelimesine çevrilmez, gruba yakışan Türkçe ad alır. Gerçek kurum, yer, kişi ve soyadları korunur. Onaylı adlar [GRUPAD](../paketler/GRUPAD.md) ve [GRUPAD_LUA](../paketler/GRUPAD_LUA.md) paketlerinde. Yeni girdinin başına geçen adlar yazılır, çeviren ad uydurmaz.
+- **İtibar seviyeleri · 28 Aralık 2026.** Erdem onayladı, en kötüden en iyiye: Zebani, Eşkıya, Haydut, Kanun Kaçağı, Leş Kargası, Tarafsız, Yardımsever, Koruyucu, Şerif, Kahraman, Efsane. NPC'lerin oyuncuya "the Villain" dediği satırlarda da Zebani denir.
 - **Küfür ve argo · 24 Aralık 2026.** Ağzı bozuk laf yalnız ağzı bozuk tipe; söz konuşanın jargonuna göre seçilir. Küfrün dozunu İngilizcedeki kelime değil, karakter belirler.
 - **Küçük ekler · 24 Aralık 2026.** İngilizcede olmayan küçük duygu lafı eklenebilir, yeni bilgi eklenemez.
 - **Yerel çeviri · 24 Aralık 2026.** Çeviri bu depoda, yerel AI ile yapılır.

@@ -11,6 +11,8 @@ Taramayı yenilemek için: `python araclar/terim_tara.py "<regex>"`
 |---|---|---|---|
 | tile(s) | kare | ✅ | "{n} kare" |
 | reputation | itibar | ✅ | |
+| The Villain / Raider / Cutthroat / Outlaw / Vulture (itibar seviyesi) | Zebani / Eşkıya / Haydut / Kanun Kaçağı / Leş Kargası | ✅ | Yalnız oyuncunun itibar seviyesi. "Leş Kargaları" ayrıca bir grubun adı. |
+| Neutral / Helper / Protector / Sheriff / Hero / The Legend (itibar seviyesi) | Tarafsız / Yardımsever / Koruyucu / Şerif / Kahraman / Efsane | ✅ | Yalnız oyuncunun itibar seviyesi. |
 | visitor | ziyaretçi | ✅ | |
 | encounter | karşılaşma | ✅ | |
 | raid | baskın | ✅ | |

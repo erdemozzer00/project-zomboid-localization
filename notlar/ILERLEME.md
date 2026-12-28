@@ -1,5 +1,9 @@
 # İlerleme
 
+## 28 Aralık 2026 · İtibar ekranı
+
+İtibar ekranının 139 yazısı ve NPC'lerin oyuncuya "the Villain" dediği 13 konuşma satırı yenilendi; Erdem tabloyu onayladı. Seviye adları [kararlar](KARARLAR.md) ve [sözlükte](SOZLUK.md). İtibar puanı ayarının açıklamasındaki örnek de ekrandaki adla eşlendi (Haydut). Paketler: `paketler/ITIBAR_UI`, `ITIBAR_IGLUA`, `ITIBAR_RD`, `ITIBAR_SB`. [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi.
+
 ## 28 Aralık 2026 · Eski satırlardan 4.000'lik parti
 
 Fable öncesinden kalan 3.998 satır daha yeni skill ile Claude'a çevirtildi: 3.785'i değişti, 213'ü aynı kaldı. Paketler: `paketler/J1SIGINAK` (1.346, sığınak sohbetlerinin kalanı), `J2KARSI` (1.235, yolda karşılaşma sahneleri), `J3PLAN` (1.417, plan sohbetlerinin ilk bölümü). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi, `test_*.py` bu ortamda çalıştırılmadı. Fable öncesinden geriye yaklaşık 14.650 satır kaldı.
