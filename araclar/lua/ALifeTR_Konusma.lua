@@ -82,7 +82,27 @@ end
 local ekDeger  -- aşağıda tanımlı (deger ile karşılıklı çağrılır)
 local cevirIleri  -- cevir; "what"/"event" gibi başka bir konuşma satırı olan değerler için
 
+-- {what} oyunda yalnızca telsiz olaylarının söylentisiyle dolar (RadioPlus.rumorFor); onaylı Türkçesi arayüz sözlüğünde.
+-- Söylenti değilse nil: çevirisi olan her cümle {what} sayılırsa "Yeah, I'm sorry" gibi düz satırlar da eşleşir.
+local function soylenti(text, v)
+    local olaylar = ProjectALife.RadioEvents
+    if type(olaylar) ~= "table" or type(olaylar.defs) ~= "table" or type(text.key) ~= "function" then return nil end
+    v = string.lower(v)
+    for _, olay in pairs(olaylar.defs) do
+        for _, satir in ipairs(type(olay) == "table" and type(olay.rumor) == "table" and olay.rumor or {}) do
+            if type(satir.text) == "string" and string.lower(satir.text) == v then
+                return bak(text, text.key("IGUI_ALifeUI_", satir.text))
+            end
+        end
+    end
+    return nil
+end
+
 local function deger(text, ad, v)
+    if ad == "what" then
+        local s = soylenti(text, v)
+        if s ~= nil then return s end
+    end
     if (ad == "faction" or ad == "group") and ALifeTurkce_Kalan ~= nil then  -- grup adı: tek kaynak arayüz sözlüğü
         local grup = ALifeTurkce_Kalan.grup(v)
         if grup ~= nil then return grup end
@@ -346,7 +366,11 @@ local function ucGecerli(text, ad, v)
         return #v <= 40 and string.find(v, "[,%.!%?]") == nil
     elseif ad == "where" and yerBicimi(string.lower(string.sub(v, 1, 1)) .. string.sub(v, 2)) then
         return true
-    elseif ad == "where" or ad == "what" or ad == "event" or ad == "job" or ad == "profession" then
+    elseif ad == "what" then
+        return soylenti(text, v) ~= nil
+    elseif ad == "event" then  -- yalnız oyunun kurduğu olay cümleleri (TalkGeneralServer.describe)
+        return olayCevir(text, string.lower(string.sub(v, 1, 1)) .. string.sub(v, 2)) ~= nil
+    elseif ad == "where" or ad == "job" or ad == "profession" then
         return deger(text, ad == "where" and "den" or ad, v) ~= v or deger(text, ad, v) ~= v
     end
     return gecerli(ad, v)
@@ -398,6 +422,10 @@ local function sablonCevir(text, s, uc)
                             local dg = deger(text, e.a[j], yakalanan[j])
                             degerler[e.a[j]] = dg
                             degerler[string.lower(e.a[j])] = dg  -- EN'de {At}, Türkçede {at}
+                        end
+                        -- Söylentinin sonunda nokta yok; ardından yeni cümle başlıyorsa araya konur
+                        if degerler.what ~= nil and string.find(degerler.what, "[%.%!%?]$") == nil then
+                            tr = string.gsub(tr, "{what} (%u)", "{what}. %1")
                         end
                         tr = string.gsub(tr, "{(%a+)}", function(k) return degerler[k] or degerler[string.lower(k)] or ("{" .. k .. "}") end)
                         return tr

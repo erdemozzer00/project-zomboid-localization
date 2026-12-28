@@ -478,6 +478,45 @@ class L152Test(unittest.TestCase):
                         if language == "EN" and choice == "off":
                             self.assertEqual(warning, raw)
 
+    def test_creator_rule_warnings_are_fully_turkish_at_once(self):
+        self.start(runtime=Lua51Runtime)
+        self.lua.execute('''
+            local entries = {
+                {id = "a", kind = "requires", module = "x", needs = "withdraw",
+                    note = "Needs Withdraw: it only lowers the crowd size at which Withdraw backs off."},
+                {id = "b", kind = "requires", module = "x", needs = "warning",
+                    note = "Needs Warn first: the shout from range is the warning itself."},
+                {id = "c", kind = "disabledBy", module = "y", by = "zombieAvoid", state = "off",
+                    note = "Disabled by Avoid zombies = Off: that NPC fights on sight with the weapon it holds."}}
+            ProjectALife.ModuleRules = {entries = entries, notes = function(id)
+                local r = {}
+                for _, e in ipairs(entries) do if e.module == id then r[#r + 1] = e.note end end
+                return r
+            end}
+            ProjectALife.CreatorScreen = {open = function() end, memberModules = {{"X", "x"}, {"Y", "y"}},
+                addTooltip = function(control, text) control.tooltip = text end}
+        ''')
+        self.lua.execute(ek_metni("ALifeTR_Creator.lua"))
+        self.lua.execute("Events.OnGameBoot.fire()")
+        show = self.lua.eval('''function(id, warning)
+            local c = {ruleTip = "x"}
+            ProjectALife.CreatorScreen.addTooltip(c, warning .. " | OFF RULES: "
+                .. table.concat(ProjectALife.ModuleRules.notes(id), " "))
+            return c.tooltip
+        end''')
+        a, b, c = (self.lua.eval(f"ProjectALife.ModuleRules.entries[{i}].note") for i in (1, 2, 3))
+        ui = self.project.Text.ui
+        first = "Disabled: Withdraw is Off. " + a
+        second = "Disabled: Warn first is Off. " + b
+        for warning in (first, second, first + " " + second):
+            tip = show("x", warning)
+            self.assertNotIn("Disabled", tip)
+            self.assertNotIn(" is Off", tip)
+            self.assertTrue(tip.startswith("Devre dışı: "), tip)
+            for note in (a, b):
+                self.assertEqual(tip.count(ui(note)), 2 if note in warning else 1)
+        self.assertTrue(show("y", "Disabled by Avoid zombies (Off = fight them) = off. " + c).startswith(ui(c) + " | "))
+
     def test_boot_and_repeat_load_preserve_the_same_wrappers(self):
         self.start(patch_before_game=True)
         self.lua.execute("""
@@ -764,7 +803,7 @@ class L152Test(unittest.TestCase):
             assert(M.text(raw) == raw)
             task.tree = true
             task.log = {"Report back to the one who asked"}
-            assert(M.text(task.log[1]) == "İşi verene haber ver")
+            assert(M.text(task.log[1]) == "İşi isteyene dönüp haber ver")
             assert(M.text("Expires in about 1 hour") == "Süresi yaklaşık 1 saat sonra doluyor")
             assert(M.text("Expiring") == "Süresi doluyor")
             task.log = {raw}

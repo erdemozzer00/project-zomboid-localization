@@ -242,6 +242,33 @@ end
 -- yalnızca gösterir, seçenekler veriyle (getOptionData) okunur. Mod alanı yeniden yazarsa yeniden çevrilir.
 -- Only Creator tooltips contain these rule blocks. Read the same ordered notes as the
 -- card builder, including opt-in notes; keep the underlying module and combo data raw.
+-- "Disabled: X is Off. <not>" uyarıları: başı ve notu birlikte çevrilir, ilk karede yarısı İngilizce kalmasın.
+-- "Disabled by X = off." başının sözlükte karşılığı yok; notu aynı şeyi söylüyorsa yalnız notun Türkçesi gösterilir.
+local function uyariCevir(uyari, notlar)
+    local parcalar, kalan = {}, uyari
+    while kalan ~= "" do
+        local ilk, son, metin = nil, nil, nil
+        for _, notMetni in ipairs(notlar) do
+            local i, j = string.find(kalan, " " .. notMetni, 1, true)
+            if i ~= nil and (ilk == nil or i < ilk) then ilk, son, metin = i, j, notMetni end
+        end
+        if ilk == nil then
+            parcalar[#parcalar + 1] = cevir(kalan)
+            break
+        end
+        local onek, notTr = string.sub(kalan, 1, ilk - 1), sor(metin)
+        if string.find(onek, "^Disabled: .+ is Off%.$") then
+            parcalar[#parcalar + 1] = cevir(onek .. " " .. metin)
+        elseif notTr ~= metin and string.find(onek, "^Disabled by ") and string.find(metin, "^Disabled by ") then
+            parcalar[#parcalar + 1] = notTr
+        else
+            parcalar[#parcalar + 1] = onek .. " " .. notTr
+        end
+        kalan = string.gsub(string.sub(kalan, son + 1), "^ ", "")
+    end
+    return table.concat(parcalar, " ")
+end
+
 local function kuralIpucu(s, bas, son)
     local creator, rules = ProjectALife.CreatorScreen, ProjectALife.ModuleRules
     if not rules or type(rules.notes) ~= "function" then return cevir(s) end
@@ -259,10 +286,8 @@ local function kuralIpucu(s, bas, son)
                 local cevrilen = {}
                 for i, notMetni in ipairs(notlar) do
                     cevrilen[i] = sor(notMetni)
-                    if uyari and string.sub(uyari, -(#notMetni + 1)) == " " .. notMetni then
-                        uyari = string.sub(uyari, 1, #uyari - #notMetni) .. cevrilen[i]
-                    end
                 end
+                if uyari then uyari = uyariCevir(uyari, notlar) end
                 local metin = cevir(yardim or govde) .. " " .. sor("RULES:") .. " " .. table.concat(cevrilen, " ")
                 if ek ~= "" then metin = cevir(metin .. ek) end
                 return uyari and (uyari .. " | " .. metin) or metin

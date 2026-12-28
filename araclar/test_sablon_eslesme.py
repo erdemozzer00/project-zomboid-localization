@@ -69,6 +69,11 @@ KENDI_CEVIRISI_KAZANIR = {
     # E1: kendi çevirisi olan düz satırlar; "It's {weekday}" ve "What do you know about {…}?" şablonları doldurulmuş hâllerini de karşılıyor
     "RD_ALifeLine_37947cab053c0959",
     "RD_ALifeLine_1dfbcbc6748d55ad",
+    # Şablonun oyunda da alabildiği değerler: "I was a {profession}" (soldier, teacher) ve
+    # "It's near {where}" (Speech.render'ın varsayılanı "not far from here")
+    "RD_ALifeLine_04db6d0c5ad17659",
+    "RD_ALifeLine_39ba75567b205ac9",
+    sv.anahtar("Fine! Stop! It's near not far from here"),
 }
 
 
@@ -146,6 +151,32 @@ class SablonEslesmeTesti(unittest.TestCase):
         for k in sorted(KENDI_CEVIRISI_KAZANIR):
             with self.subTest(anahtar=k):
                 self.assertEqual(self.oyun.cevir(sv.capitalize(EN[k])), ONAYLI[k])
+
+    def test_soylenti_sablonlari_yalniz_gercek_soylentiyle_eslesir(self):
+        oyun = t.Oyun()
+        arayuz = json.loads((KOK / "teslim/IG_UI.json").read_text(encoding="utf-8"))
+        for k, v in arayuz.items():
+            oyun.g.CEVIRILER[k] = v
+        oyun.lua.execute((t.MOD_LUA / "shared/ProjectALife/Radio/ALifeRadioEvents.lua").read_text(encoding="utf-8-sig"))
+        for yol in sorted((t.MOD_LUA / "shared/ProjectALife/Radio/Data").glob("*.lua")):
+            oyun.lua.execute(yol.read_text(encoding="utf-8-sig"))
+        soylentiler = [r.text for d in oyun.g.ProjectALife.RadioEvents.defs.values() if d.rumor for r in d.rumor.values()]
+        self.assertGreaterEqual(len(soylentiler), 13)
+        sablonlar = sorted(k for k in ONAYLI if "{what}" in EN[k])
+        self.assertGreaterEqual(len(sablonlar), 8)
+        metin = oyun.g.ProjectALife.Text
+        for k in sablonlar:
+            for s in soylentiler:
+                with self.subTest(sablon=EN[k], soylenti=s):
+                    tr = oyun.cevir(sv.capitalize(EN[k].replace("{what}", s)))
+                    self.assertIn(arayuz[metin.key("IGUI_ALifeUI_", s)], tr)
+                    self.assertNotIn("..", tr)
+                    self.assertNotRegex(tr, r"m[iıuü]ş (Benden|Hadi)")
+        for en in ("Yeah, I need some water", "No, now get lost", "People are saying no", "Yeah, I'm sorry"):
+            oyun.g.CEVIRILER[metin.lineKey(en)] = None
+            metin.flush()
+            with self.subTest(duz=en):
+                self.assertEqual(oyun.cevir(en), en)
 
     def test_cevirisi_olmayan_sablon_ingilizce_kalir(self):
         en = "Somebody in {town} still owes me {count} dollars, tell {name} I said hi"
