@@ -4,7 +4,7 @@
 
 4 Aralık'tan bu yana uzak karşılaşma altyazıları (6 Aralık), Oluşturucu aktarımı (7 Aralık), A-Life 1.5.5 ile ESKI31RD 46 ve 63–73 aktarımları (13 Aralık) ve 1.5.6 aktarımı (17 Aralık) yapıldı. Ayrıntılar aşağıda. Kurulu ana mod ve resmî EN tabanı 1.5.6.
 
-Çeviri artık bu depoda, yerel AI ile yapılıyor. Kısaltılmış [skill](../fable/oyun-yerellestirme-tr/SKILL.md) ve 20 girdi yerinde. İlk girdi F1KAPI_1 (93 satır) 28 Aralık'ta Claude ile çevrildi ve Erdem'in onayıyla işlendi. Kalan 19 girdi çevrilmedi.
+Çeviri artık bu depoda, yerel AI ile yapılıyor. [Skill](../fable/oyun-yerellestirme-tr/SKILL.md) 28 Aralık'ta yenilendi, Erdem onayladı. 20 girdi yerinde. İlk girdi F1KAPI_1 (93 satır) 28 Aralık'ta Claude ile çevrildi ve Erdem'in onayıyla işlendi. Kalan 19 girdi çevrilmedi.
 
 | Paket | Girdi | Satır |
 |---|---:|---:|
@@ -14,7 +14,7 @@
 | F4ZIYARET | 4 | 447 |
 | F5SORU | 7 | 752 |
 
-Erdem F1KAPI_1 çıktısının tonunu beğendi. Sıradaki adım: skill ve kalan 19 girdiyi kimin çevireceği kesinleşecek.
+Erdem F1KAPI_1 çıktısının tonunu beğendi. O satırlar skill'in 24 Aralık sürümüyle çevrildi. Kalan 19 girdi rafta; Erdem açana kadar başlanmaz.
 
 Önceki girdi ve çıktılar [24 Aralık arşivinde](arsiv/2026-12-24/fable-dosyalari/). Çıktısı gelmemiş ESKI31 girdileri de orada. ESKI31RD'nin 51. parçası da 24 Aralık'ta Erdem'in kararıyla arşive taşındı. İşlenmeyen 17 satırın mevcut onaylı Türkçesi korunuyor.
 
