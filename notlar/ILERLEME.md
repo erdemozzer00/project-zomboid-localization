@@ -1,5 +1,11 @@
 # İlerleme
 
+## 28 Aralık 2026 · Eski satırlardan 2.000'lik parti
+
+Fable öncesinden kalan satırların 2.000'i yeni skill ile Claude'a yeniden çevirtildi: 1.868'i değişti, 132'si aynı kaldı. Paketler: `paketler/H1HIKAYE` (409, "Bana bir hikaye anlat" cevapları), `H2SORU` (866, sorulan soruların kalan cevapları), `H3SIGINAK` (725, sığınakta 180 sohbet). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi. Fable öncesinden geriye yaklaşık 18.650 satır kaldı.
+
+`harici_paket.py al` satırın başındaki ve sonundaki tırnağı siliyor. Bu partide 21 satırın tırnağı pakete sonradan geri kondu. Eskiden işlenmiş 182 satırda tırnağın teki hala eksik.
+
 ## 28 Aralık 2026 · Yeniden çevrilen 19 girdi
 
 F1KAPI_2'den F5SORU_7'ye kalan 19 girdi yeni skill ile Claude'a çevirtildi. Erdem eski ve yeni Türkçeyi yan yana tabloda onayladı. 2.001 satır işlendi: 1.910'u eski Türkçenin yerine geçti, 91'i zaten aynıydı. Paketler: `paketler/F1KAPI`, `F2ILAN`, `F3GRUP`, `F4ZIYARET`, `F5SORU`. Gerçek çoğul hitaplar ve konuşma ağzındaki "-dır" kalıpları paketlerde gerekçesiyle yazılı. [Son kontrol](../rapor/son_kontrol.md) temiz. Oyun ekranında henüz görülmedi.
