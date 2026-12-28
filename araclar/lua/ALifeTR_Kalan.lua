@@ -182,7 +182,7 @@ local function soylenti(s)
     if bas == nil then return nil end
     local a = tamBak(bas) or kalipla("konusma", bas, 0)
     local b = kalipla("konusma", son, 0)
-    if a ~= nil and b ~= nil then return a .. " " .. b end
+    if a ~= nil and b ~= nil then return a .. (string.match(a, "[%.%!%?]$") and " " or ". ") .. b end
 end
 
 local onbellek, onbellekSay = {}, 0
@@ -377,6 +377,14 @@ local function kur()
     sar(P.PlanData, "render", sablonSar({ "target" }))
     -- Bitiş görevinin yayını, soruları, görev adımları
     sar(P.EndingRules, "fill", sablonSar({ "place", "name", "when" }))
+
+    -- Bitiş sorusu: mod cümleleri ", " ile birleştiriyor; Türkçeleri noktayla bittiğinden "., " kalıyordu
+    sar(P.EndingDirector, "offer", function(asil)
+        return function(oyuncu, tur, ad, metin, ...)
+            local t = type(metin) == "string" and guvenli(function() return (string.gsub(metin, "([%.%!%?]), ", "%1 ")) end) or nil
+            return asil(oyuncu, tur, ad, t or metin, ...)
+        end
+    end)
 
     -- Telsiz olayları: Text.ui şablonu çevirir, içine giren yer ve yön İngilizce kalıyordu
     sar(P.RadioRules, "text", function(asil)

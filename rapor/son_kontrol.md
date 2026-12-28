@@ -4,7 +4,7 @@ Sonuç: temiz
 
 ## IG_UI.json
 
-- Anahtar: EN 5448 · TR 5439 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 4199
+- Anahtar: EN 5448 · TR 5439 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 4538
 - Biçim (sıra, BOM yok, LF): tamam
 - Sorun: 0
 - Çıkarılan anahtarlar: yok
@@ -98,9 +98,9 @@ Sonuç: temiz
 
 ## RadioData.json (NPC diyalogları)
 
-- Satır: 115806 (kaynakta 115806)
+- Satır: 116619 (kaynakta 116619)
 - Yer tutucu değeri (K46): 253
 - Sorun: 0
-- Şablon varyantı: 1204 cinsiyetli şablon → 2407 ek satır (m/f); rastgele yer tutuculu (konuşma eki şablonla eşler, K46): 1503
+- Şablon varyantı: 1204 cinsiyetli şablon → 2407 ek satır (m/f); rastgele yer tutuculu (konuşma eki şablonla eşler, K46): 1685
 - Varyant çakışması: 0
 

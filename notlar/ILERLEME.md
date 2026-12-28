@@ -1,5 +1,11 @@
 # İlerleme
 
+## 28 Aralık 2026 · Atlanan satırlar
+
+Modun Lua dosyalarında kalıp hiç çevrilmemiş 1.152 satır çevrildi: kapıdaki ziyaretçiler, mektuplar, plan konuşması, bitiş yayını, zırhlı düşman, yol arkadaşı emirleri, harita işaretleri ve Oluşturucu'nun kalan yazıları. Paketler: `paketler/KLKAPI`, `KLSOZ`, `KLYAYIN`, `KLZIRH`, `KLEKRAN`, `KLOLUS`. [Son kontrol](../rapor/son_kontrol.md) temiz.
+
+[ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua) ile çevrilen şablonlar konuşma ekinin şablon listesine girmiyor (`Kalan_kalip.json`, `_konusma_sablonu_degil`); girince değerleri İngilizce kalıyordu. Satırlar modun Lua dosyaları oyun açılmadan çalıştırılarak denendi; oyun ekranında henüz görülmedi. Bilerek kalanlar: radyo yayınları (sonraki tur) ve Oluşturucu'nun kıyafet kartındaki tek sözcüklük değerler (warm, light, good gibi).
+
 ## 28 Aralık 2026 · Grup adları ve kod eki
 
 130 grup adı Erdem'in onayıyla yenilendi, 82 ad aynı kaldı. Eski adları anan 57 onaylı satır da yeni adlara uyduruldu. Paketler: `paketler/GRUPAD*`. [Son kontrol](../rapor/son_kontrol.md) temiz.

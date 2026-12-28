@@ -8,10 +8,12 @@ hash'ine bakar. `{g:a|b}`, `{sir}`, `{he}` gibi cinsiyet yer tutucuları oyunda 
 
 Python karşılığı oyunun kendi Lua kodu ile `araclar/test_sablon_varyant.py` içinde karşılaştırılır.
 """
+import json
 import re
 import sys
 from pathlib import Path
 
+KOK = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from lua_cikar import h  # noqa: E402
 
@@ -134,9 +136,11 @@ def rastgele_sablonlar(kaynak, onayli, uc=False):
     ek bunları en son ve her değerin biçimini denetleyerek dener (UC_SABLONLAR). Yan yana iki yer tutucu (arada sabit yazı yok) belirsiz olduğundan atlanır.
     Döner: [{"d": desen, "k": anahtar, "s": "m"/"f"/None, "a": [adlar], "b": kova}], sabit kısmı uzun olan önce."""
     cikti = []
+    # ALifeTR_Kalan.lua'nın çevirdiği şablonlar (kodda parçalardan kurulan cümle, mektup, plan, bitiş yayını)
+    kalan = set(json.loads((KOK / "kaynak" / "Kalan_kalip.json").read_text(encoding="utf-8"))["_konusma_sablonu_degil"][1:])
     for k, tr in onayli.items():
         en = kaynak.get(k)
-        if en is None or "{" not in en or V.search(en) or k in KAPI_SABLONLARI:
+        if en is None or "{" not in en or V.search(en) or k in KAPI_SABLONLARI or en in kalan:
             continue
         # MissionRules fills Dell's directions. The L152 handler validates
         # those three values and preserves the optional tail.
