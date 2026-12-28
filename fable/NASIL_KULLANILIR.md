@@ -11,7 +11,7 @@
 
 ## İlk deneme
 
-Önce yalnız [F1KAPI_1.txt](girdi/F1KAPI_1.txt) çevrilir. Erdem çıktıyı eski Türkçeyle yan yana okur. Ton oturunca kalan 19 girdiye geçilir.
+Önce yalnız [F1KAPI_1.txt](girdi/F1KAPI_1.txt) çevrildi, Erdem tonu onayladı, ardından kalan 19 girdi çevrildi. `fable/girdi/` içindeki 20 girdinin hepsi 28 Aralık 2026'da işlendi; bekleyen girdi yok.
 
 ## Proje içindeki kaynaklar
 

@@ -1,22 +1,26 @@
 # İlerleme
 
+## 28 Aralık 2026 · Yeniden çevrilen 19 girdi
+
+F1KAPI_2'den F5SORU_7'ye kalan 19 girdi yeni skill ile Claude'a çevirtildi. Erdem eski ve yeni Türkçeyi yan yana tabloda onayladı. 2.001 satır işlendi: 1.910'u eski Türkçenin yerine geçti, 91'i zaten aynıydı. Paketler: `paketler/F1KAPI`, `F2ILAN`, `F3GRUP`, `F4ZIYARET`, `F5SORU`. Gerçek çoğul hitaplar ve konuşma ağzındaki "-dır" kalıpları paketlerde gerekçesiyle yazılı. [Son kontrol](../rapor/son_kontrol.md) temiz. Oyun ekranında henüz görülmedi.
+
 ## 28 Aralık 2026 · Atlanan satırlar
 
-Modun Lua dosyalarında kalıp hiç çevrilmemiş 1.152 satır çevrildi: kapıdaki ziyaretçiler, mektuplar, plan konuşması, bitiş yayını, zırhlı düşman, yol arkadaşı emirleri, harita işaretleri ve Oluşturucu'nun kalan yazıları. Paketler: `paketler/KLKAPI`, `KLSOZ`, `KLYAYIN`, `KLZIRH`, `KLEKRAN`, `KLOLUS`. [Son kontrol](../rapor/son_kontrol.md) temiz.
+Modun Lua dosyalarında kalıp hiç çevrilmemiş 1.152 satır çevrildi: kapıdaki ziyaretçiler, mektuplar, plan konuşması, bitiş yayını, zırhlı düşman, yol arkadaşı emirleri, harita işaretleri ve Oluşturucu'nun kalan yazıları. Paketler: `paketler/KLKAPI`, `KLSOZ`, `KLYAYIN`, `KLZIRH`, `KLEKRAN`, `KLOLUS`. Erdem tabloyu onayladı. [Son kontrol](../rapor/son_kontrol.md) temiz.
 
-[ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua) ile çevrilen şablonlar konuşma ekinin şablon listesine girmiyor (`Kalan_kalip.json`, `_konusma_sablonu_degil`); girince değerleri İngilizce kalıyordu. Satırlar modun Lua dosyaları oyun açılmadan çalıştırılarak denendi; oyun ekranında henüz görülmedi. Bilerek kalanlar: radyo yayınları (sonraki tur) ve Oluşturucu'nun kıyafet kartındaki tek sözcüklük değerler (warm, light, good gibi).
+[ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua) ile çevrilen şablonlar konuşma ekinin şablon listesine girmiyor (`Kalan_kalip.json`, `_konusma_sablonu_degil`); girince değerleri İngilizce kalıyordu. Satırlar modun Lua dosyaları oyun açılmadan çalıştırılarak denendi; oyun ekranında henüz görülmedi. Bilerek kalanlar: radyo yayınları ve Oluşturucu'nun kıyafet kartındaki tek sözcüklük değerler (warm, light, good gibi).
 
 ## 28 Aralık 2026 · Grup adları ve kod eki
 
 130 grup adı Erdem'in onayıyla yenilendi, 82 ad aynı kaldı. Eski adları anan 57 onaylı satır da yeni adlara uyduruldu. Paketler: `paketler/GRUPAD*`. [Son kontrol](../rapor/son_kontrol.md) temiz.
 
-Yeni kod eki [ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua), modun kodda parçalardan kurduğu yazıları çeviri yoluna bağlıyor. Grup adları baskın kartı, itibar listesi ve kapı mektubunda da sözlükteki Türkçesiyle çıkıyor. Oyunda İngilizce kalan 127 onaylı konuşma satırı da bağlandı. Ek, modun Lua dosyaları oyun açılmadan çalıştırılarak denendi; oyun ekranında henüz görülmedi. Steam yüklemesinden önce kapıya gelen mektuba, haritadaki bir işarete ve kapıda alet isteyen ziyaretçiye bakılmalı.
+Yeni kod eki [ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua), modun kodda parçalardan kurduğu yazıları çeviri yoluna bağlıyor. Grup adları baskın kartı, itibar listesi ve kapı mektubunda da sözlükteki Türkçesiyle çıkıyor. Oyunda İngilizce kalan 127 onaylı konuşma satırı da bağlandı. Ek, modun Lua dosyaları oyun açılmadan çalıştırılarak denendi; oyun ekranında henüz görülmedi. Kapıya gelen mektup, harita işareti ve kapıda alet isteyen ziyaretçi bu gönderimde henüz İngilizceydi; Türkçeleri aynı gün yukarıdaki "Atlanan satırlar" ile girdi. Onlar da oyun ekranında henüz görülmedi.
 
 ## 24 Aralık 2026 · Durum
 
 4 Aralık'tan bu yana uzak karşılaşma altyazıları (6 Aralık), Oluşturucu aktarımı (7 Aralık), A-Life 1.5.5 ile ESKI31RD 46 ve 63–73 aktarımları (13 Aralık) ve 1.5.6 aktarımı (17 Aralık) yapıldı. Ayrıntılar aşağıda. Kurulu ana mod ve resmî EN tabanı 1.5.6.
 
-Çeviri artık bu depoda, yerel AI ile yapılıyor. [Skill](../fable/oyun-yerellestirme-tr/SKILL.md) 28 Aralık'ta yenilendi, Erdem onayladı. 20 girdi yerinde. İlk girdi F1KAPI_1 (93 satır) 28 Aralık'ta Claude ile çevrildi ve Erdem'in onayıyla işlendi. Kalan 19 girdi çevrilmedi.
+Çeviri artık bu depoda, yerel AI ile yapılıyor. [Skill](../fable/oyun-yerellestirme-tr/SKILL.md) 28 Aralık'ta yenilendi, Erdem onayladı. 20 girdinin hepsi 28 Aralık'ta Claude ile çevrildi ve Erdem'in onayıyla işlendi (2.094 satır).
 
 | Paket | Girdi | Satır |
 |---|---:|---:|
@@ -26,7 +30,7 @@ Yeni kod eki [ALifeTR_Kalan.lua](../araclar/lua/ALifeTR_Kalan.lua), modun kodda 
 | F4ZIYARET | 4 | 447 |
 | F5SORU | 7 | 752 |
 
-Erdem F1KAPI_1 çıktısının tonunu beğendi. O satırlar skill'in 24 Aralık sürümüyle çevrildi. Kalan 19 girdi rafta; Erdem açana kadar başlanmaz.
+Erdem F1KAPI_1 çıktısının tonunu beğendi. O satırlar skill'in 24 Aralık sürümüyle çevrildi. Kalan 19 girdi skill'in 28 Aralık sürümüyle çevrildi.
 
 Önceki girdi ve çıktılar [24 Aralık arşivinde](arsiv/2026-12-24/fable-dosyalari/). Çıktısı gelmemiş ESKI31 girdileri de orada. ESKI31RD'nin 51. parçası da 24 Aralık'ta Erdem'in kararıyla arşive taşındı. İşlenmeyen 17 satırın mevcut onaylı Türkçesi korunuyor.
 
