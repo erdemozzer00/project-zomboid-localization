@@ -4,6 +4,8 @@
 
 F1KAPI_2'den F5SORU_7'ye kalan 19 girdi yeni skill ile Claude'a çevirtildi. Erdem eski ve yeni Türkçeyi yan yana tabloda onayladı. 2.001 satır işlendi: 1.910'u eski Türkçenin yerine geçti, 91'i zaten aynıydı. Paketler: `paketler/F1KAPI`, `F2ILAN`, `F3GRUP`, `F4ZIYARET`, `F5SORU`. Gerçek çoğul hitaplar ve konuşma ağzındaki "-dır" kalıpları paketlerde gerekçesiyle yazılı. [Son kontrol](../rapor/son_kontrol.md) temiz. Oyun ekranında henüz görülmedi.
 
+Araba aküsü işinin iki yazısında "pil" Erdem'in onayıyla "akü" oldu (`paketler/AKU`).
+
 ## 28 Aralık 2026 · Atlanan satırlar
 
 Modun Lua dosyalarında kalıp hiç çevrilmemiş 1.152 satır çevrildi: kapıdaki ziyaretçiler, mektuplar, plan konuşması, bitiş yayını, zırhlı düşman, yol arkadaşı emirleri, harita işaretleri ve Oluşturucu'nun kalan yazıları. Paketler: `paketler/KLKAPI`, `KLSOZ`, `KLYAYIN`, `KLZIRH`, `KLEKRAN`, `KLOLUS`. Erdem tabloyu onayladı. [Son kontrol](../rapor/son_kontrol.md) temiz.
