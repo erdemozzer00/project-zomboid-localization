@@ -29,7 +29,7 @@ Dağılım: Claude (yeni): 3972 · Toplam: 3972
 ### 4. `RD_ALifeLine_2b8777bb5970ec86` — Claude (yeni)
 *Bağlam: kod=ALifeDialogue_scenes_plan_4.lua, fw_ld5_wrkres_d051*
 - **EN:** "Then we siphon from the squad truck, it's ugly but it works"
-- **TR:** 'O zaman ekip aracının deposundan hortumla çekeriz. Pis iş ama görür.'
+- **TR:** 'O zaman ekip aracının deposundan hortumla çekeriz. Pis iş ama işimizi görür.'
 
 ### 5. `RD_ALifeLine_7c3727a1242f41e9` — Claude (yeni)
 *Bağlam: kod=ALifeDialogue_scenes_plan_4.lua, fw_ld5_wrkres_d052*
@@ -2010,7 +2010,7 @@ Dağılım: Claude (yeni): 3972 · Toplam: 3972
 ### 398. `RD_ALifeLine_5d1578e56d758555` — Claude (yeni)
 *Bağlam: kod=ALifeDialogue_scenes_plan_4.lua, fw_ld5_swatplan_e032*
 - **EN:** "Breacher's out of charges, we go with the ram"
-- **TR:** 'Kapıcı ekipte patlayıcı kalmadı. Koçbaşıyla gireceğiz.'
+- **TR:** 'Kapıları patlatan arkadaşta patlayıcı kalmadı. Koçbaşıyla gireceğiz.'
 
 ### 399. `RD_ALifeLine_4309044e130883de` — Claude (yeni)
 *Bağlam: kod=ALifeDialogue_scenes_plan_4.lua, fw_ld5_swatplan_e032*
