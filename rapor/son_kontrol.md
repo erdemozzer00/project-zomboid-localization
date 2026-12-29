@@ -4,7 +4,7 @@ Sonuç: temiz
 
 ## IG_UI.json
 
-- Anahtar: EN 5448 · TR 5439 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 4538
+- Anahtar: EN 5448 · TR 5439 · çevrilmemiş (İngilizce görünür, sorun sayılmaz) 0 · fazla (çıkarıldı) 0 · Lua'dan ek 4539
 - Biçim (sıra, BOM yok, LF): tamam
 - Sorun: 0
 - Çıkarılan anahtarlar: yok
