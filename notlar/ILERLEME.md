@@ -1,5 +1,9 @@
 # İlerleme
 
+## 30 Aralık 2026 · Dışarıda çevrilen 20 girdi
+
+Fable öncesinden kalan 4.859 satır (4.884 anahtar) 20 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. Türkçeye dokunulmadı: 4.313 anahtar değişti, 571'i aynı kaldı. Paketler: `paketler/L1SOHBET` (3.972, plan ve ilk gün sohbetleri, kısa sözler, menü konuşmaları), `L2EKRAN` (615), `L3EKRANLUA` (287), `L4UI` (6), `L5ESYA` (4). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi, `test_*.py` bu ortamda çalıştırılmadı. Fable öncesinden geriye yaklaşık 9.700 satır kaldı.
+
 ## 28 Aralık 2026 · İtibar ekranı
 
 İtibar ekranının 139 yazısı ve NPC'lerin oyuncuya "the Villain" dediği 13 konuşma satırı yenilendi; Erdem tabloyu onayladı. Seviye adları [kararlar](KARARLAR.md) ve [sözlükte](SOZLUK.md). İtibar puanı ayarının açıklamasındaki örnek de ekrandaki adla eşlendi (Haydut). Paketler: `paketler/ITIBAR_UI`, `ITIBAR_IGLUA`, `ITIBAR_RD`, `ITIBAR_SB`. [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi.
