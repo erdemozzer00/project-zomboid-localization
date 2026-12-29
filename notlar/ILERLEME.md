@@ -2,7 +2,7 @@
 
 ## 30 Aralık 2026 · Dışarıda çevrilen 20 girdi
 
-Fable öncesinden kalan 4.859 satır (4.884 anahtar) 20 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. Erdem'in isteğiyle iki satır düzeltildi, gerisine dokunulmadı: 4.313 anahtar değişti, 571'i aynı kaldı. Paketler: `paketler/L1SOHBET` (3.972, plan ve ilk gün sohbetleri, kısa sözler, menü konuşmaları), `L2EKRAN` (615), `L3EKRANLUA` (287), `L4UI` (6), `L5ESYA` (4). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi, `test_*.py` bu ortamda çalıştırılmadı. Fable öncesinden geriye yaklaşık 9.700 satır kaldı. Ayrıca eksik olan `HOME_LEAVE` düğmesi ("Burası benim evim, gitmen lazım.") eklendi: `paketler/L6DUGME`.
+Fable öncesinden kalan 4.859 satır (4.884 anahtar) 20 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. Erdem'in isteğiyle iki satır düzeltildi, gerisine dokunulmadı: 4.313 anahtar değişti, 571'i aynı kaldı. Paketler: `paketler/L1SOHBET` (3.972, plan ve ilk gün sohbetleri, kısa sözler, menü konuşmaları), `L2EKRAN` (615), `L3EKRANLUA` (287), `L4UI` (6), `L5ESYA` (4). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi, `test_*.py` bu ortamda çalıştırılmadı. Fable öncesinden geriye yaklaşık 9.700 satır kaldı. Ayrıca eksik olan `HOME_LEAVE` düğmesi ("Burası benim evim, gitmen lazım.") ve ipucu eklendi: `paketler/L6DUGME`, `L7IPUCU`.
 
 ## 28 Aralık 2026 · İtibar ekranı
 
