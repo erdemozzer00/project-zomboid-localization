@@ -1,5 +1,9 @@
 # İlerleme
 
+## 30 Aralık 2026 · Oyuncunun soruları, 1.600 satır
+
+Konuşma penceresinde oyuncunun söylediği 1.600 satır 6 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. Metinlere dokunulmadı: 1.386 satır değişti, 214'ü aynı kaldı. Paketler: `paketler/M1SORU` (1.269, konuşma açan sorular ve kısa cevaplar), `M2DUGME` (94) ve `M3DUGMELUA` (237, sabit düğmeler). Konuşmadaki “No” artık “Hayır.” oldu; `test_l152.py` ve `test_konusma_agac.py` içindeki beklenen iki metin yeni çeviriye uyduruldu. [Son kontrol](../rapor/son_kontrol.md) temiz. 125 testten 116'sı geçti, yazı tipi dosyası isteyen 9'u bu ortamda çalışmadı. Oyun ekranında görülmedi.
+
 ## 30 Aralık 2026 · Oluşturucu ve tırnak düzeltmeleri
 
 Erdem'in onayıyla arayüzde “No” karşılığı “Hayır” oldu, konuşmada “Olmaz.” kaldı. Oluşturucu'da kıyafet yuvası “Sırt”, önizleme pozu “Nişan alma” olarak ayrıldı. Ortak “Geri” ve “Nişancılık” korundu. Kıyafet çakışması uyarısını L152 eki gösteriyor. [DUZ30UI](../paketler/DUZ30UI.md) · [DUZ30CR](../paketler/DUZ30CR.md)

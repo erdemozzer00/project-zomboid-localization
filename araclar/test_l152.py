@@ -360,7 +360,7 @@ class L152Test(unittest.TestCase):
             assert(w.avatarAnimation.options[1].data == "aim")
             assert(w.children[2].options[1].text == "Nişancılık")
             assert(w.children[3].options[1].text == "Hayır")
-            assert(P.Text.lookup(P.Text.lineKey("No")) == "Olmaz.")
+            assert(P.Text.lookup(P.Text.lineKey("No")) == "Hayır.")
             assert(P.Text.ui("Back") == "Geri")
             assert(C.addLabel({},0,0,"ADD BAG (Back)") == "ADD BAG (Sırt)")
             assert(C.addLabel({},0,0,"Back") == "Back")
