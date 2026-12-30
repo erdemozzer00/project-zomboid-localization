@@ -23,6 +23,10 @@ UIFont = { Small = "Small" }
 LOG, DOSYA_ICERIK = {}, nil
 print = function(s) LOG[#LOG + 1] = tostring(s) end
 openUrl = function(url) ACILAN_ADRES = url end
+OVERLAY = false
+isSteamOverlayEnabled = function() return OVERLAY end
+activateSteamOverlayToWebPage = function(url) OVERLAY_ADRES = url end
+getTexture = function(yol) DOKU_YOLU = yol; return DOKU end
 Translator = { getLanguage = function() return { name = function() return DIL end } end }
 getText = function(k) return METIN[k] or k end
 getTextManager = function() return {
@@ -75,6 +79,7 @@ end
 CIZIM = 0
 function ISPanel:drawRect() CIZIM = CIZIM + 1 end
 function ISPanel:drawRectBorder() CIZIM = CIZIM + 1 end
+function ISPanel:drawTextureScaled(d, x, y, w, h) GORSEL_CIZILDI = d end
 function ISPanel:drawText() CIZIM = CIZIM + 1 end
 function menuKur(inGame)
     local m = eleman(0, 0, 1920, 1080)
@@ -178,13 +183,42 @@ class BilgiKutusuTesti(unittest.TestCase):
         kutu = o.menu.cocuklar[1]
         yazi, kapat, atolye = [kutu.cocuklar[i] for i in (1, 2, 3)]
         self.assertEqual(yazi.text, METIN["UI_ALifeTR_Bilgi_Metin"])
-        self.assertEqual(atolye.baslik, "Steam’de Yamayı Aç")
+        self.assertEqual(atolye.baslik, "Yamayı Beğen")
         self.assertLessEqual(yazi.y + yazi.height, atolye.y)
         self.assertLessEqual(atolye.y + atolye.height, kapat.y)
         self.assertIsNone(o.g.ACILAN_ADRES)
         atolye.tikla(atolye.hedef, atolye)
         self.assertEqual(o.g.ACILAN_ADRES, "https://steamcommunity.com/sharedfiles/filedetails/?id=3833513956")
         self.assertEqual(len(o.menu.cocuklar), 1)
+
+    def test_steam_penceresi_aciksa_sayfa_orada_acilir(self):
+        o = Oyun()
+        o.g.OVERLAY = True
+        o.gir()
+        atolye = o.menu.cocuklar[1].cocuklar[3]
+        atolye.tikla(atolye.hedef, atolye)
+        self.assertEqual(o.g.OVERLAY_ADRES, "https://steamcommunity.com/sharedfiles/filedetails/?id=3833513956")
+        self.assertIsNone(o.g.ACILAN_ADRES)
+
+    def test_gorsel_baslik_ile_metin_arasinda_cizilir(self):
+        o = Oyun()
+        o.g.DOKU = "doku"
+        o.gir()
+        kutu = o.menu.cocuklar[1]
+        g, yazi = kutu.gorsel, kutu.cocuklar[1]
+        self.assertGreaterEqual(g.x, 0)
+        self.assertLessEqual(g.x + g.en, kutu.width)
+        self.assertLess(g.y + g.boy, yazi.y)
+        self.assertLess(kutu.y + kutu.height, 962)
+        o.lua.execute("local k = MainScreen.instance.cocuklar[1]; k.prerender(k)")
+        self.assertEqual(o.g.GORSEL_CIZILDI, "doku")
+        self.assertTrue((KOK / "medya/hazir/mod" / o.g.DOKU_YOLU.split("/")[-1]).is_file())
+
+    def test_gorsel_yoksa_kutu_yine_cikar(self):
+        o = Oyun()
+        o.gir()
+        self.assertIsNone(o.menu.cocuklar[1].gorsel)
+        o.lua.execute("local k = MainScreen.instance.cocuklar[1]; k.prerender(k)")
 
     def test_kucuk_pencerede_metin_kayar_ve_dugmeler_sigar(self):
         o = Oyun()
@@ -235,14 +269,9 @@ class BilgiKutusuTesti(unittest.TestCase):
         self.assertEqual(METIN["UI_ALifeTR_Bilgi_Baslik"], "Selam,")
         self.assertEqual(
             METIN["UI_ALifeTR_Bilgi_Metin"],
-            "A Life Yamasını kullandığın için teşekkür ederim. Yamayı daima güncel tutacağım; "
-            "senin desteğin de bu emeğin önemli bir parçası.\n"
-            "Steam'de bırakacağın bir beğeni, yamanın yıldız almasına katkıda bulunuyor. "
-            "Birkaç saniyeni ayırıp beğeni bırakırsan sevinirim.\n\n"
-            "<PUSHRGB:0.45,0.76,1> Diğer A-Life modlarım <POPRGB>\n"
-            "- Jeem Extension Türkçe Yaması\n"
-            "- A-Life Türkçe Seslendirme\n"
-            "Bunlara da göz atmayı unutma!",
+            "A-Life Türkçe yamasını kullandığın için teşekkür ederim. Birkaç saniyeni ayırarak "
+            "Steam'de beğeni bırakırsan çok müteşekkir olurum, 5 yıldız olmamızı sağlıyor.\n\n"
+            "Diğer A-Life modlarının yamaları için profilime bakmayı unutma.",
         )
         self.assertNotIn("UI_ALifeTR_Bilgi_Surum", METIN)
 

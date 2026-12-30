@@ -3,11 +3,12 @@
 Kullanım: python araclar/workshop_kur.py
 Hedef: C:\\Users\\Erdem\\Zomboid\\Workshop\\ProjectALife_TR
 teslim/ klasöründeki çeviri dosyaları her çalıştırmada yeniden kopyalanır.
-Workshop açıklaması güncellenir; mevcut preview.png korunur ve oyun içi poster onunla eşitlenir. Yeni görsel üretilmez.
+Steam sayfasının başlığı ve açıklaması (medya/hazir/workshop_aciklama.txt) workshop.txt'ye yazılır; mevcut preview.png korunur ve oyun içi poster onunla eşitlenir. Yeni görsel üretilmez.
 """
 import json
 import re
 import shutil
+from datetime import date
 from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
@@ -33,9 +34,36 @@ icon=poster.png
 description={MOD_ACIKLAMASI}
 """
 
-ACIKLAMA_TR = [
-    MOD_ACIKLAMASI,
-]
+# Steam sayfası. Oyun, güncellemede workshop.txt'deki başlık ve açıklamayı Steam'in İngilizce sayfasına yazar
+# (yükleme kodunda dil seçimi yok); Türkçe sayfa Steam'de elle tutulur. MOD_ADI ve MOD_ACIKLAMASI oyun içi mod listesi içindir.
+SAYFA_BASLIGI = "Project A-Life - Türkçe Yama & Çeviri [TR] (Turkish)"
+SAYFA_ACIKLAMASI = KOK / "medya" / "hazir" / "workshop_aciklama.txt"
+EN_SURUM = KOK / "kaynak" / "en" / "SURUM.txt"
+STEAM_ACIKLAMA_SINIRI = 8000  # bayt
+AYLAR = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split()
+
+
+def alife_surumu():
+    """Resmî EN tabanının A-Life sürümü: SURUM.txt'nin en üstteki (en yeni) satırı."""
+    ilk = EN_SURUM.read_text(encoding="utf-8").splitlines()[0]
+    m = re.search(r"\b\d+\.\d+\.\d+\b", ilk)
+    if not m:
+        raise ValueError(f"A-Life sürümü okunamadı: {EN_SURUM}: {ilk}")
+    return m.group()
+
+
+def sayfa_aciklamasi(bugun=None):
+    """Steam sayfası metni; {surum} ve {tarih} paketleme anında doldurulur."""
+    bugun = bugun or date.today()
+    metin = SAYFA_ACIKLAMASI.read_text(encoding="utf-8").strip()
+    for alan, deger in (("{surum}", alife_surumu()), ("{tarih}", f"{bugun.day} {AYLAR[bugun.month - 1]}")):
+        if alan not in metin:
+            raise ValueError(f"{SAYFA_ACIKLAMASI.name} içinde {alan} yok")
+        metin = metin.replace(alan, deger)
+    # Oyun sona Workshop ID / Mod ID satırlarını ekler; ona da yer kalsın
+    if len(metin.encode("utf-8")) > STEAM_ACIKLAMA_SINIRI - 200:
+        raise ValueError("Steam açıklaması çok uzun")
+    return metin
 
 
 def workshop_metaverisi_yaz(ws):
@@ -51,9 +79,9 @@ def workshop_metaverisi_yaz(ws):
     satirlar = [
         f"version={mevcut.get('version', '1')}",
         f"id={mevcut.get('id', ATOLYE_ID)}",
-        f"title={MOD_ADI}",
+        f"title={SAYFA_BASLIGI}",
     ]
-    satirlar.extend(f"description={metin}" for metin in ACIKLAMA_TR)
+    satirlar.extend(f"description={metin}" for metin in sayfa_aciklamasi().split("\n"))
     satirlar.extend([
         f"tags={mevcut.get('tags', ATOLYE_ETIKETLERI)}",
         f"visibility={mevcut.get('visibility', 'public')}",
@@ -106,6 +134,13 @@ def lua_ek():
         if not (KOK / "onayli" / onay).exists():
             continue
         (hedef / ad).write_text(ek_metni(ad), encoding="ascii", newline="\n")
+
+
+def bilgi_gorseli():
+    """Bilgi kutusunun beğeni + beş yıldız görseli → mod klasöründeki kendi adımızı taşıyan media/ui dizini."""
+    hedef = MOD / "common" / "media" / "ui" / "ALifeTurkce"
+    hedef.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(KOK / "medya" / "hazir" / "mod" / "bilgi_begeni.png", hedef / "bilgi_begeni.png")
 
 
 def bilgi_metni():
@@ -228,6 +263,7 @@ def main():
         json.loads(kaynak.read_text(encoding="utf-8"))  # bozuk dosya kopyalanmasın
         shutil.copyfile(kaynak, TR / ad)
     bilgi_metni()
+    bilgi_gorseli()
     lua_ek()
     # Vanilla map symbols persist the translation key across language changes.
     from lua_cikar import h

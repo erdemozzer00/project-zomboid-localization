@@ -20,6 +20,8 @@ local K_BASLIK, K_METIN, K_KAPAT =
     "UI_ALifeTR_Bilgi_Baslik", "UI_ALifeTR_Bilgi_Metin", "UI_ALifeTR_Bilgi_Kapat"
 local K_ATOLYE = "UI_ALifeTR_Bilgi_Atolye"
 local ATOLYE_ADRESI = "https://steamcommunity.com/sharedfiles/filedetails/?id=3833513956"
+-- begeni simgesi + bes yildiz (medya/hazir/mod/bilgi_begeni.png); dosya yoksa kutu gorselsiz cikar
+local GORSEL, GORSEL_ORANI = "media/ui/ALifeTurkce/bilgi_begeni.png", 328 / 48
 
 local function turkce()
     if Ek.turkce == nil then
@@ -35,6 +37,16 @@ local function metin(anahtar)
     return t
 end
 
+-- Oyunun kendi dugmeleri gibi: Steam oyun ici penceresi aciksa orada, degilse tarayicida.
+local function atolyeyiAc()
+    if type(isSteamOverlayEnabled) == "function" and type(activateSteamOverlayToWebPage) == "function"
+        and isSteamOverlayEnabled() then
+        activateSteamOverlayToWebPage(ATOLYE_ADRESI)
+    else
+        openUrl(ATOLYE_ADRESI)
+    end
+end
+
 -- Kutu: zift zemin, ince mavi neon kenar, hafif dis parilti. Her kare yalnizca birkac dikdortgen cizer.
 local Kutu = ISPanel:derive("ALifeTurkce_BilgiKutu")
 
@@ -47,6 +59,8 @@ function Kutu:prerender()
     self:drawRect(0, 0, self.width, self.height, 0.96, 0.03, 0.035, 0.04)
     self:drawRectBorder(0, 0, self.width, self.height, 0.95, g.r, g.g, g.b)
     self:drawText(self.baslik, self.kenar, self.kenar - 2, g.r, g.g, g.b, 1, UIFont.Small)
+    local r = self.gorsel
+    if r then self:drawTextureScaled(r.doku, r.x, r.y, r.en, r.boy, 1, 1, 1, 1) end
 end
 
 local function esitle()
@@ -107,6 +121,17 @@ local function kur()
         yaziBoySiniri = yaziBoySiniri - atolyeBoy
     end
 
+    -- gorsel basligin altinda, ortada; yer darsa cizilmez
+    local gorsel = nil
+    local doku = type(getTexture) == "function" and getTexture(GORSEL) or nil
+    local gorselBoy = math.floor(satir * 1.7)
+    local gorselEn = math.floor(gorselBoy * GORSEL_ORANI)
+    if doku and gorselEn <= icerikEn and yaziBoySiniri - gorselBoy - kenar >= satir * 6 then
+        gorsel = { doku = doku, x = math.floor((genislik - gorselEn) / 2), y = yaziY, en = gorselEn, boy = gorselBoy }
+        yaziY = yaziY + gorselBoy + kenar
+        yaziBoySiniri = yaziBoySiniri - gorselBoy - kenar
+    end
+
     local yazi = ISRichTextPanel:new(kenar, yaziY, icerikEn, 10)
     yazi.defaultFont = UIFont.Small
     yazi.backgroundColor = { r = 0, g = 0, b = 0, a = 0 }
@@ -136,7 +161,7 @@ local function kur()
     kutu.backgroundColor = { r = 0, g = 0, b = 0, a = 0 }
     kutu.borderColor = { r = 0, g = 0, b = 0, a = 0 }
     kutu.neon = { r = 0.20, g = 0.62, b = 1.0 }
-    kutu.baslik, kutu.kenar = baslik, kenar
+    kutu.baslik, kutu.kenar, kutu.gorsel = baslik, kenar, gorsel
     kutu.anchorLeft, kutu.anchorRight, kutu.anchorTop, kutu.anchorBottom = false, true, false, true
     kutu:initialise()
     kutu:addChild(yazi)
@@ -150,9 +175,7 @@ local function kur()
     kutu:addChild(dugme)
 
     if atolyeGorunur then
-        local atolye = ISButton:new(kenar, atolyeY, atolyeEn, dugmeBoy, atolyeMetni, kutu, function()
-            openUrl(ATOLYE_ADRESI)
-        end)
+        local atolye = ISButton:new(kenar, atolyeY, atolyeEn, dugmeBoy, atolyeMetni, kutu, atolyeyiAc)
         atolye.font = UIFont.Small
         atolye.textColor = { r = 0.45, g = 0.76, b = 1, a = 1 }
         atolye.borderColor = { r = 0.20, g = 0.62, b = 1.0, a = 0.9 }

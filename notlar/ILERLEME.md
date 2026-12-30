@@ -1,5 +1,11 @@
 # İlerleme
 
+## 31 Aralık 2026 · Ana menü kutusu ve Steam sayfası
+
+Ana menüdeki bilgi kutusunun metni kısaldı, beğeni ikonu ve 5 yıldız görseli eklendi. "Yamayı Beğen" düğmesi yama sayfasını Steam'in oyun içi penceresinde, pencere kapalıysa tarayıcıda açıyor. Kutu her ana menü girişinde çıkmaya devam ediyor. Erdem görünümü beğendi.
+
+Her güncellemede Steam'in İngilizce sayfasının kısa metne dönmesinin nedeni `workshop.txt` idi. Başlık ve açıklama artık [workshop_aciklama.txt](../medya/hazir/workshop_aciklama.txt) dosyasından geliyor, tarih ve A-Life sürümü paketlemede doluyor. Kutunun 17, sayfanın 3 testi geçti; yerel Workshop paketi yenilendi. Steam yüklemesi yapılmadı.
+
 ## 30 Aralık 2026 · Oyuncunun soruları, 1.600 satır
 
 Konuşma penceresinde oyuncunun söylediği 1.600 satır 6 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. Metinlere dokunulmadı: 1.386 satır değişti, 214'ü aynı kaldı. Paketler: `paketler/M1SORU` (1.269, konuşma açan sorular ve kısa cevaplar), `M2DUGME` (94) ve `M3DUGMELUA` (237, sabit düğmeler). Konuşmadaki “No” artık “Hayır.” oldu; `test_l152.py` ve `test_konusma_agac.py` içindeki beklenen iki metin yeni çeviriye uyduruldu. [Son kontrol](../rapor/son_kontrol.md) temiz. 125 testten 116'sı geçti, yazı tipi dosyası isteyen 9'u bu ortamda çalışmadı. Oyun ekranında görülmedi.
