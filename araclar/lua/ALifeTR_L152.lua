@@ -566,8 +566,9 @@ local function clothingCollision(item, found)
     local first = found[1]
     local name = item.label
     if name == nil or name == "" then name = ProjectALife.ClothingAdvisor.nameOf(item.id) end
+    local slot = first.slot == "Back" and lookup("Back", "alifetr.creator.slot") or lookup(first.slot)
     local text = filled("{item} collides with {other} ({slot} slot).",
-        { item = name, other = first.name, slot = lookup(first.slot) or first.slot })
+        { item = name, other = first.name, slot = slot or first.slot })
     if text == nil then return nil end
     local wasSame = "Both use the same body location."
     if first.same then

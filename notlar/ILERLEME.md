@@ -1,5 +1,13 @@
 # İlerleme
 
+## 30 Aralık 2026 · Oluşturucu ve tırnak düzeltmeleri
+
+Erdem'in onayıyla arayüzde “No” karşılığı “Hayır” oldu, konuşmada “Olmaz.” kaldı. Oluşturucu'da kıyafet yuvası “Sırt”, önizleme pozu “Nişan alma” olarak ayrıldı. Ortak “Geri” ve “Nişancılık” korundu. Kıyafet çakışması uyarısını L152 eki gösteriyor. [DUZ30UI](../paketler/DUZ30UI.md) · [DUZ30CR](../paketler/DUZ30CR.md)
+
+[DUZ30RD](../paketler/DUZ30RD.md) ile 169 repliğe yalnız eksik tırnak eklendi (137 açılış, 32 kapanış). 82'si arşiv çıktısıyla birebir eşleşti, kalan 87'si metne göre tamamlandı. RadioData'da tek sayıda çift tırnak içeren satır kalmadı. Harici aktarım aracı artık yalnız tüm satırı saran tek çifti çıkarıyor.
+
+125 test geçti (161,86 saniye). [Son kontrol](../rapor/son_kontrol.md) temiz. Yerel Workshop 2.00 paketindeki 16 dosya doğrulandı. IG_UI, RadioData, Creator ve L152 değişti. Workshop kopyasıyla 169 replik iki cinsiyet için ve Oluşturucu seçenekleri Lua üzerinden denendi. Oyun ekranında denenmedi. Steam yüklemesi yapılmadı.
+
 ## 30 Aralık 2026 · Dışarıda çevrilen 20 girdi
 
 Fable öncesinden kalan 4.859 satır (4.884 anahtar) 20 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. Erdem'in isteğiyle iki satır düzeltildi, gerisine dokunulmadı: 4.313 anahtar değişti, 571'i aynı kaldı. Paketler: `paketler/L1SOHBET` (3.972, plan ve ilk gün sohbetleri, kısa sözler, menü konuşmaları), `L2EKRAN` (615), `L3EKRANLUA` (287), `L4UI` (6), `L5ESYA` (4). [Son kontrol](../rapor/son_kontrol.md) temiz; oyun ekranında görülmedi, `test_*.py` bu ortamda çalıştırılmadı. Fable öncesinden geriye yaklaşık 9.700 satır kaldı. Ayrıca eksik olan `HOME_LEAVE` düğmesi ("Burası benim evim, gitmen lazım.") ve ipucu eklendi: `paketler/L6DUGME`, `L7IPUCU`.

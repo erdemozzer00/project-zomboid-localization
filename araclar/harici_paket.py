@@ -1519,6 +1519,14 @@ def noktalama_orani(metinler):
     return sum(1 for m in metinler if NOKTALAMA.search(m)) / max(1, len(metinler))
 
 
+def dis_tirnagi_temizle(metin):
+    """Yalnız bütün satırı saran tek çifti çıkar. Replik içindeki alıntıları koru."""
+    metin = metin.strip()
+    if re.fullmatch(r'"[^"]*"|“[^“”]*”', metin):
+        return metin[1:-1].strip()
+    return metin
+
+
 def al(paket, dosyalar, zorla=False, ad=None, claude=False):
     harita = oku(KOK / "paketler/haritalar" / f"{paket}_harita.json")
     beklenen = harita["satirlar"]
@@ -1594,7 +1602,7 @@ def al(paket, dosyalar, zorla=False, ad=None, claude=False):
         for i in range(bas, son + 1):
             k, en, yer = beklenen[str(i)]
             tr, _, not_ = gelen[str(i)].partition("##")
-            tr = tr.strip().strip('"“”').strip()
+            tr = dis_tirnagi_temizle(tr)
             if harita.get("_satir_sonu"):  # girdide '\n' yazılan satır sonu geri çevrilir
                 tr = tr.replace("\\n", "\n")
             not_ = re.sub(r"^\s*not\s*:\s*", "", not_, flags=re.I).strip()

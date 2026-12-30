@@ -331,6 +331,41 @@ class L152Test(unittest.TestCase):
             assert(creator.shortItemName("none") == "none")
         """)
 
+    def test_creator_scoped_pose_slot_and_no(self):
+        self.start(runtime=Lua51Runtime)
+        self.lua.execute("""
+            local P = ProjectALife
+            local function combo(data, text)
+                return {addOptionWithData = function() end, options = {{data=data, text=text}}}
+            end
+            P.CreatorScreen = {
+                addLabel = function(_, _, _, label) return label end,
+                open = function()
+                    local poses = combo("aim", "Aiming")
+                    local skill = combo("aiming", "Aiming")
+                    local ready = combo("no", "No")
+                    local window = {avatarAnimation=poses, children={poses,skill,ready}, prerender=function() end}
+                    P.CreatorScreen.window = window
+                    return window
+                end
+            }
+        """)
+        self.lua.execute(ek_metni("ALifeTR_Creator.lua"))
+        self.lua.execute("""
+            local P, C = ProjectALife, ProjectALife.CreatorScreen
+            local w = C.open()
+            for i=1,16 do w:prerender() end
+            assert(not ALifeTurkce_Creator.kapali)
+            assert(w.avatarAnimation.options[1].text == "Nişan alma")
+            assert(w.avatarAnimation.options[1].data == "aim")
+            assert(w.children[2].options[1].text == "Nişancılık")
+            assert(w.children[3].options[1].text == "Hayır")
+            assert(P.Text.lookup(P.Text.lineKey("No")) == "Olmaz.")
+            assert(P.Text.ui("Back") == "Geri")
+            assert(C.addLabel({},0,0,"ADD BAG (Back)") == "ADD BAG (Sırt)")
+            assert(C.addLabel({},0,0,"Back") == "Back")
+        """)
+
     def test_creator_outfit_badge_leaves_room_after_the_translated_title(self):
         self.lua.execute("""
             unpack = table.unpack
@@ -678,6 +713,9 @@ class L152Test(unittest.TestCase):
             assert(not confirmed)
             modalAct(modalSubject, {internal = 'YES'})
             assert(confirmed and view:guard(coat, false, function() end) == false)
+            view.collision = function() return {{name = 'Bag', slot = 'Back', same = true}} end
+            assert(view:guard({id='pack', label='Pack'}, false, function() end))
+            assert(modalText:find('Collision Pack, Bag, Sırt.', 1, true), modalText)
             local label, reason = {}, 'the save could not start'
             P.CreatorScreen.paintSaveStatus(label, 'SAVE FAILED: ' .. reason, 'error')
             assert(label.text == 'Save ' .. P.Text.ui(reason) and label.tone == 'error')

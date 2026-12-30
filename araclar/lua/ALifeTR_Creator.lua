@@ -368,11 +368,26 @@ local function profilBasliginiCevir(window)
     end
 end
 
+local function pencereYazilari(w)
+    -- The pose and the combat skill share the English label but not the option id.
+    local poses = w.avatarAnimation and w.avatarAnimation.options
+    if type(poses) == "table" then
+        for _, option in ipairs(poses) do
+            if type(option) == "table" and option.data == "aim" and option.text == "Aiming" then
+                yerinde(option, "text", function(s)
+                    return ProjectALife.Text.ui(s, nil, "alifetr.creator.pose")
+                end)
+            end
+        end
+    end
+    gez(w, 0)
+    profilBasliginiCevir(w)
+end
+
 local function pencere(w)
     if type(w) ~= "table" or w.ALifeTurkcePencere then return end
     w.ALifeTurkcePencere = true
-    gez(w, 0)
-    profilBasliginiCevir(w)
+    pencereYazilari(w)
     local asil = w.prerender
     if type(asil) ~= "function" then return end
     -- Sekme değişince yeni öğeler eklenir: birkaç karede bir yeni öğeleri de sar
@@ -380,10 +395,7 @@ local function pencere(w)
         if not Ek.kapali then
             Ek.kare = Ek.kare + 1
             if Ek.kare % 15 == 0 then
-                local ok, hata = pcall(function()
-                    gez(self, 0)
-                    profilBasliginiCevir(self)
-                end)
+                local ok, hata = pcall(pencereYazilari, self)
                 if not ok then kapat(hata) end
             end
         end
@@ -542,6 +554,13 @@ local function kur()
     local asilEtiket = Creator.addLabel
     if type(asilEtiket) == "function" then
         Creator.addLabel = function(panel, x, y, label, ...)
+            -- Outfit health proposals contain a slot name, never a navigation action.
+            if not Ek.kapali and turkce() and type(label) == "string"
+                    and (label:match("^ADD ") or label:match("^REMOVE ") or label:match("^REPLACE "))
+                    and label:find("(Back)", 1, true) then
+                local slot = ProjectALife.Text.ui("Back", nil, "alifetr.creator.slot")
+                label = label:gsub("%(Back%)", "(" .. slot .. ")", 1)
+            end
             if not Ek.kapali and turkce() and (label == "Eyeshadow" or label == "OUTFIT SETS") then
                 label = sor(label)
             end
