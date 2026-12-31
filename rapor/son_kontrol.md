@@ -8,7 +8,7 @@ Sonuç: temiz
 - Biçim (sıra, BOM yok, LF): tamam
 - Sorun: 0
 - Çıkarılan anahtarlar: yok
-- EN ile aynı kalanlar (46, özel ad/kısaltma olmalı):
+- EN ile aynı kalanlar (52, özel ad/kısaltma olmalı):
   - IGUI_ALifeUI_33e717824e1e5277: [A-LIFE] Project A-Life
   - IGUI_ALifeUI_030adc053ed64d3e: Project A-Life
   - IGUI_ALifeUI_70f25d21644d3acc: Tackett Hollow
@@ -24,7 +24,9 @@ Sonuç: temiz
   - IGUI_ALifeUI_45ea72336e988bc1: Normal
   - IGUI_ALifeUI_63614c2000a66fae: Project A-Life {version}
   - IGUI_ALifeUI_20d9e3923dee0673: Arianne
+  - IGUI_ALifeUI_0abfba63311be92c: TAG {label}
   - IGUI_ALifeUI_7c8646c95ba0f65d: Heli
+  - IGUI_ALifeUI_2a73d50501f6136f: Hardcore
   - IGUI_ALifeUI_476c72587b19582d: Nell Brannock
   - IGUI_ALifeUI_59d4c0444ac8e38e: Cass Brannock
   - IGUI_ALifeUI_2e557b6a0062a6e3: Harlan Voss
@@ -35,6 +37,8 @@ Sonuç: temiz
   - IGUI_ALifeUI_7c8aa9d45cb36338: Pell
   - IGUI_ALifeUI_099b33743fae6343: Orrin Fitch
   - IGUI_ALifeUI_0505e8ba1296a688: Ingrid Solheim
+  - IGUI_ALifeUI_1de96edf6a3a23f0: Sister Wren
+  - IGUI_ALifeUI_17cc89ce141afcfe: Brother Ansel
   - IGUI_ALifeUI_4b5802c474c191cc: {dir}, {dist}
   - IGUI_ALifeUI_6cc1d5491d22d567: Piper Lund
   - IGUI_ALifeUI_33b2650b27c2a91f: Wes Lund
@@ -50,8 +54,10 @@ Sonuç: temiz
   - IGUI_ALifeUI_50dcf4f928199eb8: Seneca
   - IGUI_ALifeUI_01ae59080414d0df: Marcus Aurelius
   - IGUI_ALifeUI_54276d050724664b: Nietzsche
+  - IGUI_ALifeHint_tier_tank: Tank
   - IGUI_ALifeUI_28da47e7725495cc: {slot}: {name}
   - IGUI_ALifeUI_2d7f7dad1f4ca4b4: Shinto Project
+  - IGUI_ALifeUI_7d84f58b1bd5d666: Juggernaut
   - IGUI_ALifeUI_46641caa6fab614c: A-Life HUD
   - IGUI_ALifeUI_3ee2e2dd0720437b: {name}: {where}
   - IGUI_ALifeUI_4ac6997262021b7d: {name}: {dist} {dir}

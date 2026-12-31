@@ -1,0 +1,109 @@
+128 | Oluşturucu nedir
+129 | Oluşturucu, A-Life NPC'lerini meydana getiren her şeyi düzenlediğin yerdir. Fraksiyonlar (gruplar) ve üye şablonları (bir grubun tek tek NPC'leri) kurarsın: adlarını, görünüşlerini, silahlarını, davranışlarını, ilişkilerini ve ne sıklıkla ortaya çıkacaklarını belirlersin.
+130 | Asıl iş NPC AYARLARI sekmesinde döner. Solda fraksiyon listesi, ortada seçili fraksiyonun üye şablonları, sağda da canlı karakter önizlemeli düzenleyici var. FRAKSİYON AYARLARI sekmesinde seçili fraksiyonun kuralları durur. Küçük ekranda üç sütun üç sekmeye dönüşür: FRAKSİYONLAR, ÜYELER ve DÜZENLEME + MODEL.
+131 | Oluşturucu'yu ana menüdeki A-Life kartından, duraklatma menüsündeki A-Life Oluşturucu düğmesinden ya da Seçenekler, Tuş Atamaları kısmında belirlenen tuşla (varsayılanı Insert) açabilirsin. Çok oyunculu sunucuda onu yalnızca yönetici kullanabilir.
+132 | Değiştirdiğin her şey az sonra kendiliğinden kaydedilir. Sade bir açıklama görmek için ayarın üstüne gel. Escape önce bu kılavuzu, sonra Oluşturucu'yu kapatır. Sol üstteki YARDIM düğmesi bu kılavuzu istediğin zaman yeniden açar.
+133 | Fraksiyon kurmak
+134 | 1. FRAKSİYON LİSTESİ üzerinde + YENİ (ya da + YENİ FRAKSİYON) düğmesine bas. Yeni Fraksiyon adlı bir fraksiyon oluşur ve ayarları açılır.
+135 | 2. KİMLİK sekmesinde ona bir ad, kategori ve açıklama ver. Bilinmeyen fraksiyona tutum, ilişki belirlemediğin fraksiyonlara karşı takınılan tutumdur; başlangıçta Düşman olur.
+136 | 3. Oyuncuya, öteki fraksiyonlara ve koca klasörlere nasıl davranacağını söylemek için İLİŞKİLER kısmını aç (bkz. İlişkiler ve tutumlar).
+137 | 4. Kendiliğinden ortaya çıkıp çıkmayacağını, ne sıklıkla, ne zaman ve nerede çıkacağını seçmek için ORTAYA ÇIKMA kısmını aç (bkz. Ortaya çıkma kuralları). TAKVİYE kısmı, timlerinin destek çağırıp çağırmayacağını ve nasıl çağıracağını belirler.
+138 | 5. KADRO düğmesiyle çalışma ekranına dön ve üye ekle. Üyesi olmayan fraksiyonun ortaya çıkaracak kimsesi yoktur.
+139 | Fraksiyon listesinde FRAKSİYONU ÇOĞALT bir fraksiyonu tüm NPC'leriyle kopyalar, SİL ise seçili olanı onay aldıktan sonra kaldırır. KODU KOPYALA fraksiyonu bir arkadaşına ya da Discord'a yapıştırabileceğin bir paylaşım koduna çevirir, KOD YÜKLE de panondaki koddan fraksiyon ekler. FRAKSİYONLARI SIFIRLA, hazır fraksiyonları modla geldikleri hale döndürür ve senin kurduklarına dokunmaz.
+140 | Üye oluşturmak
+141 | Bir fraksiyon seç, sonra ÜYE ŞABLONLARI sütununda + YENİ ÜYE düğmesine bas. Yeni şablon seçilir ve düzenlemeye hazır olur. Sevdiğin bir üyenin çeşitlemesini yapmanın en hızlı yolu NPC'Yİ ÇOĞALT. Düzenleyicinin üstündeki ok düğmeleri üyeler arasında gezer ve önce kaydeder. Kadro uzunsa arama kutusu ile TÜMÜ, MENZİLLİ, YAKIN DÖVÜŞ ve SORUNLU düğmeleri işini görür.
+142 | Düzenleyicide yedi sekme var: KİMLİK, GÖRÜNÜM, YÜZLER, TEÇHİZAT, ÇATIŞMA, DAVRANIŞ ve MODÜLLER.
+143 | KİMLİK, kişinin kendisidir. Başta Görünen ad ve Cinsiyet gelir. NPC adı, adın nereden geleceğini seçer: cinsiyete uyan rastgele bir ad (varsayılan), rastgele erkek adı, rastgele kadın adı ya da bu şablondaki her NPC'ye yazdığın adı veren Sabit ad. Rastgele seçeneklerde oluşturulan her NPC kendi adını alır ve bu ad dünyada bir daha tekrarlanmaz. Sabit ad boş kalırsa rastgele ad kullanılır.
+144 | Etiket, üyenin işini anlatır. Sınıf, üyenin tehdit altında nasıl davranacağını belirler: en kolay Sivil korkar, İşçi ve Kurtarma daha zor korkar, Polis, Asker ve Suçlu ise soğukkanlı kalır. Fraksiyonla aynı seçeneği fraksiyonun sınıfını izler.
+145 | Grupta Çıkma Ağırlığı (Yaygın, Seyrek, Nadir, Çok nadir, Hiç çıkmaz), bu şablonun kendi fraksiyonu içinde ne sıklıkla seçileceğini belirler. Nadir ve Çok nadir, uzmanların timi doldurmasını önler. Etiket süz ve Notlar kendi düzenin içindir.
+146 | Kıyafetler ve silahlar
+147 | GÖRÜNÜM: ten rengini, saçı ve sakalı seç, sonra A'dan F'ye en fazla altı kıyafet takımı hazırla. Kullanılmasını istediğin her takımda Bu takımı oluşturmada kullan kutusunu işaretle; yalnızca işaretli takımlar seçilir. Bir takımı mevsimle sınırlayabilirsin (Her mevsim, Yalnızca ilkbahar, Yalnızca yaz, Yalnızca sonbahar ya da Yalnızca kış). Mevsimlik takım, kendi mevsiminde her mevsimlik takımların yerini alır. Mevsim, NPC giydirilirken ve yaşadığı sürece dışarıdaki sıcaklığa göre belirlenir (tarih yalnızca 4 ile 22 C arasında ilkbaharı mı sonbaharı mı seçeceğine karar verir).
+148 | VÜCUT YUVALARI altında bir yuvaya tıklayıp simge kataloğunu aç, önizlemek için bir eşyaya tıkla, seçimi tutmak için UYGULA düğmesine bas. Yuvada en fazla dört rastgele seçenek tutmak için Birden çok seçeneğe izin ver ayarını aç. EŞYANIN KENDİ RENGİ ile eşyayı olduğu gibi bırak ya da ÖZEL RENK seç. VARYASYONU ÖNİZLE açık takımlar arasında sırayla gezer.
+149 | YÜZLER, başka modlardan gelen yüz kaplamalarını sunar. Seçenekler yalnızca onları sağlayan mod açıkken görünür.
+150 | TEÇHİZAT: BİRİNCİL ateşli silahı, TABANCA ve YAKIN DÖVÜŞ / KEMER silahını aynı yolla seç, her biri için en fazla dört rastgele seçenek koyabilirsin. MÜHİMMAT tek tek mermiyle değil, dolu şarjörle sayılır. Sınırsız mermi, şarjör doldurma sınırını kaldırır; Ölünce şarjör bıraksın ayarı ve şansı da ganimet olarak ne alınacağını belirler. ATEŞLİ SİLAH EKLENTİLERİ dürbün, nişangah ve diğer parçaları ayarlar.
+151 | ÇATIŞMA sekmesinde Can, Güç, Dayanıklılık ve Farkındalık, oyunculara ve zombilere karşı nişan isabeti, verilen ve engellenen hasar, bir de ölünce nelerin düşeceği (silah ve zırhın düşme şansı ve durumu) yer alır.
+152 | Davranış, sınıf ve modüller
+153 | DAVRANIŞ sekmesi: Davranış profili; öncelikleri, çatışma tarzını ve izinli yetenekleri içeren temel pakettir, altındaki özet de ne yaptığını açıkça yazar. Temel taktik tek bir uzmanlık rolü ekler: Yok, Lider, Silahşor, Sıhhiye, Keskin nişancı, Gizlilik ya da Pusucu. Çatışmaya hazır, NPC'nin işe silahlı ve hazırlıklı başlayıp başlamayacağına karar verir (Varsayılan, Evet, Hayır ya da Karışık).
+154 | Ses profili; uyarılarda, çatışma tepkilerinde ve ölüm seslerinde kullanılan ses paketini seçer. SESİ DENE seçili tepkiyi dinlemen için çalar; davranışı değiştirmez.
+155 | Sınıf (KİMLİK sekmesi), Ölülerden korkma yeteneğinin kimi etkileyeceğini belirler: Sivil üyeler, daha zor olsa da Kurtarma ve İşçi üyeler, uzaktaki zombilere bulaşmaz ve çok fazlası yaklaşınca grupça kaçar. Polis, Asker ve Suçlu üyeler ise soğukkanlı kalır. Dünyadaki Korku ayarı da geçerlidir.
+156 | MODÜLLER sekmesi (NPC YETENEKLERİ): her yetenek Devral, Açık ya da Kapalı olabilir. Devral fraksiyon ayarını kullanır; Açık ve Kapalı yalnızca bu NPC için geçerlidir. Yetenekler EMİRLER, TEHLİKEYE TEPKİ, ÇATIŞMADA HAREKET, HAYATTA KALMA VE GÜNLÜK DÜZEN ve KANUNSUZ DAVRANIŞ başlıklarında toplanır. HEPSİNİ DEVRALA DÖNDÜR bu NPC'nin özel ayarlarını temizler, YETENEKLERİ FRAKSİYONA UYGULA ise bu NPC'nin yetenek seçimlerini tüm fraksiyona uygular.
+157 | Herkes için tek seferde varsayılan belirlemek istersen FRAKSİYON AYARLARI altındaki VARSAYILAN DAVRANIŞ kısmını kullan. NPC'nin kendi özel ayarı fraksiyon varsayılanından üstündür, dünya (Sandbox) ayarları da ayrıca geçerlidir. Mesela dünyadaki Kaçma ayarı kapalıyken üye kaçamaz.
+158 | İlişkiler ve tutumlar
+159 | FRAKSİYON AYARLARI altındaki İLİŞKİLER, bu fraksiyonun başkalarına nasıl davranacağını belirler. Tutumlar: Müttefik, Dost, Tarafsız, Mesafeli ve Düşman.
+160 | Üç görünüm var. FRAKSİYONA GÖRE, öteki her fraksiyon için bir satır gösterir: devralınan tutumu kullanmak için satırı Varsayılan halinde bırak ya da kendin belirle. KLASÖRE GÖRE, bir klasördeki tüm fraksiyonlara karşı tek tutum belirler (bkz. Klasörler). MESLEĞE GÖRE, oyuncuya karşı tutumu onun mesleğine göre belirler.
+161 | Üstteki OYUNCU satırı sana karşı şu anki tutumu gösterir, DURUMU YENİLE de çalışan dünyadan güncel değeri ister.
+162 | ORTAYA ÇIKMA sekmesindeki Oyuncuya tutum, fraksiyon seninle karşılaştığında kullanılan tutumdur. Dost ve tarafsız fraksiyonlar doğal olarak ortaya çıkabilir. İzciler, pusular ve baskınlar için düşman bir fraksiyon gerekir.
+163 | Bilinmeyen fraksiyona tutum (KİMLİK sekmesi), başka hiçbir yerde belirtmediğin fraksiyonlar için kullanılan yedek tutumdur.
+164 | Ortaya çıkma kuralları
+165 | ORTAYA ÇIKMA sekmesi, ORTAYA ÇIKMA KURALI: fraksiyon dünyada kendi kendine görünsün istiyorsan Kendiliğinden ortaya çıksın kutusunu işaretle. Çıkma ağırlığı öteki fraksiyonlara göre ölçülür, yüzde değildir; sıfır yaparsan kendiliğinden ortaya çıkmaz. Karşılaşmaların genel sıklığını oyun ayarları (Sandbox) belirler.
+166 | Oyun günü, fraksiyonun görünebileceği ilk ve son günü belirler (ilk gün 0'dır; ucu açık kalsın istiyorsan o tarafı boş bırak). Etkin saatler, yeni karşılaşmaların ne zaman başlayabileceğine karar verir. Zaten dışarıda olan timler işini bitirir.
+167 | GRUP BÜYÜKLÜĞÜ ile yalnız gezenleri, grupları ya da ikisini birden seçebilir, büyüklük aralıklarını ve ağırlıklarını ayarlayabilirsin.
+168 | İZİNLİ KARŞILAŞMALAR ve yer seçimi (Her yer, Seçili kasabalar, Yalnızca kırsal, Yollar ve otoyollar ya da Belirli bina türleri), fraksiyonu hangi tür olayların nerede kullanabileceğini sınırlar. Hiçbir karşılaşma seçili değilse fraksiyonun doğal karşılaşması olmaz.
+169 | Üye şablonundaki Grupta Çıkma Ağırlığı ayrı bir ayardır: yalnızca aynı fraksiyonun üyeleri arasında seçim yapar.
+170 | Klasörler ve klasör özel ayarı
+171 | Klasörler uzun fraksiyon listesini derli toplu tutar. YENİ KLASÖR düğmesine bas, bir ad yaz ve OLUŞTUR de.
+172 | KLASÖRÜ SİL, onay aldıktan sonra klasördeki tüm fraksiyonları ve onların bütün NPC'lerini de siler. Dikkatli kullan.
+173 | Klasör özel ayarı: İLİŞKİLER kısmındaki KLASÖRE GÖRE görünümünde koca bir klasör için tutum seç, içindeki her fraksiyon onu anında alır. FRAKSİYONA GÖRE görünümünde bu satırlar, klasör adını taşıyan bir KLASÖR rozetiyle durur. İstisna yapmak için yalnızca o satırı değiştir.
+174 | Kaydetme
+175 | Kaydetme otomatiktir. Düzenleyicinin altındaki durum yazısı ne olup bittiğini gösterir: KAYDEDİLDİ, KAYDEDİLMEDİ - OTOMATİK KAYIT, KAYDEDİLİYOR ya da kırmızı bir hata mesajı.
+176 | ŞİMDİ KAYDET (ya da Ctrl+S) hemen kaydeder. Oluşturucu'yu kapatmak ve başka üyeye geçmek de önce kaydeder.
+177 | Oluşturucu'yu kapatırken ya da üye değiştirirken kaydın bitmesi beklenmez: NPC arka planda yazılmaya devam eder ve iş bitene kadar ana menüde NPC kaydediliyor... yazar. KAYDEDİLİYOR - BİTİNCE TEKRAR DENE yazısı, bitmiş dosyaya ihtiyaç duyan bir işlemin (ŞİMDİ KAYDET, yeni, kopyala, sil, dışa aktar ya da eşitle) değişikliklerini korumak için bekletildiği anlamına gelir. Hiçbir şey kaybolmaz. Yazının KAYDEDİLDİ olmasını bekle, sonra işlemi yeniden yap.
+178 | NPC kaydedilemedi. Değişikliklerin hala açık. gibi kırmızı bir mesaj, kaydın başarısız olduğunu gösterir. Değişikliklerin ekranda durur, ŞİMDİ KAYDET düğmesine yeniden bas. Geçersiz bir fraksiyon alanı da sen düzeltene kadar mesajını aynı yerde gösterir.
+179 | Oluşturucu çalışan bir oyunun içinde açıldığında SUNUCUYA GÖNDER kataloğunu sunucuya yollar. Sol alttaki yazı SUNUCUYA GÖNDERİLDİ der ya da neden başarısız olduğunu söyler.
+180 | Oyunda deneme
+181 | Bir değişikliği kontrol etmek için yeni bir NPC oluştur. Zaten var olan NPC'ler ilk yapıldıkları halde kalır.
+182 | Düzenleyicideki karakter önizlemesi ve SESİ DENE için oyunun açık olmasına hiç gerek yok.
+183 | İpuçları
+184 | Adlar: fraksiyonlara kısa ve anlaşılır adlar ver, ne olduklarını kategori ve açıklamayla belirt. Üyeleri sonradan bulabilmek için onlara net bir Görünen ad ve sıhhiye, tüfek ya da tüccar gibi Etiket süz etiketleri ver.
+185 | Ağırlıklar: her yerde Yaygın ile başla, uzmanlar için Seyrek ve Nadir kullan. Ağırlıklar görecelidir; üç Yaygın üyenin yanındaki tek bir Nadir üye aşağı yukarı on altıda bir seçilir.
+186 | Önce sağlam bir üye kur, sonra NPC'Yİ ÇOĞALT ile kopyalayıp yalnızca farklı olan yerleri değiştir.
+187 | Her seferinde tek bir şey değiştir ve sonucu görmek için yeni bir NPC oluştur.
+188 | Emeğini paylaş: fraksiyonda KODU KOPYALA, herkesin KOD YÜKLE ile yükleyebileceği bir kod üretir. Klasörlerde de KODU PAYLAŞ düğmesi var.
+189 | Nereden yardım alınır
+190 | Sorular, hata bildirimleri ve fraksiyon paylaşmak için adres A-Life Discord'u. Oluşturucu'nun üstündeki ya da bu pencerenin altındaki A-LIFE DISCORD'UNA KATIL düğmesine bas. Bağlantı: discord.gg/alife (https://discord.gg/alife).
+191 | Tarayıcı ya da Steam arayüzü açılamazsa, bağlantıyı kopyalayabilmen için küçük bir kutu çıkar. Bu pencerenin altındaki BAĞLANTIYI KOPYALA onu panona kopyalar.
+192 | Sorun bildirirken neyi düzenlediğini söyle, konu bir fraksiyonsa paylaşım kodunu da yapıştır.
+193 | Bu kılavuz yalnızca ilk seferde kendiliğinden açıldı. Sol üstteki YARDIM düğmesiyle istediğin zaman yeniden açabilirsin.
+194 | ? YARDIM
+195 | Oluşturucu'nun her bölümünü anlatan kısa bir kılavuz.
+196 | A-LIFE DISCORD'UNA KATIL
+197 | Bağlantı panoya kopyalandı.
+198 | Bağlantıyı elle kopyala: discord.gg/alife
+199 | Bu kılavuz yalnızca ilk seferde kendiliğinden açılır.
+200 | OLUŞTURUCU NASIL KULLANILIR
+201 | ÖNCEKİ
+202 | SONRAKİ
+203 | Bu şablonun her NPC'si için ad
+204 | ZİYARETÇİ
+205 | FRAKSİYON DEĞİŞMEDİ - KAYDEDİLEMEDİ
+206 | Bu fraksiyon yalnız ziyaretçi olsun mu? Açık dünyada artık ortaya çıkmayacak.
+207 | Bu fraksiyon açık dünyaya dönsün mü?
+208 | KLASÖRE GÖRE
+209 | MESLEĞE GÖRE
+210 | FRAKSİYONA GÖRE
+211 | Klasördeki her fraksiyona tek tutum. Birini değiştirene kadar satırlarının yerine geçer.
+212 | Oyunculara mesleğe göre tutum. Karşılaşmalar yine oyuncuya tutuma göre belirlenir.
+213 | Her fraksiyona tutum. Klasör özel ayarı olanda klasör görünür; istisna için satırı değiştir.
+214 | Klasör ara...
+215 | Meslek ara...
+216 | Fraksiyon adı ara...
+217 | blok {bloc}
+218 | bilinmeyen fraksiyonlar
+219 | oluşturma işareti
+220 | oyuncuya tutum
+221 | Varsayılan ({word} - {why})
+222 | Varsayılan ({word})
+223 | OYUNCU  -
+224 | DURUMU YENİLE
+225 | KLASÖR  {name}
+226 | KLASÖR ÖZEL AYARI
+227 | BURADA AYARLI
+228 | Karışık ({set}/{count})
+229 | {count} fraksiyon
+230 | {count} fraksiyon  -  özel ayar: {set}
+231 | Özel ayar yok
+232 | CANLI
+233 | MESLEĞİN ({name})
+234 | ÇEVRİMDIŞI VARSAYILAN
+235 | OYUNCU  {value}  /  {source}
+236 | İtfaiyeci

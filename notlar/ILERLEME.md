@@ -1,5 +1,18 @@
 # İlerleme
 
+## 31 Aralık 2026 · Dışarıda çevrilen 56 girdi
+
+Yeni skill'i görmemiş 12.806 satır 56 girdiye bölündü; Erdem bunları yeni skill ile dışarıda çevirtti ve kalitesini kendisi kontrol etti. 12.784 satır metne dokunulmadan işlendi: 10.734'ü değişti, 2.050'si aynı kaldı. Paketler: `paketler/N1OYUNCU` (3.854, oyuncunun cevapları, misafire sorular, Astra'dan kalan 347 misafir cevabı), `N2GORUNEN` (732), `N3SORU` (5.302, elle yazılan soruların cevapları), `N4ESIR` (37), `N5EKRAN` (663), `N6EKRANLUA` (504), `N7OLUSTURUCU` (1.669), `N8DUNYA` (45), `N9TUS` (2).
+
+Teknik çakışma çıkaran 22 satırda önceki onaylı Türkçe kaldı, gelen metni alıp almamak Erdem'in kararı:
+
+- Görev takip kutusundaki pusula kısaltmaları KD, KB, GD, GB (gelen “KUZEYDOĞU” gibi uzun adlar küçük daireye sığmıyor) ve Oluşturucu'daki dar “Far” etiketi (gelen “Göz farı”).
+- GM listesinde “Ağır Silahçı” (gelen “Nişancı”, yanındaki seçenekle aynı ad oluyordu).
+- Başka bir açıklamanın eski adıyla andığı düğme ve seçenekler: Çok bol, Az yaygın, Tam A-Life, Yalnızca Oluşturucu profilleri, Kapı dürbününden bak, Önce uyar, KLASÖRSÜZLERE TAŞI, Düşman Keşifçiler.
+- Sözlükteki “malzeme toplama” ve “Leşçi” yerine “yağma” ve “yağmacı” gelen 8 ekran yazısı.
+
+`son_kontrol.py` artık paketlerdeki gerekçeli `sozluk` istisnasını `paket_kontrol.py` gibi tanıyor; dört kılavuz satırında “editor” karşılığı “düzenleyici”. [Son kontrol](../rapor/son_kontrol.md) temiz. 131 testten 122'si geçti, yazı tipi dosyası isteyen 9'u bu ortamda çalışmadı. Oyun ekranında görülmedi. Dışarıda kalan 688 satırın 349'u modun 1.5.6 sürümünde bulunamadı, gerisi kullanılmayan ya da zaten onaylı yazılar.
+
 ## 31 Aralık 2026 · Ana menü kutusu ve Steam sayfası
 
 Ana menüdeki bilgi kutusunun metni kısaldı, beğeni ikonu ve 5 yıldız görseli eklendi. "Yamayı Beğen" düğmesi yama sayfasını Steam'in oyun içi penceresinde, pencere kapalıysa tarayıcıda açıyor. Kutu her ana menü girişinde çıkmaya devam ediyor. Erdem görünümü beğendi.

@@ -70,7 +70,7 @@ for ad in ("IG_UI", "Sandbox", "UI", "ItemName"):  # UI: K22; ItemName: K46, mod
             if DIR.search(s) and not EMIR.search(s) and s not in ("Nadir", "Çok nadir") and "dir" not in izinler:
                 sorunlar.append(f'{k}: "-dır"? → {s[-30:]}')
         for pat, neden in YASAK.items():
-            if re.search(pat, t):
+            if re.search(pat, t) and "sozluk" not in izinler:  # paket_kontrol'deki gerekçeli sözlük istisnası
                 sorunlar.append(f"{k}: {neden} → {re.search(pat, t).group(0)}")
         if t == e and re.search(r"[a-z]{3}", e):
             ayni.append(f"{k}: {e}")

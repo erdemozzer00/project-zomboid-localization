@@ -1,0 +1,5046 @@
+{
+  "_paket": "N7OLUSTURUCU — Oluşturucu (yeniden çeviri, parti 6), 1669 (çeviri: Claude, K43 yeniden çeviri)",
+  "_dosya": "Creator_lua",
+  "satirlar": {
+    "IGUI_ALifeUI_7c8bb2515cf6f555": {
+      "tr": "Nadir",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_704fda524972655b": {
+      "tr": "Seyrek"
+    },
+    "IGUI_ALifeUI_2c3ef7331f3dc256": {
+      "tr": "Yaygın"
+    },
+    "IGUI_ALifeUI_34ee7e6e43b58e5e": {
+      "tr": "Çok yüksek"
+    },
+    "IGUI_ALifeUI_43d5c6983264aca6": {
+      "tr": "FRAKSİYONLAR"
+    },
+    "IGUI_ALifeUI_519038651061e3af": {
+      "tr": "ÜYELER"
+    },
+    "IGUI_ALifeUI_372d952244007807": {
+      "tr": "DÜZENLEME + MODEL"
+    },
+    "IGUI_ALifeUI_2ca0f64d305bbad4": {
+      "tr": "FRAKSİYON LİSTESİ"
+    },
+    "IGUI_ALifeUI_53a1ddcb76ca75bf": {
+      "tr": "Fraksiyon ara..."
+    },
+    "IGUI_ALifeUI_0b1bff5c5d09991b": {
+      "tr": "+ YENİ"
+    },
+    "IGUI_ALifeUI_079ccd0349b1cbd1": {
+      "tr": "Yeni fraksiyon oluştur"
+    },
+    "IGUI_ALifeUI_4dfa4c1149700b54": {
+      "tr": "YENİ KLASÖR"
+    },
+    "IGUI_ALifeUI_64386c006a4b6be4": {
+      "tr": "+ YENİ FRAKSİYON"
+    },
+    "IGUI_ALifeUI_5fbf6ddf67f16ef8": {
+      "tr": "AYARLARI AÇ"
+    },
+    "IGUI_ALifeUI_3e2546b946f0826e": {
+      "tr": "KODU KOPYALA"
+    },
+    "IGUI_ALifeUI_22df723b0bd3ed1c": {
+      "tr": "KOD YÜKLE"
+    },
+    "IGUI_ALifeUI_11c7bc01789e9336": {
+      "tr": "Bu fraksiyonu ve tüm NPC'lerini tek bir paylaşım kodu olarak kopyalar. Discord'a yapıştır. Yedek olarak Zomboid/Lua/alife_faction_code.txt dosyasına da kaydedilir."
+    },
+    "IGUI_ALifeUI_45e5c21f2ff08845": {
+      "tr": "Bir paylaşım kodu kopyalayıp tıkla: yeni fraksiyon olarak eklenir. Kopyalanmış kod yoksa Zomboid/Lua/alife_faction_code.txt yüklenir."
+    },
+    "IGUI_ALifeUI_75b62bb227ed02fc": {
+      "tr": "FRAKSİYONU ÇOĞALT"
+    },
+    "IGUI_ALifeUI_2a9a63c8089533b2": {
+      "tr": "ÜYE ŞABLONLARI   0"
+    },
+    "IGUI_ALifeUI_750caee97fc2f306": {
+      "tr": "BİR FRAKSİYON SEÇ"
+    },
+    "IGUI_ALifeUI_634ed3bf3fedb914": {
+      "tr": "Üye ara..."
+    },
+    "IGUI_ALifeUI_4dd9b065781c1bd7": {
+      "tr": "+ YENİ ÜYE"
+    },
+    "IGUI_ALifeUI_4bea4a7b30561047": {
+      "tr": "MENZİLLİ"
+    },
+    "IGUI_ALifeUI_0d9781ef36d0817f": {
+      "tr": "YAKIN DÖVÜŞ"
+    },
+    "IGUI_ALifeUI_38348f6615555db5": {
+      "tr": "SORUNLAR"
+    },
+    "IGUI_ALifeUI_0ba91a4645127a93": {
+      "tr": "TEÇHİZAT SORUNU YOK"
+    },
+    "IGUI_ALifeUI_2bc97acf6a40bf1e": {
+      "tr": "BU GÖRÜNÜMDE ÜYE YOK"
+    },
+    "IGUI_ALifeUI_5754c0b26ac159dd": {
+      "tr": "NPC'Yİ ÇOĞALT"
+    },
+    "IGUI_ALifeUI_2b89545d350b9d06": {
+      "tr": "SİL"
+    },
+    "IGUI_ALifeUI_5154a0193dfe641a": {
+      "tr": "NPC ŞABLONU YOK"
+    },
+    "IGUI_ALifeUI_6733b76c1d4ebe3f": {
+      "tr": "Fraksiyon / NPC şablonu"
+    },
+    "IGUI_ALifeUI_0d4e421b707290e4": {
+      "tr": "ID: -"
+    },
+    "IGUI_ALifeUI_73cba1bf07df8765": {
+      "tr": "ÜYE SEÇİLMEDİ"
+    },
+    "IGUI_ALifeUI_4e542fdf27383e9d": {
+      "tr": "Seçili fraksiyonda bir üye oluştur."
+    },
+    "IGUI_ALifeUI_08dd4f556d60517c": {
+      "tr": "Önceki üye - önce bekleyen değişiklikleri kaydeder."
+    },
+    "IGUI_ALifeUI_2e5948a968d4b6b2": {
+      "tr": "Sonraki üye - kadroyu gezerken fraksiyon ayarları açık kalır."
+    },
+    "IGUI_ALifeUI_37c6e1e64bd36f93": {
+      "tr": "CANLI KARAKTER"
+    },
+    "IGUI_ALifeUI_34735ccd4c049bfd": {
+      "tr": "ANİMASYON"
+    },
+    "IGUI_ALifeUI_59ea09366a7a9937": {
+      "tr": "Klasörü yukarı taşı"
+    },
+    "IGUI_ALifeUI_7c87eac55225be67": {
+      "tr": "Klasörü aşağı taşı"
+    },
+    "IGUI_ALifeUI_0e88f7d915d5a5e8": {
+      "tr": "Klasör işlemleri: yeniden adlandır, kopyala veya sil"
+    },
+    "IGUI_ALifeUI_4d904c6b3d254a29": {
+      "tr": "SİLAHSIZ"
+    },
+    "IGUI_ALifeUI_32af51c20236e970": {
+      "tr": "MERMİ YOK"
+    },
+    "IGUI_ALifeUI_2fd6220c783fac4b": {
+      "tr": "ÜYE ŞABLONLARI   "
+    },
+    "IGUI_ALifeUI_140dc96f39de1594": {
+      "tr": "Bir üye seç veya oluştur"
+    },
+    "IGUI_ALifeUI_32755f212931eeca": {
+      "tr": "Oyun günü"
+    },
+    "IGUI_ALifeUI_002bc38039bf926a": {
+      "tr": "Yalnız mevcudu"
+    },
+    "IGUI_ALifeUI_3f8caa8e64bde684": {
+      "tr": "Grup mevcudu"
+    },
+    "IGUI_ALifeUI_3880e40d3539262a": {
+      "tr": "Takviye mevcudu"
+    },
+    "IGUI_ALifeUI_4777406f224d12fc": {
+      "tr": "Takviye çağrıları"
+    },
+    "IGUI_ALifeUI_07afe8f44f79bc1c": {
+      "tr": "Çıkma ağırlığı"
+    },
+    "IGUI_ALifeUI_432da7ee50a41094": {
+      "tr": "Yalnız ağırlığı"
+    },
+    "IGUI_ALifeUI_5e648c9763997f4a": {
+      "tr": "Grup ağırlığı"
+    },
+    "IGUI_ALifeUI_7c86400e5bba85f0": {
+      "tr": "ID: "
+    },
+    "IGUI_ALifeUI_0e020dfa1f9c2f65": {
+      "tr": "KAYDEDİLDİ"
+    },
+    "IGUI_ALifeUI_46f9fb8e0af06340": {
+      "tr": "Fraksiyon kaydedilemedi. Düzenlemelerin hala açık."
+    },
+    "IGUI_ALifeUI_17e7ad0e03f260ea": {
+      "tr": "Kayıt yarım kaldı. Bazı değişiklikler gönderildi; sunucu kontrol ediliyor."
+    },
+    "IGUI_ALifeUI_40883fc20cd3ccf7": {
+      "tr": "ÜYE"
+    },
+    "IGUI_ALifeUI_57d57e545e66d912": {
+      "tr": "SİLAH"
+    },
+    "IGUI_ALifeUI_7c8205f15aaa7e51": {
+      "tr": "MERMİ"
+    },
+    "IGUI_ALifeUI_511066e44402a7c0": {
+      "tr": "DAVRANIŞ"
+    },
+    "IGUI_ALifeUI_39aa30ce706989de": {
+      "tr": "GÖRÜNÜM"
+    },
+    "IGUI_ALifeUI_778b6cba78dcdf42": {
+      "tr": "SINIRSIZ"
+    },
+    "IGUI_ALifeUI_3335c51226fd7f6a": {
+      "tr": "sınır yok"
+    },
+    "IGUI_ALifeUI_7a4516e1055b7e2f": {
+      "tr": "0 ŞARJÖR"
+    },
+    "IGUI_ALifeUI_684b7973481f0ba3": {
+      "tr": "MODÜLLER"
+    },
+    "IGUI_ALifeUI_7c86cee55bc300eb": {
+      "tr": "Boşta"
+    },
+    "IGUI_ALifeUI_16ef198e478c3056": {
+      "tr": "Yürüyor"
+    },
+    "IGUI_ALifeUI_44d8ec7f09e410eb": {
+      "tr": "Koşuyor"
+    },
+    "IGUI_ALifeUI_5e9659133b4fbd4c": {
+      "tr": "Depar atıyor"
+    },
+    "IGUI_ALifeUI_2394592f2753551d": {
+      "tr": "Çömelmiş"
+    },
+    "IGUI_ALifeUI_6e59abc6651eb32f": {
+      "tr": "ŞİMDİ KAYDET"
+    },
+    "IGUI_ALifeUI_69a45bd27fa3e118": {
+      "tr": "Fraksiyon ve NPC değişikliklerini şimdi kaydet. Kısayol: Ctrl + S."
+    },
+    "IGUI_ALifeUI_2a060938756b4aa1": {
+      "tr": "FRAKSİYON AYARLARI"
+    },
+    "IGUI_ALifeUI_4cea96c926c4f465": {
+      "tr": "KADRO"
+    },
+    "IGUI_ALifeUI_37b0065c4cdcf18c": {
+      "tr": "KARAKTER"
+    },
+    "IGUI_ALifeUI_73cda96846ea0ab3": {
+      "tr": "KİMLİK"
+    },
+    "IGUI_ALifeUI_4165c2f31be53880": {
+      "tr": "ORTAYA ÇIKMA"
+    },
+    "IGUI_ALifeUI_2218ac192f78f6f9": {
+      "tr": "VARSAYILAN DAVRANIŞ"
+    },
+    "IGUI_ALifeUI_44fe505b3b666f15": {
+      "tr": "TAKVİYE"
+    },
+    "IGUI_ALifeUI_25b5fa552fea8ef7": {
+      "tr": "MEVSİME GÖRE KIYAFET"
+    },
+    "IGUI_ALifeUI_52bd37ec17a38c97": {
+      "tr": "HARİCİ MODÜL ÖZEL AYARLARI"
+    },
+    "IGUI_ALifeUI_767654f32034b591": {
+      "tr": "Çekirdek yapay zeka etkin kalır. Yüklü bir özel modül ID'sini yalnızca ayrı bir modül sağlıyorsa ata."
+    },
+    "IGUI_ALifeUI_21fdc117478c9bd4": {
+      "tr": "Özel ayar yok"
+    },
+    "IGUI_ALifeUI_06f8401f432a27f3": {
+      "tr": "ATANMADI"
+    },
+    "IGUI_ALifeUI_455587f66e0d7d65": {
+      "tr": "DEĞİŞİKLİKLER OTOMATİK KAYDEDİLİR"
+    },
+    "IGUI_ALifeUI_62850aa4096d1886": {
+      "tr": "SİSTEMLER VE MODÜLLER"
+    },
+    "IGUI_ALifeUI_583cd40245da495c": {
+      "tr": "Yerleşik sistemler ve isteğe bağlı entegrasyonlar - canlı durum raporu değildir"
+    },
+    "IGUI_ALifeUI_4084311f72cc302a": {
+      "tr": "NPC BEYNİ"
+    },
+    "IGUI_ALifeUI_5b87427e316422d5": {
+      "tr": "Karar ağacı / kalıcı görev kuyruğu"
+    },
+    "IGUI_ALifeUI_3cbea64e354838cb": {
+      "tr": "ALGI"
+    },
+    "IGUI_ALifeUI_57fdff3c08475ccf": {
+      "tr": "Hedefler, hafıza, işitme ve tehdit puanlama"
+    },
+    "IGUI_ALifeUI_1a9687407e77460d": {
+      "tr": "HAREKET"
+    },
+    "IGUI_ALifeUI_35e32ac25c640f0c": {
+      "tr": "Yol bulma, engel aşma, diziliş ve toparlanma"
+    },
+    "IGUI_ALifeUI_29e99e006931ea50": {
+      "tr": "ÇATIŞMA"
+    },
+    "IGUI_ALifeUI_10a7249b1ad57dcb": {
+      "tr": "Nişan alma, yakın dövüş, baskı ateşi ve geri çekilme"
+    },
+    "IGUI_ALifeUI_65ee7bda2add2352": {
+      "tr": "MALZEME TOPLAMA"
+    },
+    "IGUI_ALifeUI_4f919bfc4b814254": {
+      "tr": "Çevre arama, eşya ayırma ve envanter"
+    },
+    "IGUI_ALifeUI_0e3fcd3d56222858": {
+      "tr": "SES"
+    },
+    "IGUI_ALifeUI_451b56a305504e48": {
+      "tr": "Konuşma, çatışma lafları ve ölüm sesleri"
+    },
+    "IGUI_ALifeUI_3e98dd1800593ab7": {
+      "tr": "KARŞILAŞMA"
+    },
+    "IGUI_ALifeUI_2a2be973583e3691": {
+      "tr": "Grup yerleştirme ve karşılaşma başlatma"
+    },
+    "IGUI_ALifeUI_52f19ab7534f7b57": {
+      "tr": "TAM BASKIN"
+    },
+    "IGUI_ALifeUI_53826d0112bc60e2": {
+      "tr": "Baskın dalgaları, hazırlık ve kalıcılık"
+    },
+    "IGUI_ALifeUI_23ced8824b867f14": {
+      "tr": "YERLEŞİK"
+    },
+    "IGUI_ALifeUI_6e10b1f5769ccb24": {
+      "tr": "ÖZEL AYAR VAR"
+    },
+    "IGUI_ALifeUI_1eb9803f6c480007": {
+      "tr": "KARŞILAŞMA KATALOĞU"
+    },
+    "IGUI_ALifeUI_19f2337b7cddf1b4": {
+      "tr": "Oyunda işleyen kesin kurallar: olasılık, tim mevcudu, konum, zaman, yerleşim, sahne ve yapay zeka profili."
+    },
+    "IGUI_ALifeUI_771ad69652501525": {
+      "tr": "KAPALI"
+    },
+    "IGUI_ALifeUI_7ed50bae799246ff": {
+      "tr": "HATA AYIKLAMA AYARIYLA FİLTRELENDİ"
+    },
+    "IGUI_ALifeUI_0e0acf4521c0c400": {
+      "tr": "TİM"
+    },
+    "IGUI_ALifeUI_7c8dfff95d9bd65d": {
+      "tr": "NE ZAMAN"
+    },
+    "IGUI_ALifeUI_3eec25bd16d12132": {
+      "tr": "HER ZAMAN"
+    },
+    "IGUI_ALifeUI_0e4e000266bebaf5": {
+      "tr": "NEREDE"
+    },
+    "IGUI_ALifeUI_42c8c4895aa6a045": {
+      "tr": "HER YERDE"
+    },
+    "IGUI_ALifeUI_18e349c36799e91a": {
+      "tr": "YERLEŞİM VE YAPAY ZEKA"
+    },
+    "IGUI_ALifeUI_7c8b47775cf099f3": {
+      "tr": "HALKA"
+    },
+    "IGUI_ALifeUI_15ed4d5023362a86": {
+      "tr": "KALICI"
+    },
+    "IGUI_ALifeUI_7b1ea58714291bcd": {
+      "tr": "STANDART YAŞAM DÖNGÜSÜ"
+    },
+    "IGUI_ALifeUI_768594c670db2586": {
+      "tr": "fraksiyon yok"
+    },
+    "IGUI_ALifeUI_1e3dbee3291ffd9d": {
+      "tr": "NPC seçilmedi"
+    },
+    "IGUI_ALifeUI_7a4b963b40b9aad4": {
+      "tr": "BİR KLASÖRE BIRAK"
+    },
+    "IGUI_ALifeUI_064e45d1040f62d3": {
+      "tr": "KLASÖRÜ SIRALA"
+    },
+    "IGUI_ALifeUI_31b58ecf05e25a40": {
+      "tr": "NPC AYARLARI"
+    },
+    "IGUI_ALifeUI_46f0afba7cf46bdf": {
+      "tr": "KATALOG YÜKLENİYOR"
+    },
+    "IGUI_ALifeUI_21b82d700389bb88": {
+      "tr": "SUNUCUYA GÖNDER"
+    },
+    "IGUI_ALifeUI_421a4cae6e9529c8": {
+      "tr": "FRAKSİYONLARI SIFIRLA"
+    },
+    "IGUI_ALifeUI_022a246e3241482f": {
+      "tr": "KLASÖR DEĞİŞTİRİLEMEDİ - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_5834973f263fec03": {
+      "tr": "KLASÖR İŞLEMLERİ"
+    },
+    "IGUI_ALifeUI_286f5024211af547": {
+      "tr": "KLASÖR OLUŞTUR"
+    },
+    "IGUI_ALifeUI_7c6ffffe3fb7bb20": {
+      "tr": "Klasör adı"
+    },
+    "IGUI_ALifeUI_4d81cb4e74a824b6": {
+      "tr": "KLASÖRÜ SİL"
+    },
+    "IGUI_ALifeUI_75314a2b121826b2": {
+      "tr": "PAYLAŞIM KODU"
+    },
+    "IGUI_ALifeUI_4c329402768b5b6e": {
+      "tr": "YENİDEN ADLANDIR"
+    },
+    "IGUI_ALifeUI_2a0a48ea7f86d299": {
+      "tr": "KOPYALAMA YARIM - BAZI FRAKSİYONLAR GÖNDERİLDİ, SUNUCU KONTROL EDİLİYOR"
+    },
+    "IGUI_ALifeUI_553a7aa019b104fa": {
+      "tr": "KLASÖR KOPYALANAMADI - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_0a8c08450ad4ae69": {
+      "tr": "KOPYALAMA YARIM - FRAKSİYONLAR EKLENDİ, NPC KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_6966609b3b0f95ea": {
+      "tr": "KOPYALAMA YARIM - NPC'LER EKLENDİ, KLASÖR KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_43a569c03b472bb5": {
+      "tr": "KLASÖR KOPYALANDI - FRAKSİYON: "
+    },
+    "IGUI_ALifeUI_1ae010073a4764ce": {
+      "tr": "Klasörsüz"
+    },
+    "IGUI_ALifeUI_00245156530f19c4": {
+      "tr": "KOPYALANAMADI - FRAKSİYON KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_1c6c22dc50bed52a": {
+      "tr": "KOPYALAMA YARIM - FRAKSİYON EKLENDİ, NPC KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_4fa882402f4f7b19": {
+      "tr": "FRAKSİYON OLUŞTURULAMADI - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_6f846efc1a5ebc00": {
+      "tr": "FRAKSİYON SİLİNEMEDİ - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_1c0ab83865c91c60": {
+      "tr": "FRAKSİYON VE NPC ŞABLONLARI KALDIRILDI"
+    },
+    "IGUI_ALifeUI_5e479bc5486f790f": {
+      "tr": "AKTARILACAK FRAKSİYONU SEÇ"
+    },
+    "IGUI_ALifeUI_7145393d7f43b6bc": {
+      "tr": "DIŞA AKTARILAMADI: "
+    },
+    "IGUI_ALifeUI_2ab4aa973d19766d": {
+      "tr": "KOPYALANAMAYACAK KADAR UZUN - KOD ZOMBOID/LUA/ALIFE_FACTION_CODE.TXT DOSYASINA KAYDEDİLDİ"
+    },
+    "IGUI_ALifeUI_45e831cd52cf1abb": {
+      "tr": "DIŞA AKTARILAMADI: KOD KOPYALANAMADI VE KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_60f5293c55b7eea5": {
+      "tr": "PAYLAŞILAMADI - KLASÖRDE FRAKSİYON YOK"
+    },
+    "IGUI_ALifeUI_168ad712222b1825": {
+      "tr": "KLASÖR KODU KOPYALANDI - FRAKSİYON: "
+    },
+    "IGUI_ALifeUI_7ed6787c7f64b5a4": {
+      "tr": "KOPYALANAMAYACAK KADAR UZUN - KLASÖR KODU ZOMBOID/LUA/ALIFE_FACTION_CODE.TXT DOSYASINA KAYDEDİLDİ"
+    },
+    "IGUI_ALifeUI_3cd04f3d4f597af2": {
+      "tr": "PAYLAŞILAMADI: KOD KOPYALANAMADI VE KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_3ff801283af054ee": {
+      "tr": "KOPYALANMIŞ KOD YOK  -  ÖNCE BİR PAYLAŞIM KODU KOPYALA"
+    },
+    "IGUI_ALifeUI_03822a71405ec2fc": {
+      "tr": "İÇE AKTARILAMADI: "
+    },
+    "IGUI_ALifeUI_023b94a44d0467bd": {
+      "tr": "İÇE AKTARMA İPTAL EDİLDİ"
+    },
+    "IGUI_ALifeUI_6000c54029194b78": {
+      "tr": "EKSİK EŞYA - "
+    },
+    "IGUI_ALifeUI_06a8eaf44b046713": {
+      "tr": "İÇE AKTARILAMADI: FRAKSİYON KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_2847c08247f03d84": {
+      "tr": "İÇE AKTARMA YARIM: FRAKSİYON EKLENDİ, NPC'LER EKLENEMEDİ"
+    },
+    "IGUI_ALifeUI_19fb62784d8cf7fe": {
+      "tr": "FRAKSİYON PAKETİ İÇE AKTARILDI - "
+    },
+    "IGUI_ALifeUI_02d50ead312a78ad": {
+      "tr": "KLASÖR İÇE AKTARILDI - FRAKSİYON: "
+    },
+    "IGUI_ALifeUI_767eefa75d752070": {
+      "tr": "KLASÖR SİLİNDİ - SİLİNEN FRAKSİYON: "
+    },
+    "IGUI_ALifeUI_6c2c2faa2da6c031": {
+      "tr": "KLASÖR SİLİNEMEDİ - KAYDEDİLEMEDİ ("
+    },
+    "IGUI_ALifeUI_09e28e9c0b14dcaf": {
+      "tr": "NPC kaydedilemedi. Düzenlemelerin hala açık."
+    },
+    "IGUI_ALifeUI_4e43dfd22ced5498": {
+      "tr": "KAYDEDİLİYOR"
+    },
+    "IGUI_ALifeUI_347fcbfc5da54a68": {
+      "tr": "KAYDEDİLİYOR - BİTİNCE TEKRAR DENE"
+    },
+    "IGUI_ALifeUI_46b21af2238eedc7": {
+      "tr": "KAYDEDİLMEDİ  -  OTOMATİK KAYDEDİLİYOR"
+    },
+    "IGUI_ALifeUI_45eb9a9f0d904899": {
+      "tr": "Fraksiyon ve NPC ayarları"
+    },
+    "IGUI_ALifeUI_3c3eabe5078b7045": {
+      "tr": "NPC KOPYALANAMADI - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_1b68387802e9c38b": {
+      "tr": "NPC OLUŞTURULAMADI - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_249971ff71c71aed": {
+      "tr": "NPC SİLİNEMEDİ - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_2043d19d4ca44874": {
+      "tr": "SIFIRLANAMADI - VARSAYILAN FRAKSİYONLAR YÜKLENEMEDİ"
+    },
+    "IGUI_ALifeUI_692405511ab12eed": {
+      "tr": "FRAKSİYONLAR VARSAYILANA DÖNDÜ"
+    },
+    "IGUI_ALifeUI_037b426c0bc7a5c8": {
+      "tr": "SIFIRLANAMADI - KAYDEDİLEMEDİ"
+    },
+    "IGUI_ALifeUI_3f5708b61e8eea8f": {
+      "tr": "SUNUCUYA GÖNDERİLEMEDİ: "
+    },
+    "IGUI_ALifeUI_663bb633229563af": {
+      "tr": "OLUŞTURUCU SUNUCUYA GÖNDERİLİYOR..."
+    },
+    "IGUI_ALifeUI_1b4e33a0269948dd": {
+      "tr": "YERELE KAYDEDİLDİ -- DÜNYA BAŞLATINCA VEYA KURUNCA UYGULANIR"
+    },
+    "IGUI_ALifeUI_29951f2900830643": {
+      "tr": "UYGULAMA YARIM - SUNUCU KONTROL EDİLİYOR"
+    },
+    "IGUI_ALifeUI_4b2e853d42a11c06": {
+      "tr": "UYGULANAMADI - DÜZENLEMELER HALA AÇIK"
+    },
+    "IGUI_ALifeUI_39e1bf5d4e581588": {
+      "tr": "SUNUCUYA GÖNDERİLDİ"
+    },
+    "IGUI_ALifeUI_2aed0f584047fa47": {
+      "tr": "ANA MENÜ"
+    },
+    "IGUI_ALifeUI_4879101700786c31": {
+      "tr": "ETİKET SİLİNEMEDİ - TEKRAR DENE"
+    },
+    "IGUI_ALifeUI_612cc9222cd485e4": {
+      "tr": "ÜYELER SIFIRLANDI - ETİKET SİLME KAYDEDİLMEDİ; TEKRAR DENE"
+    },
+    "IGUI_ALifeUI_68fe30553c0ea6f9": {
+      "tr": "NPC kaydediliyor..."
+    },
+    "IGUI_ALifeUI_440400a650fc918c": {
+      "tr": "NPC kaydedildi"
+    },
+    "IGUI_ALifeUI_398fc25f054abfd5": {
+      "tr": "NPC kaydediliyor... bitince Oluşturucu açılır"
+    },
+    "IGUI_ALifeUI_590fac162acef96c": {
+      "tr": "ÖNİZLEME İÇİN BİR KIYAFET TAKIMI AÇ"
+    },
+    "IGUI_ALifeUI_04df09c43524c811": {
+      "tr": "Oluşturma için açık kıyafet takımı yok"
+    },
+    "IGUI_ALifeUI_1742015712bac5ca": {
+      "tr": "SİLAH EKLENTİLERİ"
+    },
+    "IGUI_ALifeUI_5cc793f33e8f7aa9": {
+      "tr": "Önce birincil veya ikincil bir ateşli silah seç."
+    },
+    "IGUI_ALifeUI_70ee79d951a70873": {
+      "tr": "Silah seçimi"
+    },
+    "IGUI_ALifeUI_05505bae5cf90b1d": {
+      "tr": "SAYFA 1 / 1"
+    },
+    "IGUI_ALifeUI_7388bf5349a84170": {
+      "tr": "0 TAKILI"
+    },
+    "IGUI_ALifeUI_0dcb84846aef1eb4": {
+      "tr": "SAYFA "
+    },
+    "IGUI_ALifeUI_01157e736378054e": {
+      "tr": "TAKILI - ÇIKARMAK İÇİN TIKLA"
+    },
+    "IGUI_ALifeUI_576707f221306e2e": {
+      "tr": "UYUMLU"
+    },
+    "IGUI_ALifeUI_4ca733e36aa2a666": {
+      "tr": "DOĞRULANMAMIŞ MOD PARÇASI"
+    },
+    "IGUI_ALifeUI_673da12a7c5caf99": {
+      "tr": "Yalnızca montaj listesinde bu silahın adı geçen parçalar."
+    },
+    "IGUI_ALifeUI_0cfe3b5e7f2697fd": {
+      "tr": "MODLU / GÜVENSİZ"
+    },
+    "IGUI_ALifeUI_645c9eef4bf941d5": {
+      "tr": "DOĞRULANMAMIŞ MOD PARÇALARI HATAYA VEYA ÇÖKMEYE YOL AÇABİLİR - RİSK SANA AİT."
+    },
+    "IGUI_ALifeUI_6a0a20b8399ff022": {
+      "tr": "TÜMÜNÜ ÇIKAR"
+    },
+    "IGUI_ALifeUI_28ecd81073948464": {
+      "tr": "İPTAL"
+    },
+    "IGUI_ALifeUI_0cc4760d65a65b03": {
+      "tr": "UYGULA"
+    },
+    "IGUI_ALifeUI_6e166d674c64ac32": {
+      "tr": "EŞYA SEÇ"
+    },
+    "IGUI_ALifeUI_3566db932caf3d6a": {
+      "tr": "Her seçeneğin şansı eşit. Yok seçeneği bu yuvayı boş bırakır."
+    },
+    "IGUI_ALifeUI_31d3863d25a4e33d": {
+      "tr": "Eşya adı veya türü ara..."
+    },
+    "IGUI_ALifeUI_62782930174b6f61": {
+      "tr": "Birden çok seçeneğe izin ver"
+    },
+    "IGUI_ALifeUI_231cd6852c881a20": {
+      "tr": "AKTİF SEÇENEKLER"
+    },
+    "IGUI_ALifeUI_237ba62617d2ce7a": {
+      "tr": "EKLENTİLER"
+    },
+    "IGUI_ALifeUI_2414b44a228cd716": {
+      "tr": "SEÇİLEN 0 / 4"
+    },
+    "IGUI_ALifeUI_6b4c8ff175dc6c74": {
+      "tr": "SEÇİLEN "
+    },
+    "IGUI_ALifeUI_246a1dc62076c40b": {
+      "tr": "AKTİF"
+    },
+    "IGUI_ALifeUI_790564e053de9f95": {
+      "tr": "YUVA BOŞ"
+    },
+    "IGUI_ALifeUI_32b38a810346b8f3": {
+      "tr": "İKON YOK"
+    },
+    "IGUI_ALifeUI_1dcd237267b68c9e": {
+      "tr": "yalnız metin"
+    },
+    "IGUI_ALifeUI_421a49c800a141b3": {
+      "tr": "Yalnız metinli kişilik."
+    },
+    "IGUI_ALifeUI_1e87837e67c596c3": {
+      "tr": "Bilinmeyen profil - oyun yedek olarak gezgin düşman profilini kullanacak."
+    },
+    "IGUI_ALifeUI_4466b0b44a4d3503": {
+      "tr": "Bu tepki için replik yok."
+    },
+    "IGUI_ALifeUI_6120c5e12cd68596": {
+      "tr": "Ses incelemesi için NPC sesleri kapalı. Yazılı diyaloglar açık kalır."
+    },
+    "IGUI_ALifeUI_330b05df7e64471a": {
+      "tr": "Fraksiyon: "
+    },
+    "IGUI_ALifeUI_00e7ee0e77ad3554": {
+      "tr": "DAVRANIŞ  /  "
+    },
+    "IGUI_ALifeUI_3bdbec5503079b61": {
+      "tr": "TEÇHİZAT  /  "
+    },
+    "IGUI_ALifeUI_152a18a040cf98a1": {
+      "tr": "Kadın bedeninde kullanılamaz"
+    },
+    "IGUI_ALifeUI_3dce349e575b0d5d": {
+      "tr": "Mevcut değil"
+    },
+    "IGUI_ALifeUI_7f763c8c4d1fccfd": {
+      "tr": "SAKAL OLUŞTURUCU"
+    },
+    "IGUI_ALifeUI_5a44c9533f2c7fdd": {
+      "tr": "SAÇ OLUŞTURUCU"
+    },
+    "IGUI_ALifeUI_703224c54c527b98": {
+      "tr": "Oyunun kendi Build 42 modelleri ve yüklü mod modelleri. Uygulamak için bir kafa seç."
+    },
+    "IGUI_ALifeUI_58cdc960140b415a": {
+      "tr": "Model adı ara..."
+    },
+    "IGUI_ALifeUI_6b890e723291a7bf": {
+      "tr": "RENK ŞABLONLARI"
+    },
+    "IGUI_ALifeUI_6768b015397d2631": {
+      "tr": "AKTİF: "
+    },
+    "IGUI_ALifeUI_3cec952473700c81": {
+      "tr": "YOK (OYUNUN KENDİ)"
+    },
+    "IGUI_ALifeUI_7c83b3ad5b11edad": {
+      "tr": "TAMAM"
+    },
+    "IGUI_ALifeUI_25ba36d66b47f75d": {
+      "tr": "Birincil ateşli silah"
+    },
+    "IGUI_ALifeUI_434aca3175715810": {
+      "tr": "İkincil ateşli silah"
+    },
+    "IGUI_ALifeUI_4b8080d42dac72a5": {
+      "tr": "Yakın dövüş silahı"
+    },
+    "IGUI_ALifeUI_1a8a892c63b7d2a2": {
+      "tr": "Silahsız"
+    },
+    "IGUI_ALifeUI_2a1b829e1cc8671f": {
+      "tr": "OLUŞTUR"
+    },
+    "IGUI_ALifeUI_0b8807ef172dba56": {
+      "tr": "YENİ"
+    },
+    "IGUI_ALifeUI_7c8bb2d65d10d35c": {
+      "tr": "KAYDET"
+    },
+    "IGUI_ALifeUI_6731ca2266a3f32d": {
+      "tr": "ONAYLA"
+    },
+    "IGUI_ALifeUI_6d32b12a0700cbc1": {
+      "tr": "(yok)"
+    },
+    "IGUI_ALifeUI_0d1d4c762fc874a1": {
+      "tr": "Boş"
+    },
+    "IGUI_ALifeUI_7c8d68a95d78c6d7": {
+      "tr": "YELEK"
+    },
+    "IGUI_ALifeUI_7c825df85ac9a25e": {
+      "tr": "SIRT"
+    },
+    "IGUI_ALifeUI_0b87ede2172c2611": {
+      "tr": "ŞAPKA"
+    },
+    "IGUI_ALifeUI_2820ff031d11499c": {
+      "tr": "TABANCA"
+    },
+    "IGUI_ALifeUI_5882158406bb148a": {
+      "tr": "YAKIN DÖVÜŞ / KEMER"
+    },
+    "IGUI_ALifeUI_240112791702781f": {
+      "tr": "NPC profilini kullan"
+    },
+    "IGUI_ALifeUI_38aa82a51f53f978": {
+      "tr": "Varsayılan açık"
+    },
+    "IGUI_ALifeUI_52806fa03e20d05e": {
+      "tr": "Varsayılan kapalı"
+    },
+    "IGUI_ALifeUI_7f4d66ad64f0e0af": {
+      "tr": "Bu NPC'de açık"
+    },
+    "IGUI_ALifeUI_66527f441663d34b": {
+      "tr": "Bu NPC'de kapalı"
+    },
+    "IGUI_ALifeUI_1eeb3b257cedc240": {
+      "tr": "Bu modülün geçerli kapsamdaki ayarını değiştirir."
+    },
+    "IGUI_ALifeUI_255337d004209a61": {
+      "tr": "UYGULA "
+    },
+    "IGUI_ALifeUI_461ecefb68cd6966": {
+      "tr": "İZİNLİ"
+    },
+    "IGUI_ALifeUI_5d4b5056256fd7f9": {
+      "tr": "SEÇİLMEDİ"
+    },
+    "IGUI_ALifeUI_64a4d903582a279f": {
+      "tr": "BENZER MODEL"
+    },
+    "IGUI_ALifeUI_2f7a9d0a001f235e": {
+      "tr": "ELDE"
+    },
+    "IGUI_ALifeUI_568f94002f75199f": {
+      "tr": "BİRİNCİL"
+    },
+    "IGUI_ALifeUI_28c639af3b98c1a9": {
+      "tr": "BENZER"
+    },
+    "IGUI_ALifeUI_0c9c97f92a981584": {
+      "tr": "Rastgele erkek adı"
+    },
+    "IGUI_ALifeUI_14a1fb31705c070e": {
+      "tr": "Rastgele kadın adı"
+    },
+    "IGUI_ALifeUI_0512898748d38170": {
+      "tr": "Sabit ad"
+    },
+    "IGUI_ALifeUI_66fcf4615c6f4cd6": {
+      "tr": "Fraksiyonla aynı"
+    },
+    "IGUI_ALifeUI_5ae8d7e4463ebad2": {
+      "tr": "İşçi"
+    },
+    "IGUI_ALifeUI_4e8a84112d40591e": {
+      "tr": "Kurtarma"
+    },
+    "IGUI_ALifeUI_157067d372449aaa": {
+      "tr": "Suçlu"
+    },
+    "IGUI_ALifeUI_146bc1f92d506c0e": {
+      "tr": "Fraksiyon: -"
+    },
+    "IGUI_ALifeUI_6d521af221309b88": {
+      "tr": "BU NPC KİM?"
+    },
+    "IGUI_ALifeUI_11dc749247e9bc10": {
+      "tr": "Önce okunur kimlik bilgisi; iç ID'ler ayak altında durmaz."
+    },
+    "IGUI_ALifeUI_1f3627101efd12e5": {
+      "tr": "ETİKET, SINIF VE OLUŞTURMA"
+    },
+    "IGUI_ALifeUI_76bcd7ea58767f0a": {
+      "tr": "Etiket, üyenin işini anlatır. Sınıf, üyenin tehdit altında nasıl davranacağını belirler. Grupta Çıkma Ağırlığı bu şablonun ne sıklıkla seçileceğini ayarlar."
+    },
+    "IGUI_ALifeUI_2af3be6d479dc975": {
+      "tr": "BULMA VE YÖNETİCİ NOTLARI"
+    },
+    "IGUI_ALifeUI_256475160a3e51b1": {
+      "tr": "Etiketler süzmeyi kolaylaştırır. Notlar yalnızca oluşturana özel bilgilerdir."
+    },
+    "IGUI_ALifeUI_3abc8e5669999ba0": {
+      "tr": "Görünen ad"
+    },
+    "IGUI_ALifeUI_34df097f5de5c35a": {
+      "tr": "Cinsiyet"
+    },
+    "IGUI_ALifeUI_0b882521172f5af0": {
+      "tr": "Etiket"
+    },
+    "IGUI_ALifeUI_0cf84f1d0c86cc54": {
+      "tr": "Sınıf"
+    },
+    "IGUI_ALifeUI_3f4811fb7cd8bf41": {
+      "tr": "Grupta Çıkma Ağırlığı"
+    },
+    "IGUI_ALifeUI_41e44d3c4965d5b7": {
+      "tr": "Bu üyenin tehdit altında nasıl davranacağı. Siviller ve işçiler korkaktır; askerler, polisler ve suçlular soğukkanlı kalır. Fraksiyonla aynı, fraksiyonun sınıfını izler."
+    },
+    "IGUI_ALifeUI_5453004223863cd9": {
+      "tr": "Bu şablonun kendi fraksiyonu içinde ne sıklıkla seçileceği. Yaygın normal orandır; Nadir ve Çok nadir, uzmanların timi doldurmasını önler."
+    },
+    "IGUI_ALifeUI_284f378c579d32e4": {
+      "tr": "Etiket süz"
+    },
+    "IGUI_ALifeUI_4c3dca05677d2dd3": {
+      "tr": "açık hava, tüfek, sıhhiye, tüccar"
+    },
+    "IGUI_ALifeUI_24f59e0b7b100af8": {
+      "tr": "NPC adı"
+    },
+    "IGUI_ALifeUI_0278f0713d74f132": {
+      "tr": "Bu şablondan oluşturulan her NPC kendi adını alır ve bu ad dünyada bir daha tekrarlanmaz. Şablonun her NPC'sine aynı adı vermek için Sabit ad seç."
+    },
+    "IGUI_ALifeUI_41e5cfcd2b025775": {
+      "tr": "ETİKET ADI: 1 İLA 48 KARAKTER"
+    },
+    "IGUI_ALifeUI_4e35fcdb1011ebb1": {
+      "tr": "Bu özel etiketi bu fraksiyondan sil. Üyeleri İzci etiketine döner."
+    },
+    "IGUI_ALifeUI_7e0058870e156602": {
+      "tr": "Yeni etiket adı"
+    },
+    "IGUI_ALifeUI_47490dc24dcc4987": {
+      "tr": "Yeni etiket için bir renk seç."
+    },
+    "IGUI_ALifeUI_32caf2d879f045ea": {
+      "tr": "ETİKET EKLE"
+    },
+    "IGUI_ALifeUI_7f157b096ea5f905": {
+      "tr": "FRAKSİYON KİMLİĞİ"
+    },
+    "IGUI_ALifeUI_5cb95900663a3013": {
+      "tr": "Fraksiyon adı"
+    },
+    "IGUI_ALifeUI_11e947983459f284": {
+      "tr": "Kategori"
+    },
+    "IGUI_ALifeUI_65baeb2f58cf9581": {
+      "tr": "Açıklama"
+    },
+    "IGUI_ALifeUI_5eaabf002c01fee4": {
+      "tr": "Bilinmeyen fraksiyona tutum"
+    },
+    "IGUI_ALifeUI_4a456c3928623427": {
+      "tr": "Yalnız ziyaretçi: ziyaretlerde kapına gelir, açık dünyada asla görünmez"
+    },
+    "IGUI_ALifeUI_019acc431f8f0d91": {
+      "tr": "Yalnız ziyaretçi olan fraksiyon kendiliğinden ortaya çıkmaz, baskınlara katılmaz ve dünya baskısına sayılmaz. Üyeleri yalnızca ziyaretlerde kapına kadar gelir."
+    },
+    "IGUI_ALifeUI_3a6be3ec5adec09a": {
+      "tr": "ORTAYA ÇIKMAYI AYARLA"
+    },
+    "IGUI_ALifeUI_40e73a155066626e": {
+      "tr": "TAKVİYEYİ AYARLA"
+    },
+    "IGUI_ALifeUI_433c91167086284f": {
+      "tr": "NPC özel ayarları üstündür; dünya ayarları yine geçerlidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_5d5abb5074b99e4d": {
+      "tr": "Hamburgerci"
+    },
+    "IGUI_ALifeUI_7579b6e303f6e53f": {
+      "tr": "Hırsız"
+    },
+    "IGUI_ALifeUI_4ea1c9010c12971e": {
+      "tr": "Marangoz"
+    },
+    "IGUI_ALifeUI_7c8394bd5af637d9": {
+      "tr": "Aşçı"
+    },
+    "IGUI_ALifeUI_3e2d20c267857c9f": {
+      "tr": "İnşaat İşçisi"
+    },
+    "IGUI_ALifeUI_2e8ec1d5196cdc54": {
+      "tr": "Doktor"
+    },
+    "IGUI_ALifeUI_570b5ec04d0fe966": {
+      "tr": "Elektrikçi"
+    },
+    "IGUI_ALifeUI_351b0396525f6b72": {
+      "tr": "Mühendis"
+    },
+    "IGUI_ALifeUI_3243d6a71cb62f0a": {
+      "tr": "Çiftçi"
+    },
+    "IGUI_ALifeUI_22debdc4063ed4a6": {
+      "tr": "Balıkçılık Rehberi"
+    },
+    "IGUI_ALifeUI_5cd07c7968cec8ea": {
+      "tr": "Fitness Eğitmeni"
+    },
+    "IGUI_ALifeUI_0e405abc593a64e7": {
+      "tr": "Oduncu"
+    },
+    "IGUI_ALifeUI_5a307acd15e5f4b4": {
+      "tr": "Kaynakçı"
+    },
+    "IGUI_ALifeUI_0dc494544ed6cfe0": {
+      "tr": "Hemşire"
+    },
+    "IGUI_ALifeUI_251bbf2317337635": {
+      "tr": "Park Korucusu"
+    },
+    "IGUI_ALifeUI_4536021001b157d7": {
+      "tr": "Polis Memuru"
+    },
+    "IGUI_ALifeUI_162bb261621473f5": {
+      "tr": "Hayvancı"
+    },
+    "IGUI_ALifeUI_50a7e0b45a6ef2c1": {
+      "tr": "Tamirat Ustası"
+    },
+    "IGUI_ALifeUI_00cf9de910738df3": {
+      "tr": "Güvenlik Görevlisi"
+    },
+    "IGUI_ALifeUI_156a6a12180833c2": {
+      "tr": "Demirci"
+    },
+    "IGUI_ALifeUI_52e71d155cbd6997": {
+      "tr": "Terzi"
+    },
+    "IGUI_ALifeUI_092c888a6ca92f56": {
+      "tr": "İşsiz"
+    },
+    "IGUI_ALifeUI_1a791f49383854aa": {
+      "tr": "ALife Kolluk Kuvvetleri"
+    },
+    "IGUI_ALifeUI_1f65516e7bfd1ccb": {
+      "tr": "ALife Devlet"
+    },
+    "IGUI_ALifeUI_2238d62337e09e88": {
+      "tr": "ALife Aileler"
+    },
+    "IGUI_ALifeUI_2b4904d15bc5c55f": {
+      "tr": "ALife İşletmeler"
+    },
+    "IGUI_ALifeUI_3f8b0aa60cb76109": {
+      "tr": "ALife Yalnız Gezenler"
+    },
+    "IGUI_ALifeUI_0023b7a7003d67fc": {
+      "tr": "ALife Kanun Kaçakları"
+    },
+    "IGUI_ALifeUI_169de09854ca65ec": {
+      "tr": "ALife Commonwealth"
+    },
+    "IGUI_ALifeUI_0098561b09943fb3": {
+      "tr": "Ziyaretçiler"
+    },
+    "IGUI_ALifeUI_495c64060a58123e": {
+      "tr": "Klasörler kaydedilemedi."
+    },
+    "IGUI_ALifeUI_669118ac49e76a45": {
+      "tr": "ALIFE KOLLUK KUVVETLERİ"
+    },
+    "IGUI_ALifeUI_3d18a70964497e12": {
+      "tr": "ALIFE DEVLET"
+    },
+    "IGUI_ALifeUI_3c57cbe02a306ec0": {
+      "tr": "ALIFE AİLELER"
+    },
+    "IGUI_ALifeUI_48fc5a6c441226a6": {
+      "tr": "ALIFE İŞLETMELER"
+    },
+    "IGUI_ALifeUI_1cb2f3c72c0d2104": {
+      "tr": "ALIFE YALNIZ GEZENLER"
+    },
+    "IGUI_ALifeUI_754b71862738271c": {
+      "tr": "ALIFE KANUN KAÇAKLARI"
+    },
+    "IGUI_ALifeUI_6e7d05af7cee6a0d": {
+      "tr": "ALIFE COMMONWEALTH"
+    },
+    "IGUI_ALifeUI_145681274c9866b0": {
+      "tr": "ZİYARETÇİLER"
+    },
+    "IGUI_ALifeUI_4fa2b2a32fdc9e48": {
+      "tr": "Sanayi Hurdacıları"
+    },
+    "IGUI_ALifeUI_3c86f08e49ef6342": {
+      "tr": "Direnen Askerler"
+    },
+    "IGUI_ALifeUI_188e20d84c39a455": {
+      "tr": "Askeri Karantina Gücü"
+    },
+    "IGUI_ALifeUI_54ad2ff36f8599bb": {
+      "tr": "Kanun Kalıntısı"
+    },
+    "IGUI_ALifeUI_12f598d919051859": {
+      "tr": "Acil Yardım Ekipleri"
+    },
+    "IGUI_ALifeUI_68c5608730e20e15": {
+      "tr": "Direnen Siviller"
+    },
+    "IGUI_ALifeUI_75f8778725cdbf4e": {
+      "tr": "1993 / Kolluk Kuvvetleri"
+    },
+    "IGUI_ALifeUI_5b03e686008024b1": {
+      "tr": "1993 / Ordu"
+    },
+    "IGUI_ALifeUI_0e79a2191f351a80": {
+      "tr": "1993 / Yardım ve Altyapı Ekipleri"
+    },
+    "IGUI_ALifeUI_7fb613b50f1fd7ea": {
+      "tr": "1993 / Aileler"
+    },
+    "IGUI_ALifeUI_3431472b366ed8a6": {
+      "tr": "1993 / Yerel Ekipler"
+    },
+    "IGUI_ALifeUI_74f64e204b0171ba": {
+      "tr": "1993 / Hayatta Kalanlar"
+    },
+    "IGUI_ALifeUI_440014980fb5b995": {
+      "tr": "1993 / Kulüpler ve Ağlar"
+    },
+    "IGUI_ALifeUI_00be4729020dd097": {
+      "tr": "1993 / Polis ve Cezaevi Görevlileri"
+    },
+    "IGUI_ALifeUI_57ce9a240bb267fa": {
+      "tr": "1993 / Üniformalı Kalıntılar"
+    },
+    "IGUI_ALifeUI_494263a07afecbcd": {
+      "tr": "1993 / İşçiler"
+    },
+    "IGUI_ALifeUI_2f52672941564e38": {
+      "tr": "1993 / Yalnız Gezenler ve Haneler"
+    },
+    "IGUI_ALifeUI_10ea559020e3c5f4": {
+      "tr": "1993 / Geç Gelen Fraksiyonlar"
+    },
+    "IGUI_ALifeUI_7a296303153a2026": {
+      "tr": "Sağ Kalan Birlikleri ve Geç Ekipler"
+    },
+    "IGUI_ALifeUI_4a8a83571515679d": {
+      "tr": "Geç Gelen Düşman Ekipler"
+    },
+    "IGUI_ALifeUI_4618ee9966dabe09": {
+      "tr": "EMİRLER"
+    },
+    "IGUI_ALifeUI_276d2ded313f5049": {
+      "tr": "Liderlik ve verilen tutum"
+    },
+    "IGUI_ALifeUI_4f73501c473addc0": {
+      "tr": "TEHLİKEYE TEPKİ"
+    },
+    "IGUI_ALifeUI_623385b3743503a4": {
+      "tr": "Uyarılar, kontrollü geri çekilme ve kaçış"
+    },
+    "IGUI_ALifeUI_6b90cdab5487cd4b": {
+      "tr": "ÇATIŞMADA HAREKET"
+    },
+    "IGUI_ALifeUI_3f76159b3c675f1c": {
+      "tr": "Siper, aralık ve eşgüdümlü manevralar"
+    },
+    "IGUI_ALifeUI_433fe2cd4e43d082": {
+      "tr": "HAYATTA KALMA VE GÜNLÜK DÜZEN"
+    },
+    "IGUI_ALifeUI_3e60d66527247b71": {
+      "tr": "KANUNSUZ DAVRANIŞ"
+    },
+    "IGUI_ALifeUI_34ed96af22b2a787": {
+      "tr": "Silah zoruyla oyunculardan istenenler"
+    },
+    "IGUI_ALifeUI_7f47508b6473b127": {
+      "tr": "Devral"
+    },
+    "IGUI_ALifeUI_2670bd5e6ec119c7": {
+      "tr": "Emre uyma"
+    },
+    "IGUI_ALifeUI_6e72450a0f0a9077": {
+      "tr": "Alakasız bir işe girişmek yerine liderin geçerli emrine uyar."
+    },
+    "IGUI_ALifeUI_500b16372645ab42": {
+      "tr": "Tutumu koruma"
+    },
+    "IGUI_ALifeUI_2e3b77e47c1d0860": {
+      "tr": "Tim değiştirene kadar verilen nöbet, rota, abluka veya garnizon tutumunu korur."
+    },
+    "IGUI_ALifeUI_0dddbb726f431b22": {
+      "tr": "Panik"
+    },
+    "IGUI_ALifeUI_3ecbacb40d928d32": {
+      "tr": "Baş edilemeyecek tehlikeye tepki verir, daha güvenli bir mesafeye ulaşınca toparlanır."
+    },
+    "IGUI_ALifeUI_4df9647f678eb957": {
+      "tr": "Ölülerden korkma"
+    },
+    "IGUI_ALifeUI_5f7fe49a0ccee5e8": {
+      "tr": "Sivil sınıfındaki (daha zor da olsa kurtarma ve işçi sınıfındaki) üyeler uzaktaki zombilere ilişmez, fazlası yaklaşınca grupça kaçar; polis, asker ve suçlu üyeler, kıdemliler ve pişmiş üyeler soğukkanlı kalır. Her üyenin sınıfını Kimlik sayfasından ayarla. Dünya genelindeki Korku anahtarı ve Korku günleri de geçerlidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_339d12dd10e764bf": {
+      "tr": "Silah korkusu"
+    },
+    "IGUI_ALifeUI_58059b175f7dc553": {
+      "tr": "Ateşli silah doğrultan veya kaldıran bir oyuncudan ya da düşmandan geri çekilip görüşü kesen bir sipere kaçar, silah birkaç saniye görünmeyince geri döner. Silahlı üyeler bunu asla kullanmaz; liderler, keskin nişancılar ve pusucular yerini korur. Devral, üyenin sınıfına uyar: sivil, işçi ve kurtarmada açık; polis, asker ve suçluda kapalı. Açık, bu üyede veya fraksiyonda bunu zorunlu kılar. Dünya genelindeki Silah korkusu anahtarı ve ihtimali de geçerlidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_6f147fb56925de4a": {
+      "tr": "Geri çekilme"
+    },
+    "IGUI_ALifeUI_6e3dffc145846af5": {
+      "tr": "Yüzü ve nişanı tehdide dönük halde geri çekilir; çekilirken ateş de edebilir."
+    },
+    "IGUI_ALifeUI_7c854ae35b5e2ccd": {
+      "tr": "Kaçış"
+    },
+    "IGUI_ALifeUI_0745cd3d04102464": {
+      "tr": "Teması tamamen kesip kaçmaya izin verir. Dünya genelindeki Kaçış anahtarı da açık olmalı; fraksiyon veya NPC özel ayarı bunu aşamaz."
+    },
+    "IGUI_ALifeUI_355ec6cf331c5e5f": {
+      "tr": "Düşman ekip bağırarak uyarır ve ilk kurşundan önce oyuncuya kısa bir süre tanır, üsse girmeden önce kapıyı çalabilir, birkaç soru sorup haraç almak için onu durdurabilir. Kapalı, görür görmez öldürür demektir: uyarı yok, mühlet yok, haraç sorusu yok, silahlı soygun da asla başlamaz. Açık, bu ekip baskın dışında her zaman uyarır. Baskın ekipleri, suikastçılar ve pusucular Kapalı gelir; ekibin ayarı ne olursa olsun baskınlar, suikastlar ve otoyol pusuları görür görmez öldürür. Sandbox'taki Uyarı ayarları, Kapalı bir ekibe yine de uyarma ihtimali verir ve her uyarıya süre sınırı koyar."
+    },
+    "IGUI_ALifeUI_51ee856f2fef7972": {
+      "tr": "Yan adım"
+    },
+    "IGUI_ALifeUI_4a28cf5958f580d9": {
+      "tr": "Silahı ve dikkati mevcut hedeften ayırmadan yana doğru hareket eder."
+    },
+    "IGUI_ALifeUI_0e5e62df6aa8ed0c": {
+      "tr": "Zikzak"
+    },
+    "IGUI_ALifeUI_1f38a6dd0f4271af": {
+      "tr": "Ateş altında tahmin edilebilir düz bir çizgide koşmak yerine yaklaşma yolunu değiştirir."
+    },
+    "IGUI_ALifeUI_0cfa4bc60cf32db7": {
+      "tr": "Siper alma"
+    },
+    "IGUI_ALifeUI_4f769d2920637264": {
+      "tr": "Yakında siper arar; yol ve atış hattı uygunsa oradan savaşır."
+    },
+    "IGUI_ALifeUI_3a498fdc5786bbb9": {
+      "tr": "Kapıda sıralanma"
+    },
+    "IGUI_ALifeUI_731ae810153ebd52": {
+      "tr": "Tim üyeleri aynı kapıda sıkışmasın diye girişte sıraya girer."
+    },
+    "IGUI_ALifeUI_61fe69bb0c1b4dfc": {
+      "tr": "Yakın alan tarama"
+    },
+    "IGUI_ALifeUI_4d21d9c24ce5ae5b": {
+      "tr": "Dar iç mekanları oda oda, kontrollü bir sırayla temizler."
+    },
+    "IGUI_ALifeUI_79c252c552fce2b2": {
+      "tr": "Yandan kuşatma"
+    },
+    "IGUI_ALifeUI_200054dc60e8a483": {
+      "tr": "Yakın dövüş adımları"
+    },
+    "IGUI_ALifeUI_712a2d7f486b6642": {
+      "tr": "Yakın dövüşçüler savuruşlar arasında yüzleri düşmana dönük halde geri ve yana adım atar, zombi yığılınca geri çekilip tekrar atılır. Sandbox'taki Yakın dövüş ekibi anahtarı gerekir."
+    },
+    "IGUI_ALifeUI_2bc496cb2be23842": {
+      "tr": "Yakın dövüş kuşatması"
+    },
+    "IGUI_ALifeUI_46c16f237be023dc": {
+      "tr": "Yakın dövüş grubunda bir üye hedefle kapışır, diğerleri dolanıp hedefin öbür yanına geçer. Sandbox'taki Yakın dövüş ekibi anahtarı gerekir."
+    },
+    "IGUI_ALifeUI_0d3920a4525576c6": {
+      "tr": "Baltalı kapı kırıcı"
+    },
+    "IGUI_ALifeUI_7344b1c043d69b17": {
+      "tr": "Balta tutan dövüşçü kapı ve pencereleri daha hızlı kırar, bir sesi kontrol ederken de bunu yapar. Sandbox'taki Yakın dövüş ekibi anahtarı gerekir."
+    },
+    "IGUI_ALifeUI_6b66e37d506f4b7a": {
+      "tr": "Oyuncuya yürüyerek yaklaşır, uzaktan bağırıp uyarır, sonra vurmak için dibine girer. Sandbox'taki Yakın dövüş ekibi anahtarı gerekir."
+    },
+    "IGUI_ALifeUI_301b3c6432c58c21": {
+      "tr": "Yakın dövüş tedbiri"
+    },
+    "IGUI_ALifeUI_45b1958b5fe5a375": {
+      "tr": "Birkaç zombi yaklaşınca erkenden geri çekilir, sonra döner. Sandbox'taki Yakın dövüş ekibi anahtarı gerekir."
+    },
+    "IGUI_ALifeUI_30800f026a96033b": {
+      "tr": "Zombilerden kaçınma (Kapalı = savaş)"
+    },
+    "IGUI_ALifeUI_1023e40f4761c62d": {
+      "tr": "Bu NPC'nin zombilere nasıl davranacağı. Devral, standart temkini korur: yolda kalabalık varsa dolanır veya bekler, görevdeyken zombiye bulaşmaz, saldırıya uğrarsa savaşır. Açık, zombilerden daha sıkı kaçınır: tek bir zombi için bile bekler veya dolanır ve yalnızca saldırıya uğrayınca savaşır. Kapalı, zombiyi gördüğü yerde savaşır: yolda bekleme ve dolanma yok, ateşli silah da hiç esirgenmez."
+    },
+    "IGUI_ALifeUI_753c693f7d798c92": {
+      "tr": "Zombiye karşı yakın silaha geçme"
+    },
+    "IGUI_ALifeUI_55bfba8d5d58545c": {
+      "tr": "Devral ve Açık, standart silah disiplinini korur: ateşli silah kullanan üye silahını kaldırıp yakın dövüş silahı kullanabilir, dipçikle itebilir veya zombinin yanından geçip gidebilir. Kapalı, bu NPC zombilere karşı elindeki silahı kullanır: ateşi tutmak yok, yakın dövüşe geçmek yok, dibindekini itmek yok. Mermi bitince ve şarjör doldururken yapılan silah değişimleri sürer."
+    },
+    "IGUI_ALifeUI_1cd3ab905e277dbe": {
+      "tr": "Tedavi"
+    },
+    "IGUI_ALifeUI_7a170c833d2a3022": {
+      "tr": "Güvenli bir arada yaraları tedavi eder, sonra timin önceki görevine döner."
+    },
+    "IGUI_ALifeUI_1cb7d27d500f1d77": {
+      "tr": "Uygun kapları arar, ganimeti ayırır ve tim için işe yarar malzeme taşır."
+    },
+    "IGUI_ALifeUI_6136431e678a89b1": {
+      "tr": "Ana üs"
+    },
+    "IGUI_ALifeUI_50d60b60265f1555": {
+      "tr": "Arama"
+    },
+    "IGUI_ALifeUI_56c66c63737d1d0b": {
+      "tr": "Çatışmadan sonra en fazla iki cesedin üstünü arar (en fazla biri enfekte). Kıyafet dışındaki eşyaların en çok dörtte birini alır, öncelik silahlardadır. Teçhizat geri alınabilir."
+    },
+    "IGUI_ALifeUI_41390371673d1000": {
+      "tr": "İnceleme"
+    },
+    "IGUI_ALifeUI_0230e7745ac4cae7": {
+      "tr": "Timin hedefini unutmadan yakın zamandaki sesleri, görülenleri ve ipuçlarını inceler."
+    },
+    "IGUI_ALifeUI_61e9ef8c55c8079c": {
+      "tr": "Boş zaman hayatı"
+    },
+    "IGUI_ALifeUI_292173e720572d53": {
+      "tr": "Acil bir iş veya tehdit yokken sakin zamana yakışan, inandırıcı şeylerle uğraşır."
+    },
+    "IGUI_ALifeUI_1f0a02e2574a1451": {
+      "tr": "Toplanma"
+    },
+    "IGUI_ALifeUI_697ca5d744230829": {
+      "tr": "Ayrı düşen üyeleri tim liderinin etrafında güvenli bir dizilişe döndürür."
+    },
+    "IGUI_ALifeUI_30b0e46e22c6317a": {
+      "tr": "Grup yürüyüşü"
+    },
+    "IGUI_ALifeUI_6761e10c20f3da7e": {
+      "tr": "Her üyeyi ayrı bir yoldan göndermek yerine düzen halinde ilerler."
+    },
+    "IGUI_ALifeUI_51a633c969b9a9af": {
+      "tr": "Açılma"
+    },
+    "IGUI_ALifeUI_42c951d863785fac": {
+      "tr": "Tim tek ve savunmasız bir küme olmasın diye uygun aralıkları korur."
+    },
+    "IGUI_ALifeUI_7d2a4b1e455ad535": {
+      "tr": "Devriye molası"
+    },
+    "IGUI_ALifeUI_6f6483f775d486fb": {
+      "tr": "Devriyeler dinlenmek, oyalanmak ve sohbet etmek için birlikte mola verebilir. Mola zamanlaması ve ana anahtar Sandbox ayarlarından gelir."
+    },
+    "IGUI_ALifeUI_3f8b0efe6457ba0c": {
+      "tr": "Grup planı"
+    },
+    "IGUI_ALifeUI_03c0c8e020453339": {
+      "tr": "Serbest grup bir hedef seçer (bina yağmalamak, telsiz bulmak, erzak toplamak, geceyi geçirecek bir dam altı bulmak), aralarında konuşur, oraya yürür ve iş bitene, yol tıkanana ya da tehlike fazla büyüyene kadar vazgeçmez. Sandbox'taki Gruplar plan yapar anahtarı da geçerlidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_3451fcad398272f4": {
+      "tr": "Oyuncuları soyma"
+    },
+    "IGUI_ALifeUI_4b2108546bc43f63": {
+      "tr": "Oyuncuyu silah zoruyla soyar: silahlar iner, eller kalkar, birkaç değerli eşya alınır, sonra ekip gider. Karşı çıkan vurulur. Devral, tarzına göre soyar (baskıncılar neredeyse her zaman, paralı askerler yaklaşık yarı yarıya) ve yalnızca oyuncu tek başınaysa. Açık, fraksiyonu ne olursa olsun ve oyuncunun yanında kim olursa olsun bu ekip her zaman dener."
+    },
+    "IGUI_ALifeUI_2c4b9890286af445": {
+      "tr": "Pusucu"
+    },
+    "IGUI_ALifeUI_0d45a05a53f25f79": {
+      "tr": "Nöbetçi"
+    },
+    "IGUI_ALifeUI_0d4ef364635b3e3b": {
+      "tr": "Ağır silahçı"
+    },
+    "IGUI_ALifeUI_517d42bb456c6617": {
+      "tr": "Keskin nişancı"
+    },
+    "IGUI_ALifeUI_1efd670c3900586b": {
+      "tr": "Kapı kırıcı"
+    },
+    "IGUI_ALifeUI_2ec85cd64ee451dd": {
+      "tr": "Şoför"
+    },
+    "IGUI_ALifeUI_63cbf95a072a72e6": {
+      "tr": "Levazımcı"
+    },
+    "IGUI_ALifeUI_3855fe407249a5e9": {
+      "tr": "Avcı"
+    },
+    "IGUI_ALifeUI_1ec1b8dc1114c723": {
+      "tr": "Acemi"
+    },
+    "IGUI_ALifeUI_1f0b98b057b029cd": {
+      "tr": "Nefer"
+    },
+    "IGUI_ALifeUI_23e41ed168fd46c1": {
+      "tr": "Saldırı"
+    },
+    "IGUI_ALifeUI_45197206522f0515": {
+      "tr": "Tam Baskın"
+    },
+    "IGUI_ALifeUI_35bbfc237a750913": {
+      "tr": "Karar modülü"
+    },
+    "IGUI_ALifeUI_7eaa8e852f31129c": {
+      "tr": "Algı modülü"
+    },
+    "IGUI_ALifeUI_372c5f3969e17647": {
+      "tr": "Hareket modülü"
+    },
+    "IGUI_ALifeUI_61f8e42f6717b656": {
+      "tr": "Savaş modülü"
+    },
+    "IGUI_ALifeUI_3b044e003520211e": {
+      "tr": "Ses modülü"
+    },
+    "IGUI_ALifeUI_1651c7a425eea97a": {
+      "tr": "Karşılaşma modülü"
+    },
+    "IGUI_ALifeUI_61b16b652db2a2d5": {
+      "tr": "Baskın modülü"
+    },
+    "IGUI_ALifeUI_64c45d96332520ef": {
+      "tr": "İlişki modülü"
+    },
+    "IGUI_ALifeUI_1c0532b912c7af8e": {
+      "tr": "Yönetmen modülü"
+    },
+    "IGUI_ALifeUI_275dbdb57368a6d7": {
+      "tr": "Müttefik"
+    },
+    "IGUI_ALifeUI_6b397a0a3f9df5de": {
+      "tr": "Şarjörler"
+    },
+    "IGUI_ALifeUI_1a00949b53ae2826": {
+      "tr": "Varsayılan (Karışık)"
+    },
+    "IGUI_ALifeUI_0dabfefe3baf0156": {
+      "tr": "Karışık"
+    },
+    "IGUI_ALifeUI_7c88f3a65c4b6e3c": {
+      "tr": "Erkek"
+    },
+    "IGUI_ALifeUI_32894894623e6363": {
+      "tr": "Kadın"
+    },
+    "IGUI_ALifeUI_529aefd4349cba6f": {
+      "tr": "Otomatik  /  fraksiyon sesi"
+    },
+    "IGUI_ALifeUI_0de62a456ac2824a": {
+      "tr": "Kanunsuz Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_0de62a466ac2824b": {
+      "tr": "Kanunsuz Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_0de62a476ac2824c": {
+      "tr": "Kanunsuz Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_74ddf70a53559713": {
+      "tr": "Tecrübeli Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_74ddf70b53559714": {
+      "tr": "Tecrübeli Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_74ddf70c53559715": {
+      "tr": "Tecrübeli Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_2637cb9d59f012a5": {
+      "tr": "Paramiliter Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_2637cb9e59f012a6": {
+      "tr": "Paramiliter Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_2637cb9f59f012a7": {
+      "tr": "Paramiliter Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_5f9eda6e139fa1f8": {
+      "tr": "Bilim İnsanı 1"
+    },
+    "IGUI_ALifeUI_5f9eda6f139fa1f9": {
+      "tr": "Bilim İnsanı 2"
+    },
+    "IGUI_ALifeUI_5f9eda70139fa1fa": {
+      "tr": "Bilim İnsanı 3"
+    },
+    "IGUI_ALifeUI_0898d12647eb6f51": {
+      "tr": "Anarşist Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_0898d12747eb6f52": {
+      "tr": "Anarşist Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_0898d12847eb6f53": {
+      "tr": "Anarşist Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_4e488d7274e352a3": {
+      "tr": "Ordu Askeri 1"
+    },
+    "IGUI_ALifeUI_4e488d7374e352a4": {
+      "tr": "Ordu Askeri 2"
+    },
+    "IGUI_ALifeUI_4e488d7474e352a5": {
+      "tr": "Ordu Askeri 3"
+    },
+    "IGUI_ALifeUI_4fd948ba6ffe2d2f": {
+      "tr": "Yabancı Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_4fd948bb6ffe2d30": {
+      "tr": "Yabancı Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_4fd948bc6ffe2d31": {
+      "tr": "Yabancı Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_43c72ee13097759f": {
+      "tr": "Paralı Asker 1"
+    },
+    "IGUI_ALifeUI_43c72ee2309775a0": {
+      "tr": "Paralı Asker 2"
+    },
+    "IGUI_ALifeUI_43c72ee3309775a1": {
+      "tr": "Paralı Asker 3"
+    },
+    "IGUI_ALifeUI_43c72ee4309775a2": {
+      "tr": "Paralı Asker 4"
+    },
+    "IGUI_ALifeUI_43c72ee5309775a3": {
+      "tr": "Paralı Asker 5"
+    },
+    "IGUI_ALifeUI_43c72ee6309775a4": {
+      "tr": "Paralı Asker 6"
+    },
+    "IGUI_ALifeUI_43c72ee7309775a5": {
+      "tr": "Paralı Asker 7"
+    },
+    "IGUI_ALifeUI_43c72ee8309775a6": {
+      "tr": "Paralı Asker 8"
+    },
+    "IGUI_ALifeUI_51a1b74b34f533ef": {
+      "tr": "Kolluk Kuvveti - Tim Lideri"
+    },
+    "IGUI_ALifeUI_3f5e805b7d8887d4": {
+      "tr": "Kolluk Kuvveti - Operatör 1"
+    },
+    "IGUI_ALifeUI_3f5e805c7d8887d5": {
+      "tr": "Kolluk Kuvveti - Operatör 2"
+    },
+    "IGUI_ALifeUI_3f5e805d7d8887d6": {
+      "tr": "Kolluk Kuvveti - Operatör 3"
+    },
+    "IGUI_ALifeUI_3f5e805e7d8887d7": {
+      "tr": "Kolluk Kuvveti - Operatör 4"
+    },
+    "IGUI_ALifeUI_5cec88970a19310a": {
+      "tr": "Amerikalı Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_5cec88980a19310b": {
+      "tr": "Amerikalı Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_5cec88990a19310c": {
+      "tr": "Amerikalı Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_54f0294a6615a5ab": {
+      "tr": "Rus Hayatta Kalan 1"
+    },
+    "IGUI_ALifeUI_54f0294b6615a5ac": {
+      "tr": "Rus Hayatta Kalan 2"
+    },
+    "IGUI_ALifeUI_54f0294c6615a5ad": {
+      "tr": "Rus Hayatta Kalan 3"
+    },
+    "IGUI_ALifeUI_161a442e0b7af085": {
+      "tr": "Yabancı Kadın Hayatta Kalan"
+    },
+    "IGUI_ALifeUI_3fcdf6190990e69a": {
+      "tr": "Amerikalı Kadın Hayatta Kalan"
+    },
+    "IGUI_ALifeUI_5cdd17dc602a2328": {
+      "tr": "DAVRANIŞ VE SES"
+    },
+    "IGUI_ALifeUI_0df3417c33d96be4": {
+      "tr": "Davranış profili"
+    },
+    "IGUI_ALifeUI_70aafa6764e2dc3b": {
+      "tr": "Temel davranış paketinin tamamını seçer: öncelikler, çatışma tarzı ve izin verilen yetenekler."
+    },
+    "IGUI_ALifeUI_30760f0d7f5b14e3": {
+      "tr": "Temel taktik"
+    },
+    "IGUI_ALifeUI_0ed7f4d438bc2252": {
+      "tr": "Tek bir uzmanlık taktiği atar. NPC'ye özel küçük istisnalar için Modüller'i kullan."
+    },
+    "IGUI_ALifeUI_77aa0e003ec8bd0a": {
+      "tr": "Çatışmaya hazır"
+    },
+    "IGUI_ALifeUI_01275b0901c2ab13": {
+      "tr": "NPC'nin başlangıçta silahlı ve hazırlıklı görünüp görünmeyeceğini belirler. Karışık, tanımlı teçhizat havuzuna uyar."
+    },
+    "IGUI_ALifeUI_1eea68511ac33724": {
+      "tr": "Tam olarak ne yaptığını görmek için bir davranış profili seç."
+    },
+    "IGUI_ALifeUI_14cb8a5c17b738ab": {
+      "tr": "SES PROFİLİ"
+    },
+    "IGUI_ALifeUI_23f2ae4e3e6bddf6": {
+      "tr": "Profil"
+    },
+    "IGUI_ALifeUI_1f6b651937009c65": {
+      "tr": "Uyarılar, çatışma tepkileri ve ölüm sesleri için kullanılacak ses paketini seçer."
+    },
+    "IGUI_ALifeUI_713e86fa3f294ff9": {
+      "tr": "Tepki"
+    },
+    "IGUI_ALifeUI_6b9114103e075037": {
+      "tr": "Ses önizlemesinde çalınacak tepki türünü seç. Çatışma davranışını değiştirmez."
+    },
+    "IGUI_ALifeUI_6c9d451a29029dbe": {
+      "tr": "SESİ DENE"
+    },
+    "IGUI_ALifeUI_4d02959b28db5714": {
+      "tr": "Önizlemek için bir ses ve tepki seç."
+    },
+    "IGUI_ALifeUI_2ab70f86389a10c2": {
+      "tr": "Can (HP)"
+    },
+    "IGUI_ALifeUI_0dd0fcea189db258": {
+      "tr": "Dayanıklılık"
+    },
+    "IGUI_ALifeUI_1b5d39533ffffa10": {
+      "tr": "Farkındalık"
+    },
+    "IGUI_ALifeUI_0417307b5891bb6f": {
+      "tr": "Oyunculara karşı isabet"
+    },
+    "IGUI_ALifeUI_0da9a29a29b02370": {
+      "tr": "Zombilere karşı isabet"
+    },
+    "IGUI_ALifeUI_45d72476457d9977": {
+      "tr": "SAĞLIK VE BECERİLER"
+    },
+    "IGUI_ALifeUI_4b4d1d6d48d38b6e": {
+      "tr": "Çok Düşük"
+    },
+    "IGUI_ALifeUI_5cde2e790cd033e7": {
+      "tr": "Orta"
+    },
+    "IGUI_ALifeUI_2763a67b74dfee83": {
+      "tr": "Her zaman"
+    },
+    "IGUI_ALifeUI_2b416c096ef5fe7f": {
+      "tr": "HASAR"
+    },
+    "IGUI_ALifeUI_19b013040c4de7ba": {
+      "tr": "Verilen silah hasarı"
+    },
+    "IGUI_ALifeUI_389c833d1c728994": {
+      "tr": "Engellenen gelen hasar"
+    },
+    "IGUI_ALifeUI_110bc34a010870b0": {
+      "tr": "Silahın hasarını çarpar: 25% = dörtte bir, 100% = normal, 200% = iki kat."
+    },
+    "IGUI_ALifeUI_55c520fb3d88b85d": {
+      "tr": "Gelen hasarı azaltır. 25% ayarında NPC darbenin 75% kadarını alır. En fazla azaltma: 90%."
+    },
+    "IGUI_ALifeUI_7c8816e55c245b17": {
+      "tr": "GANİMET"
+    },
+    "IGUI_ALifeUI_732a95490d9db868": {
+      "tr": "Silah düşürme ihtimali"
+    },
+    "IGUI_ALifeUI_360432bc4ce7fa0f": {
+      "tr": "Zırh düşürme ihtimali"
+    },
+    "IGUI_ALifeUI_529eb7f961f421e6": {
+      "tr": "Silah durumu"
+    },
+    "IGUI_ALifeUI_597fa7313d0b3aac": {
+      "tr": "Zırh durumu"
+    },
+    "IGUI_ALifeUI_4682de9b490ffacc": {
+      "tr": "Ölümden sonraki ganimet içindir, silahlı oluşturulma ihtimali değildir. Silahları Teçhizat'tan seç. Her NPC'ye aralık içinde sabit bir ihtimal verilir. Her zaman (100%) verilen silahları korur; Kapalı kaldırır. Eksik silah yaratmaz, şarjör düşmesini de kontrol etmez."
+    },
+    "IGUI_ALifeUI_3c0161217a47cab3": {
+      "tr": "Yok 0% / Çok Düşük 5% / Düşük 20% / Orta 50% / Yüksek 75% / Çok Yüksek 90% / Her zaman 100%. Mevcut özel yüzdeler korunur."
+    },
+    "IGUI_ALifeUI_531569c36229fad7": {
+      "tr": "SAVAŞ TAKVİYESİ"
+    },
+    "IGUI_ALifeUI_7b853d89662e5bbd": {
+      "tr": "Çağırma izni"
+    },
+    "IGUI_ALifeUI_687cb96223aabace": {
+      "tr": "Fraksiyon ayarını kullan"
+    },
+    "IGUI_ALifeUI_316061b874535a7c": {
+      "tr": "Herkes / bu NPC'ye izin ver"
+    },
+    "IGUI_ALifeUI_56f99c9828ab8e67": {
+      "tr": "Telsizci"
+    },
+    "IGUI_ALifeUI_635cab8a0f4bee28": {
+      "tr": "Devre dışı"
+    },
+    "IGUI_ALifeUI_1fbb3bb46afa9ec7": {
+      "tr": "Geliş şekli"
+    },
+    "IGUI_ALifeUI_0ccf155920ad0411": {
+      "tr": "Fraksiyonun geliş şeklini kullan"
+    },
+    "IGUI_ALifeUI_3baf6a9d761490e4": {
+      "tr": "Kara aracı"
+    },
+    "IGUI_ALifeUI_400b4e275b5fa369": {
+      "tr": "Kara / helikopter"
+    },
+    "IGUI_ALifeUI_688584060d32969b": {
+      "tr": "Helikopter görevi"
+    },
+    "IGUI_ALifeUI_0eb4579603c63aac": {
+      "tr": "Fraksiyon görevini kullan"
+    },
+    "IGUI_ALifeUI_0c52670d71b14682": {
+      "tr": "Helikopter yok"
+    },
+    "IGUI_ALifeUI_04c6a3890c1de594": {
+      "tr": "Tim indirme"
+    },
+    "IGUI_ALifeUI_11261f52474fdef3": {
+      "tr": "Projektör"
+    },
+    "IGUI_ALifeUI_275634156988481b": {
+      "tr": "Fraksiyon ayarı + atanan görev, fraksiyonun politikasını korur. Evet, bu üyeye savaş uzmanlığını değiştirmeden telsizle çağrı yapma yeteneği verir. Yönetici oluşturma özel ayarları yine önceliklidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_560b16350a062caa": {
+      "tr": "Projektör için Helikopter veya Kara / helikopter geliş şekli gerekir. Birleşik ayar kara timiyle ışığı birlikte getirir; yalnız Helikopter sadece ışığı getirir. Tim indirme seçiliyse birleşik ayar her çağrıda iki geliş şeklinden birini seçer."
+    },
+    "IGUI_ALifeUI_68d6e24d2505d29d": {
+      "tr": "Varsayılanlar: Fraksiyon ayarları > Takviye"
+    },
+    "IGUI_ALifeUI_1a91001e63379781": {
+      "tr": "Bu NPC takviye isteyemez."
+    },
+    "IGUI_ALifeUI_4989448c79f26178": {
+      "tr": "Tim büyüklüğü ve takviye fraksiyonu, fraksiyon ayarlarından alınır."
+    },
+    "IGUI_ALifeUI_1b11af925c7c4822": {
+      "tr": "TEÇHİZAT"
+    },
+    "IGUI_ALifeUI_69ffb6147c565b38": {
+      "tr": "Her silah yuvasında en fazla dört rastgele oluşturma seçeneği tut. Kapalı: sonraki tıklama yuvadakini değiştirir."
+    },
+    "IGUI_ALifeUI_2f44f03e7604cedd": {
+      "tr": "Elde taşınan ana silah."
+    },
+    "IGUI_ALifeUI_045b1a2c5f220ff8": {
+      "tr": "Ana silah uygun olmadığında kullanılan yedek ateşli silah."
+    },
+    "IGUI_ALifeUI_4a2240277b2ee120": {
+      "tr": "Kemerde veya sırtta taşınan yakın mesafe yedeği."
+    },
+    "IGUI_ALifeUI_04cdae812a3d6840": {
+      "tr": "MÜHİMMAT"
+    },
+    "IGUI_ALifeUI_4d34add0426a5c29": {
+      "tr": "Sayılar dolu şarjör, tüp veya top adedidir - tek tek mermi değil."
+    },
+    "IGUI_ALifeUI_74260ef250d02475": {
+      "tr": "Ana silah şarjörü"
+    },
+    "IGUI_ALifeUI_7da528d7602dbe7f": {
+      "tr": "Yan silah şarjörü"
+    },
+    "IGUI_ALifeUI_6f9ac57b3604071f": {
+      "tr": "Sınırsız mermi"
+    },
+    "IGUI_ALifeUI_1ebafbd030a8aaeb": {
+      "tr": "Çatışmada sınırsız şarjör doldurma. Ölüm ganimeti için aşağıda tanımlanan her şarjöre yine bir kez rastgele seçim yapılır."
+    },
+    "IGUI_ALifeUI_269bae217916381a": {
+      "tr": "Ölünce şarjör bıraksın"
+    },
+    "IGUI_ALifeUI_1346a82e69afa44e": {
+      "tr": "Şarjör bırakma ihtimali (%)"
+    },
+    "IGUI_ALifeUI_2ac6b3381e5a416d": {
+      "tr": "Her ana ve yan silah şarjörü için ayrı bir rastgele seçim yapılır. 20% ihtimalle üç şarjör, mermi sınırsız olsa bile üç seçim demektir. Sabit şarjörlü silahlar tek tek mermi bırakır."
+    },
+    "IGUI_ALifeUI_046b9d7f38c1bbbc": {
+      "tr": "ATEŞLİ SİLAH EKLENTİLERİ"
+    },
+    "IGUI_ALifeUI_7970be186b104a14": {
+      "tr": "Seçili ateşli silahlar için uyumlu dürbün, nişangah, kayış, dipçik tamponu ve diğer parçaları ayarla."
+    },
+    "IGUI_ALifeUI_117b39b202105829": {
+      "tr": "NPC YETENEKLERİ"
+    },
+    "IGUI_ALifeUI_02c8761102cb5c65": {
+      "tr": "Sade bir açıklama için ayarın ya da bilgi simgesinin üzerine gel."
+    },
+    "IGUI_ALifeUI_08b0f3bb0a8adb61": {
+      "tr": "HEPSİNİ DEVRALA DÖNDÜR"
+    },
+    "IGUI_ALifeUI_5fa0d1c6341b57c7": {
+      "tr": "YETENEKLERİ FRAKSİYONA UYGULA"
+    },
+    "IGUI_ALifeUI_53d6259e7a25852e": {
+      "tr": "Gezgin hayatta kalanlar"
+    },
+    "IGUI_ALifeUI_77aa91ee15ef09fc": {
+      "tr": "Yerler arasında yolculuk"
+    },
+    "IGUI_ALifeUI_0dc9107b0335f6e3": {
+      "tr": "Açık arazide bir güzergah"
+    },
+    "IGUI_ALifeUI_4484a77358a06a28": {
+      "tr": "Kasaba devriyesi"
+    },
+    "IGUI_ALifeUI_29a53cc849517c2f": {
+      "tr": "Sokaklar ve mahalleler"
+    },
+    "IGUI_ALifeUI_69f950f2397ff906": {
+      "tr": "Erzak arayanlar"
+    },
+    "IGUI_ALifeUI_245c2bac54a750c3": {
+      "tr": "Erzak ve malzeme arar"
+    },
+    "IGUI_ALifeUI_7b9d8f6e145f9c55": {
+      "tr": "Balıkçı grupları"
+    },
+    "IGUI_ALifeUI_77c42f11352051e3": {
+      "tr": "Su kenarında oltalar"
+    },
+    "IGUI_ALifeUI_67e2f434182991eb": {
+      "tr": "Avcı grupları"
+    },
+    "IGUI_ALifeUI_3f30428065ecfa91": {
+      "tr": "Orman sınırında avcılar"
+    },
+    "IGUI_ALifeUI_21cb7294189fc9ae": {
+      "tr": "Toplayıcı grupları"
+    },
+    "IGUI_ALifeUI_5baea4b15ee8dce2": {
+      "tr": "Yerde ne varsa toplar"
+    },
+    "IGUI_ALifeUI_617ddbb2276433a2": {
+      "tr": "Odun kampları"
+    },
+    "IGUI_ALifeUI_381a37844bbeaa86": {
+      "tr": "Balta ve testere işi"
+    },
+    "IGUI_ALifeUI_42ecec1d2aaecb55": {
+      "tr": "Depo sandığı yapar"
+    },
+    "IGUI_ALifeUI_5046146c28ef60bc": {
+      "tr": "Erzak seferleri"
+    },
+    "IGUI_ALifeUI_3db84c5f5966cc7f": {
+      "tr": "Üsten çıkıp yine üsse döner"
+    },
+    "IGUI_ALifeUI_1646a9ee6b1a155d": {
+      "tr": "Su seferleri"
+    },
+    "IGUI_ALifeUI_43bc8a8d439221c7": {
+      "tr": "Şişelerle en yakın suya gider"
+    },
+    "IGUI_ALifeUI_0cf2799b0b10998e": {
+      "tr": "Kamplar"
+    },
+    "IGUI_ALifeUI_60f2739748257481": {
+      "tr": "Açıktaki hayatta kalan kampları"
+    },
+    "IGUI_ALifeUI_4641e22f15331422": {
+      "tr": "Karakollar ve sakinleri"
+    },
+    "IGUI_ALifeUI_7c4feb5a18441370": {
+      "tr": "Üsler ve bina muhafızları"
+    },
+    "IGUI_ALifeUI_667d20f20af2c7ff": {
+      "tr": "İstasyon nöbetçileri"
+    },
+    "IGUI_ALifeUI_3edbcc606d86dcf8": {
+      "tr": "Önemli binaları korur"
+    },
+    "IGUI_ALifeUI_4a8c0e7f33fc936f": {
+      "tr": "Yüksek noktaları tutar"
+    },
+    "IGUI_ALifeUI_340f907e0550d83d": {
+      "tr": "Yol barikatı"
+    },
+    "IGUI_ALifeUI_59fb0043673c524f": {
+      "tr": "Yolun bir kesimini savunur"
+    },
+    "IGUI_ALifeUI_015517c6546e9a02": {
+      "tr": "Yolda kalmış tamir ekibi"
+    },
+    "IGUI_ALifeUI_6094536b6f81c746": {
+      "tr": "Dünya olaylarıyla tetiklenir"
+    },
+    "IGUI_ALifeUI_1741808f03248569": {
+      "tr": "Araç sürerken tetiklenir"
+    },
+    "IGUI_ALifeUI_5c9bd2735b14f742": {
+      "tr": "Düşman gözcüleri"
+    },
+    "IGUI_ALifeUI_3576448a2a293216": {
+      "tr": "Düşmanca keşif"
+    },
+    "IGUI_ALifeUI_05ab4b1e317d9b6e": {
+      "tr": "Suikast"
+    },
+    "IGUI_ALifeUI_457823bb7358fc1b": {
+      "tr": "Bir hedefin peşine düşer"
+    },
+    "IGUI_ALifeUI_689dfac30f15512e": {
+      "tr": "Gözcü yığınağı + baskın günü kuralları"
+    },
+    "IGUI_ALifeUI_6b50a96a2a0418ee": {
+      "tr": "Bir ailenin tuttuğu ev"
+    },
+    "IGUI_ALifeUI_4b6f716f73cd274c": {
+      "tr": "Duvarlarla çevrili yerleşim"
+    },
+    "IGUI_ALifeUI_6b6b0bcf0a47bd3e": {
+      "tr": "Üsse çevrilmiş bir istasyon"
+    },
+    "IGUI_ALifeUI_11cc9e7525a3445d": {
+      "tr": "Muhafızlı, sağlam bir ev"
+    },
+    "IGUI_ALifeUI_298fce0877d04a92": {
+      "tr": "Açık arazide kurulu bir kamp"
+    },
+    "IGUI_ALifeUI_19f22a0d5ffeed0a": {
+      "tr": "Ağaçların altında bir kamp"
+    },
+    "IGUI_ALifeUI_56d18904079b0147": {
+      "tr": "İnsanların tedavi edildiği yer"
+    },
+    "IGUI_ALifeUI_147419506999250b": {
+      "tr": "Erzak ve başında bekleyenler"
+    },
+    "IGUI_ALifeUI_564fdc45652f14bf": {
+      "tr": "Köprü ya da yol kordonu"
+    },
+    "IGUI_ALifeUI_46d29f9d3a8d5dbe": {
+      "tr": "Devriye / nöbet"
+    },
+    "IGUI_ALifeUI_1c740dde55f71439": {
+      "tr": "Erzak arama / yağma"
+    },
+    "IGUI_ALifeUI_40091ac835cce9b6": {
+      "tr": "Polis ve hapishaneler"
+    },
+    "IGUI_ALifeUI_7a9ee663287c0e0d": {
+      "tr": "İtfaiye binaları"
+    },
+    "IGUI_ALifeUI_6f2b00975afd789e": {
+      "tr": "Hastaneler ve klinikler"
+    },
+    "IGUI_ALifeUI_2c0695011392749e": {
+      "tr": "Depolar"
+    },
+    "IGUI_ALifeUI_0afc73191f7844e0": {
+      "tr": "Silah ve askeri tesisler"
+    },
+    "IGUI_ALifeUI_64ff89e04de2becc": {
+      "tr": "ORTAYA ÇIKMA KURALI"
+    },
+    "IGUI_ALifeUI_219c858a41b1edf6": {
+      "tr": "Kendiliğinden ortaya çıksın"
+    },
+    "IGUI_ALifeUI_78e85ca6485a3a23": {
+      "tr": "Oyuncuya tutum"
+    },
+    "IGUI_ALifeUI_5aa4dac75498f1b0": {
+      "tr": "Dost ve Tarafsız fraksiyonlar kendiliğinden ortaya çıkabilir. Gözcüler, pusular ve baskınlar Düşman bir fraksiyon gerektirir."
+    },
+    "IGUI_ALifeUI_0d04ba951ca14b18": {
+      "tr": "0. gün"
+    },
+    "IGUI_ALifeUI_45bd5abe63999e72": {
+      "tr": "Bitiş yok"
+    },
+    "IGUI_ALifeUI_6292dfa32cac0cec": {
+      "tr": "İlk ve son gün dahildir; 0. gün ilk gündür. Bir ucu açık tutmak için o alanı boş bırak."
+    },
+    "IGUI_ALifeUI_7bdb341d3db23dc6": {
+      "tr": "Etkin saatler"
+    },
+    "IGUI_ALifeUI_50d12a1d3adb8867": {
+      "tr": "Tüm gün (00:00 - 24:00)"
+    },
+    "IGUI_ALifeUI_7d0ccfac5bebf01a": {
+      "tr": "Şafak (05:00 - 08:00)"
+    },
+    "IGUI_ALifeUI_3627283a44bfe22c": {
+      "tr": "Sabah (08:00 - 12:00)"
+    },
+    "IGUI_ALifeUI_67c8b14a2d42bfc4": {
+      "tr": "Öğle (12:00 - 14:00)"
+    },
+    "IGUI_ALifeUI_35b02e3a7c26dbc8": {
+      "tr": "Öğleden sonra (14:00 - 18:00)"
+    },
+    "IGUI_ALifeUI_6ead9e8217661da9": {
+      "tr": "Akşam (18:00 - 22:00)"
+    },
+    "IGUI_ALifeUI_0cb45d26246b9fc6": {
+      "tr": "Gece (22:00 - 05:00)"
+    },
+    "IGUI_ALifeUI_171e2c6e73e93c90": {
+      "tr": "Gündüz saatleri (06:00 - 18:00)"
+    },
+    "IGUI_ALifeUI_2440f65e10b59e57": {
+      "tr": "Gece saatleri (18:00 - 06:00)"
+    },
+    "IGUI_ALifeUI_6ce2fda321812377": {
+      "tr": "Yeni karşılaşmaların başlayabileceği zaman. Var olan timler görevlerini bitirir; bu aralık kapanınca yok olmazlar."
+    },
+    "IGUI_ALifeUI_32acea4f75993873": {
+      "tr": "GRUP BÜYÜKLÜĞÜ"
+    },
+    "IGUI_ALifeUI_770adf81439233aa": {
+      "tr": "Yalnız gezenler + gruplar"
+    },
+    "IGUI_ALifeUI_4e48bf563f9b4e72": {
+      "tr": "Sadece yalnız gezenler"
+    },
+    "IGUI_ALifeUI_6ce34f5968ea7640": {
+      "tr": "Sadece gruplar"
+    },
+    "IGUI_ALifeUI_66ebf3a85104b1da": {
+      "tr": "Göreli ağırlık. Boş bırakılırsa oyun ayarlarındaki (Sandbox) varsayılanlar kullanılır; sıfır bu grup türünü kapatır."
+    },
+    "IGUI_ALifeUI_2d99e0f65df88ed9": {
+      "tr": "Yerleştirme mesafesini A-Life yönetir."
+    },
+    "IGUI_ALifeUI_6d1316bc1158ae7a": {
+      "tr": "İZİNLİ KARŞILAŞMALAR"
+    },
+    "IGUI_ALifeUI_68f3f10a19e32bde": {
+      "tr": "GEZGİNLER"
+    },
+    "IGUI_ALifeUI_1b066f8f1d94186e": {
+      "tr": "YERLEŞİKLER"
+    },
+    "IGUI_ALifeUI_7c892f775c68f5bb": {
+      "tr": "YOK"
+    },
+    "IGUI_ALifeUI_047683a660e89c7a": {
+      "tr": "her tür karakol"
+    },
+    "IGUI_ALifeUI_266fb42c5a9ec1f4": {
+      "tr": "Seçim yok - kendiliğinden karşılaşma olmaz"
+    },
+    "IGUI_ALifeUI_483c3fda2ec95934": {
+      "tr": "KURAL"
+    },
+    "IGUI_ALifeUI_11b4807b2da90bf8": {
+      "tr": "KARŞILAŞMALAR"
+    },
+    "IGUI_ALifeUI_01be341a16a0c459": {
+      "tr": "KONUM"
+    },
+    "IGUI_ALifeUI_2f0a997d17a27948": {
+      "tr": "Her yer"
+    },
+    "IGUI_ALifeUI_0f02feac7a6b9fb4": {
+      "tr": "Seçili kasabalar"
+    },
+    "IGUI_ALifeUI_3fbd16f373cc4f6c": {
+      "tr": "Yalnızca kırsal"
+    },
+    "IGUI_ALifeUI_2fd18b2a153e34b0": {
+      "tr": "Yollar ve otoyollar"
+    },
+    "IGUI_ALifeUI_4b1ac8a64d0a4a83": {
+      "tr": "Belirli bina türleri"
+    },
+    "IGUI_ALifeUI_7f4f5c0c7ad3c2c9": {
+      "tr": "Seçili kasabalara kırsalı da ekle"
+    },
+    "IGUI_ALifeUI_0512f3695591d61b": {
+      "tr": "Tüm kasabalar"
+    },
+    "IGUI_ALifeUI_23a675ff5f194d39": {
+      "tr": "Sonradan eklenenler dahil kayıtlı tüm kasabalar. Aşağıdan tek tek kasaba seçmek için işareti kaldır."
+    },
+    "IGUI_ALifeUI_134ecccb470a90ee": {
+      "tr": "Aynı fraksiyon"
+    },
+    "IGUI_ALifeUI_483e1de075a0a22e": {
+      "tr": "TAKVİYE VARSAYILANLARI"
+    },
+    "IGUI_ALifeUI_423a6c8c61075fed": {
+      "tr": "Kimin çağırdığı, takviyenin nasıl geldiği ve gece bir helikopterin temas noktasını da tarayıp taramayacağı."
+    },
+    "IGUI_ALifeUI_4ee519be70b52069": {
+      "tr": "Takviyeyi kim çağırabilir?"
+    },
+    "IGUI_ALifeUI_18eba8bb20688789": {
+      "tr": "Herkes"
+    },
+    "IGUI_ALifeUI_2be8467b3f6d8d06": {
+      "tr": "Telsizci: yalnızca timin telsizcisi çağırabilir. Herkes: her üye çağırabilir. Kapalı: fraksiyon çağrısı yapılmaz. Timin ortak bekleme süresi ve çağrı sınırı art arda çağrıları önler; NPC özel ayarları yine geçerlidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_4d88ebd029a7063d": {
+      "tr": "Takviye nasıl gelir?"
+    },
+    "IGUI_ALifeUI_239d66591c3ee8a4": {
+      "tr": "Araba yanaşması (ses + tim)"
+    },
+    "IGUI_ALifeUI_2d8da83f566dc0a5": {
+      "tr": "Takviye - iple inen tim"
+    },
+    "IGUI_ALifeUI_3b84d8557240d273": {
+      "tr": "Projektör - gece / açık hava"
+    },
+    "IGUI_ALifeUI_415045ed66fe8bd9": {
+      "tr": "Helikopter + projektör + tim"
+    },
+    "IGUI_ALifeUI_4ab2b8c663c4ef84": {
+      "tr": "Yanaşma sesi (araç oluşturulmaz)"
+    },
+    "IGUI_ALifeUI_172f4a905b4258a1": {
+      "tr": "Kamyonet"
+    },
+    "IGUI_ALifeUI_0ff7b59e71c7612d": {
+      "tr": "Kamuflajlı kamyonet"
+    },
+    "IGUI_ALifeUI_6a3bf203146f2dfb": {
+      "tr": "Panelvan"
+    },
+    "IGUI_ALifeUI_0812b26729cf0a81": {
+      "tr": "Steyşın araba"
+    },
+    "IGUI_ALifeUI_0c58f455324fc315": {
+      "tr": "Polis arabası"
+    },
+    "IGUI_ALifeUI_56eaa41e69ca4116": {
+      "tr": "Çağrı başına NPC (1-8)"
+    },
+    "IGUI_ALifeUI_39a70e7b0759d700": {
+      "tr": "Tim başına çağrı (0-10)"
+    },
+    "IGUI_ALifeUI_7df0e4082c9e1251": {
+      "tr": "Çağıran timin toplamda yapabileceği en fazla çağrı; sıfır, çağrıyı kapatır. Dünyanın çağrı sınırı, bekleme süresi ve etkin NPC bütçesi bu sayıyı düşürebilir. Takviyeye gelenler yeni takviye çağıramaz."
+    },
+    "IGUI_ALifeUI_73ace373438f2471": {
+      "tr": "TAKVİYE FRAKSİYONLARI"
+    },
+    "IGUI_ALifeUI_0cf274830b105426": {
+      "tr": "Çağrı "
+    },
+    "IGUI_ALifeUI_16a47c4c78d4d9ea": {
+      "tr": "Bu çağrıda rastgele bir havuz değil, bu fraksiyon kullanılır. Başka bir fraksiyonun en az bir yönde Dost ya da Müttefik olması gerekir; yoksa takviye, çağıranın kendi fraksiyonundan gelir. Üçüncüden sonraki çağrılar aynı fraksiyonu kullanır."
+    },
+    "IGUI_ALifeUI_63f4c42936444116": {
+      "tr": "Takviye seçeneği eklemek için İlişkiler bölümünde fraksiyonları Dost / Müttefik yap."
+    },
+    "IGUI_ALifeUI_4babcb2c0bcedff2": {
+      "tr": "Varsayılan olarak kapalı; NPC özel ayarları çağrıya izin verebilir."
+    },
+    "IGUI_ALifeUI_71cd109f4cac2850": {
+      "tr": "Araba sesi + uzakta bir tim; telsizdeki konum bilgisi beş saniye boyunca güncellenir."
+    },
+    "IGUI_ALifeUI_2bf02e171a1f5547": {
+      "tr": "Helikopter yok: takviye karadan gelir."
+    },
+    "IGUI_ALifeUI_0e75a65c003869c1": {
+      "tr": "Kara timi + gece/açık havada arama projektörü."
+    },
+    "IGUI_ALifeUI_273003f975cc08df": {
+      "tr": "Gece/açık havada arama projektörü, bulduğunu çağıran tim ile paylaşır; asker gelmez."
+    },
+    "IGUI_ALifeUI_19e022d675edd780": {
+      "tr": "Helikopterle indirme ve gece açık havada tespit edilen aynı hedefe projektör."
+    },
+    "IGUI_ALifeUI_4b959b9b2f77c14d": {
+      "tr": "Her çağrıda seçilir: kara timi ya da helikopter timi."
+    },
+    "IGUI_ALifeUI_6ab0866e4e6e06f9": {
+      "tr": "Helikopterle tim indirilir; dünya sınırları yine geçerlidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_0e5643a67416b627": {
+      "tr": "{x} seçenekleri"
+    },
+    "IGUI_ALifeUI_560142901d7ebee7": {
+      "tr": "Simge kataloğunu aç: {x}. En fazla dört oluşturma seçeneği seç."
+    },
+    "IGUI_ALifeUI_634730e472bcdbb4": {
+      "tr": "{x} RENGİ: ÖZEL"
+    },
+    "IGUI_ALifeUI_65ebab0c4a88df9e": {
+      "tr": "{x} RENGİ: EŞYANIN KENDİ RENGİ"
+    },
+    "IGUI_ALifeUI_26c5c3e730940443": {
+      "tr": "{x} makyajı"
+    },
+    "IGUI_ALifeUI_4a6c9a586513ffc7": {
+      "tr": "Her şey listede ({n}). Kehribar renkli gruplar mevsime ya da role uymayan veya eğlencelik parçalardır."
+    },
+    "IGUI_ALifeUI_7c22ffc428adf1f8": {
+      "tr": "{x} (DEVAMI)"
+    },
+    "IGUI_ALifeUI_3923f22e2ffe7ef4": {
+      "tr": "{n} eşya"
+    },
+    "IGUI_ALifeUI_5da2386f0f3afaf2": {
+      "tr": "{n} eşya"
+    },
+    "IGUI_ALifeUI_754bfb8e6a407257": {
+      "tr": "ÇAKIŞIYOR: {x}"
+    },
+    "IGUI_ALifeUI_709e7cf12e1b3b42": {
+      "tr": "Temel HP, 0-200. Sıfır, standart NPC HP değerini kullanır. NPC sağlık seçeneği ve dünya sağlık çarpanı, hazır NPC'lerde olduğu gibi oluşturulurken bunu ölçekler; sonuç özette görünür. Varsayılan: {n} HP. Diğer beceriler 1-10 arası puanlanır."
+    },
+    "IGUI_ALifeUI_2cac7666457684e6": {
+      "tr": "Özel ({x})"
+    },
+    "IGUI_ALifeUI_318426ad05a48e15": {
+      "tr": "{n} ağırlık"
+    },
+    "IGUI_ALifeUI_5b455bf648f480f9": {
+      "tr": "{n} OLUŞTURMA SEÇENEĞİ"
+    },
+    "IGUI_ALifeUI_3c5f7f4d066e9e75": {
+      "tr": "BU SİLAHA TAKILI: {n}"
+    },
+    "IGUI_ALifeUI_5d11fbff02ef50d9": {
+      "tr": "{n} ses"
+    },
+    "IGUI_ALifeUI_3a56cca72e369af1": {
+      "tr": "Fraksiyon ses örneği: {x}"
+    },
+    "IGUI_ALifeUI_511466485d3e7d3d": {
+      "tr": "{n} kayıt + duruma göre yazılar. Aşağıdan bir tepkiyi önizle."
+    },
+    "IGUI_ALifeUI_20ea0ab70b824085": {
+      "tr": "SES {x}"
+    },
+    "IGUI_ALifeUI_5156bf837d83cd67": {
+      "tr": "SES KULLANILAMIYOR {x}"
+    },
+    "IGUI_ALifeUI_143ef96f2e0d24e8": {
+      "tr": "YAZI {x}"
+    },
+    "IGUI_ALifeUI_186a61f847f592ca": {
+      "tr": "Dünya: {n}"
+    },
+    "IGUI_ALifeUI_2aaff8e4749471ab": {
+      "tr": "{x} TEMİZLENDİ"
+    },
+    "IGUI_ALifeUI_69da588574727104": {
+      "tr": "Düzenlemek için tıkla: {x}. Temizlemek için sağ tıkla."
+    },
+    "IGUI_ALifeUI_4ff4235e7d6d4dad": {
+      "tr": "Yalnız gezenler: {x}"
+    },
+    "IGUI_ALifeUI_1c624da402559d56": {
+      "tr": "Gruplar: {n}-{m}"
+    },
+    "IGUI_ALifeUI_50de788158213918": {
+      "tr": "Yalnız gezen {x} / Grup {n}-{m}"
+    },
+    "IGUI_ALifeUI_7881116166136a4f": {
+      "tr": "Yalnız gezen sayısı (1-{n})"
+    },
+    "IGUI_ALifeUI_3eaff9391e477436": {
+      "tr": "Grup büyüklüğü ({n}-{m})"
+    },
+    "IGUI_ALifeUI_3395a75158755bd2": {
+      "tr": "Fraksiyon seçiminde göreli ağırlık, 0 ile {n} arası; yüzde değildir. Sıfır, kendiliğinden ortaya çıkmayı kapatır. Genel karşılaşma sıklığını oyun ayarları (Sandbox) belirler."
+    },
+    "IGUI_ALifeUI_08b8367f07ecc802": {
+      "tr": "Karakol türü: {n} / {m}"
+    },
+    "IGUI_ALifeUI_78f9cc2333c259c6": {
+      "tr": "{n} seçili"
+    },
+    "IGUI_ALifeUI_097cb81216cf8413": {
+      "tr": "{n} ŞARJÖR"
+    },
+    "IGUI_ALifeUI_3913baa72c3097c1": {
+      "tr": "{n} ŞARJÖR"
+    },
+    "IGUI_ALifeUI_39216f902f704dd2": {
+      "tr": "her biri {n}"
+    },
+    "IGUI_ALifeUI_5e66c6514faa33d5": {
+      "tr": "toplam {n}"
+    },
+    "IGUI_ALifeUI_221949f808b2a350": {
+      "tr": "{n} şablon"
+    },
+    "IGUI_ALifeUI_65428973736992fb": {
+      "tr": "{n} şablon"
+    },
+    "IGUI_ALifeUI_5ec0d2dc6d9551fe": {
+      "tr": "{n}, NPC: {m}"
+    },
+    "IGUI_ALifeUI_3e651689602a559e": {
+      "tr": "FRAKSİYON: {n}, NPC: {m}"
+    },
+    "IGUI_ALifeUI_391486532c56d0d7": {
+      "tr": "{n} NPC"
+    },
+    "IGUI_ALifeUI_3c99ea0965136080": {
+      "tr": "{n} BAŞARISIZ"
+    },
+    "IGUI_ALifeUI_45549dee38ccb71e": {
+      "tr": "{n} EŞYA EKSİK"
+    },
+    "IGUI_ALifeUI_6beb007b0ae150bc": {
+      "tr": "FRAKSİYONA UYGULA: {x}"
+    },
+    "IGUI_ALifeUI_368d36ff3082dada": {
+      "tr": "TÜM ÜYELERE UYGULANDI: {x}"
+    },
+    "IGUI_ALifeUI_7ff8bfcc467a123f": {
+      "tr": "TAŞI: {x}"
+    },
+    "IGUI_ALifeUI_6fe08c0b53745f3f": {
+      "tr": "{n} ŞABLON"
+    },
+    "IGUI_ALifeUI_4d23d80c01f59f56": {
+      "tr": "{n} RASTGELE AĞIRLIK"
+    },
+    "IGUI_ALifeUI_172b05ac130464c0": {
+      "tr": "{n}/4 mevsim"
+    },
+    "IGUI_ALifeUI_051235944df0110d": {
+      "tr": "{n} fraksiyon, {m} NPC değişiyor; {k} NPC kendi kıyafetini koruyor; {w} uyarı"
+    },
+    "IGUI_ALifeUI_6234a1bb351892b8": {
+      "tr": "{x}: kıyafet verisi yok"
+    },
+    "IGUI_ALifeUI_5516abad61805698": {
+      "tr": "KATALOG HATASI: {x}"
+    },
+    "IGUI_ALifeUI_4dcd343350b43428": {
+      "tr": "{x} NPC profilini kullan seçeneği, kararı her üyenin davranış profiline bırakır. Tek tek verilen NPC özel ayarları önceliklidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_19aa9e17232d42fa": {
+      "tr": "{x} Fraksiyonu kullan seçeneği fraksiyonun varsayılanını izler; fraksiyonda özel ayar yoksa NPC davranış profiline bakar."
+    },
+    "IGUI_ALifeUI_0e77fa243c64b023": {
+      "tr": "{x} Dünya genelindeki aç/kapa ayarları ve geçerli görev koşulları her zaman uygulanır."
+    },
+    "IGUI_ALifeUI_249dc585764c607a": {
+      "tr": "{x} Oyunun kendi simgeleri ile mod simgelerinin tam kataloğunu açmak için tıkla. Bu yuvayı temizlemek için sağ tıkla."
+    },
+    "IGUI_ALifeUI_2caef245095faf2f": {
+      "tr": "Özel"
+    },
+    "IGUI_ALifeUI_0782671b1072378b": {
+      "tr": "Yerleşik özel ayar"
+    },
+    "IGUI_ALifeUI_740a11b6364da116": {
+      "tr": "NPC Şablonu"
+    },
+    "IGUI_ALifeUI_719e7be2459ee680": {
+      "tr": "KOD KOPYALANDI"
+    },
+    "IGUI_ALifeUI_3121c1975f15dbac": {
+      "tr": "DISCORD'A YAPIŞTIR"
+    },
+    "IGUI_ALifeUI_2ce910eb779e4fbc": {
+      "tr": "TAM LİSTE CONSOLE.TXT İÇİNDE"
+    },
+    "IGUI_ALifeUI_0e5ef51119b6c85f": {
+      "tr": "EKSİK EŞYALAR"
+    },
+    "IGUI_ALifeUI_2457769028a96b16": {
+      "tr": "FRAKSİYON PAKETİ İÇE AKTARILDI"
+    },
+    "IGUI_ALifeUI_7fdff5292839f040": {
+      "tr": "dört farklı mevsimlik kıyafet takımı"
+    },
+    "IGUI_ALifeUI_12b1ae9e0700ff4c": {
+      "tr": "eksik ya da daha az çeşitte kıyafet"
+    },
+    "IGUI_ALifeUI_04535b8f67827f75": {
+      "tr": "YALNIZCA ÖNİZLEME"
+    },
+    "IGUI_ALifeUI_1c2e00015e530adc": {
+      "tr": "olaylar yine Sandbox tetiklerine uyar"
+    },
+    "IGUI_ALifeUI_39426fda7d4c6921": {
+      "tr": "birincil ateşli silah"
+    },
+    "IGUI_ALifeUI_59c554db41605744": {
+      "tr": "ikincil ateşli silah"
+    },
+    "IGUI_ALifeUI_16d01ec125b1e94c": {
+      "tr": "yakın dövüş silahı"
+    },
+    "IGUI_ALifeUI_56dafc45585eee34": {
+      "tr": "KARAKTER GÖRÜNÜŞÜ"
+    },
+    "IGUI_ALifeUI_12a77ad81aaffc0b": {
+      "tr": "Ten rengi"
+    },
+    "IGUI_ALifeUI_7c86356b5b9fe8b9": {
+      "tr": "Saç"
+    },
+    "IGUI_ALifeUI_43242a5469e54d65": {
+      "tr": "Kel / saçsız"
+    },
+    "IGUI_ALifeUI_686ae56d1a44d1b2": {
+      "tr": "SAÇ SEÇ"
+    },
+    "IGUI_ALifeUI_0ce25fc57a08f621": {
+      "tr": "Sakal"
+    },
+    "IGUI_ALifeUI_50c0e8787401d745": {
+      "tr": "Sakalsız"
+    },
+    "IGUI_ALifeUI_755d0fe1086c2886": {
+      "tr": "SAKAL SEÇ"
+    },
+    "IGUI_ALifeUI_772e856d32888d77": {
+      "tr": "KIYAFET TAKIMLARI"
+    },
+    "IGUI_ALifeUI_2d3400964c3f512c": {
+      "tr": "Bu takımı oluşturmada kullan"
+    },
+    "IGUI_ALifeUI_7af7763420cc95be": {
+      "tr": "Her giysi yuvasında en fazla dört rastgele oluşturma seçeneği tutar. Kapalıyken sonraki tıklama yuvadakini değiştirir."
+    },
+    "IGUI_ALifeUI_49a3dea16bac3429": {
+      "tr": "Her mevsim: bu takım yıl boyu ortaya çıkabilir. Tek mevsim: yalnızca o mevsimde çıkar ve o mevsimde her mevsimlik takımların yerini alır. Mevsimi dış sıcaklık belirler; NPC giydirilirken ve yaşadığı sürece yeniden bakılır: 4 C ve altında kış takımı, 22 C ve üstünde yaz takımı, arada ilkbahar ya da sonbahar (hangisi olacağını yalnızca tarih seçer). Yağmur, rüzgar ve kar bir kademe daha soğuk sayılır. İklim verisi yoksa tarih belirler: kış aralık-şubat, ilkbahar mart-mayıs, yaz haziran-ağustos, sonbahar eylül-kasım."
+    },
+    "IGUI_ALifeUI_20abdfac0cebd444": {
+      "tr": "VARYASYONU ÖNİZLE"
+    },
+    "IGUI_ALifeUI_35478dda464f280f": {
+      "tr": "Yalnızca Bu takımı oluşturmada kullan işaretli kıyafet takımları arasında döner. Her seferinde havuzdan rastgele bir seçim gösterilir."
+    },
+    "IGUI_ALifeUI_6ccd50db0d1adaf8": {
+      "tr": "VÜCUT YUVALARI"
+    },
+    "IGUI_ALifeUI_2a59c9a55356bfb0": {
+      "tr": "ÖZEL"
+    },
+    "IGUI_ALifeUI_11bac86a1bed8d04": {
+      "tr": "EŞYANIN KENDİ RENGİ"
+    },
+    "IGUI_ALifeUI_1725a8be184dec0e": {
+      "tr": "Giysi seçmek için tıkla. Bu yuvadaki tüm seçimleri kaldırmak için sağ tıkla."
+    },
+    "IGUI_ALifeUI_0b8826f8172f6223": {
+      "tr": "Üst"
+    },
+    "IGUI_ALifeUI_7e5a9a401a8103b0": {
+      "tr": "ÜST RENGİ: EŞYANIN KENDİ RENGİ"
+    },
+    "IGUI_ALifeUI_4298fcf143133d8b": {
+      "tr": "KENDİ RENGİ"
+    },
+    "IGUI_ALifeUI_4d5086d811d9b72c": {
+      "tr": "Seçili giysinin tasarımdaki rengini korur. Önizleme yenilense de renk değişmez."
+    },
+    "IGUI_ALifeUI_43215fff5ce39184": {
+      "tr": "Tam olarak bu rengi seçili giysi yuvasına uygular."
+    },
+    "IGUI_ALifeUI_491bea3658b794b4": {
+      "tr": "ÖZEL RENK"
+    },
+    "IGUI_ALifeUI_6e719c6911991da2": {
+      "tr": "Seçili giysi yuvası için tam renk seçiciyi açar."
+    },
+    "IGUI_ALifeUI_7c89bbd75c71675b": {
+      "tr": "Yok"
+    },
+    "IGUI_ALifeUI_296c44cb6e99f9d8": {
+      "tr": "SEÇ"
+    },
+    "IGUI_ALifeUI_79bff26d35891735": {
+      "tr": "Aşağıda seçili kıyafet takımının makyajı. Renk kutusu tonun ta kendisidir: oyunda her ruj ve far rengi ayrı bir eşya, yüz boyaları ise doku olarak gelir, bu yüzden ayrıca seçilecek bir ton yoktur. Sakal bir model, makyaj ise ten dokusudur: oyun sakalı her zaman makyajın üstüne çizer."
+    },
+    "IGUI_ALifeUI_465801451da8f92e": {
+      "tr": "KIYAFET"
+    },
+    "IGUI_ALifeUI_0cc5826865ea2ea0": {
+      "tr": "ZIRH"
+    },
+    "IGUI_ALifeUI_3df1581a4cb519de": {
+      "tr": "KATMANLAR"
+    },
+    "IGUI_ALifeUI_2f3ae6817f2a3c9a": {
+      "tr": "EKSTRALAR"
+    },
+    "IGUI_ALifeUI_403ed3cd465929b3": {
+      "tr": "MAKYAJ"
+    },
+    "IGUI_ALifeUI_0b87d17e172a566b": {
+      "tr": "TÜMÜ"
+    },
+    "IGUI_ALifeUI_0cabff473df2bce9": {
+      "tr": "Her mevsim"
+    },
+    "IGUI_ALifeUI_3a15988e2d5e5067": {
+      "tr": "Yalnızca ilkbahar"
+    },
+    "IGUI_ALifeUI_1dc1c27048169b85": {
+      "tr": "Yalnızca yaz"
+    },
+    "IGUI_ALifeUI_2c6c355259e88bc1": {
+      "tr": "Yalnızca sonbahar"
+    },
+    "IGUI_ALifeUI_6d26a2cd4898b020": {
+      "tr": "Yalnızca kış"
+    },
+    "IGUI_ALifeUI_34f3d998450a83c2": {
+      "tr": "Çok nadir",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_562ce0f83dc92650": {
+      "tr": "Hiç çıkmaz"
+    },
+    "IGUI_ALifeUI_452468d554dd1220": {
+      "tr": "Tüm yüz"
+    },
+    "IGUI_ALifeUI_7c8889df5c2b3b03": {
+      "tr": "Dudaklar"
+    },
+    "IGUI_ALifeUI_7c84697d5b36d515": {
+      "tr": "GÖZLER"
+    },
+    "IGUI_ALifeUI_7c84f5dd5b3f46b5": {
+      "tr": "Gözler"
+    },
+    "IGUI_ALifeUI_7c8868335c430037": {
+      "tr": "MASKE"
+    },
+    "IGUI_ALifeUI_7c88f4935c4b71d7": {
+      "tr": "Maske"
+    },
+    "IGUI_ALifeUI_7c8405125b3092e4": {
+      "tr": "KULAKLAR"
+    },
+    "IGUI_ALifeUI_7c8491725b390484": {
+      "tr": "Kulaklar"
+    },
+    "IGUI_ALifeUI_7c8903885c6651c6": {
+      "tr": "BOYUN"
+    },
+    "IGUI_ALifeUI_7c898fe85c6ec366": {
+      "tr": "Boyun"
+    },
+    "IGUI_ALifeUI_0e02cf161fdb5187": {
+      "tr": "ATKI"
+    },
+    "IGUI_ALifeUI_0e14e796242d7687": {
+      "tr": "Atkı"
+    },
+    "IGUI_ALifeUI_0b8822b8172f51a3": {
+      "tr": "ÜST"
+    },
+    "IGUI_ALifeUI_393b0e5c52bb608a": {
+      "tr": "CEKET"
+    },
+    "IGUI_ALifeUI_3b9036fc08c45009": {
+      "tr": "Ceket"
+    },
+    "IGUI_ALifeUI_4c580e8f6bcf508d": {
+      "tr": "FİŞEKLİK"
+    },
+    "IGUI_ALifeUI_74440d1e5d3da14e": {
+      "tr": "Fişeklik"
+    },
+    "IGUI_ALifeUI_0d3ade555e834108": {
+      "tr": "ELLER"
+    },
+    "IGUI_ALifeUI_0d4cf6d562d56608": {
+      "tr": "Eller"
+    },
+    "IGUI_ALifeUI_0e538d006816cfb9": {
+      "tr": "BİLEK"
+    },
+    "IGUI_ALifeUI_0e65a5806c68f4b9": {
+      "tr": "Bilek"
+    },
+    "IGUI_ALifeUI_402208041fc5478e": {
+      "tr": "PARMAKLAR"
+    },
+    "IGUI_ALifeUI_0d1c44c54657d007": {
+      "tr": "Parmaklar"
+    },
+    "IGUI_ALifeUI_3bd522211b4b1961": {
+      "tr": "İÇ ÇAMAŞIRI"
+    },
+    "IGUI_ALifeUI_305195b0502b20eb": {
+      "tr": "İç çamaşırı"
+    },
+    "IGUI_ALifeUI_0dcba46d6af0fbd3": {
+      "tr": "PANTOLON"
+    },
+    "IGUI_ALifeUI_0dddbced6f4320d3": {
+      "tr": "Pantolon"
+    },
+    "IGUI_ALifeUI_0e096b4a21777755": {
+      "tr": "ÇORAP"
+    },
+    "IGUI_ALifeUI_0e1b83ca25c99c55": {
+      "tr": "Çorap"
+    },
+    "IGUI_ALifeUI_0e05c6e9208a7972": {
+      "tr": "AYAKKABI"
+    },
+    "IGUI_ALifeUI_0e17df6924dc9e72": {
+      "tr": "Ayakkabı"
+    },
+    "IGUI_ALifeUI_08327aa640b76f7d": {
+      "tr": "SOL KOL"
+    },
+    "IGUI_ALifeUI_511ad28509c12cfe": {
+      "tr": "Sol kol"
+    },
+    "IGUI_ALifeUI_2f0ac8241c87989c": {
+      "tr": "SAĞ KOL"
+    },
+    "IGUI_ALifeUI_33803e864eca5e7a": {
+      "tr": "Sağ kol"
+    },
+    "IGUI_ALifeUI_7701ac3f36ce96c9": {
+      "tr": "SOL ÖN KOL"
+    },
+    "IGUI_ALifeUI_2a1d42c025c6d62e": {
+      "tr": "Sol ön kol"
+    },
+    "IGUI_ALifeUI_4426069817b0b6c0": {
+      "tr": "SAĞ ÖN KOL"
+    },
+    "IGUI_ALifeUI_596697d9380b0c15": {
+      "tr": "Sağ ön kol"
+    },
+    "IGUI_ALifeUI_0e855e231ec9be48": {
+      "tr": "SOL EL"
+    },
+    "IGUI_ALifeUI_7478b2147ec5b330": {
+      "tr": "Sol el"
+    },
+    "IGUI_ALifeUI_10675b6b1a4ec666": {
+      "tr": "SAĞ EL"
+    },
+    "IGUI_ALifeUI_238b9e2e527a0ae9": {
+      "tr": "Sağ el"
+    },
+    "IGUI_ALifeUI_6049d1844acff029": {
+      "tr": "SOL BİLEK"
+    },
+    "IGUI_ALifeUI_04a7a3d068be4a47": {
+      "tr": "Sol bilek"
+    },
+    "IGUI_ALifeUI_1e6b77cd7fe31724": {
+      "tr": "SAĞ BİLEK"
+    },
+    "IGUI_ALifeUI_161813153e072a9b": {
+      "tr": "Sağ bilek"
+    },
+    "IGUI_ALifeUI_0e8b837a2044e6ab": {
+      "tr": "SOL BALDIR"
+    },
+    "IGUI_ALifeUI_747ed76b0040dba6": {
+      "tr": "Sol baldır"
+    },
+    "IGUI_ALifeUI_106d80c21bc9eec9": {
+      "tr": "SAĞ BALDIR"
+    },
+    "IGUI_ALifeUI_2391c38553f5334c": {
+      "tr": "Sağ baldır"
+    },
+    "IGUI_ALifeUI_42fdda1f65ba3e36": {
+      "tr": "SOL TOZLUK"
+    },
+    "IGUI_ALifeUI_7315f5f336b25dfd": {
+      "tr": "Sol tozluk"
+    },
+    "IGUI_ALifeUI_455449770e8734bc": {
+      "tr": "SAĞ TOZLUK"
+    },
+    "IGUI_ALifeUI_32944ddd5afd25b5": {
+      "tr": "Sağ tozluk"
+    },
+    "IGUI_ALifeUI_7c82702e5acab326": {
+      "tr": "KEMER"
+    },
+    "IGUI_ALifeUI_7c82fc8e5ad324c6": {
+      "tr": "Kemer"
+    },
+    "IGUI_ALifeUI_67f816f84cc9c6bd": {
+      "tr": "SİLAH KILIFI"
+    },
+    "IGUI_ALifeUI_34f253b9735c4f36": {
+      "tr": "Silah kılıfı"
+    },
+    "IGUI_ALifeUI_1616808d103c1cc4": {
+      "tr": "OMUZ KILIFI"
+    },
+    "IGUI_ALifeUI_7d98443b066d5926": {
+      "tr": "Omuz kılıfı"
+    },
+    "IGUI_ALifeUI_53adbf1d70b0e75d": {
+      "tr": "AYAK BİLEĞİ KILIFI"
+    },
+    "IGUI_ALifeUI_403c0ceb3ba8c0d1": {
+      "tr": "Ayak bileği kılıfı"
+    },
+    "IGUI_ALifeUI_2b7cb6322c02b921": {
+      "tr": "ÖN BEL ÇANTASI"
+    },
+    "IGUI_ALifeUI_3cc6c77c3f2d4632": {
+      "tr": "Ön bel çantası"
+    },
+    "IGUI_ALifeUI_6a090dff27d7f36a": {
+      "tr": "ARKA BEL ÇANTASI"
+    },
+    "IGUI_ALifeUI_763216460d9bb210": {
+      "tr": "Arka bel çantası"
+    },
+    "IGUI_ALifeUI_592becd82592b211": {
+      "tr": "KOLYE"
+    },
+    "IGUI_ALifeUI_456dc1cc628e8b01": {
+      "tr": "Kolye"
+    },
+    "IGUI_ALifeUI_032c5f616366de8a": {
+      "tr": "UZUN KOLYE"
+    },
+    "IGUI_ALifeUI_179409534e09fe9b": {
+      "tr": "Uzun kolye"
+    },
+    "IGUI_ALifeUI_7c89301c5c68f84a": {
+      "tr": "BURUN"
+    },
+    "IGUI_ALifeUI_7c89bc7c5c7169ea": {
+      "tr": "Burun"
+    },
+    "IGUI_ALifeUI_0345b8f227a07e44": {
+      "tr": "GÖBEK DELİĞİ"
+    },
+    "IGUI_ALifeUI_3a0e329337d43f7a": {
+      "tr": "Göbek deliği"
+    },
+    "IGUI_ALifeUI_0e8afbf82022dea1": {
+      "tr": "SOL YÜZÜK"
+    },
+    "IGUI_ALifeUI_747e4fe9001ed39c": {
+      "tr": "Sol yüzük"
+    },
+    "IGUI_ALifeUI_106cf9401ba7e6bf": {
+      "tr": "SAĞ YÜZÜK"
+    },
+    "IGUI_ALifeUI_23913c0353d32b42": {
+      "tr": "Sağ yüzük"
+    },
+    "IGUI_ALifeUI_2c6d964b6d6a0916": {
+      "tr": "SOL ORTA PARMAK YÜZÜĞÜ"
+    },
+    "IGUI_ALifeUI_3715a7a73dfec49c": {
+      "tr": "Sol orta parmak yüzüğü"
+    },
+    "IGUI_ALifeUI_4e72448408a6cf89": {
+      "tr": "SAĞ ORTA PARMAK YÜZÜĞÜ"
+    },
+    "IGUI_ALifeUI_3c68c5fc7a8ce51c": {
+      "tr": "Sağ orta parmak yüzüğü"
+    },
+    "IGUI_ALifeUI_0806bc013db87b3d": {
+      "tr": "İÇ ÇAMAŞIRI ÜSTÜ"
+    },
+    "IGUI_ALifeUI_6cc7a0c063e80a97": {
+      "tr": "İç çamaşırı üstü"
+    },
+    "IGUI_ALifeUI_0f6497300c6a34fe": {
+      "tr": "İÇ ÇAMAŞIRI ALTI"
+    },
+    "IGUI_ALifeUI_3994b26e0412f407": {
+      "tr": "İç çamaşırı altı"
+    },
+    "IGUI_ALifeUI_59a8556e60688ae7": {
+      "tr": "İÇLİK ÜSTÜ"
+    },
+    "IGUI_ALifeUI_7436caa81d39c2d1": {
+      "tr": "İçlik üstü"
+    },
+    "IGUI_ALifeUI_5d87af0316fe7310": {
+      "tr": "İÇLİK ALTI"
+    },
+    "IGUI_ALifeUI_559e7b7d43430b53": {
+      "tr": "İçlik altı"
+    },
+    "IGUI_ALifeUI_485ee8386a0f4685": {
+      "tr": "ATLET"
+    },
+    "IGUI_ALifeUI_30243b204c883e40": {
+      "tr": "Atlet"
+    },
+    "IGUI_ALifeUI_51d714c8628836d8": {
+      "tr": "TİŞÖRT"
+    },
+    "IGUI_ALifeUI_542c3d6818912657": {
+      "tr": "Tişört"
+    },
+    "IGUI_ALifeUI_48d96df96f56ef75": {
+      "tr": "KAZAK"
+    },
+    "IGUI_ALifeUI_15d3aaba15e97801": {
+      "tr": "Kazak"
+    },
+    "IGUI_ALifeUI_3b20d66050e85e47": {
+      "tr": "OMUZLUKLAR"
+    },
+    "IGUI_ALifeUI_1ce7e35449d340ec": {
+      "tr": "Omuzluklar"
+    },
+    "IGUI_ALifeUI_3341143257eff2b4": {
+      "tr": "BOYUNLUK"
+    },
+    "IGUI_ALifeUI_35963cd20df8e233": {
+      "tr": "Boyunluk"
+    },
+    "IGUI_ALifeUI_74dcb60e7592bbc0": {
+      "tr": "GÖĞÜS ZIRHI"
+    },
+    "IGUI_ALifeUI_41d6f2cf1c25444c": {
+      "tr": "Göğüs zırhı"
+    },
+    "IGUI_ALifeUI_36cc34ea62402ae7": {
+      "tr": "KASIK ZIRHI"
+    },
+    "IGUI_ALifeUI_230e09de1f3c03ea": {
+      "tr": "Kasık zırhı"
+    },
+    "IGUI_ALifeUI_0cc47ee765a6e293": {
+      "tr": "ÖNLÜK"
+    },
+    "IGUI_ALifeUI_0cd6976769f90793": {
+      "tr": "Önlük"
+    },
+    "IGUI_ALifeUI_7c8c3d915d331a57": {
+      "tr": "KUYRUK"
+    },
+    "IGUI_ALifeUI_7c8cc9f15d3b8bf7": {
+      "tr": "Kuyruk"
+    },
+    "IGUI_ALifeUI_52f27c3c537705b6": {
+      "tr": "KOMPLE KIYAFET"
+    },
+    "IGUI_ALifeUI_48060cd955aa3caa": {
+      "tr": "Komple kıyafet"
+    },
+    "IGUI_ALifeUI_52f1d55f53532241": {
+      "tr": "BOYDAN CÜBBE"
+    },
+    "IGUI_ALifeUI_480565fc55865935": {
+      "tr": "Boydan cübbe"
+    },
+    "IGUI_ALifeUI_442efa7d0f95325f": {
+      "tr": "SOL BALDIR ZIRHI"
+    },
+    "IGUI_ALifeUI_74471651608d5213": {
+      "tr": "Sol baldır zırhı"
+    },
+    "IGUI_ALifeUI_468569d5386228d2": {
+      "tr": "SAĞ BALDIR ZIRHI"
+    },
+    "IGUI_ALifeUI_33c56e3b04d819de": {
+      "tr": "Sağ baldır zırhı"
+    },
+    "IGUI_ALifeUI_0e87396b1f3409f4": {
+      "tr": "SOL DİZ"
+    },
+    "IGUI_ALifeUI_747a8d5c7f2ffedc": {
+      "tr": "Sol diz"
+    },
+    "IGUI_ALifeUI_106936b31ab91212": {
+      "tr": "SAĞ DİZ"
+    },
+    "IGUI_ALifeUI_238d797652e45695": {
+      "tr": "Sağ diz"
+    },
+    "IGUI_ALifeUI_600e0a9f14cfbef8": {
+      "tr": "SOL UYLUK"
+    },
+    "IGUI_ALifeUI_046bdceb32be1916": {
+      "tr": "Sol uyluk"
+    },
+    "IGUI_ALifeUI_1e2fb0e849e2e5f3": {
+      "tr": "SAĞ UYLUK"
+    },
+    "IGUI_ALifeUI_15dc4c300806f96a": {
+      "tr": "Sağ uyluk"
+    },
+    "IGUI_ALifeUI_35df35755748fc91": {
+      "tr": "SOL OMUZ"
+    },
+    "IGUI_ALifeUI_4c6d9c2220516c1d": {
+      "tr": "Sol omuz"
+    },
+    "IGUI_ALifeUI_278edae16aff5596": {
+      "tr": "SAĞ OMUZ"
+    },
+    "IGUI_ALifeUI_64e19467793902a8": {
+      "tr": "Sağ omuz"
+    },
+    "IGUI_ALifeUI_5f00afe40e097567": {
+      "tr": "SOL DİRSEK"
+    },
+    "IGUI_ALifeUI_035e82302bf7cf85": {
+      "tr": "Sol dirsek"
+    },
+    "IGUI_ALifeUI_1d22562d431c9c62": {
+      "tr": "SAĞ DİRSEK"
+    },
+    "IGUI_ALifeUI_14cef1750140afd9": {
+      "tr": "Sağ dirsek"
+    },
+    "IGUI_ALifeUI_528f9ade5e4d013e": {
+      "tr": "ASKI KAYIŞLARI"
+    },
+    "IGUI_ALifeUI_1f89d79f04df89ca": {
+      "tr": "Askı kayışları"
+    },
+    "IGUI_ALifeUI_097a62565b23c125": {
+      "tr": "SOLUNUM EKİPMANI"
+    },
+    "IGUI_ALifeUI_534cc4bb67d0decf": {
+      "tr": "Solunum ekipmanı"
+    },
+    "IGUI_ALifeUI_05bfc7234e5253fe": {
+      "tr": "TÜM YÜZ MAKYAJI"
+    },
+    "IGUI_ALifeUI_5b2aa494275d38c2": {
+      "tr": "Tüm yüz makyajı"
+    },
+    "IGUI_ALifeUI_561fd601150b0ec0": {
+      "tr": "GÖZ MAKYAJI"
+    },
+    "IGUI_ALifeUI_6172a6b05ae630c2": {
+      "tr": "Göz makyajı"
+    },
+    "IGUI_ALifeUI_64c86e136268f334": {
+      "tr": "GÖZ FARI MAKYAJI"
+    },
+    "IGUI_ALifeUI_6228895e12e26765": {
+      "tr": "Göz farı makyajı"
+    },
+    "IGUI_ALifeUI_56236a0315f7030e": {
+      "tr": "DUDAK MAKYAJI"
+    },
+    "IGUI_ALifeUI_61763ab25bd22510": {
+      "tr": "Dudak makyajı"
+    },
+    "IGUI_ALifeUI_708326223c89622f": {
+      "tr": "MOD YUVASI A"
+    },
+    "IGUI_ALifeUI_353c45a96c6896dd": {
+      "tr": "Mod yuvası A"
+    },
+    "IGUI_ALifeUI_708326233c896230": {
+      "tr": "MOD YUVASI B"
+    },
+    "IGUI_ALifeUI_353c45aa6c6896de": {
+      "tr": "Mod yuvası B"
+    },
+    "IGUI_ALifeUI_708326243c896231": {
+      "tr": "MOD YUVASI C"
+    },
+    "IGUI_ALifeUI_353c45ab6c6896df": {
+      "tr": "Mod yuvası C"
+    },
+    "IGUI_ALifeUI_0b87f222172c3691": {
+      "tr": "Şapka"
+    },
+    "IGUI_ALifeUI_0d2897293fb71886": {
+      "tr": "Yüzler"
+    },
+    "IGUI_ALifeUI_7c8df5095d813877": {
+      "tr": "Yelek"
+    },
+    "IGUI_ALifeUI_291cdc19343dc469": {
+      "tr": "Tüm eşyaları göster"
+    },
+    "IGUI_ALifeUI_199f10f324591737": {
+      "tr": "her mevsimlik takım"
+    },
+    "IGUI_ALifeUI_4cdcbeb30accdbb3": {
+      "tr": "BU GÖRÜNÜMDE EŞLEŞME YOK - TÜMÜNÜ GÖSTER İLE BULUNAN "
+    },
+    "IGUI_ALifeUI_0b8836b617309bb5": {
+      "tr": "EVET"
+    },
+    "IGUI_ALifeUI_0d167ea93b64f386": {
+      "tr": "YÜZLER"
+    },
+    "IGUI_ALifeUI_264d87a91f6d2720": {
+      "tr": "MODLU YÜZ KAPLAMALARI"
+    },
+    "IGUI_ALifeUI_29f6da0101d6675f": {
+      "tr": "İsteğe bağlı uyumluluk katmanı"
+    },
+    "IGUI_ALifeUI_620e425b74775655": {
+      "tr": "Uyumlu kaplamalar burada yalnızca kaynak modları etkinken görünür."
+    },
+    "IGUI_ALifeUI_18153a114317e3ab": {
+      "tr": "YÜZ KAPLAMASI"
+    },
+    "IGUI_ALifeUI_08d825685acde442": {
+      "tr": "Yüz kaplamaları"
+    },
+    "IGUI_ALifeUI_082ac2b3004543b5": {
+      "tr": "Uyumlu bir modlu yüz kaplaması seç. Bu, oyunun kendi yüz modelinin yerini almaz."
+    },
+    "IGUI_ALifeUI_3bd9793652b37d87": {
+      "tr": "Bu takım için giysi verisi yok."
+    },
+    "IGUI_ALifeUI_5c0fc2e00aa160bb": {
+      "tr": "ÇÖZÜM ÖNER"
+    },
+    "IGUI_ALifeUI_3faa0c347a36011c": {
+      "tr": "Bu kıyafet takımının ilk sorunu için değişiklik önerir. Bir öneride UYGULA'ya basana kadar hiçbir şey değişmez."
+    },
+    "IGUI_ALifeUI_379396517e146bb0": {
+      "tr": "ÇÖZÜM ÖNERİLEN KIYAFET "
+    },
+    "IGUI_ALifeUI_52e8b6f64fd0d943": {
+      "tr": "UYGULA'ya basana kadar hiçbir şey değişmez. ÖNİZLE, öneriyi karakterin üstünde gösterir."
+    },
+    "IGUI_ALifeUI_1fb119d807143e14": {
+      "tr": "Bu sorun için otomatik öneri yok. Yuva seçiciyi (TÜMÜNÜ GÖSTER) kullanıp elle seç."
+    },
+    "IGUI_ALifeUI_4c324458766cbcec": {
+      "tr": "KALDIR"
+    },
+    "IGUI_ALifeUI_52af1a794de16f63": {
+      "tr": "DEĞİŞTİR"
+    },
+    "IGUI_ALifeUI_0b87d06e172a524b": {
+      "tr": "EKLE"
+    },
+    "IGUI_ALifeUI_564c41be6a750c5a": {
+      "tr": "ÖNİZLE"
+    },
+    "IGUI_ALifeUI_51a6467d69babc7d": {
+      "tr": "İlkbahar"
+    },
+    "IGUI_ALifeUI_51fe130340d4cfb2": {
+      "tr": "Yaz"
+    },
+    "IGUI_ALifeUI_280531641279a53c": {
+      "tr": "Sonbahar"
+    },
+    "IGUI_ALifeUI_5a7a39a35c6599be": {
+      "tr": "Kış"
+    },
+    "IGUI_ALifeUI_48708e0e0b0fb331": {
+      "tr": "FRAKSİYON GARDIROBU - "
+    },
+    "IGUI_ALifeUI_11f0f9d457486290": {
+      "tr": "GARDIROBU KAYDET"
+    },
+    "IGUI_ALifeUI_45b0458a2aa99974": {
+      "tr": "0/4 mevsim - eksik"
+    },
+    "IGUI_ALifeUI_2355d3d53355048b": {
+      "tr": "Fraksiyon varsayılanları; üyelerin etkin mevsimlik kıyafetleri önceliklidir.",
+      "onayli_uslup_istisnalari": {
+        "dir": "Konuşma dilinde doğal yargı; resmi evrak dili değil."
+      }
+    },
+    "IGUI_ALifeUI_7c8410ad5b315765": {
+      "tr": "DÜZENLE"
+    },
+    "IGUI_ALifeUI_7893353002f0cc06": {
+      "tr": "BU FRAKSİYON İÇİN HAZIRLA"
+    },
+    "IGUI_ALifeUI_3f8a66c21f11fff1": {
+      "tr": "TÜM FRAKSİYONLAR İÇİN HAZIRLA"
+    },
+    "IGUI_ALifeUI_1a2c7b4c2428d09f": {
+      "tr": "MODLA GELENDEN GÜNCELLE"
+    },
+    "IGUI_ALifeUI_25fe1b046ec3a1ee": {
+      "tr": "YALNIZCA MODLA GELENLER"
+    },
+    "IGUI_ALifeUI_78e3fbc508699ff2": {
+      "tr": "TÜM FRAKSİYONLARI GÖSTER"
+    },
+    "IGUI_ALifeUI_223d9b030b41131b": {
+      "tr": "Hazırlama, eksik takımları ve mevsim etiketlerini tamamlar. Kendine ait etiketsiz kıyafetleri olan NPC'ler atlanır:"
+    },
+    "IGUI_ALifeUI_336e01b36d5237d3": {
+      "tr": "kıyafetleri ve etiketleri tasarlandığı gibi kalır, oyun da onları mevsime göre kendiliğinden giydirmeyi sürdürür."
+    },
+    "IGUI_ALifeUI_01a8c0202361a759": {
+      "tr": "Modla gelenden güncelle"
+    },
+    "IGUI_ALifeUI_28d8a1d24517c793": {
+      "tr": "Mevsimlik kıyafet hazırla"
+    },
+    "IGUI_ALifeUI_3f1f78c6701e5dfd": {
+      "tr": "Planlanıyor "
+    },
+    "IGUI_ALifeUI_40f128955f2611cd": {
+      "tr": "PLANLAMA İPTAL EDİLDİ - HİÇBİR ŞEY DEĞİŞMEDİ"
+    },
+    "IGUI_ALifeUI_046f0b923871d8bb": {
+      "tr": "PLANLAMA BAŞARISIZ - HİÇBİR ŞEY DEĞİŞMEDİ"
+    },
+    "IGUI_ALifeUI_2c15c3bb012bd069": {
+      "tr": "TOPLU GARDIROP: YEREL OLUŞTURUCU KAYDINI ÇOK OYUNCULU MOD DIŞINDA AÇ"
+    },
+    "IGUI_ALifeUI_505b09f826c95382": {
+      "tr": "SÜREN KAYDIN YA DA PLANIN BİTMESİNİ BEKLE, SONRA YENİDEN ÖNİZLE"
+    },
+    "IGUI_ALifeUI_37fc6d537b09a474": {
+      "tr": "ÖNCE AÇIK DÜZENLEMELERİ KAYDET, SONRA YENİDEN ÖNİZLE"
+    },
+    "IGUI_ALifeUI_1ce958f01465c8bf": {
+      "tr": "Yalnızca listelenen eksik gardırop alanları doldurulur. Kendine ait etiketsiz kıyafetleri olan NPC'ler atlanır:"
+    },
+    "IGUI_ALifeUI_196f822478960dcf": {
+      "tr": "kıyafetleri ve mevsim etiketleri tasarlandığı gibi kalır, oyun da onları mevsime göre giydirmeyi sürdürür."
+    },
+    "IGUI_ALifeUI_72679b580bff913b": {
+      "tr": "ONAYLA VE KAYDET"
+    },
+    "IGUI_ALifeUI_390116356838b5a6": {
+      "tr": "Başka bir toplu kayıt hala sürüyor. Bitmesini bekle, sonra yeniden ONAYLA VE KAYDET düğmesine bas."
+    },
+    "IGUI_ALifeUI_4ca586a342faa7c4": {
+      "tr": "NPC kayıt dosyası açılışta okunamadı, bu yüzden hiçbir şey değişmedi. Oluşturucu'yu kapatıp aç, sonra yeniden önizle."
+    },
+    "IGUI_ALifeUI_5250915e516e1ece": {
+      "tr": "Fraksiyon kayıt dosyası açılışta okunamadı, bu yüzden hiçbir şey değişmedi. Oluşturucu'yu kapatıp aç, sonra yeniden önizle."
+    },
+    "IGUI_ALifeUI_490eb8564a40a0ac": {
+      "tr": "Planda ID'si olmayan bir NPC var, bu yüzden hiçbir şey değişmedi. İptal edip yeniden önizle."
+    },
+    "IGUI_ALifeUI_2e668e8a60964215": {
+      "tr": "Yedek listesi okunamadı, bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_229c43095e293e5b": {
+      "tr": "Yedek adı reddedildi, bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_4d7572995381ef81": {
+      "tr": "Yedek almak için mevcut kayıt dosyası okunamadı, bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_5108e0b832a807f3": {
+      "tr": "Mevcut kayıt dosyasının yedeği yazılamadı (disk dolu ya da salt okunur mu?), bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_03fa0c18663b3d56": {
+      "tr": "Mevcut kayıt dosyasının yedeği aslıyla uyuşmadı, bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_15a9aff30b9da825": {
+      "tr": "Yedek listesi güncellenemedi, bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_066afba01c1c7fe0": {
+      "tr": "Mevcut kayıt dosyası yedeklenemedi, bu yüzden hiçbir şey değişmedi."
+    },
+    "IGUI_ALifeUI_0947bad315936a7a": {
+      "tr": "AÇIK DÜZENLEMELER DEĞİŞTİ - kaydın bitmesini bekle, sonra iptal edip yeniden önizle"
+    },
+    "IGUI_ALifeUI_305e35d0615bead6": {
+      "tr": "VERİLER DEĞİŞTİ - iptal edip yeniden önizle"
+    },
+    "IGUI_ALifeUI_31a7f09c425af90b": {
+      "tr": "Toplu mevsimlik değişiklikler için yerel Oluşturucu kaydı gerekir, etkin bir çok oyunculu istemcide yapılamaz."
+    },
+    "IGUI_ALifeUI_1fa9b61f09e8ced2": {
+      "tr": "NPC kayıt dosyası güncellemeyi reddetti, bu yüzden hiçbir şey değişmedi. İptal et, biraz bekle ve yeniden önizle."
+    },
+    "IGUI_ALifeUI_582579be53f1a7de": {
+      "tr": "KAYDEDİLİYOR - önce mevcut kayıt dosyasının yedeği, ardından arka planda tek bir profil işlemi, sonra fraksiyon varsayılanları"
+    },
+    "IGUI_ALifeUI_3b12d61c4703bc87": {
+      "tr": "KAYIT BAŞARISIZ YA DA YARIM"
+    },
+    "IGUI_ALifeUI_4859f01a5d869a17": {
+      "tr": "MEVSİMLİK GARDIROP KAYDEDİLDİ"
+    },
+    "IGUI_ALifeUI_741019221e47daa3": {
+      "tr": "Hedefin dikkati zaten başka bir tim üyesindeyse yan açıya geç."
+    },
+    "IGUI_ALifeUI_2a112b5b0cddd86f": {
+      "tr": "Örnek: Haydutlar, Hikaye fraksiyonları, Test grupları..."
+    },
+    "IGUI_ALifeUI_2389d0c15607a218": {
+      "tr": "Birincil"
+    },
+    "IGUI_ALifeUI_3e4b7c7760d82bb5": {
+      "tr": "Modla gelen fraksiyonlar varsayılana döner. Kendi kurduğun fraksiyonlar kalır."
+    },
+    "IGUI_ALifeUI_2c41eba37552fce1": {
+      "tr": "baharlık orman kamuflajı üniforma ve çelik yelek"
+    },
+    "IGUI_ALifeUI_445c53c80259fb6e": {
+      "tr": "yazlık haki tişört ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_1e98df3e0c6edbb9": {
+      "tr": "sonbaharlık arazi ceketi ve şapka"
+    },
+    "IGUI_ALifeUI_69ad7ca9237417ef": {
+      "tr": "kışlık kaput, bere ve atkı"
+    },
+    "IGUI_ALifeUI_003e286207e6f2a9": {
+      "tr": "yazlık haki tişört ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_752c58ae0054b839": {
+      "tr": "sonbaharlık arazi ceketi ve siyah eldiven"
+    },
+    "IGUI_ALifeUI_144a578b4e9e1f51": {
+      "tr": "baharlık ütülü haki üniforma ve çelik yelek"
+    },
+    "IGUI_ALifeUI_17abec3336de4bdf": {
+      "tr": "baharlık haki üniforma, baret ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_222e64091eea4593": {
+      "tr": "yazlık haki tişört ve baret"
+    },
+    "IGUI_ALifeUI_76399daa65d9b41c": {
+      "tr": "sonbaharlık arazi ceketi ve iş eldiveni"
+    },
+    "IGUI_ALifeUI_7d1479ce189ac415": {
+      "tr": "kışlık arazi paltosu, baret ve atkı"
+    },
+    "IGUI_ALifeUI_3268e5ab226e588e": {
+      "tr": "sonbaharlık arazi ceketi ve eldiven"
+    },
+    "IGUI_ALifeUI_6bc49bb525fb50ea": {
+      "tr": "kışlık kaput ve bere"
+    },
+    "IGUI_ALifeUI_6dc0e74c60c04a26": {
+      "tr": "yazlık beyaz gömlek, kravat ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_4e2919846af7c454": {
+      "tr": "sonbaharlık ceket ve plakalı yelek"
+    },
+    "IGUI_ALifeUI_78f18f7c251c2c07": {
+      "tr": "kışlık polis ceketi, atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_2ec542172a7858eb": {
+      "tr": "baharlık kapüşonlu, haki pantolon ve asker botu"
+    },
+    "IGUI_ALifeUI_567f138d2fb9841a": {
+      "tr": "yazlık tişört, bandana ve asker botu"
+    },
+    "IGUI_ALifeUI_1ed444ab67945c5e": {
+      "tr": "sonbaharlık oduncu gömleği ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_2127006051167d9c": {
+      "tr": "kışlık şişme mont, bere ve eldiven"
+    },
+    "IGUI_ALifeUI_7a13f31354e76f3e": {
+      "tr": "baharlık kamuflaj üniforma, asker şapkası ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_533cc6603ca6f8ce": {
+      "tr": "yazlık haki tişört ve asker şapkası"
+    },
+    "IGUI_ALifeUI_26c0a33f0fefd472": {
+      "tr": "kışlık kaput, bere ve atkı"
+    },
+    "IGUI_ALifeUI_72eaaffd4848c23d": {
+      "tr": "baharlık gri gömlek ve şapka"
+    },
+    "IGUI_ALifeUI_6768c2f2102597a5": {
+      "tr": "yazlık gri tişört ve damla gözlük"
+    },
+    "IGUI_ALifeUI_550aa03412b27831": {
+      "tr": "sonbaharlık polis ceketi ve kazak"
+    },
+    "IGUI_ALifeUI_3c2768f06a5d79ff": {
+      "tr": "kışlık ceket, bere ve çizgili atkı"
+    },
+    "IGUI_ALifeUI_4a51c8e219d2f587": {
+      "tr": "baharlık bej gömlek, kot ve deri"
+    },
+    "IGUI_ALifeUI_609223186626e7dc": {
+      "tr": "yazlık şerif tişörtü ve hasır şapka"
+    },
+    "IGUI_ALifeUI_2662f8794e5e341c": {
+      "tr": "sonbaharlık deri ceket ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_6431ef977394d54a": {
+      "tr": "kışlık gocuk, bere ve çizgili atkı"
+    },
+    "IGUI_ALifeUI_4cd0cef3089c59a7": {
+      "tr": "baharlık solmuş kamuflaj üniforma ve çelik yelek"
+    },
+    "IGUI_ALifeUI_4845ec3008afb985": {
+      "tr": "yazlık kamuflaj tişört, arazi şapkası ve bandana"
+    },
+    "IGUI_ALifeUI_5b15918b40cd1ded": {
+      "tr": "sonbaharlık arazi ceketi ve av kamuflajı"
+    },
+    "IGUI_ALifeUI_318d1de629712091": {
+      "tr": "baharlık işçi gömleği, baret ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_3505750f0e6420f6": {
+      "tr": "yazlık iş tişörtü ve baret"
+    },
+    "IGUI_ALifeUI_2f162ade1a448222": {
+      "tr": "sonbaharlık oduncu gömleği ve iş ceketi"
+    },
+    "IGUI_ALifeUI_2f236e8a75e063eb": {
+      "tr": "kışlık şişme mont, bere ve atkı"
+    },
+    "IGUI_ALifeUI_4b50f66e3c14db57": {
+      "tr": "baharlık haki tişört ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_3b13e92821cb2b1e": {
+      "tr": "baharlık oduncu gömleği, korucu tişörtü ve iş botu"
+    },
+    "IGUI_ALifeUI_74fdc32e6af2fa06": {
+      "tr": "yazlık korucu tişörtü ve hasır şapka"
+    },
+    "IGUI_ALifeUI_4c32cf9a36dd7f5e": {
+      "tr": "sonbaharlık korucu ceketi ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_0a38735771ae8764": {
+      "tr": "baharlık yeşil tulum ve asker şapkası"
+    },
+    "IGUI_ALifeUI_27b509ac3c85fa34": {
+      "tr": "yazlık haki tişört ve damla gözlük"
+    },
+    "IGUI_ALifeUI_510a3a24290e7e03": {
+      "tr": "sonbaharlık tulum ve deri eldiven"
+    },
+    "IGUI_ALifeUI_0b7ae40350d05063": {
+      "tr": "kışlık arazi paltosu, bere ve eldiven"
+    },
+    "IGUI_ALifeUI_173e667906791ed8": {
+      "tr": "baharlık haki tişört ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_22f138a6667f68fa": {
+      "tr": "yazlık haki tişört ve hastane forması"
+    },
+    "IGUI_ALifeUI_3a91a5d456dee171": {
+      "tr": "baharlık karışık üniforma gömleği ve şapka"
+    },
+    "IGUI_ALifeUI_1c0d3af93b63b565": {
+      "tr": "yazlık üniforma tişörtü ve damla gözlük"
+    },
+    "IGUI_ALifeUI_5b8390c52d8cdaa0": {
+      "tr": "sonbaharlık polis ve şerif ceketi"
+    },
+    "IGUI_ALifeUI_437f5cfb0cfbf2c6": {
+      "tr": "baharlık gri gömlek ve eyalet polisi şapkası"
+    },
+    "IGUI_ALifeUI_5021714a055b0c82": {
+      "tr": "kışlık ceket, bere ve mavi beyaz atkı"
+    },
+    "IGUI_ALifeUI_2ed9080d1b8b652d": {
+      "tr": "baharlık bej üniforma gömleği ve şerif yardımcısı şapkası"
+    },
+    "IGUI_ALifeUI_64e0cf1f26ed8a64": {
+      "tr": "yazlık bej tişört ve damla gözlük"
+    },
+    "IGUI_ALifeUI_2bfb9519782de050": {
+      "tr": "sonbaharlık şerif ceketi ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_106c7bc871733d36": {
+      "tr": "baharlık mavi gömlek ve iş ceketi"
+    },
+    "IGUI_ALifeUI_04fd5fff3f6a4a02": {
+      "tr": "yazlık kısa kollu gömlek ve Kentucky şapkası"
+    },
+    "IGUI_ALifeUI_66ffc5203300881d": {
+      "tr": "sonbaharlık polis ceketi ve kahverengi iş ceketi"
+    },
+    "IGUI_ALifeUI_767df5e66fd93e2e": {
+      "tr": "kışlık ceket, bere ve kırmızı beyaz atkı"
+    },
+    "IGUI_ALifeUI_5e6770861b6bf51d": {
+      "tr": "baharlık gardiyan gömleği ve siyah ceket"
+    },
+    "IGUI_ALifeUI_4ff2ba802d463183": {
+      "tr": "yazlık gardiyan tişörtü ve şerif şapkası"
+    },
+    "IGUI_ALifeUI_19a51d533c5cb776": {
+      "tr": "sonbaharlık siyah deri ceket ve kazak"
+    },
+    "IGUI_ALifeUI_7993fa525b18a29f": {
+      "tr": "kışlık lacivert üniforma, gocuk, bere ve atkı"
+    },
+    "IGUI_ALifeUI_3f5e00271d32f952": {
+      "tr": "baharlık korucu gömleği ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_2bf5bf5f00c42abf": {
+      "tr": "sonbaharlık korucu ceketi ve kat kat av kıyafeti"
+    },
+    "IGUI_ALifeUI_38ab755828fcbe55": {
+      "tr": "kışlık korucu ceketi, bere ve atkı"
+    },
+    "IGUI_ALifeUI_4b5e345734cda800": {
+      "tr": "baharlık gömlek, kravat ve yelek"
+    },
+    "IGUI_ALifeUI_71200fdb6551272b": {
+      "tr": "yazlık kısa kollu gömlek ve fötr şapka"
+    },
+    "IGUI_ALifeUI_3d6abd2e0ca98936": {
+      "tr": "sonbaharlık takım elbise ceketi ve yelek"
+    },
+    "IGUI_ALifeUI_2226331c5b8fb851": {
+      "tr": "kışlık deri palto, atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_1c28eeea2bdfd1c0": {
+      "tr": "baharlık haki tulum, şapka ve iş botu"
+    },
+    "IGUI_ALifeUI_2538658d4a47433b": {
+      "tr": "yazlık tulum, bandana ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_0702c5e75eb88cbd": {
+      "tr": "sonbaharlık tulum, bere ve eldiven"
+    },
+    "IGUI_ALifeUI_4124bee32e1ab2a5": {
+      "tr": "kışlık çalıntı palto, bere ve atkı"
+    },
+    "IGUI_ALifeUI_1370e2b267ca3a2a": {
+      "tr": "baharlık mavi gömlek ve şapka"
+    },
+    "IGUI_ALifeUI_26ea919c0b968f0a": {
+      "tr": "yazlık kısa kollu gömlek ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_6e8dbaeb16ba2ad0": {
+      "tr": "baharlık mavi gömlek ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_63a067f565a33810": {
+      "tr": "yazlık kısa kollu gömlek ve balıkçı şapkası"
+    },
+    "IGUI_ALifeUI_0edd628207d418f0": {
+      "tr": "sonbaharlık yağmur şapkası ve lastik çizme"
+    },
+    "IGUI_ALifeUI_63ace98a12bc8ce5": {
+      "tr": "baharlık mavi gömlek ve siyah deri ceket"
+    },
+    "IGUI_ALifeUI_5aaabafc7afa9ea6": {
+      "tr": "yazlık kısa kollu gömlek ve ordu malı arazi şapkası"
+    },
+    "IGUI_ALifeUI_085c2f023f73dcb0": {
+      "tr": "sonbaharlık polis ceketi ve asker botu"
+    },
+    "IGUI_ALifeUI_6cda9ad64fe70205": {
+      "tr": "kışlık ceket, bere ve siyah beyaz atkı"
+    },
+    "IGUI_ALifeUI_52fd50aa2dfcdabb": {
+      "tr": "baharlık mavi gömlek ve lacivert rüzgarlık"
+    },
+    "IGUI_ALifeUI_1f24b42475d12b16": {
+      "tr": "yazlık kısa kollu gömlek ve damla gözlük"
+    },
+    "IGUI_ALifeUI_4f8d0f110b847429": {
+      "tr": "sonbaharlık polis ceketi ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_21b43b56193315a7": {
+      "tr": "baharlık tulum ve şapka"
+    },
+    "IGUI_ALifeUI_68357c3a3ef4be18": {
+      "tr": "yazlık poligon gömleği"
+    },
+    "IGUI_ALifeUI_33c354df19e31329": {
+      "tr": "sonbaharlık tulum, yelek ve kar maskesi"
+    },
+    "IGUI_ALifeUI_0b79daf11da50986": {
+      "tr": "kışlık polis ceketi, bere ve atkı"
+    },
+    "IGUI_ALifeUI_02d8d9c13067b6b0": {
+      "tr": "baharlık gardiyan gömleği ve gri şapka"
+    },
+    "IGUI_ALifeUI_779d81c3669199fd": {
+      "tr": "sonbaharlık kurum ceketi ve kazak"
+    },
+    "IGUI_ALifeUI_5c543b5c36141ba2": {
+      "tr": "kışlık polis ceketi, bere ve kırmızı beyaz atkı"
+    },
+    "IGUI_ALifeUI_2c66e4583714cf51": {
+      "tr": "baharlık hastane forması ve hırka"
+    },
+    "IGUI_ALifeUI_41116449173fedc6": {
+      "tr": "yazlık hastane forması ve ameliyat bonesi"
+    },
+    "IGUI_ALifeUI_5326ef302e383f28": {
+      "tr": "sonbaharlık beyaz önlük ve koyu renk ceket"
+    },
+    "IGUI_ALifeUI_795111dc4534df51": {
+      "tr": "kışlık palto, bere ve atkı"
+    },
+    "IGUI_ALifeUI_2996bd7305f66897": {
+      "tr": "baharlık tulum ve bandana"
+    },
+    "IGUI_ALifeUI_00f0bc9e22b9c44f": {
+      "tr": "yazlık gri mahkum kıyafeti ve ucuz güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_3a618f28660cfca1": {
+      "tr": "sonbaharlık uzun kollu üstüne tulum"
+    },
+    "IGUI_ALifeUI_7f8427ce78e50416": {
+      "tr": "kışlık emanet deposundan çıkma palto"
+    },
+    "IGUI_ALifeUI_6568164d55654039": {
+      "tr": "baharlık tulum ve dergiden yapma zırh"
+    },
+    "IGUI_ALifeUI_12005efe441dffd0": {
+      "tr": "yazlık tulum, bandana ve eşofman şortu"
+    },
+    "IGUI_ALifeUI_2a68e17324c0c428": {
+      "tr": "sonbaharlık uzun kollu tişört üstüne tulum"
+    },
+    "IGUI_ALifeUI_073b961547ca58ed": {
+      "tr": "kışlık gardiyan gömleği ve şişme mont"
+    },
+    "IGUI_ALifeUI_4b52cb6f1761f0e3": {
+      "tr": "baharlık tulum, çalıntı şapka ve bot"
+    },
+    "IGUI_ALifeUI_514c896c14849336": {
+      "tr": "yazlık tulum, bandana ve ucuz spor ayakkabı"
+    },
+    "IGUI_ALifeUI_79de657f0d3004dd": {
+      "tr": "sonbaharlık tulum, bere ve eldiven"
+    },
+    "IGUI_ALifeUI_7e5daab00431352a": {
+      "tr": "kışlık geyik avı paltosu, bere ve atkı"
+    },
+    "IGUI_ALifeUI_305a35b964da8681": {
+      "tr": "baharlık gardiyan gömleği ve iş ceketi"
+    },
+    "IGUI_ALifeUI_10ba3c770d70df5a": {
+      "tr": "yazlık tişört ve şapka"
+    },
+    "IGUI_ALifeUI_277c63c70c19d4e5": {
+      "tr": "sonbaharlık lacivert ceket ve kazak"
+    },
+    "IGUI_ALifeUI_3a0956cb165116e0": {
+      "tr": "kışlık gocuk, bere ve atkı"
+    },
+    "IGUI_ALifeUI_33a8fdc84cc6430f": {
+      "tr": "baharlık istasyon tişörtü ve itfaiye şapkası"
+    },
+    "IGUI_ALifeUI_721272c41a512b90": {
+      "tr": "yazlık itfaiye tişörtü ve güneş şapkası"
+    },
+    "IGUI_ALifeUI_7c1e93f641989854": {
+      "tr": "sonbaharlık istasyon ceketi ve kask"
+    },
+    "IGUI_ALifeUI_0f32db4928676827": {
+      "tr": "kışlık itfaiyeci montu ve bere"
+    },
+    "IGUI_ALifeUI_6a0030fd36279fe6": {
+      "tr": "baharlık itfaiye tişörtü ve istasyon şapkası"
+    },
+    "IGUI_ALifeUI_5bb99199053f84fc": {
+      "tr": "yazlık kırmızı tişört ve şapka"
+    },
+    "IGUI_ALifeUI_37930c870db44cc5": {
+      "tr": "sonbaharlık itfaiyeci montu ve kask"
+    },
+    "IGUI_ALifeUI_08af9cfc5412a6bf": {
+      "tr": "kışlık itfaiyeci montu, bere ve atkı"
+    },
+    "IGUI_ALifeUI_28ce7d7110acffb1": {
+      "tr": "baharlık hastane forması, lacivert pantolon, fosforlu yelek"
+    },
+    "IGUI_ALifeUI_0f36b64c1b24e93a": {
+      "tr": "yazlık hastane forması tişörtü ve şapka"
+    },
+    "IGUI_ALifeUI_324e60072ac512b8": {
+      "tr": "sonbaharlık lacivert ambulans ceketi"
+    },
+    "IGUI_ALifeUI_3aafb18c44ecac03": {
+      "tr": "kışlık lacivert ceket, bere ve atkı"
+    },
+    "IGUI_ALifeUI_3249ae7518fb27b3": {
+      "tr": "baharlık hastane forması, hırka ve klinik beyaz forması"
+    },
+    "IGUI_ALifeUI_39a9b89d00e696ef": {
+      "tr": "sonbaharlık beyaz önlük ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_4d5bc2054a82fd52": {
+      "tr": "baharlık beyaz forma, hırka ve kırmızı şapka"
+    },
+    "IGUI_ALifeUI_776a628f7ae7652a": {
+      "tr": "yazlık beyaz tişört ve siperlik"
+    },
+    "IGUI_ALifeUI_6a7cd5593cfb90a1": {
+      "tr": "sonbaharlık lacivert ceket ve kırmızı atkı"
+    },
+    "IGUI_ALifeUI_6d60dcb34085eead": {
+      "tr": "kışlık şişme mont, bere ve kırmızı beyaz atkı"
+    },
+    "IGUI_ALifeUI_75f794e230d0b64e": {
+      "tr": "baharlık blazer, balıkçı yaka ve grup tişörtü"
+    },
+    "IGUI_ALifeUI_2a9a3da14ac3f2da": {
+      "tr": "yazlık istasyon şapkası, polo tişört, kemik çerçeve gözlük"
+    },
+    "IGUI_ALifeUI_7061ff3c239148b2": {
+      "tr": "sonbaharlık deri ceket, oduncu gömleği ve kazak"
+    },
+    "IGUI_ALifeUI_6611fd490b66b2c1": {
+      "tr": "kışlık uzun palto, çizgili atkı ve bere"
+    },
+    "IGUI_ALifeUI_579c4fa5011b428b": {
+      "tr": "baharlık fosforlu yelek, lacivert iş ceketi ve baret"
+    },
+    "IGUI_ALifeUI_48b533592a3fb3b1": {
+      "tr": "yazlık tişört, fosforlu yelek ve askılı tulum"
+    },
+    "IGUI_ALifeUI_607401467abadc34": {
+      "tr": "sonbaharlık oduncu gömleği, yelek ve hat işçisi eldiveni"
+    },
+    "IGUI_ALifeUI_1f77cd5903e8f2a9": {
+      "tr": "baharlık itfaiye tişörtü ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_7bb10358385d202f": {
+      "tr": "yazlık itfaiye tişörtü ve istasyon şapkası"
+    },
+    "IGUI_ALifeUI_3b5803495605a927": {
+      "tr": "kışlık itfaiyeci montu, atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_2fc4589639b1d5cf": {
+      "tr": "baharlık baret, fosforlu yelek ve asker botu"
+    },
+    "IGUI_ALifeUI_665e24650eafb363": {
+      "tr": "yazlık tişört, yelek ve bandana"
+    },
+    "IGUI_ALifeUI_5f59f83f299d341c": {
+      "tr": "sonbaharlık oduncu gömleği, fosforlu yelek ve eldiven"
+    },
+    "IGUI_ALifeUI_5c37a29f24645bb6": {
+      "tr": "kışlık şişme mont, bere ve kalın eldiven"
+    },
+    "IGUI_ALifeUI_4ccc4eaf715e2b5c": {
+      "tr": "baharlık hastane forması, hırka ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_36ef744c122430d5": {
+      "tr": "sonbaharlık lacivert ceket ve hastane forması üstü"
+    },
+    "IGUI_ALifeUI_449c63803cd03ad6": {
+      "tr": "kışlık palto, bere ve atkı"
+    },
+    "IGUI_ALifeUI_7efa9c4012219df1": {
+      "tr": "baharlık forma tişörtü, oduncu gömleği ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_21f50daf2ddfd336": {
+      "tr": "sonbaharlık oduncu gömleği ve kolej ceketi"
+    },
+    "IGUI_ALifeUI_4bc4363628fe55fd": {
+      "tr": "kışlık şişme mont, bere ve atkı"
+    },
+    "IGUI_ALifeUI_65e452ca0c3e8cab": {
+      "tr": "baharlık işçi gömleği, tezgah önlüğü ve koruyucu gözlük"
+    },
+    "IGUI_ALifeUI_13145a085a5fe525": {
+      "tr": "yazlık tişört, şapka ve askılı tulum"
+    },
+    "IGUI_ALifeUI_78fc81b5169bf80c": {
+      "tr": "sonbaharlık oduncu gömleği, deri ve tulum"
+    },
+    "IGUI_ALifeUI_49eb4f40195050c2": {
+      "tr": "kışlık gocuk, şişme mont ve bere"
+    },
+    "IGUI_ALifeUI_37378a61180c5073": {
+      "tr": "baharlık fosforlu yelek, panço ve iş ceketi"
+    },
+    "IGUI_ALifeUI_21dc18a83a82f101": {
+      "tr": "yazlık siperlik, güneş gözlüğü ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_30e1edca48d7ded8": {
+      "tr": "sonbaharlık oduncu gömleği, turuncu av kıyafeti, yağmurluk"
+    },
+    "IGUI_ALifeUI_68b0c3664e9076d6": {
+      "tr": "kışlık gocuk, şişme mont ve kulak ısıtıcı"
+    },
+    "IGUI_ALifeUI_77388bac4a035b5f": {
+      "tr": "baharlık baret ve sarı tulum"
+    },
+    "IGUI_ALifeUI_1dff01fb2559439d": {
+      "tr": "yazlık fosforlu yelek ve iş tişörtü"
+    },
+    "IGUI_ALifeUI_5a096e4f500e2729": {
+      "tr": "sonbaharlık oduncu gömleği ve ustabaşı yeleği"
+    },
+    "IGUI_ALifeUI_1d24f38f0d56236d": {
+      "tr": "kışlık şişme mont ve şişme pantolon"
+    },
+    "IGUI_ALifeUI_1fd8205b028cedad": {
+      "tr": "baharlık yağmurluk, lastik çizme ve mavi pompacı forması"
+    },
+    "IGUI_ALifeUI_67b290ae125eb48e": {
+      "tr": "yazlık tişört, askılı tulum ve balıkçı şapkası"
+    },
+    "IGUI_ALifeUI_6dd25203078a062c": {
+      "tr": "sonbaharlık yağmur kıyafeti, oduncu gömleği ve tulum"
+    },
+    "IGUI_ALifeUI_051b06773319b61c": {
+      "tr": "kışlık şişme mont, bere ve lastik çizme"
+    },
+    "IGUI_ALifeUI_567920644db7559a": {
+      "tr": "baharlık fosforlu yelek, yeşil şapka ve iş ceketi"
+    },
+    "IGUI_ALifeUI_482c92f933348040": {
+      "tr": "yazlık tişört, yelek ve balıkçı şapkası"
+    },
+    "IGUI_ALifeUI_184f67426b199cea": {
+      "tr": "sonbaharlık oduncu gömleği, yağmurluk ve lastik eldiven"
+    },
+    "IGUI_ALifeUI_2f559b7f76056886": {
+      "tr": "kışlık gocuk, bere ve çöp kamyonu eldiveni"
+    },
+    "IGUI_ALifeUI_66435a2925d5ca47": {
+      "tr": "baharlık askılı tulum, kot gömlek ve kırmızı bandana"
+    },
+    "IGUI_ALifeUI_0091fa1265184f63": {
+      "tr": "yazlık tişört, bandana ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_434e00ee6482de80": {
+      "tr": "sonbaharlık oduncu gömleği, askılı tulum ve uzun eldiven"
+    },
+    "IGUI_ALifeUI_516ff14a73c6dce6": {
+      "tr": "baharlık deri önlük, kot ve damıtımevi şapkası"
+    },
+    "IGUI_ALifeUI_0ec911a06df98aee": {
+      "tr": "yazlık tişört, önlük ve hasır şapka"
+    },
+    "IGUI_ALifeUI_6d0483212b1a263d": {
+      "tr": "sonbaharlık oduncu gömleği, önlük ve bere"
+    },
+    "IGUI_ALifeUI_494f9590147f098e": {
+      "tr": "baharlık fosforlu yelek, kapüşonlu ve sevkiyat şapkası"
+    },
+    "IGUI_ALifeUI_3a4b1dbb57058daa": {
+      "tr": "yazlık tişört, bandana ve baret"
+    },
+    "IGUI_ALifeUI_556390930739578f": {
+      "tr": "sonbaharlık oduncu gömleği, iş yeleği ve siyah ceket"
+    },
+    "IGUI_ALifeUI_2b6c5e5d699d70d1": {
+      "tr": "kışlık şişme mont, eldiven ve bere"
+    },
+    "IGUI_ALifeUI_41e19db6739e523c": {
+      "tr": "baharlık hastane forması üstü ve hırka"
+    },
+    "IGUI_ALifeUI_13f2e62136d036a2": {
+      "tr": "yazlık hastane forması, polo tişört ve siperlik"
+    },
+    "IGUI_ALifeUI_779b4d4219dc69ea": {
+      "tr": "baharlık lacivert ceket ve güneş şapkası"
+    },
+    "IGUI_ALifeUI_46f6a8df2e73d685": {
+      "tr": "yazlık şort, ince gömlek ve balıkçı şapkası"
+    },
+    "IGUI_ALifeUI_4feece3e623bdbd2": {
+      "tr": "sonbaharlık panço ve dağıtımlık oduncu gömleği"
+    },
+    "IGUI_ALifeUI_5948a3513cb2d270": {
+      "tr": "kışlık şişme mont ve lastik çizme"
+    },
+    "IGUI_ALifeUI_4e92c54e1f7a7024": {
+      "tr": "baharlık oduncu gömleği, kulak koruyucu ve askılı tulum"
+    },
+    "IGUI_ALifeUI_3427f75f3b758c82": {
+      "tr": "sonbaharlık oduncu gömleği, turuncu av kıyafeti ve önlük"
+    },
+    "IGUI_ALifeUI_4caa06f44de6c949": {
+      "tr": "baharlık şapka, kot ve deri ceket"
+    },
+    "IGUI_ALifeUI_76401c6e1c337052": {
+      "tr": "yazlık şapka, tişört ve damla gözlük"
+    },
+    "IGUI_ALifeUI_7d10924832d821e2": {
+      "tr": "sonbaharlık oduncu gömleği, tırcı yeleği ve deri"
+    },
+    "IGUI_ALifeUI_38591a981332a205": {
+      "tr": "baharlık poligon polo tişörtü, yelek ve atış gözlüğü"
+    },
+    "IGUI_ALifeUI_57ce719767b59185": {
+      "tr": "yazlık poligon şapkası, tişört ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_7b71e3bd4c34989e": {
+      "tr": "sonbaharlık oduncu gömleği, av yeleği ve kamuflaj"
+    },
+    "IGUI_ALifeUI_462dd136243b551f": {
+      "tr": "kışlık av paltosu, bere ve eldiven"
+    },
+    "IGUI_ALifeUI_0d7446ca4c9b6333": {
+      "tr": "baharlık ordu malı tişört, panço ve yürüyüş botu"
+    },
+    "IGUI_ALifeUI_5c70bed816935a15": {
+      "tr": "yazlık arazi şapkası, haki tişört ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_74c9d7111aef4573": {
+      "tr": "sonbaharlık oduncu gömleği, arazi ceketi ve yelek"
+    },
+    "IGUI_ALifeUI_518e2fa35b8050f2": {
+      "tr": "kışlık şişme mont, atkı ve bere"
+    },
+    "IGUI_ALifeUI_24ae33d2218cd81b": {
+      "tr": "baharlık hırka, kravat ve tebeşir beyazı gömlek"
+    },
+    "IGUI_ALifeUI_5bbc6632649a56d8": {
+      "tr": "yazlık polo tişört ve okul şapkası"
+    },
+    "IGUI_ALifeUI_6cc0e1826be6c44b": {
+      "tr": "sonbaharlık kazak ve kolej ceketi"
+    },
+    "IGUI_ALifeUI_7aec3e4871b16acd": {
+      "tr": "kışlık yün palto, atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_4efdd6dd3580c7dd": {
+      "tr": "baharlık kovboy şapkası, kot ve deri yelek"
+    },
+    "IGUI_ALifeUI_04db6de8689de1c0": {
+      "tr": "yazlık hasır şapka, tişört ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_5e7d6c4206f6c21c": {
+      "tr": "sonbaharlık oduncu gömleği, deri yelek ve keçe şapka"
+    },
+    "IGUI_ALifeUI_3fd3503848d311d5": {
+      "tr": "kışlık koyun postu mont, atkı ve bere"
+    },
+    "IGUI_ALifeUI_490681f626a4a257": {
+      "tr": "baharlık güverte tulumu, bere ve lastik çizme"
+    },
+    "IGUI_ALifeUI_5b0953d80154081b": {
+      "tr": "yazlık tişört, bandana ve paçası kıvrık kot"
+    },
+    "IGUI_ALifeUI_244b133e60984a7e": {
+      "tr": "sonbaharlık oduncu gömleği, turuncu yelek ve yağmurluk"
+    },
+    "IGUI_ALifeUI_62b722e1665fecc3": {
+      "tr": "baharlık takım ceketi, beyaz gömlek ve kravat"
+    },
+    "IGUI_ALifeUI_4efa367e695d91fd": {
+      "tr": "yazlık kısa kollu gömlek, kravat ve klasik ayakkabı"
+    },
+    "IGUI_ALifeUI_7661c7683fc712f8": {
+      "tr": "sonbaharlık takım elbise, lacivert blazer ve kazak"
+    },
+    "IGUI_ALifeUI_0e639cc77b64312e": {
+      "tr": "baharlık oduncu gömleği, yeşil panço ve yürüyüş botu"
+    },
+    "IGUI_ALifeUI_358e63a4665f7d8d": {
+      "tr": "yazlık spor tişört, arazi şapkası ve uzun şort"
+    },
+    "IGUI_ALifeUI_50fe7a94344d0a79": {
+      "tr": "sonbaharlık oduncu gömleği, av yeleği ve kalın çorap"
+    },
+    "IGUI_ALifeUI_445567993c583a9e": {
+      "tr": "kışlık şişme mont, bere ve kalın pantolon"
+    },
+    "IGUI_ALifeUI_15a3b25d3b1eb8d1": {
+      "tr": "baharlık hastane forması ve antrasit hırka"
+    },
+    "IGUI_ALifeUI_5785907c2788ffdf": {
+      "tr": "sonbaharlık hırka ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_20b408ba4f1419db": {
+      "tr": "baharlık hırka, golf şapkası ve bere"
+    },
+    "IGUI_ALifeUI_19cfbad41fa21fe3": {
+      "tr": "yazlık hasır şapka, polo tişört ve ince pantolon"
+    },
+    "IGUI_ALifeUI_01cb72ee05ba27e7": {
+      "tr": "sonbaharlık kazak, keçe şapka ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_77f41ab30608f054": {
+      "tr": "kışlık yün palto, beyaz atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_1eacd3a73533b31a": {
+      "tr": "baharlık rüzgarlık, kask ve bisiklet eldiveni"
+    },
+    "IGUI_ALifeUI_6dde68c91ebb2b6b": {
+      "tr": "yazlık spor şort, siperlik ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_14f70a2a165cf1da": {
+      "tr": "sonbaharlık kapüşonlu, kolej ceketi ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_1cbececc2c751acf": {
+      "tr": "baharlık tulum, iş ceketi ve eldiven"
+    },
+    "IGUI_ALifeUI_3bb2cf4f333ae0d2": {
+      "tr": "sonbaharlık oduncu gömleği, tulum ve deri giysi"
+    },
+    "IGUI_ALifeUI_04f38d716792c205": {
+      "tr": "baharlık ekose gömlek, kazak ve düzgün ayakkabı"
+    },
+    "IGUI_ALifeUI_612da2680fc45dcc": {
+      "tr": "yazlık askılı elbise, polo tişört ve hasır şapka"
+    },
+    "IGUI_ALifeUI_432ad54031075798": {
+      "tr": "sonbaharlık oduncu gömleği, hırka ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_188c2a7868e7fb59": {
+      "tr": "baharlık grup tişörtü, kapüşonlu ve kot"
+    },
+    "IGUI_ALifeUI_0978b32a74a9af9b": {
+      "tr": "yazlık tişört, şapka ve kesik kot şort"
+    },
+    "IGUI_ALifeUI_1e4bf16f6922ed11": {
+      "tr": "sonbaharlık kolej ceketi, oduncu gömleği ve bot"
+    },
+    "IGUI_ALifeUI_08efa4d629043cb7": {
+      "tr": "kışlık şişme mont, bere ve atkı"
+    },
+    "IGUI_ALifeUI_34878df41c5b9af2": {
+      "tr": "baharlık mağaza gömleği, yelek ve hırka"
+    },
+    "IGUI_ALifeUI_041f484813ac31cd": {
+      "tr": "yazlık polo tişört, kısa kollu gömlek ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_5d1e6202455f283b": {
+      "tr": "sonbaharlık kazak, oduncu gömleği ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_4a665ced6f5235cb": {
+      "tr": "kışlık palto, atkı ve bere"
+    },
+    "IGUI_ALifeUI_763940843ebd1636": {
+      "tr": "baharlık balıkçı yeleği, balıkçı şapkası ve lastik çizme"
+    },
+    "IGUI_ALifeUI_7299036f2ec14a5c": {
+      "tr": "yazlık tişört, balıkçı şapkası ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_789cf6426eac7b9c": {
+      "tr": "sonbaharlık oduncu gömleği, yağmurluk ve lastik çizme"
+    },
+    "IGUI_ALifeUI_527d94e97440d751": {
+      "tr": "baharlık polo tişört, rüzgarlık ve yağmur pançosu"
+    },
+    "IGUI_ALifeUI_17c1d25730813d61": {
+      "tr": "yazlık polo tişört, güneş şapkası ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_22c42ac96239f345": {
+      "tr": "sonbaharlık kazak, lacivert ceket ve lastik çizme"
+    },
+    "IGUI_ALifeUI_245379207d4ba763": {
+      "tr": "baharlık rüzgarlık, süveter ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_0f1a08e7742030ea": {
+      "tr": "yazlık polo tişört, şapka ve ince etek"
+    },
+    "IGUI_ALifeUI_43879de20cef5747": {
+      "tr": "sonbaharlık kazak, deri ceket ve bere"
+    },
+    "IGUI_ALifeUI_7b84dc286406bd96": {
+      "tr": "kışlık uzun palto, çizgili atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_1a5f645e77c155eb": {
+      "tr": "baharlık eşofman takımı, grup tişörtü ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_4dc905172a2c11d5": {
+      "tr": "yazlık kesik kot şort, şapka ve grup tişörtü"
+    },
+    "IGUI_ALifeUI_34c81a9e2918b943": {
+      "tr": "sonbaharlık oduncu gömleği, deri ceket ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_2ab66b6a23d845be": {
+      "tr": "kışlık şişme mont, kırmızı atkı ve bere"
+    },
+    "IGUI_ALifeUI_075954135fc79069": {
+      "tr": "baharlık önlük, beyaz aşçı forması ve kot"
+    },
+    "IGUI_ALifeUI_50aa462029dd1255": {
+      "tr": "yazlık önlük, polo tişört ve lastik çizme"
+    },
+    "IGUI_ALifeUI_261d44ed4a44c34c": {
+      "tr": "sonbaharlık oduncu gömleği, yelek ve kazak"
+    },
+    "IGUI_ALifeUI_2ab34cf97543b4e1": {
+      "tr": "kışlık palto, kırmızı-beyaz atkı ve bot"
+    },
+    "IGUI_ALifeUI_10613b771ed605d6": {
+      "tr": "baharlık hırka, beyaz gömlek ve kravat"
+    },
+    "IGUI_ALifeUI_75d633251f8922c8": {
+      "tr": "yazlık kısa kollu gömlek ve güneş şapkası"
+    },
+    "IGUI_ALifeUI_297303ff6be1be3a": {
+      "tr": "sonbaharlık kazak ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_7e90ac3860d346a7": {
+      "tr": "kışlık uzun palto, beyaz atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_22c79f2147c70b26": {
+      "tr": "baharlık panço, kapüşonlu ve yürüyüş ayakkabısı"
+    },
+    "IGUI_ALifeUI_70888d9c6a5f4175": {
+      "tr": "yazlık şapka, polo tişört ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_5597789809dcd19b": {
+      "tr": "sonbaharlık oduncu gömleği, kazak ve kolej ceketi"
+    },
+    "IGUI_ALifeUI_60ea5aa122b705f6": {
+      "tr": "kışlık palto, çizgili atkı ve bot"
+    },
+    "IGUI_ALifeUI_3da4c5596e5dc272": {
+      "tr": "baharlık yelek, papyon ve beyaz gömlek"
+    },
+    "IGUI_ALifeUI_2aa238b23fc733c0": {
+      "tr": "yazlık kısa kollu gömlek ve hasır şapka"
+    },
+    "IGUI_ALifeUI_6e85f94a3465542f": {
+      "tr": "kışlık palto, atkı ve deri eldiven"
+    },
+    "IGUI_ALifeUI_20b4023a3b34ee42": {
+      "tr": "baharlık polo tişört, hatıra tişörtü ve beyaz spor ayakkabı"
+    },
+    "IGUI_ALifeUI_764a3be004288800": {
+      "tr": "yazlık Hawaii gömleği, güneş şapkası ve sandalet"
+    },
+    "IGUI_ALifeUI_3b9990a318b00f7d": {
+      "tr": "sonbaharlık kazak, lacivert ceket ve yürüyüş ayakkabısı"
+    },
+    "IGUI_ALifeUI_23634f052e165f6c": {
+      "tr": "baharlık grup tişörtü, oduncu gömleği ve bol kot"
+    },
+    "IGUI_ALifeUI_1d2adad84cd5dcc5": {
+      "tr": "yazlık tişört, forma ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_3c21573b5abfd2a7": {
+      "tr": "sonbaharlık oduncu gömleği, kolej ceketi ve bot"
+    },
+    "IGUI_ALifeUI_1905f1025d77b117": {
+      "tr": "baharlık şapka, armalı yelek ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_2c9005296c1076dd": {
+      "tr": "yazlık tişört, damla gözlük ve şapka"
+    },
+    "IGUI_ALifeUI_72bf1a6b260372ca": {
+      "tr": "sonbaharlık ekose gömlek, deri giysi ve armalı yelek"
+    },
+    "IGUI_ALifeUI_7e95afab253f3cab": {
+      "tr": "kışlık koyun postu mont, bere ve şoför eldiveni"
+    },
+    "IGUI_ALifeUI_3c8b6a9c2d0f4de9": {
+      "tr": "baharlık deri ceket, grup tişörtü ve eski kot"
+    },
+    "IGUI_ALifeUI_5b7f74225167a2c4": {
+      "tr": "yazlık grup tişörtü, bandana ve kesik kot şort"
+    },
+    "IGUI_ALifeUI_5cde7bd648b4b83f": {
+      "tr": "sonbaharlık oduncu gömleği, deri ceket ve iş botu"
+    },
+    "IGUI_ALifeUI_5bdb28c854dbf08f": {
+      "tr": "baharlık ince kot gömlek, askılı tulum ve hasır şapka"
+    },
+    "IGUI_ALifeUI_7848d9c528bb7cb8": {
+      "tr": "yazlık tişört, hasır şapka ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_092c26b720d2811a": {
+      "tr": "sonbaharlık kırmızı oduncu gömleği, deri yelek, iş eldiveni"
+    },
+    "IGUI_ALifeUI_372b853b7907f351": {
+      "tr": "kışlık çiftlik ceketi, koyun postu mont ve bere"
+    },
+    "IGUI_ALifeUI_376fcb687d976d74": {
+      "tr": "baharlık grup tişörtü, kapüşonlu ve yuvarlak gözlük"
+    },
+    "IGUI_ALifeUI_4d8629ae4523a459": {
+      "tr": "sonbaharlık kolej ceketi, oduncu gömleği ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_7e5c224c3e8cf6f9": {
+      "tr": "kışlık kolej ceketi, bere ve atkı"
+    },
+    "IGUI_ALifeUI_194e8e0e58f06799": {
+      "tr": "baharlık arazi ceketi, haki tişört ve asker botu"
+    },
+    "IGUI_ALifeUI_39fb998f43cc2520": {
+      "tr": "yazlık gazi tişörtü, arazi şapkası ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_7bd16f8d10f1ba00": {
+      "tr": "sonbaharlık arazi ceketi, av yeleği ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_67837ab03f2a8059": {
+      "tr": "kışlık asker paltosu, bere ve atkı"
+    },
+    "IGUI_ALifeUI_7c0b15854e7f9f91": {
+      "tr": "baharlık av kamuflajı, yün oduncu gömleği ve dere çizmesi"
+    },
+    "IGUI_ALifeUI_1a1d8ef15aa822d8": {
+      "tr": "yazlık arazi şapkası, kamuflaj tişört ve paçası kıvrık kot"
+    },
+    "IGUI_ALifeUI_4bff530932c12e98": {
+      "tr": "sonbaharlık oduncu gömleği, av yeleği ve deri giysi"
+    },
+    "IGUI_ALifeUI_54eb1f285a0743ba": {
+      "tr": "kışlık şişme mont, koyun postu mont ve bere"
+    },
+    "IGUI_ALifeUI_5622beb51861d5d6": {
+      "tr": "baharlık kazak, oduncu gömleği ve kot"
+    },
+    "IGUI_ALifeUI_4531012812449b5d": {
+      "tr": "yazlık hasır şapka, tişört ve bandana"
+    },
+    "IGUI_ALifeUI_31a0971765590088": {
+      "tr": "sonbaharlık oduncu gömleği, yelek ve yünlü"
+    },
+    "IGUI_ALifeUI_3178c8c6659c42b0": {
+      "tr": "baharlık panço, kot ve yürüyüş botu"
+    },
+    "IGUI_ALifeUI_4b387e481c9aa23d": {
+      "tr": "yazlık arazi şapkası, tişört ve bandana"
+    },
+    "IGUI_ALifeUI_48667fd075a83288": {
+      "tr": "sonbaharlık oduncu gömleği, yelek ve deri ceket"
+    },
+    "IGUI_ALifeUI_11a8251b23a800b6": {
+      "tr": "baharlık üniforma gömleği, kravat ve şapka"
+    },
+    "IGUI_ALifeUI_065511af237d19b1": {
+      "tr": "sonbaharlık lacivert ceket ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_0a09621a34080dd0": {
+      "tr": "baharlık balıkçı yeleği, arazi şapkası ve lastik çizme"
+    },
+    "IGUI_ALifeUI_416c90d431b6b242": {
+      "tr": "yazlık tişört, hasır şapka ve paçası kıvrık kot"
+    },
+    "IGUI_ALifeUI_6e057a46621c035a": {
+      "tr": "sonbaharlık oduncu gömleği, av yeleği ve yağmurluk"
+    },
+    "IGUI_ALifeUI_02b136f7396fca17": {
+      "tr": "kışlık şişme av montu ve bere"
+    },
+    "IGUI_ALifeUI_18270b803506ede9": {
+      "tr": "baharlık sivil nöbet kıyafeti"
+    },
+    "IGUI_ALifeUI_5086acd327b36f7c": {
+      "tr": "yazlık sivil nöbet kıyafeti"
+    },
+    "IGUI_ALifeUI_2077266745ffb1f1": {
+      "tr": "sonbaharlık sivil nöbet kıyafeti"
+    },
+    "IGUI_ALifeUI_2ec30a3f66ce5a6e": {
+      "tr": "kışlık sivil nöbet kıyafeti"
+    },
+    "IGUI_ALifeUI_49b7dea6078293f4": {
+      "tr": "baharlık ekose gömlek, askılı tulum ve lastik çizme"
+    },
+    "IGUI_ALifeUI_3c9745c67bdca5d3": {
+      "tr": "yazlık hasır şapka, tişört ve iş botu"
+    },
+    "IGUI_ALifeUI_246406ed37ce63e2": {
+      "tr": "sonbaharlık oduncu gömleği ve deri ceket"
+    },
+    "IGUI_ALifeUI_2455a72a0440942c": {
+      "tr": "kışlık şişme mont, ekose gömlek ve yünlü"
+    },
+    "IGUI_ALifeUI_4d9104bd2942f83d": {
+      "tr": "baharlık oduncu gömleği, depo şapkası ve iş botu"
+    },
+    "IGUI_ALifeUI_639c6d1b15706b55": {
+      "tr": "yazlık tişört, güneş gözlüğü ve bandana"
+    },
+    "IGUI_ALifeUI_547eb74f6524f08b": {
+      "tr": "sonbaharlık oduncu gömleği ve kamyoncu yeleği"
+    },
+    "IGUI_ALifeUI_08899b507c71c458": {
+      "tr": "kışlık şişme mont, çizgili atkı ve bot"
+    },
+    "IGUI_ALifeUI_03ab93dd12bc548b": {
+      "tr": "baharlık ekose gömlek, hasır şapka ve lastik çizme"
+    },
+    "IGUI_ALifeUI_010eafc717c73031": {
+      "tr": "yazlık hasır şapka, tişört ve askılı tulum"
+    },
+    "IGUI_ALifeUI_659794dd704c8d66": {
+      "tr": "sonbaharlık oduncu gömleği ve haki av yeleği"
+    },
+    "IGUI_ALifeUI_1570efaf522bae0b": {
+      "tr": "kışlık şişme mont, çizgili atkı ve bere"
+    },
+    "IGUI_ALifeUI_2b0d71780df05cc6": {
+      "tr": "baharlık kot, oduncu gömleği ve yağmurluk"
+    },
+    "IGUI_ALifeUI_3d1838d550ad20a2": {
+      "tr": "yazlık şapka, tişört ve lastik çizme"
+    },
+    "IGUI_ALifeUI_4f3e92fe6b523a93": {
+      "tr": "sonbaharlık oduncu gömleği ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_5833d61467c043f9": {
+      "tr": "kışlık şişme mont, atkı ve bot"
+    },
+    "IGUI_ALifeUI_6543cafe6969f43a": {
+      "tr": "yazlık askılı elbise, önlük ve hasır şapka"
+    },
+    "IGUI_ALifeUI_681700444185707c": {
+      "tr": "sonbaharlık oduncu gömleği ve hırka"
+    },
+    "IGUI_ALifeUI_3d78427b77d3447b": {
+      "tr": "kışlık yün palto, beyaz atkı ve bot"
+    },
+    "IGUI_ALifeUI_2169d8b25456f51d": {
+      "tr": "baharlık önlük, oduncu gömleği ve koruyucu gözlük"
+    },
+    "IGUI_ALifeUI_1bbf3e6f1aa45ae4": {
+      "tr": "sonbaharlık oduncu gömleği ve deri önlük"
+    },
+    "IGUI_ALifeUI_74c4ce57211114ea": {
+      "tr": "kışlık şişme mont ve bere"
+    },
+    "IGUI_ALifeUI_5cb4789d7e5f9161": {
+      "tr": "baharlık yosun yeşili ekose, balıkçı şapkası, lastik çizme"
+    },
+    "IGUI_ALifeUI_07162ce7221d3711": {
+      "tr": "yazlık arazi şapkası, tişört ve askılı tulum"
+    },
+    "IGUI_ALifeUI_3d10011344c4428e": {
+      "tr": "sonbaharlık oduncu gömleği ve av yeleği"
+    },
+    "IGUI_ALifeUI_0394eb5f23653616": {
+      "tr": "kışlık koyun postu mont, şişme mont ve yün atkı"
+    },
+    "IGUI_ALifeUI_653f0f0037d14fc7": {
+      "tr": "baharlık beyaz gömlek, hırka ve cerrahi bone"
+    },
+    "IGUI_ALifeUI_49cf160f48a7d4e2": {
+      "tr": "yazlık kısa kollu gömlek, güneş şapkası ve bez ayakkabı"
+    },
+    "IGUI_ALifeUI_2b39492b01017b84": {
+      "tr": "baharlık deri giysi, kot ve kırmızı bandana"
+    },
+    "IGUI_ALifeUI_137ca6af251eb621": {
+      "tr": "yazlık grup tişörtü, damla gözlük ve kırmızı şapka"
+    },
+    "IGUI_ALifeUI_029a4d7847c3d11b": {
+      "tr": "sonbaharlık ekose gömlek ve siyah deri giysi"
+    },
+    "IGUI_ALifeUI_12d976576d80cbcf": {
+      "tr": "kışlık şişme mont, kırmızı atkı ve bot"
+    },
+    "IGUI_ALifeUI_36469e991143736c": {
+      "tr": "baharlık koyu iş kıyafeti ve ekose gömlek"
+    },
+    "IGUI_ALifeUI_6c1bd0ac363b2e5a": {
+      "tr": "yazlık beyaz gömlek, kravat ve fötr şapka"
+    },
+    "IGUI_ALifeUI_70a5265b496694ce": {
+      "tr": "sonbaharlık siyah palto ve ekose gömlek"
+    },
+    "IGUI_ALifeUI_3780c3441c218020": {
+      "tr": "kışlık siyah palto, çizgili atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_09d5ed4611446afc": {
+      "tr": "baharlık koyu iş kıyafeti, kapüşonlu ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_404ac90874fbab60": {
+      "tr": "yazlık tişört, şapka ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_210930c623b359cb": {
+      "tr": "sonbaharlık lacivert ceket ve ekose gömlek"
+    },
+    "IGUI_ALifeUI_354c73634acbae2b": {
+      "tr": "kışlık şişme mont, siyah atkı ve bere"
+    },
+    "IGUI_ALifeUI_4a024f29429ef9ad": {
+      "tr": "baharlık deri giysi, ekose gömlek ve parmaksız eldiven"
+    },
+    "IGUI_ALifeUI_5295c02c38c85d28": {
+      "tr": "yazlık grup tişörtü, bandana ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_08363de029f7686b": {
+      "tr": "sonbaharlık oduncu gömleği ve siyah deri giysi"
+    },
+    "IGUI_ALifeUI_5dbbe22351cb7412": {
+      "tr": "kışlık şişme mont, siyah atkı ve bot"
+    },
+    "IGUI_ALifeUI_12d58c1a32aeeeb7": {
+      "tr": "baharlık oduncu gömleği, panço ve iş botu"
+    },
+    "IGUI_ALifeUI_0af1559760074a08": {
+      "tr": "yazlık bandana, tişört ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_2b45c1c8372ac658": {
+      "tr": "sonbaharlık oduncu gömleği, deri giysi ve av yeleği"
+    },
+    "IGUI_ALifeUI_6efa3a7a6b516824": {
+      "tr": "baharlık hasır şapka, deri ceket ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_59ed1f2d6c26dc39": {
+      "tr": "sonbaharlık oduncu gömleği, yelek ve deri giysi"
+    },
+    "IGUI_ALifeUI_0fbe50bf45214836": {
+      "tr": "kışlık koyun postu mont, kırmızı-beyaz atkı ve bot"
+    },
+    "IGUI_ALifeUI_4083bca21c143434": {
+      "tr": "baharlık kahverengi deri giysi, kot ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_5b03c8542f595535": {
+      "tr": "yazlık kovboy şapkası, damla gözlük ve kısa kollu gömlek"
+    },
+    "IGUI_ALifeUI_7f704eb14dd3a860": {
+      "tr": "sonbaharlık deri yelek ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_59d2c56b75059378": {
+      "tr": "kışlık koyun postu mont, uzun palto ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_5abecd1635883c94": {
+      "tr": "baharlık askılı tulum, hasır şapka ve lastik çizme"
+    },
+    "IGUI_ALifeUI_5e674dcf43fbc454": {
+      "tr": "baharlık yağmurluk, baret ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_1c0b690a0ad7db23": {
+      "tr": "yazlık tişört, balıkçı şapkası ve askılı tulum"
+    },
+    "IGUI_ALifeUI_4df725c5258b16f2": {
+      "tr": "sonbaharlık oduncu gömleği, yağmurluk ve lastik çizme"
+    },
+    "IGUI_ALifeUI_265f03cc47444f0c": {
+      "tr": "baharlık bayramlık takım, elbise ve bere"
+    },
+    "IGUI_ALifeUI_5024baf678f94588": {
+      "tr": "yazlık kısa kollu gömlek, kravat ve güneş şapkası"
+    },
+    "IGUI_ALifeUI_56390a72010d4368": {
+      "tr": "sonbaharlık takım ceketi, hırka ve eldiven"
+    },
+    "IGUI_ALifeUI_7e95a97c4868c12e": {
+      "tr": "kışlık siyah palto, bere ve atkı"
+    },
+    "IGUI_ALifeUI_4e2081d70dc948ce": {
+      "tr": "baharlık tezgahlık gömlek, kravat ve hırka"
+    },
+    "IGUI_ALifeUI_1cff0160492c4af9": {
+      "tr": "yazlık kısa kollu gömlek, altın saat ve okuma gözlüğü"
+    },
+    "IGUI_ALifeUI_18314f861212b3f0": {
+      "tr": "sonbaharlık yelek, takım ceketi ve atkı"
+    },
+    "IGUI_ALifeUI_6c55b1e667816169": {
+      "tr": "kışlık koyun postu mont, uzun palto ve bere"
+    },
+    "IGUI_ALifeUI_5818e3296f1dbc17": {
+      "tr": "baharlık oduncu gömleği, panço ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_2c8c2cd62d929ad1": {
+      "tr": "yazlık arazi şapkası, kamuflaj şapka ve tişört"
+    },
+    "IGUI_ALifeUI_658d716902c31a0b": {
+      "tr": "sonbaharlık kamuflaj kıyafeti, turuncu yelek, oduncu gömleği"
+    },
+    "IGUI_ALifeUI_67c8f3691b539f15": {
+      "tr": "kışlık kamuflajlı şişme mont, bere ve eldiven"
+    },
+    "IGUI_ALifeUI_4a4f326a11ba584e": {
+      "tr": "baharlık lacivert ceket, beyaz tişört ve lastik çizme"
+    },
+    "IGUI_ALifeUI_49a1f74527f43a05": {
+      "tr": "yazlık balıkçı şapkası, tişört ve önlük"
+    },
+    "IGUI_ALifeUI_64d9af8b09c2e618": {
+      "tr": "sonbaharlık oduncu gömleği, yelek ve kazak"
+    },
+    "IGUI_ALifeUI_17d0126c7854ffc7": {
+      "tr": "kışlık lacivert palto, mavi-beyaz atkı ve bot"
+    },
+    "IGUI_ALifeUI_60b33b662ab2c5f9": {
+      "tr": "baharlık ekip tişörtü, lacivert ceket, itfaiyeci pantolonu"
+    },
+    "IGUI_ALifeUI_0dd6f4e469a413dc": {
+      "tr": "yazlık ekip şapkası ve itfaiye tişörtü"
+    },
+    "IGUI_ALifeUI_50bcc55638b14df6": {
+      "tr": "sonbaharlık itfaiye ceketi, kask ve iş botu"
+    },
+    "IGUI_ALifeUI_0e7996690694a1c7": {
+      "tr": "kışlık itfaiyeci montu, atkı ve bere"
+    },
+    "IGUI_ALifeUI_589426c052e3ed72": {
+      "tr": "baharlık lacivert palto, bere ve V yaka kazak"
+    },
+    "IGUI_ALifeUI_765b948621096b26": {
+      "tr": "yazlık kırmızı şapka, polo tişört, ince elbise ve pantolon"
+    },
+    "IGUI_ALifeUI_58db1a955e0c13de": {
+      "tr": "sonbaharlık deri ceket, keçe şapka ve balıkçı yaka"
+    },
+    "IGUI_ALifeUI_5803823b7082155d": {
+      "tr": "kışlık uzun palto, kırmızı-beyaz atkı ve bot"
+    },
+    "IGUI_ALifeUI_4bc942f708b624d3": {
+      "tr": "baharlık fosforlu yelek, iş gömleği ve baret"
+    },
+    "IGUI_ALifeUI_5ee894605fb26385": {
+      "tr": "yazlık çiftçi şapkası, tişört ve askılı tulum"
+    },
+    "IGUI_ALifeUI_255787417f67df54": {
+      "tr": "sonbaharlık tulum, oduncu gömleği ve ustabaşı yeleği"
+    },
+    "IGUI_ALifeUI_1324dcdc0cbebeb6": {
+      "tr": "baharlık hastane forması, beyaz önlük ve lastik çizme"
+    },
+    "IGUI_ALifeUI_7de8b9824a37e207": {
+      "tr": "yazlık hastane forması, ameliyat bonesi ve hasır şapka"
+    },
+    "IGUI_ALifeUI_02bf358c7b81a6be": {
+      "tr": "sonbaharlık oduncu gömleği, kazak ve çiftlik ceketi"
+    },
+    "IGUI_ALifeUI_1121eae218d6109f": {
+      "tr": "kışlık koyun postu, atkı ve vizite botu"
+    },
+    "IGUI_ALifeUI_223ff1422a23c67c": {
+      "tr": "baharlık tulum, eldiven ve hurdalık teçhizatı"
+    },
+    "IGUI_ALifeUI_35323d192ccec3d3": {
+      "tr": "yazlık tişört, bandana ve askılı tulum"
+    },
+    "IGUI_ALifeUI_33ae0c7a4a42fccf": {
+      "tr": "sonbaharlık oduncu gömleği, ceket ve baret"
+    },
+    "IGUI_ALifeUI_578289ef47f8ebb6": {
+      "tr": "baharlık siyah deri, kapüşonlu ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_75b133d40044f9f4": {
+      "tr": "yazlık grup tişörtü, bandana ve damla gözlük"
+    },
+    "IGUI_ALifeUI_38d2a568369b5266": {
+      "tr": "sonbaharlık oduncu gömleği, kolej ceketi ve deri yelek"
+    },
+    "IGUI_ALifeUI_71eef9b0455e94e7": {
+      "tr": "kışlık koyun postu, şişme mont ve bere"
+    },
+    "IGUI_ALifeUI_14575b2664ebbb55": {
+      "tr": "baharlık polo tişört, baklava desenli yelek, keten pantolon"
+    },
+    "IGUI_ALifeUI_678a950763f18209": {
+      "tr": "yazlık bowling gömleği ve golf şapkası"
+    },
+    "IGUI_ALifeUI_46524dd86f31d569": {
+      "tr": "sonbaharlık baklava desenli kazak ve kolej ceketi"
+    },
+    "IGUI_ALifeUI_3aff682743ddfc75": {
+      "tr": "baharlık fötr şapka, yelek ve deri ceket"
+    },
+    "IGUI_ALifeUI_090695920de5c358": {
+      "tr": "yazlık hasır şapka ve ütülü gömlek"
+    },
+    "IGUI_ALifeUI_239345061cf61482": {
+      "tr": "sonbaharlık kazak ve kahverengi deri"
+    },
+    "IGUI_ALifeUI_176dffbc1651e37a": {
+      "tr": "kışlık uzun palto, atkı ve eldiven"
+    },
+    "IGUI_ALifeUI_2415719030da055c": {
+      "tr": "baharlık oduncu gömleği, kot ve hasır şapka"
+    },
+    "IGUI_ALifeUI_268b121a5f8c118e": {
+      "tr": "yazlık hasır şapka ve kolları sıvalı gömlek"
+    },
+    "IGUI_ALifeUI_13e209d7531dbd37": {
+      "tr": "sonbaharlık hasat yeleği ve ekose"
+    },
+    "IGUI_ALifeUI_6bd2a5a33587bbca": {
+      "tr": "kışlık budama paltosu ve bere"
+    },
+    "IGUI_ALifeUI_4157075a557dd1d4": {
+      "tr": "baharlık tulum ve lastikçi şapkası"
+    },
+    "IGUI_ALifeUI_54b37ef87c1e2f28": {
+      "tr": "yazlık tamirhane tişörtü ve iş pantolonu"
+    },
+    "IGUI_ALifeUI_3f961fea4897b289": {
+      "tr": "sonbaharlık tulum ve iş eldiveni"
+    },
+    "IGUI_ALifeUI_04c4e10936d47a61": {
+      "tr": "kışlık şişme mont ve iş botu"
+    },
+    "IGUI_ALifeUI_0bede7ec45e13ed2": {
+      "tr": "baharlık önlük, kot ve bandana"
+    },
+    "IGUI_ALifeUI_0ec653376d4e04db": {
+      "tr": "yazlık tişört, önlük ve hasır şapka"
+    },
+    "IGUI_ALifeUI_250b3707326176e0": {
+      "tr": "sonbaharlık tezgah arkası oduncu gömleği ve kazak"
+    },
+    "IGUI_ALifeUI_57e2d9097670d003": {
+      "tr": "yazlık kısa kollu gömlek, yelek ve fötr şapka"
+    },
+    "IGUI_ALifeUI_07ba03040f516883": {
+      "tr": "sonbaharlık kazak ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_5d94dd990b25d5ca": {
+      "tr": "baharlık askılı tulum, panço ve lastik çizme"
+    },
+    "IGUI_ALifeUI_4fe467314135718e": {
+      "tr": "yazlık balıkçı şapkası ve beyaz tişört"
+    },
+    "IGUI_ALifeUI_46d8e7be540a74bc": {
+      "tr": "sonbaharlık ekose, yelek ve yağmur şapkası"
+    },
+    "IGUI_ALifeUI_46428f4c571080c7": {
+      "tr": "kışlık şişme mont ve mavi çizgili atkı"
+    },
+    "IGUI_ALifeUI_1d331c796d554308": {
+      "tr": "baharlık eşofman takımı ve takım şapkası"
+    },
+    "IGUI_ALifeUI_29d94a9e205befa3": {
+      "tr": "yazlık forma ve uzun spor şort"
+    },
+    "IGUI_ALifeUI_375ac02343493aa1": {
+      "tr": "sonbaharlık kolej ceketi ve kapüşonlu"
+    },
+    "IGUI_ALifeUI_167ad1b66b7da782": {
+      "tr": "baharlık ustabaşı yeleği ve iş gömleği"
+    },
+    "IGUI_ALifeUI_7050fa50293d5c11": {
+      "tr": "yazlık siperlik, önlük ve alet yeleği"
+    },
+    "IGUI_ALifeUI_0991de1c17e9d4c6": {
+      "tr": "sonbaharlık oduncu gömleği ve yelek"
+    },
+    "IGUI_ALifeUI_254eae8a7eb042bc": {
+      "tr": "baharlık dükkan önlüğü ve ekose gömlek"
+    },
+    "IGUI_ALifeUI_72259427255f3d63": {
+      "tr": "yazlık önlük, fosforlu yelek ve firma şapkası"
+    },
+    "IGUI_ALifeUI_28d48af343a7800d": {
+      "tr": "kışlık şişme mont ve iş eldiveni"
+    },
+    "IGUI_ALifeUI_5b6cb4f335e1f9bf": {
+      "tr": "baharlık deri ceket ve grup tişörtü"
+    },
+    "IGUI_ALifeUI_2f74440776f81b8d": {
+      "tr": "yazlık turne tişörtü ve retro güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_4c01cafe1c67e86a": {
+      "tr": "sonbaharlık deri, oduncu gömleği ve bot"
+    },
+    "IGUI_ALifeUI_59c206482098da73": {
+      "tr": "kışlık uzun palto, bere ve siyah bot"
+    },
+    "IGUI_ALifeUI_28f26663016cab43": {
+      "tr": "baharlık oduncu gömleği ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_3a356c9d285aac93": {
+      "tr": "yazlık hasır şapka ve kamuflaj tişört"
+    },
+    "IGUI_ALifeUI_5965a36b487383c3": {
+      "tr": "sonbaharlık turuncu yelek ve ekose"
+    },
+    "IGUI_ALifeUI_6088e6bb3ead1aeb": {
+      "tr": "kışlık kamuflaj şişme mont ve koyun postu şapka"
+    },
+    "IGUI_ALifeUI_0da6e45157c4a2cc": {
+      "tr": "baharlık lacivert blazer ve kilise elbisesi"
+    },
+    "IGUI_ALifeUI_26d9a3001119c9a2": {
+      "tr": "yazlık kısa kollu gömlek ve güneş şapkası"
+    },
+    "IGUI_ALifeUI_316c4cb87e82994b": {
+      "tr": "sonbaharlık yelek ve okul ceketi"
+    },
+    "IGUI_ALifeUI_000279f66e11a0eb": {
+      "tr": "baharlık kot, hasır şapka ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_6c0c159a6e3b40a7": {
+      "tr": "yazlık hasır şapka ve beyaz tişört"
+    },
+    "IGUI_ALifeUI_27bab310603750f7": {
+      "tr": "sonbaharlık deri yelek ve ekose"
+    },
+    "IGUI_ALifeUI_23f1e2a2506bb2b5": {
+      "tr": "kışlık koyun postu palto ve bere"
+    },
+    "IGUI_ALifeUI_538bb2be074982b6": {
+      "tr": "baharlık baret ve ustabaşı yeleği"
+    },
+    "IGUI_ALifeUI_470fba3706dbed13": {
+      "tr": "yazlık iş tişörtü ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_269019180fa6a985": {
+      "tr": "baharlık fötr şapka, hırka ve lacivert ceket"
+    },
+    "IGUI_ALifeUI_25852ed500bcca71": {
+      "tr": "yazlık hasır şapka ve polo tişört"
+    },
+    "IGUI_ALifeUI_226d58c03f71b451": {
+      "tr": "sonbaharlık kazak ve ekose"
+    },
+    "IGUI_ALifeUI_019cbff555c5a95b": {
+      "tr": "yazlık askılı tulum, tişört ve hasır şapka"
+    },
+    "IGUI_ALifeUI_724957a43e86f1fa": {
+      "tr": "sonbaharlık oduncu gömleği, çiftlik paltosu ve panço"
+    },
+    "IGUI_ALifeUI_0ebc54f20abd110c": {
+      "tr": "kışlık askılı tulum üstüne şişme mont, bere"
+    },
+    "IGUI_ALifeUI_7a40204f6f2c951a": {
+      "tr": "baharlık eşofman ceketi ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_6daa27401e34875d": {
+      "tr": "yazlık spor tişört, siperlik ve damla gözlük"
+    },
+    "IGUI_ALifeUI_109537491e2c670b": {
+      "tr": "sonbaharlık kolej ceketi ve branda yelek"
+    },
+    "IGUI_ALifeUI_1e7fcf8621d474b8": {
+      "tr": "kışlık şişme mont, bere ve atkı"
+    },
+    "IGUI_ALifeUI_313a81322728fda1": {
+      "tr": "baharlık deri, kot ve lastikten zırh"
+    },
+    "IGUI_ALifeUI_6366ed055365d16c": {
+      "tr": "yazlık tişört, bandana ve kauçuk zırh"
+    },
+    "IGUI_ALifeUI_15e5a6112d6a27b2": {
+      "tr": "sonbaharlık oduncu gömleği, deri ve tahta zırh"
+    },
+    "IGUI_ALifeUI_35261cf362a1cbdf": {
+      "tr": "kışlık koyun postu, bere ve dolgulu pantolon"
+    },
+    "IGUI_ALifeUI_4dc44a766bcaf03a": {
+      "tr": "baharlık deri ceket, grup tişörtü ve siyah bot"
+    },
+    "IGUI_ALifeUI_00d0163b1bc9e3f3": {
+      "tr": "yazlık siyah tişört, bandana ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_6e9fa1254d67e4fb": {
+      "tr": "sonbaharlık deri, oduncu gömleği ve parmaksız eldiven"
+    },
+    "IGUI_ALifeUI_6f438d5d686bd0a4": {
+      "tr": "kışlık koyun postu, kulüp yeleği, bere ve atkı"
+    },
+    "IGUI_ALifeUI_48dd05612f519cce": {
+      "tr": "baharlık kolej ceketi, tişört ve iş botu"
+    },
+    "IGUI_ALifeUI_0814003764eedfec": {
+      "tr": "yazlık forma, şapka ve bol kot"
+    },
+    "IGUI_ALifeUI_641c153a518570ba": {
+      "tr": "sonbaharlık kapüşonlu, kolej ceketi ve bot"
+    },
+    "IGUI_ALifeUI_2e187713431b108c": {
+      "tr": "kışlık ceket, bere ve atkı"
+    },
+    "IGUI_ALifeUI_602dc95a186dee1f": {
+      "tr": "baharlık deri ceket, bandana ve siyah eldiven"
+    },
+    "IGUI_ALifeUI_47220a1a624248af": {
+      "tr": "kışlık şişme mont, bere ve siyah eldiven"
+    },
+    "IGUI_ALifeUI_4b87cba32ef5c769": {
+      "tr": "baharlık hokey forması, eşofman takımı ve omuzluk"
+    },
+    "IGUI_ALifeUI_42727ce848a83ae7": {
+      "tr": "yazlık forma, ter bandı ve spor şort"
+    },
+    "IGUI_ALifeUI_2a8f4de2164e93a7": {
+      "tr": "sonbaharlık forma altı kapüşonlu ve kask"
+    },
+    "IGUI_ALifeUI_2dfe48c926caef18": {
+      "tr": "kışlık kolej ceketi, bere ve hokey koruyucusu"
+    },
+    "IGUI_ALifeUI_4c6f548400677c0e": {
+      "tr": "baharlık haki arazi ceketi ve tahta zırh"
+    },
+    "IGUI_ALifeUI_7830d0100e6322d3": {
+      "tr": "yazlık arazi şapkası, fosforlu yelek ve haki tişört"
+    },
+    "IGUI_ALifeUI_4edee68e0f009a7a": {
+      "tr": "sonbaharlık yamalı av yeleği ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_427ae4bc7d126100": {
+      "tr": "kışlık koyun postu, subay paltosu ve bere"
+    },
+    "IGUI_ALifeUI_2a943cdf1cc5e480": {
+      "tr": "baharlık eşofman ceketi ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_296e492056696dfd": {
+      "tr": "yazlık polo tişört, siperlik ve spor şort"
+    },
+    "IGUI_ALifeUI_5b0e2f3329fc6942": {
+      "tr": "sonbaharlık hırka, kolej ceketi ve oduncu gömleği"
+    },
+    "IGUI_ALifeUI_057432eb01554570": {
+      "tr": "kışlık şişme mont, bere ve çizgili atkı"
+    },
+    "IGUI_ALifeUI_7e3210b845b25f70": {
+      "tr": "baharlık askılı tulum ve lastik çizme"
+    },
+    "IGUI_ALifeUI_2bd67d3933fb4dcd": {
+      "tr": "yazlık hasır şapka ve iş önlüğü"
+    },
+    "IGUI_ALifeUI_38a32761209fafb8": {
+      "tr": "sonbaharlık oduncu gömleği, önlük ve çiftlik paltosu"
+    },
+    "IGUI_ALifeUI_4d836887268d05a9": {
+      "tr": "kışlık askılı tulum üstüne koyun postu"
+    },
+    "IGUI_ALifeUI_4ffff24565751599": {
+      "tr": "baharlık tulum, baret ve işçi dizliği"
+    },
+    "IGUI_ALifeUI_3b7efc602ef10e72": {
+      "tr": "yazlık askılı tulum, iş şapkası ve tahta zırh"
+    },
+    "IGUI_ALifeUI_544ea0a565eeb952": {
+      "tr": "sonbaharlık tulum, oduncu gömleği ve lastikten zırh"
+    },
+    "IGUI_ALifeUI_2965ccee4a8e0bb8": {
+      "tr": "kışlık koyun postu, kolej ceketi ve bere"
+    },
+    "IGUI_ALifeUI_137346ce0ad8d856": {
+      "tr": "baharlık siyah deri ve haki arazi ceketi"
+    },
+    "IGUI_ALifeUI_7617a20653f1b18a": {
+      "tr": "yazlık haki tişört, yüz bezi ve arazi şapkası"
+    },
+    "IGUI_ALifeUI_1cbf6aa14b8828b2": {
+      "tr": "sonbaharlık oduncu gömleği, koyu ceket ve av yeleği"
+    },
+    "IGUI_ALifeUI_65475f900014d1cd": {
+      "tr": "baharlık geyik derisi ceket ve kemik zırh"
+    },
+    "IGUI_ALifeUI_6639d3327e9bb1a4": {
+      "tr": "yazlık elde dikme pamuklu, post şapka ve kemik koruyucu"
+    },
+    "IGUI_ALifeUI_2487886e639eb628": {
+      "tr": "sonbaharlık oduncu gömleği, post palto ve deri yelek"
+    },
+    "IGUI_ALifeUI_753e056f23b3f7ce": {
+      "tr": "kışlık koyun postu, post palto ve kürk şapka"
+    },
+    "IGUI_ALifeUI_30d783850c80d6c9": {
+      "tr": "baharlık deri önlük, koruyucu gözlük ve iş eldiveni"
+    },
+    "IGUI_ALifeUI_078f18d8296968c6": {
+      "tr": "yazlık bandana maske, önlük ve baret"
+    },
+    "IGUI_ALifeUI_41b519f020aab45c": {
+      "tr": "sonbaharlık oduncu gömleği, önlük ve gaz maskesi"
+    },
+    "IGUI_ALifeUI_391158c139410f89": {
+      "tr": "kışlık deri, koyun postu ve filtreli maske"
+    },
+    "IGUI_ALifeUI_7440aefc09979bac": {
+      "tr": "baharlık koruyucu tulum ve hurda zırh"
+    },
+    "IGUI_ALifeUI_22d6759d2e0cc08f": {
+      "tr": "yazlık askılı tulum, baret ve lastikten zırh"
+    },
+    "IGUI_ALifeUI_4a3f0a91423ca2e1": {
+      "tr": "sonbaharlık tulum ve kaynakçı eldiveni"
+    },
+    "IGUI_ALifeUI_7bacfeab623951ad": {
+      "tr": "kışlık koyun postu, bere ve hurda zırh"
+    },
+    "IGUI_ALifeUI_4071aff349df0b7d": {
+      "tr": "baharlık çalıntı polis üniforması ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_19f66f17765f1536": {
+      "tr": "yazlık üniforma tişörtü, şapka ve damla gözlük"
+    },
+    "IGUI_ALifeUI_18bfe2a5485b70f0": {
+      "tr": "sonbaharlık devriye ceketi ve uyumsuz rozet"
+    },
+    "IGUI_ALifeUI_25377dca46b4254a": {
+      "tr": "kışlık balıkçı yaka üstüne üniforma ceketi"
+    },
+    "IGUI_ALifeUI_5ec4f5770352ff15": {
+      "tr": "baharlık avcı turuncusu ve kamuflaj şapka"
+    },
+    "IGUI_ALifeUI_31cf0e636afce4b1": {
+      "tr": "yazlık kamuflaj tişört ve hasır şapka"
+    },
+    "IGUI_ALifeUI_1ade74a347c7ed8c": {
+      "tr": "sonbaharlık oduncu gömleği ve av ceketi"
+    },
+    "IGUI_ALifeUI_3c3903e00a0592e2": {
+      "tr": "kışlık dolgulu kamuflaj, koyun postu ve bere"
+    },
+    "IGUI_ALifeUI_6ed72ced0d2b13dc": {
+      "tr": "baharlık ordu fazlası orman kamuflajı ve siyah deri"
+    },
+    "IGUI_ALifeUI_2e3dd0d813621350": {
+      "tr": "yazlık haki tişört, arazi şapkası ve bot"
+    },
+    "IGUI_ALifeUI_7fc0a94d4a704db7": {
+      "tr": "sonbaharlık av yeleği ve arazi ceketi"
+    },
+    "IGUI_ALifeUI_6e8de079013f332c": {
+      "tr": "baharlık orman kamuflajı üniforma, yassı bere, çelik yelek"
+    },
+    "IGUI_ALifeUI_579b316633cd6ef4": {
+      "tr": "yazlık arazi şapkası, yeşil bandana ve haki tişört"
+    },
+    "IGUI_ALifeUI_4b6dc6750a0bd587": {
+      "tr": "sonbaharlık yelek altına arazi ceketi"
+    },
+    "IGUI_ALifeUI_66834e3147ffd514": {
+      "tr": "kışlık kaput, yassı bere ve bere"
+    },
+    "IGUI_ALifeUI_27402a7754e30fdc": {
+      "tr": "baharlık haki teçhizat ve çelik yelek"
+    },
+    "IGUI_ALifeUI_5f354f654424948e": {
+      "tr": "yazlık arazi şapkası, tişört ve atış gözlüğü"
+    },
+    "IGUI_ALifeUI_363c5658636a00e2": {
+      "tr": "kışlık kaput, bere ve siyah eldiven"
+    },
+    "IGUI_ALifeUI_62668acf6de506d5": {
+      "tr": "baharlık sarı yağmurluk ve lastik çizme"
+    },
+    "IGUI_ALifeUI_4b2acd957674462d": {
+      "tr": "yazlık olta şapkası ve banka tişörtü"
+    },
+    "IGUI_ALifeUI_5d7e25d968df8b8d": {
+      "tr": "sonbaharlık yağmur şapkası ve panço"
+    },
+    "IGUI_ALifeUI_1c2686a3166fab5f": {
+      "tr": "kışlık şişme mont, mavi atkı ve bot"
+    },
+    "IGUI_ALifeUI_43b1ef0324ae0fd5": {
+      "tr": "baharlık iş gömleği, lambalı baret ve toz maskesi"
+    },
+    "IGUI_ALifeUI_6431338a0af5d551": {
+      "tr": "yazlık isli tişört ve askılı tulum"
+    },
+    "IGUI_ALifeUI_34a20a4b70a7b2c9": {
+      "tr": "sonbaharlık oduncu gömleği ve siyah ceket"
+    },
+    "IGUI_ALifeUI_05fe3bce36cf07d3": {
+      "tr": "kışlık şişme mont, atkı ve lambalı baret"
+    },
+    "IGUI_ALifeUI_0b75376d142dc130": {
+      "tr": "baharlık ekose, fosforlu yelek ve nakliyeci şapkası"
+    },
+    "IGUI_ALifeUI_40cf473d2731b92c": {
+      "tr": "yazlık grup tişörtü, güneş gözlüğü ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_097dd8de7e7a2197": {
+      "tr": "sonbaharlık kot, deri ve fosforlu yelek"
+    },
+    "IGUI_ALifeUI_475d2bba05168261": {
+      "tr": "kışlık şişme mont, fosforlu yelek ve bere"
+    },
+    "IGUI_ALifeUI_5c754fa30a7d5c4f": {
+      "tr": "baharlık jokey forması, jokey kaskı ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_6833a421741526f3": {
+      "tr": "yazlık jokey forması ve binici pantolonu"
+    },
+    "IGUI_ALifeUI_27a983b021ca8903": {
+      "tr": "sonbaharlık çiftlik ceketi altına jokey forması"
+    },
+    "IGUI_ALifeUI_434ad1150bbb8d73": {
+      "tr": "kışlık çiftlik paltosu, atkı ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_086fea931fa0404d": {
+      "tr": "baharlık kahverengi deri, kovboy şapkası ve kovboy çizmesi"
+    },
+    "IGUI_ALifeUI_08088c71489dbbe2": {
+      "tr": "yazlık tişört, kovboy şapkası ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_0c6eebc6584b5d5f": {
+      "tr": "kışlık koyun postu, kulüp yeleği, kovboy şapkası ve atkı"
+    },
+    "IGUI_ALifeUI_2dfaa07f5eb475d1": {
+      "tr": "baharlık deri ceket, punk tişörtü ve siyah bot"
+    },
+    "IGUI_ALifeUI_5edd24e337c0e06c": {
+      "tr": "yazlık siyah tişört, bandana ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_1c89f19c3841ee3a": {
+      "tr": "sonbaharlık yamalı deri, oduncu gömleği, parmaksız eldiven"
+    },
+    "IGUI_ALifeUI_4c92d3ac4388a9f2": {
+      "tr": "kışlık koyun postu, kulüp yeleği, bere ve beyaz atkı"
+    },
+    "IGUI_ALifeUI_5819ca716ee51b52": {
+      "tr": "baharlık kahverengi deri, gazi tişörtü ve asker botu"
+    },
+    "IGUI_ALifeUI_1d19005522348aa7": {
+      "tr": "yazlık haki tişört, arazi şapkası ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_41e65a852204a9cf": {
+      "tr": "sonbaharlık deri, oduncu gömleği ve haki kıyafet"
+    },
+    "IGUI_ALifeUI_7d922ffe15d14330": {
+      "tr": "baharlık siyah deri, kovboy çizmesi ve damla gözlük"
+    },
+    "IGUI_ALifeUI_1dfb02b2533d48f5": {
+      "tr": "yazlık Hawaii gömleği, altın zincir ve beyaz şapka"
+    },
+    "IGUI_ALifeUI_49159f156c4ba215": {
+      "tr": "sonbaharlık deri ceket ve yelek"
+    },
+    "IGUI_ALifeUI_69cf3e65370e97cd": {
+      "tr": "kışlık uzun deri ve koyun postu palto"
+    },
+    "IGUI_ALifeUI_69b5b4421b7a549f": {
+      "tr": "baharlık oduncu gömleği, kot ve lastik çizme"
+    },
+    "IGUI_ALifeUI_339e55fd1f440a79": {
+      "tr": "yazlık hasır şapka, tişört ve güneş gözlüğü"
+    },
+    "IGUI_ALifeUI_08ab92145ed2c3f3": {
+      "tr": "sonbaharlık av yeleği ve kovboy şapkası"
+    },
+    "IGUI_ALifeUI_19d6e47f3866854a": {
+      "tr": "baharlık krem takım elbise, kravat ve kahverengi ayakkabı"
+    },
+    "IGUI_ALifeUI_7c718c810e38227e": {
+      "tr": "yazlık kısa kollu gömlek, damla gözlük ve altın takı"
+    },
+    "IGUI_ALifeUI_28d2f7f7059568db": {
+      "tr": "sonbaharlık yelek ve kahverengi deri"
+    },
+    "IGUI_ALifeUI_70e31dc562d52fce": {
+      "tr": "kışlık koyun postu, beyaz atkı ve bot"
+    },
+    "IGUI_ALifeUI_192856fb1488762b": {
+      "tr": "baharlık siyah deri, grup tişörtü ve bot"
+    },
+    "IGUI_ALifeUI_06b543f236333856": {
+      "tr": "yazlık siyah forma, şapka ve altın zincir"
+    },
+    "IGUI_ALifeUI_74011cb56b04d5be": {
+      "tr": "sonbaharlık deri, kolej ceketi ve bot"
+    },
+    "IGUI_ALifeUI_24ae51bb6aff6dad": {
+      "tr": "kışlık palto, bere ve siyah atkı"
+    },
+    "IGUI_ALifeUI_2c7284766eeda9b0": {
+      "tr": "baharlık lacivert ceket, grup tişörtü ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_261d839d1583663f": {
+      "tr": "yazlık siyah beyaz forma ve saks mavisi şapka"
+    },
+    "IGUI_ALifeUI_7172c92749d4e977": {
+      "tr": "sonbaharlık lacivert ceket, kapüşonlu ve bot"
+    },
+    "IGUI_ALifeUI_27e157a1404e5888": {
+      "tr": "baharlık kolej ceketi, kırmızı şapka ve siyah kot"
+    },
+    "IGUI_ALifeUI_5beb40b91a6c96af": {
+      "tr": "yazlık kırmızı forma, siperlik ve spor ayakkabı"
+    },
+    "IGUI_ALifeUI_78e89fd4397917fa": {
+      "tr": "sonbaharlık kolej ceketi, kapüşonlu ve bot"
+    },
+    "IGUI_ALifeUI_03172abc4a1d8749": {
+      "tr": "kışlık palto, kırmızı atkı ve bere"
+    },
+    "IGUI_ALifeUI_20c82a62050925ef": {
+      "tr": "baharlık lacivert ceket, mavi şapka ve açık renk kot"
+    },
+    "IGUI_ALifeUI_4731c38c4731920b": {
+      "tr": "yazlık beyzbol gömleği, forma ve mavi spor ayakkabı"
+    },
+    "IGUI_ALifeUI_1de4bbdc4f413a9e": {
+      "tr": "kışlık palto, mavi atkı ve bere"
+    },
+    "IGUI_ALifeUI_1bffde3a64e222c0": {
+      "tr": "baharlık koyu takım elbise, kravat ve fötr şapka"
+    },
+    "IGUI_ALifeUI_4de7f93819e899df": {
+      "tr": "sonbaharlık yelek ve uzun deri palto"
+    },
+    "IGUI_ALifeUI_43e3bcf81d19117d": {
+      "tr": "baharlık kat kat giysi ve şapka"
+    },
+    "IGUI_ALifeUI_2c1e36da037e9e3a": {
+      "tr": "yazlık tişört ve güneş şapkası"
+    },
+    "IGUI_ALifeUI_2aef85b049bd995d": {
+      "tr": "sonbaharlık oduncu gömleği ve ceket"
+    },
+    "IGUI_ALifeUI_0544be5c5f712102": {
+      "tr": "kışlık palto ve bere"
+    },
+    "IGUI_ALifeUI_10c530d504ba61d1": {
+      "tr": "Kentucky Ulusal Muhafızları"
+    },
+    "IGUI_ALifeUI_095c7c1a5a4a86e6": {
+      "tr": "101. Hava İndirme Knox Karantina Hattı"
+    },
+    "IGUI_ALifeUI_2fb11ba23f1a3989": {
+      "tr": "Zırhlı Birlikler Okulu Eğitim Kadrosu"
+    },
+    "IGUI_ALifeUI_1cacd86f0e1ae30b": {
+      "tr": "Fort Knox Askeri İnzibat Bölüğü"
+    },
+    "IGUI_ALifeUI_616e1aa724bc5aee": {
+      "tr": "149. Zırhlı İstihkam"
+    },
+    "IGUI_ALifeUI_6cdae6c66a281aec": {
+      "tr": "123. Zırhlı 2. Tabur Tüfekli Müfrezesi"
+    },
+    "IGUI_ALifeUI_3e7571447809dc1c": {
+      "tr": "Darphane Polisi Kasa Müfrezesi"
+    },
+    "IGUI_ALifeUI_12ecba322819ced4": {
+      "tr": "Amerikan Kızılhaçı"
+    },
+    "IGUI_ALifeUI_305e42c52876c228": {
+      "tr": "Dixie Mafyası"
+    },
+    "IGUI_ALifeUI_73e0d5d908bed412": {
+      "tr": "Cornbread Mafyası"
+    },
+    "IGUI_ALifeUI_7ab4cc1a7d62cfac": {
+      "tr": "Chicago Outfit"
+    },
+    "IGUI_ALifeUI_591abe3c10deb5cb": {
+      "tr": "Vice Lords ekibi"
+    },
+    "IGUI_ALifeUI_35e0811e57d37143": {
+      "tr": "Gangster Disciples ekibi"
+    },
+    "IGUI_ALifeUI_30d226514bd6078e": {
+      "tr": "Victory Park ekibi"
+    },
+    "IGUI_ALifeUI_100a502247c1bd09": {
+      "tr": "Victory Park mavi ekibi"
+    },
+    "IGUI_ALifeUI_5d01ee1d1ffd7c11": {
+      "tr": "First Family"
+    },
+    "IGUI_ALifeUI_7fc28e314b9d54a9": {
+      "tr": "Kentucky Ulusal Muhafız Kalıntıları"
+    },
+    "IGUI_ALifeUI_4d6fc95c48bbca28": {
+      "tr": "Direnen İstihkamcılar"
+    },
+    "IGUI_ALifeUI_4a59bf7138de8a62": {
+      "tr": "149. Zırhlı Nakliye Müfrezesi"
+    },
+    "IGUI_ALifeUI_562bffa541fe37ce": {
+      "tr": "Ireland Ordu Hastanesi Sağlık Müfrezesi"
+    },
+    "IGUI_ALifeUI_3b335f0764db154d": {
+      "tr": "5. Özel Kuvvetler Müfrezesi"
+    },
+    "IGUI_ALifeUI_3546c89730813c28": {
+      "tr": "Ailesini arayan genç"
+    },
+    "IGUI_ALifeUI_3614fb67182d4f74": {
+      "tr": "100. Tümen Yedek Askerleri"
+    },
+    "IGUI_ALifeUI_4f905d2e77a4640e": {
+      "tr": "DURUM"
+    },
+    "IGUI_ALifeUI_7855a3b762e170bf": {
+      "tr": "Kontrol noktası"
+    },
+    "IGUI_ALifeUI_7c8bebb65cfa9728": {
+      "tr": "Dolaşma"
+    },
+    "IGUI_ALifeUI_7c868b265ba527fe": {
+      "tr": "Av"
+    },
+    "IGUI_ALifeUI_154b78f65b42ef7c": {
+      "tr": "İnsan avı"
+    },
+    "IGUI_ALifeUI_7c82ea585ad213fe": {
+      "tr": "Geri"
+    },
+    "IGUI_ALifeUI_4081b3b745bd5268": {
+      "tr": "Lider"
+    },
+    "IGUI_ALifeUI_0b883af61730ac35": {
+      "tr": "Evet"
+    },
+    "IGUI_ALifeUI_16dc18590e77aebd": {
+      "tr": "Fraksiyonu kullan"
+    },
+    "IGUI_ALifeUI_4e876cf82c75ac6b": {
+      "tr": "Kaldır"
+    },
+    "IGUI_ALifeUI_3e3064e73816508a": {
+      "tr": "Kadrodan bir ön ayar seç ya da bu fraksiyona yeni bir üye oluştur."
+    },
+    "IGUI_ALifeUI_4142431a3d938076": {
+      "tr": "HAREKET"
+    },
+    "IGUI_ALifeUI_0f99d9791b0e1470": {
+      "tr": "Bir fraksiyon seç"
+    }
+  }
+}
